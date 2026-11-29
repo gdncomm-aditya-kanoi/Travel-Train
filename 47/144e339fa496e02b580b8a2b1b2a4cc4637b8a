@@ -1,0 +1,22 @@
+plans/sri-lanka.html
+  s_cfb3d9fc65baa6::t_62e764b097b8a0 53,63,94,107-108,327,340,519
+  s_cfb3d9fc65baa6::t_31d441faf03887 52
+assets/plans/sri-lanka-places.csv
+  s_cfb3d9fc65baa6::t_62e764b097b8a0 55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "47144e339fa496e02b580b8a2b1b2a4cc4637b8a",
+  "prompts": {},
+  "sessions": {
+    "s_cfb3d9fc65baa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f17aae31-e0db-41bd-9aee-e49907ff7b6a",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
