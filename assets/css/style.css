@@ -560,7 +560,6 @@ html { scroll-behavior: smooth; }
 .day-cards .dc-name { font-size: 16px; }
 .day-cards .dc-go { margin-top: 4px; font-size: 14px; color: var(--navy); }
 .pop-more { display: inline-block; margin-top: 10px; font-size: 14px; }
-@media (max-width: 760px) { .day-cards { grid-template-columns: 1fr; } .day-maps.two { grid-template-columns: 1fr; } .mkey { grid-template-columns: 1fr; } }
 .places-info td:nth-child(2) { min-width: 220px; }
 .places-info td:nth-child(3) { min-width: 180px; }
 .iftime { margin: 6px 0 0; padding-left: 20px; }
@@ -583,4 +582,40 @@ html { scroll-behavior: smooth; }
 .about-grid img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; display: block; }
 .about-grid figcaption { margin-top: 8px; font-size: 14px; }
 .about-text p:first-child { margin-top: 0; }
-@media (max-width: 760px) { .about-grid { grid-template-columns: 1fr; } .plan-story ol.hz > li { flex-basis: 132px; } }
+
+/* Sri Lanka: desktop and laptop layout */
+.plan.wrap { max-width: 1560px; padding-left: 56px; padding-right: 56px; }
+.plan .story, .plan .plan-story { max-width: none; }
+.plan .lede { max-width: 940px; font-size: 18px; }
+.plan .story p, .plan .story li, .plan .callout { font-size: 17px; }
+.plan .plan-section > p, .plan .plan-section > .callout, .plan .plan-section > ul { max-width: 1040px; }
+.plan .plan-section h2 { font-size: 40px; }
+.plan .timetable { min-width: 0; font-size: 15.5px; }
+.plan .timetable th, .plan .timetable td { padding: 11px 18px 11px 0; }
+.plan .dl-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.plan .plan-photos { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+.plan .day-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.plan .snake { max-width: 1240px; margin-left: auto; margin-right: auto; }
+.plan .mkey { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.plan .about-grid { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 40px; }
+.plan .about-text p { font-size: 18px; line-height: 1.65; }
+.plan .places-info td:nth-child(2) { min-width: 380px; }
+.plan-story ol.hz { min-width: 0; width: 100%; }
+.plan-story ol.hz > li { flex: 1 1 0; min-width: 92px; padding: 0 4px; }
+.hz-wrap { overflow-x: auto; }
+.hz-name { font-size: 14.5px; }
+.day-page { display: grid; grid-template-columns: 280px minmax(0, 1fr); column-gap: 56px; }
+.day-page > .crumbs, .day-page > .trip-head, .day-page > .day-nav { grid-column: 1 / -1; }
+.day-page > .day-side { grid-column: 1; grid-row: 3; position: sticky; top: 20px; align-self: start; max-height: calc(100vh - 40px); overflow-y: auto; }
+.day-page > .plan-story { grid-column: 2; grid-row: 3; min-width: 0; }
+.day-page .plan-section:first-child { padding-top: 0; }
+.day-side .day-pick { flex-direction: column; flex-wrap: nowrap; gap: 3px; margin: 0 0 18px; }
+.day-side .day-pick a { justify-content: flex-start; gap: 10px; height: auto; min-width: 0; padding: 7px 12px; border-radius: 10px; font-size: 15px; line-height: 1.25; border-color: transparent; background: transparent; }
+.day-side .day-pick a:hover { background: var(--paper); border-color: var(--rule); }
+.day-side .day-pick a[aria-current="page"] { background: var(--navy); border-color: var(--navy); color: var(--paper); }
+.day-pick .dn { flex: none; width: 24px; height: 24px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; border: 1px solid currentColor; font-size: 13px; }
+.day-toc { display: flex; flex-direction: column; gap: 1px; border-top: 1px solid var(--rule); padding-top: 12px; }
+.day-toc a { padding: 6px 12px; font-size: 15px; color: var(--navy); text-decoration: none; border-radius: 6px; }
+.day-toc a:hover { background: var(--paper); }
+.plan .timetable td:first-child a { white-space: nowrap; }
+.day-page > .day-side, .day-page > .plan-story { margin-top: 28px; }
