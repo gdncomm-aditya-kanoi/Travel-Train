@@ -1,0 +1,60 @@
+plans/sri-lanka-day-2.html
+  s_cfb3d9fc65baa6::t_f6d0c1d98a1d16 65-67,70,96-97
+  s_cfb3d9fc65baa6::t_35660854e1062e 14
+  s_cfb3d9fc65baa6::t_3b3bf27711c35b 98
+plans/sri-lanka-day-7.html
+  s_cfb3d9fc65baa6::t_f6d0c1d98a1d16 64,67,92-93
+  s_cfb3d9fc65baa6::t_35660854e1062e 14
+  s_cfb3d9fc65baa6::t_a7c3447b9b8030 94
+plans/sri-lanka-day-9.html
+  s_cfb3d9fc65baa6::t_f6d0c1d98a1d16 61,88-89
+  s_cfb3d9fc65baa6::t_35660854e1062e 14
+  s_cfb3d9fc65baa6::t_e7e73ea2170028 90
+plans/sri-lanka-day-3.html
+  s_cfb3d9fc65baa6::t_f6d0c1d98a1d16 62-63,65-66,97-98
+  s_cfb3d9fc65baa6::t_35660854e1062e 14
+  s_cfb3d9fc65baa6::t_fadbd6b42b08f8 99
+plans/sri-lanka.html
+  s_cfb3d9fc65baa6::t_47b1e572569f1b 55,129
+  s_cfb3d9fc65baa6::t_d9adadf7c78693 49,52-53,58,183
+plans/sri-lanka-day-4.html
+  s_cfb3d9fc65baa6::t_35660854e1062e 14
+  s_cfb3d9fc65baa6::t_f6d0c1d98a1d16 63-64,93-94
+  s_cfb3d9fc65baa6::t_f893a781daf1e7 95
+plans/sri-lanka-day-5.html
+  s_cfb3d9fc65baa6::t_35660854e1062e 14
+  s_cfb3d9fc65baa6::t_f6d0c1d98a1d16 62,64-65,93-94
+  s_cfb3d9fc65baa6::t_d824b26d844327 95
+plans/sri-lanka-day-1.html
+  s_cfb3d9fc65baa6::t_f6d0c1d98a1d16 62-64,88-89
+  s_cfb3d9fc65baa6::t_d9adadf7c78693 4,25,34-35,48,61
+  s_cfb3d9fc65baa6::t_35660854e1062e 14
+  s_cfb3d9fc65baa6::t_99cc005a53da9c 90
+plans/sri-lanka-day-8.html
+  s_cfb3d9fc65baa6::t_35660854e1062e 14
+  s_cfb3d9fc65baa6::t_f6d0c1d98a1d16 66,68,71,99-100
+  s_cfb3d9fc65baa6::t_c8ae8568d3fd86 101
+assets/css/style.css
+  s_cfb3d9fc65baa6::t_35660854e1062e 687-694
+  s_cfb3d9fc65baa6::t_f6d0c1d98a1d16 679-686
+plans/sri-lanka-day-6.html
+  s_cfb3d9fc65baa6::t_f6d0c1d98a1d16 79-81,109-110
+  s_cfb3d9fc65baa6::t_35660854e1062e 14
+  s_cfb3d9fc65baa6::t_df217960f3dc01 111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "e695ac87706440f6c5c3e5b85040a54ea3ec3aa3",
+  "prompts": {},
+  "sessions": {
+    "s_cfb3d9fc65baa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f17aae31-e0db-41bd-9aee-e49907ff7b6a",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
