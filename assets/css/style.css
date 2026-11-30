@@ -588,7 +588,6 @@ html { scroll-behavior: smooth; }
 .plan .story, .plan .plan-story { max-width: none; }
 .plan .lede { max-width: 940px; font-size: 18px; }
 .plan .story p, .plan .story li, .plan .callout { font-size: 17px; }
-.plan .plan-section > p, .plan .plan-section > .callout, .plan .plan-section > ul { max-width: 1040px; }
 .plan .plan-section h2 { font-size: 40px; }
 .plan .timetable { min-width: 0; font-size: 15.5px; }
 .plan .timetable th, .plan .timetable td { padding: 11px 18px 11px 0; }
@@ -619,3 +618,20 @@ html { scroll-behavior: smooth; }
 .day-toc a:hover { background: var(--paper); }
 .plan .timetable td:first-child a { white-space: nowrap; }
 .day-page > .day-side, .day-page > .plan-story { margin-top: 28px; }
+
+/* Sri Lanka: spacing and bordered tables */
+.plan .plan-section { padding-top: 88px; }
+.plan .plan-section h2 { margin-bottom: 26px; }
+.plan .story h3 { margin-top: 56px; margin-bottom: 14px; }
+.plan .callout { margin: 28px 0; }
+.plan .plan-photos, .plan .day-maps, .plan .table-scroll { margin-top: 22px; margin-bottom: 22px; }
+.plan .day-page .plan-section:first-child, .day-page .plan-section:first-child { padding-top: 0; }
+.plan .table-scroll { border: 1px solid #b9ad8d; border-radius: 6px; overflow: hidden; overflow-x: auto; background: rgba(255, 255, 255, 0.28); }
+.plan .timetable { width: 100%; margin: 0; border-collapse: collapse; }
+.plan .timetable thead th { background: var(--navy); color: #fff; border: 1px solid #2b3868; padding: 13px 14px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; font-weight: 600; }
+.plan .timetable th, .plan .timetable td { padding: 12px 14px; border: 1px solid #d3c8ab; text-align: left; vertical-align: top; }
+.plan .timetable td { border-bottom: 1px solid #d3c8ab; }
+.plan .timetable tbody tr:nth-child(even) td { background: rgba(255, 255, 255, 0.38); }
+.plan .timetable tbody tr:hover td { background: rgba(255, 255, 255, 0.7); }
+.plan .stay-book td.chk { text-align: center; font-size: 22px; }
+.plan .stay-book td:nth-child(-n+4), .plan .stay-book th:nth-child(-n+4) { white-space: nowrap; }
