@@ -668,3 +668,8 @@ html { scroll-behavior: smooth; }
 .day-cur { margin: 0 0 18px; font-size: 15px; line-height: 1.35; color: var(--text); }
 .day-cur b { display: block; font-family: var(--serif); font-size: 20px; font-weight: 500; color: var(--navy); }
 .drone-page .plan-section:first-child { padding-top: 24px; }
+
+/* Sri Lanka day pages: no sidebar, series pills on top like the other trips */
+.day-page { display: block; }
+.day-page > .day-nav { margin-top: 56px; }
+.day-page .series { margin: 0 0 18px; }
