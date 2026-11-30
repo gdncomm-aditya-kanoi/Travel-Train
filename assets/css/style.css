@@ -566,3 +566,21 @@ html { scroll-behavior: smooth; }
 .iftime { margin: 6px 0 0; padding-left: 20px; }
 .iftime li { margin: 4px 0; }
 .day-maps a { display: block; cursor: zoom-in; }
+/* Sri Lanka day pages: horizontal timeline and about block */
+.hz-wrap { overflow-x: auto; padding: 8px 0 14px; scrollbar-width: thin; }
+.plan-story ol.hz { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: row; min-width: max-content; }
+.plan-story ol.hz > li { margin: 0; position: relative; flex: 0 0 122px; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 0 8px; }
+.plan-story ol.hz > li::before { content: ""; position: absolute; top: 19px; left: -50%; right: 50%; border-top: 3px solid var(--rule); }
+.plan-story ol.hz > li:first-child::before { display: none; }
+.hz-pt { position: relative; z-index: 1; width: 38px; height: 38px; border-radius: 50%; background: var(--navy); color: var(--paper); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 17px; border: 3px solid var(--ground); box-sizing: content-box; }
+.hz-ico { margin-top: 8px; color: var(--navy); }
+.hz-ico .ic { width: 24px; height: 24px; }
+.hz-time { margin-top: 4px; font-weight: 600; font-size: 15px; color: var(--ink); }
+.hz-name { margin-top: 2px; font-size: 14px; line-height: 1.3; color: var(--text); }
+.hz-dur { margin-top: 3px; font-size: 13px; color: var(--muted); }
+.about-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 22px; align-items: start; }
+.about-grid figure { margin: 0; }
+.about-grid img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; display: block; }
+.about-grid figcaption { margin-top: 8px; font-size: 14px; }
+.about-text p:first-child { margin-top: 0; }
+@media (max-width: 760px) { .about-grid { grid-template-columns: 1fr; } .plan-story ol.hz > li { flex-basis: 132px; } }
