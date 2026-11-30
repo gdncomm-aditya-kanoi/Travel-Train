@@ -1,0 +1,41 @@
+plans/sri-lanka-day-1.html
+  s_cfb3d9fc65baa6::t_6bb7c0dbb38f7e 41-53
+plans/sri-lanka-day-2.html
+  s_cfb3d9fc65baa6::t_6bb7c0dbb38f7e 44-60
+plans/sri-lanka-day-5.html
+  s_cfb3d9fc65baa6::t_6bb7c0dbb38f7e 42-56
+plans/sri-lanka-day-6.html
+  s_cfb3d9fc65baa6::t_6bb7c0dbb38f7e 53-67
+plans/sri-lanka-day-4.html
+  s_cfb3d9fc65baa6::t_6bb7c0dbb38f7e 42-56
+plans/sri-lanka-day-9.html
+  s_cfb3d9fc65baa6::t_6bb7c0dbb38f7e 41-54
+plans/sri-lanka.html
+  s_cfb3d9fc65baa6::t_16dd28d2c56a23 87,96
+  s_cfb3d9fc65baa6::t_bdaea3fddc9fb2 88,90-92,94,120
+  s_cfb3d9fc65baa6::t_62ca16ecd4d6f7 95
+assets/css/style.css
+  s_cfb3d9fc65baa6::t_16dd28d2c56a23 564-568
+plans/sri-lanka-day-3.html
+  s_cfb3d9fc65baa6::t_6bb7c0dbb38f7e 42-57
+plans/sri-lanka-day-8.html
+  s_cfb3d9fc65baa6::t_6bb7c0dbb38f7e 44-62
+plans/sri-lanka-day-7.html
+  s_cfb3d9fc65baa6::t_6bb7c0dbb38f7e 44-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "965c2526767f8468d527043c849ba615fcdb1240",
+  "prompts": {},
+  "sessions": {
+    "s_cfb3d9fc65baa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f17aae31-e0db-41bd-9aee-e49907ff7b6a",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
