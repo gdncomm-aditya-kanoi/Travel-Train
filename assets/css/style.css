@@ -561,3 +561,8 @@ html { scroll-behavior: smooth; }
 .day-cards .dc-go { margin-top: 4px; font-size: 14px; color: var(--navy); }
 .pop-more { display: inline-block; margin-top: 10px; font-size: 14px; }
 @media (max-width: 760px) { .day-cards { grid-template-columns: 1fr; } .day-maps.two { grid-template-columns: 1fr; } .mkey { grid-template-columns: 1fr; } }
+.places-info td:nth-child(2) { min-width: 220px; }
+.places-info td:nth-child(3) { min-width: 180px; }
+.iftime { margin: 6px 0 0; padding-left: 20px; }
+.iftime li { margin: 4px 0; }
+.day-maps a { display: block; cursor: zoom-in; }
