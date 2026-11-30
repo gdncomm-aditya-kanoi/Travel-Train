@@ -676,3 +676,19 @@ html { scroll-behavior: smooth; }
 
 /* Sri Lanka: centre the lines under the timeline, snake and maps */
 .snake-hint, .day-maps figcaption, .day-maps + p.small { text-align: center; }
+
+/* Sri Lanka: horizontal map legend and bottom photo credits */
+.plan .mkey { display: flex; flex-wrap: wrap; gap: 12px 34px; }
+.plan .mkey li { flex: none; }
+.credits-list { list-style: none; margin: 0; padding: 0; columns: 3 340px; column-gap: 40px; font-size: 14px; color: var(--muted); }
+.credits-list li { break-inside: avoid; margin: 0 0 10px; line-height: 1.4; }
+.credits-list li span { display: block; color: var(--ink); font-weight: 600; }
+.place-pic { margin: 0; }
+
+/* Sri Lanka day pages: infographic banner */
+.day-hero { position: relative; overflow: hidden; border-radius: 16px; padding: 44px 52px 40px; min-height: 280px; margin-bottom: 36px; color: #fff; }
+.day-hero .hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; }
+.day-hero > :not(svg) { position: relative; z-index: 1; max-width: 640px; }
+.day-hero .kicker { color: rgba(255,255,255,.85); }
+.day-hero .page-title, .day-hero h1 { color: #fff; text-shadow: 0 2px 14px rgba(0,0,0,.25); }
+.day-hero .lede { color: rgba(255,255,255,.92); }
