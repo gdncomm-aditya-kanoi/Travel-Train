@@ -534,3 +534,30 @@ html { scroll-behavior: smooth; }
 .city-card .timetable { min-width: 0; margin: 4px 0 0; font-size: 13px; }
 .stay-table td { height: 34px; }
 .stay-table { min-width: 720px; }
+
+/* Sri Lanka: day pages */
+.day-pick { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 8px; }
+.day-pick a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; height: 44px; padding: 0 12px; border: 1px solid var(--rule); border-radius: 999px; text-decoration: none; color: var(--navy); background: var(--paper); font-size: 16px; }
+.day-pick a:hover { border-color: var(--navy); }
+.day-pick a[aria-current="page"] { background: var(--navy); color: var(--paper); border-color: var(--navy); }
+.day-page .day-times { margin-top: 0; }
+.day-maps { display: grid; grid-template-columns: 1fr; gap: 14px; margin: 16px 0 10px; }
+.day-maps.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.day-maps figure { margin: 0; }
+.day-maps img { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: 8px; background: #f5f2e9; }
+.day-maps figcaption { margin-top: 6px; font-size: 14px; color: var(--muted); }
+.mkey { list-style: none; margin: 10px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 18px; }
+.mkey li { display: flex; gap: 10px; align-items: center; font-size: 15px; }
+.mkey .bdg { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 50%; background: #111; color: #fff; font-size: 13px; font-weight: 700; }
+.day-nav { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: 36px 0 12px; padding-top: 18px; border-top: 1px solid var(--rule); }
+.day-nav a { padding: 12px 18px; border: 1px solid var(--rule); border-radius: 999px; text-decoration: none; color: var(--navy); background: var(--paper); font-size: 16px; }
+.day-nav a:hover { border-color: var(--navy); }
+.day-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 18px 0 8px; }
+.day-cards a { display: flex; flex-direction: column; gap: 3px; padding: 14px 16px; border: 1px solid var(--rule); border-radius: 10px; text-decoration: none; color: var(--text); background: var(--paper); }
+.day-cards a:hover { border-color: var(--navy); }
+.day-cards b { font-family: var(--serif); font-size: 19px; font-weight: 500; color: var(--ink); }
+.day-cards .dc-date { font-size: 14px; color: var(--muted); }
+.day-cards .dc-name { font-size: 16px; }
+.day-cards .dc-go { margin-top: 4px; font-size: 14px; color: var(--navy); }
+.pop-more { display: inline-block; margin-top: 10px; font-size: 14px; }
+@media (max-width: 760px) { .day-cards { grid-template-columns: 1fr; } .day-maps.two { grid-template-columns: 1fr; } .mkey { grid-template-columns: 1fr; } }
