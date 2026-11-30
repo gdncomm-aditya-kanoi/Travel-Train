@@ -692,3 +692,27 @@ html { scroll-behavior: smooth; }
 .day-hero .kicker { color: rgba(255,255,255,.85); }
 .day-hero .page-title, .day-hero h1 { color: #fff; text-shadow: 0 2px 14px rgba(0,0,0,.25); }
 .day-hero .lede { color: rgba(255,255,255,.92); }
+
+/* Sri Lanka: banner v2 and icon nav */
+.day-hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 32px; padding: 40px 52px; min-height: 240px; }
+.day-hero > :not(svg) { max-width: none; }
+.day-hero .hero-text { max-width: 560px; }
+.hero-side { display: flex; flex-direction: column; align-items: flex-end; gap: 14px; }
+.hero-route { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: flex-end; }
+.hr-stop { display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px 10px 10px; border-radius: 999px; background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.3); font-size: 17px; font-weight: 600; backdrop-filter: blur(4px); }
+.hr-stop b { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: #fff; color: var(--navy); font-size: 14px; }
+.hr-arrow { display: inline-flex; color: rgba(255,255,255,.9); font-size: 22px; }
+.hero-meta { margin: 0; font-size: 14px; letter-spacing: .06em; text-transform: uppercase; color: rgba(255,255,255,.8); }
+.plan-nav { justify-content: center; gap: 10px; }
+.plan-nav a { display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px 8px 12px; font-size: 15px; }
+.plan-nav a .ic { width: 18px; height: 18px; color: var(--navy); }
+
+/* Bookings lock screen */
+.lock-card { max-width: 420px; margin: 40px auto 80px; padding: 36px 32px; text-align: center; background: var(--paper); border: 1px solid var(--rule); border-radius: 16px; }
+.lock-card .ic { width: 44px; height: 44px; color: var(--navy); }
+.lock-card p { margin: 12px 0; font-size: 18px; color: var(--navy); }
+.lock-card form { display: flex; gap: 10px; justify-content: center; margin-top: 16px; }
+.lock-card input { width: 170px; padding: 10px 14px; font-size: 18px; border: 1px solid var(--rule); border-radius: 10px; background: #fff; text-align: center; }
+.lock-card button { padding: 10px 20px; font-size: 16px; border: 0; border-radius: 10px; background: var(--navy); color: #fff; cursor: pointer; }
+.lock-card .small { color: #a33; min-height: 1.2em; }
+[hidden] { display: none !important; }
