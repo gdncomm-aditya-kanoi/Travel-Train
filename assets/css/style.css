@@ -673,3 +673,6 @@ html { scroll-behavior: smooth; }
 .day-page { display: block; }
 .day-page > .day-nav { margin-top: 56px; }
 .day-page .series { margin: 0 0 18px; }
+
+/* Sri Lanka: centre the lines under the timeline, snake and maps */
+.snake-hint, .day-maps figcaption, .day-maps + p.small { text-align: center; }
