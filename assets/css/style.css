@@ -716,3 +716,6 @@ html { scroll-behavior: smooth; }
 .lock-card button { padding: 10px 20px; font-size: 16px; border: 0; border-radius: 10px; background: var(--navy); color: #fff; cursor: pointer; }
 .lock-card .small { color: #a33; min-height: 1.2em; }
 [hidden] { display: none !important; }
+
+/* Planned card: small button */
+.planned-btn, .planned-body .planned-btn { padding: 7px 14px; border-radius: 8px; font-size: 14px; gap: 6px; margin-top: 12px; box-shadow: none; }

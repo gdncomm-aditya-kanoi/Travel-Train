@@ -17,9 +17,9 @@
   stops: ["Meghalaya", "Assam", "Nagaland"]
 - title: "Sri Lanka"
   region: "Abroad"
-  when: "14 to 22 March 2027"
+  when: "13 to 21 March 2027"
   url: "/plans/sri-lanka/"
-  button: "See the Sri Lanka plan"
+  button: "View plan"
   stops: ["Colombo", "Sigiriya", "Kandy", "Ella", "Yala", "Mirissa", "Galle"]
 - title: "Himachal Hill Villages"
   region: "Himachal Pradesh"
