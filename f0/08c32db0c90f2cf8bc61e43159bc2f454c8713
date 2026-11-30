@@ -1,0 +1,52 @@
+plans/sri-lanka-day-1.html
+  s_cfb3d9fc65baa6::t_48f0033f7b187c 14,16
+plans/sri-lanka-day-6.html
+  s_cfb3d9fc65baa6::t_48f0033f7b187c 14,16
+  s_cfb3d9fc65baa6::t_276e8b09fa2c0e 77,102,104
+plans/sri-lanka-day-7.html
+  s_cfb3d9fc65baa6::t_2f1919119a233a 65
+  s_cfb3d9fc65baa6::t_48f0033f7b187c 14,16
+  s_cfb3d9fc65baa6::t_276e8b09fa2c0e 86-87
+plans/sri-lanka-day-2.html
+  s_cfb3d9fc65baa6::t_48f0033f7b187c 14,16
+  s_cfb3d9fc65baa6::t_dc1f910ca38456 66,80
+plans/sri-lanka-day-8.html
+  s_cfb3d9fc65baa6::t_48f0033f7b187c 14,16
+  s_cfb3d9fc65baa6::t_276e8b09fa2c0e 63
+  s_cfb3d9fc65baa6::t_de47cbc1ba3d89 64-65
+  s_cfb3d9fc65baa6::t_e3a89bddd49eb1 81
+plans/sri-lanka-day-9.html
+  s_cfb3d9fc65baa6::t_48f0033f7b187c 14,16
+plans/sri-lanka.html
+  s_cfb3d9fc65baa6::t_48f0033f7b187c 24-32
+plans/sri-lanka-day-5.html
+  s_cfb3d9fc65baa6::t_48f0033f7b187c 14,16
+  s_cfb3d9fc65baa6::t_276e8b09fa2c0e 87
+plans/sri-lanka-bookings.html
+  s_cfb3d9fc65baa6::t_c76b72b2952d97 1-70
+plans/sri-lanka-day-3.html
+  s_cfb3d9fc65baa6::t_276e8b09fa2c0e 87-90
+  s_cfb3d9fc65baa6::t_48f0033f7b187c 14,16
+plans/sri-lanka-day-4.html
+  s_cfb3d9fc65baa6::t_48f0033f7b187c 14,16
+  s_cfb3d9fc65baa6::t_276e8b09fa2c0e 85-88
+assets/css/style.css
+  s_cfb3d9fc65baa6::t_48f0033f7b187c 695-708
+  s_cfb3d9fc65baa6::t_c76b72b2952d97 709-718
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "f008c32db0c90f2cf8bc61e43159bc2f454c8713",
+  "prompts": {},
+  "sessions": {
+    "s_cfb3d9fc65baa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f17aae31-e0db-41bd-9aee-e49907ff7b6a",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
