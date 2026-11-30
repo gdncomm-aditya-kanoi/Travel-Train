@@ -653,3 +653,18 @@ html { scroll-behavior: smooth; }
 .place-meta b { color: var(--navy); }
 .plan .story .place-text h3 { margin-top: 0; }
 .place-imgs:not(.two) img { aspect-ratio: 3 / 2; }
+
+/* Sri Lanka: heading symbols and sidebar fix */
+.h-ic { width: 0.8em; height: 0.8em; margin-right: 0.42em; color: var(--navy); stroke-width: 1.8; vertical-align: -0.02em; }
+.plan h3 .h-ic { width: 0.78em; height: 0.78em; }
+.day-page > .crumbs { grid-row: 1; }
+.day-page > .trip-head { grid-row: 2; }
+.day-page > .day-nav { grid-row: 4; margin-top: 56px; }
+.day-page > .day-side { top: 16px; max-height: none; overflow: visible; align-self: start; }
+.day-side .day-pick { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin: 0 0 10px; }
+.day-side .day-pick a { display: flex; align-items: center; justify-content: center; height: 44px; padding: 0; border: 1px solid var(--rule); border-radius: 50%; background: var(--paper); font-size: 16px; }
+.day-side .day-pick a .dn { width: auto; height: auto; border: 0; font-size: 16px; }
+.day-side .day-pick a[aria-current="page"] { background: var(--navy); border-color: var(--navy); color: var(--paper); }
+.day-cur { margin: 0 0 18px; font-size: 15px; line-height: 1.35; color: var(--text); }
+.day-cur b { display: block; font-family: var(--serif); font-size: 20px; font-weight: 500; color: var(--navy); }
+.drone-page .plan-section:first-child { padding-top: 24px; }
