@@ -17,7 +17,6 @@
   stops: ["Meghalaya", "Assam", "Nagaland"]
 - title: "Sri Lanka"
   region: "Abroad"
-  when: "13 to 21 March 2027"
   url: "/plans/sri-lanka/"
   button: "View plan"
   stops: ["Colombo", "Sigiriya", "Kandy", "Ella", "Yala", "Mirissa", "Galle"]
