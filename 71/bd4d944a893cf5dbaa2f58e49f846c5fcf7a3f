@@ -1,0 +1,21 @@
+plans/sri-lanka-day-6.html
+  s_cfb3d9fc65baa6::t_02d44d42a69754 76
+plans/sri-lanka.html
+  s_cfb3d9fc65baa6::t_dd63abb4bb8606 46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "71bd4d944a893cf5dbaa2f58e49f846c5fcf7a3f",
+  "prompts": {},
+  "sessions": {
+    "s_cfb3d9fc65baa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f17aae31-e0db-41bd-9aee-e49907ff7b6a",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
