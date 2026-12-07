@@ -1,0 +1,25 @@
+plans/sri-lanka.html
+  s_cfb3d9fc65baa6::t_8d81ca6e6e81ff 184
+plans/sri-lanka-day-2.html
+  s_cfb3d9fc65baa6::t_8d81ca6e6e81ff 33,38
+plans/sri-lanka-day-1.html
+  s_cfb3d9fc65baa6::t_8d81ca6e6e81ff 35-36
+plans/sri-lanka-bookings.html
+  s_cfb3d9fc65baa6::t_602839b9a05402 34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "8d66b6acf8cbbbc53fe8c0d158ba11b3407f4ab2",
+  "prompts": {},
+  "sessions": {
+    "s_cfb3d9fc65baa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f17aae31-e0db-41bd-9aee-e49907ff7b6a",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
