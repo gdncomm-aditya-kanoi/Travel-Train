@@ -1,0 +1,19 @@
+_includes/fx.html
+  s_cfb3d9fc65baa6::t_efcb9443f3f866 2-6,9-12,15-17,19,22-43,47-48,51-54,56-63,65-68,74-75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "2aea9247493d9d7966588dc7d7beca26716052ef",
+  "prompts": {},
+  "sessions": {
+    "s_cfb3d9fc65baa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f17aae31-e0db-41bd-9aee-e49907ff7b6a",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
