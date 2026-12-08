@@ -1,0 +1,55 @@
+<section class="plan-section fx" id="fx" aria-label="Live exchange rates">
+<h2><svg class="ic h-ic" aria-hidden="true"><use href="#i-wallet"/></svg>Live rates</h2>
+<div class="fx-rates">
+<div><span>1 USD</span><strong data-fx="USD-INR">...</strong><small>INR</small></div>
+<div><span>1 USD</span><strong data-fx="USD-LKR">...</strong><small>LKR</small></div>
+<div><span>1 INR</span><strong data-fx="INR-LKR">...</strong><small>LKR</small></div>
+<div><span>1 LKR</span><strong data-fx="LKR-INR">...</strong><small>INR</small></div>
+</div>
+<form class="fx-conv" onsubmit="return false">
+<input type="number" min="0" step="any" value="100" id="fx-amt" aria-label="Amount" inputmode="decimal">
+<select id="fx-from" aria-label="From"><option>USD</option><option selected>INR</option><option>LKR</option></select>
+<span aria-hidden="true">=</span>
+<output id="fx-out">...</output>
+<select id="fx-to" aria-label="To"><option>USD</option><option>INR</option><option selected>LKR</option></select>
+</form>
+<p class="small" id="fx-note">Loading the latest rate...</p>
+<style>
+.fx-rates{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:12px 0}
+.fx-rates div{background:var(--paper);border:1px solid var(--rule);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:2px}
+.fx-rates span,.fx-rates small{color:var(--muted);font-size:14px}
+.fx-rates strong{font-size:26px;color:var(--navy);font-variant-numeric:tabular-nums}
+.fx-conv{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.fx-conv input,.fx-conv select{padding:9px 12px;font-size:17px;border:1px solid var(--rule);border-radius:10px;background:#fff;color:var(--navy)}
+.fx-conv input{width:140px}
+.fx-conv output{font-size:22px;font-weight:600;color:var(--navy);font-variant-numeric:tabular-nums;min-width:120px}
+</style>
+<script>
+(function () {
+  var R = null, URL = "https://open.er-api.com/v6/latest/USD", KEY = "fxr";
+  function rate(a, b) { return a === b ? 1 : R[b] / R[a]; }
+  function fmt(n) { return n >= 100 ? n.toLocaleString("en-IN", {maximumFractionDigits: 2}) : n.toLocaleString("en-IN", {maximumFractionDigits: 4}); }
+  function render(note) {
+    document.querySelectorAll("[data-fx]").forEach(function (e) { var p = e.getAttribute("data-fx").split("-"); e.textContent = fmt(rate(p[0], p[1])); });
+    var v = parseFloat(document.getElementById("fx-amt").value) || 0;
+    document.getElementById("fx-out").textContent = fmt(v * rate(document.getElementById("fx-from").value, document.getElementById("fx-to").value));
+    document.getElementById("fx-note").textContent = note;
+  }
+  function ready(d, stale) {
+    R = d.rates;
+    var t = new Date(d.time_last_update_unix * 1000).toLocaleString("en-GB", {day: "numeric", month: "short", hour: "2-digit", minute: "2-digit"});
+    render((stale ? "Could not refresh, showing the last saved rate from " : "Mid-market rate, updated daily by exchangerate-api.com. Last update ") + t + ". Banks and the hotel's card terminal add their own margin.");
+  }
+  ["fx-amt", "fx-from", "fx-to"].forEach(function (i) { document.getElementById(i).addEventListener("input", function () { if (R) ready({rates: R, time_last_update_unix: window.__fxT}, window.__fxS); }); });
+  fetch(URL).then(function (r) { return r.json(); }).then(function (d) {
+    if (d.result !== "success") throw 0;
+    window.__fxT = d.time_last_update_unix; window.__fxS = false;
+    try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {}
+    ready(d, false);
+  }).catch(function () {
+    try { var d = JSON.parse(localStorage.getItem(KEY)); window.__fxT = d.time_last_update_unix; window.__fxS = true; ready(d, true); }
+    catch (e) { document.getElementById("fx-note").textContent = "Could not load the live rate. Check your connection."; }
+  });
+})();
+</script>
+</section>
