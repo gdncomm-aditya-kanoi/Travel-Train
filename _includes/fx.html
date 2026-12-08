@@ -1,54 +1,78 @@
 <section class="plan-section fx" id="fx" aria-label="Live exchange rates">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="fl-INR" viewBox="0 0 30 20"><rect width="30" height="20" fill="#fff"/><rect width="30" height="6.67" fill="#FF9933"/><rect y="13.33" width="30" height="6.67" fill="#138808"/><circle cx="15" cy="10" r="2.6" fill="none" stroke="#000080" stroke-width=".7"/><circle cx="15" cy="10" r=".6" fill="#000080"/><g stroke="#000080" stroke-width=".35"><path d="M15 7.4v5.2M12.4 10h5.2M13.16 8.16l3.68 3.68M16.84 8.16l-3.68 3.68"/></g></symbol>
+<symbol id="fl-USD" viewBox="0 0 30 20"><rect width="30" height="20" fill="#fff"/><g fill="#B22234"><rect width="30" height="1.54"/><rect y="3.08" width="30" height="1.54"/><rect y="6.15" width="30" height="1.54"/><rect y="9.23" width="30" height="1.54"/><rect y="12.3" width="30" height="1.54"/><rect y="15.4" width="30" height="1.54"/><rect y="18.46" width="30" height="1.54"/></g><rect width="12.5" height="10.8" fill="#3C3B6E"/><g fill="#fff"><circle cx="2" cy="2" r=".5"/><circle cx="4.7" cy="2" r=".5"/><circle cx="7.4" cy="2" r=".5"/><circle cx="10.1" cy="2" r=".5"/><circle cx="3.3" cy="4.3" r=".5"/><circle cx="6" cy="4.3" r=".5"/><circle cx="8.7" cy="4.3" r=".5"/><circle cx="2" cy="6.6" r=".5"/><circle cx="4.7" cy="6.6" r=".5"/><circle cx="7.4" cy="6.6" r=".5"/><circle cx="10.1" cy="6.6" r=".5"/><circle cx="3.3" cy="8.9" r=".5"/><circle cx="6" cy="8.9" r=".5"/><circle cx="8.7" cy="8.9" r=".5"/></g></symbol>
+<symbol id="fl-LKR" viewBox="0 0 30 20"><rect width="30" height="20" fill="#FFBE29"/><rect x=".7" y=".7" width="28.6" height="18.6" fill="#8D153A"/><rect x="2" y="2" width="4.2" height="16" fill="#00534E"/><rect x="6.8" y="2" width="4.2" height="16" fill="#EB7400"/><rect x="12" y="2" width="16" height="16" fill="#8D153A" stroke="#FFBE29" stroke-width=".7"/><g fill="#FFBE29"><path d="M16 14.2c0-2.6 1-4.4 3-5.2l1-1.7 1 .9 2.6-.3-.5 1.4 1.3.6-1.6.8v3.2h-.9v-2.2l-1.4.1v2.1h-.9v-2.1h-1.2v2.2z"/><rect x="15.5" y="6" width="9" height=".6"/><path d="M17.1 3.7l.4 1.6h-1.9zM20 3.3l.4 1.9h-2zM22.8 3.7l.4 1.6h-1.9z" opacity=".9"/></g></symbol>
+</defs></svg>
 <h2><svg class="ic h-ic" aria-hidden="true"><use href="#i-wallet"/></svg>Live rates</h2>
 <div class="fx-rates">
-<div><span>1 USD</span><strong data-fx="USD-INR">...</strong><small>INR</small></div>
-<div><span>1 USD</span><strong data-fx="USD-LKR">...</strong><small>LKR</small></div>
-<div><span>1 INR</span><strong data-fx="INR-LKR">...</strong><small>LKR</small></div>
-<div><span>1 LKR</span><strong data-fx="LKR-INR">...</strong><small>INR</small></div>
+<div class="fx-card c-inr"><div class="fx-pair"><svg class="fl"><use href="#fl-USD"/></svg><span>1 USD</span><i>=</i><svg class="fl"><use href="#fl-INR"/></svg></div><strong data-fx="USD-INR">...</strong><small>Indian rupees</small></div>
+<div class="fx-card c-lkr"><div class="fx-pair"><svg class="fl"><use href="#fl-USD"/></svg><span>1 USD</span><i>=</i><svg class="fl"><use href="#fl-LKR"/></svg></div><strong data-fx="USD-LKR">...</strong><small>Sri Lankan rupees</small></div>
+<div class="fx-card c-lkr2"><div class="fx-pair"><svg class="fl"><use href="#fl-INR"/></svg><span>1 INR</span><i>=</i><svg class="fl"><use href="#fl-LKR"/></svg></div><strong data-fx="INR-LKR">...</strong><small>Sri Lankan rupees</small></div>
+<div class="fx-card c-usd"><div class="fx-pair"><svg class="fl"><use href="#fl-LKR"/></svg><span>1 LKR</span><i>=</i><svg class="fl"><use href="#fl-INR"/></svg></div><strong data-fx="LKR-INR">...</strong><small>Indian rupees</small></div>
 </div>
 <form class="fx-conv" onsubmit="return false">
-<input type="number" min="0" step="any" value="100" id="fx-amt" aria-label="Amount" inputmode="decimal">
-<select id="fx-from" aria-label="From"><option>USD</option><option selected>INR</option><option>LKR</option></select>
-<span aria-hidden="true">=</span>
-<output id="fx-out">...</output>
-<select id="fx-to" aria-label="To"><option>USD</option><option>INR</option><option selected>LKR</option></select>
+<div class="fx-box"><svg class="fl" id="fl-a"><use href="#fl-INR"/></svg><input type="number" min="0" step="any" value="100" id="fx-amt" aria-label="Amount" inputmode="decimal"><select id="fx-from" aria-label="From"><option>USD</option><option selected>INR</option><option>LKR</option></select></div>
+<button type="button" id="fx-swap" class="fx-swap" aria-label="Swap currencies">&#8644;</button>
+<div class="fx-box fx-res"><svg class="fl" id="fl-b"><use href="#fl-LKR"/></svg><output id="fx-out">...</output><select id="fx-to" aria-label="To"><option>USD</option><option>INR</option><option selected>LKR</option></select></div>
 </form>
+<div class="fx-quick" id="fx-quick"></div>
 <p class="small" id="fx-note">Loading the latest rate...</p>
 <style>
-.fx-rates{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:12px 0}
-.fx-rates div{background:var(--paper);border:1px solid var(--rule);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:2px}
-.fx-rates span,.fx-rates small{color:var(--muted);font-size:14px}
-.fx-rates strong{font-size:26px;color:var(--navy);font-variant-numeric:tabular-nums}
-.fx-conv{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.fx-conv input,.fx-conv select{padding:9px 12px;font-size:17px;border:1px solid var(--rule);border-radius:10px;background:#fff;color:var(--navy)}
-.fx-conv input{width:140px}
-.fx-conv output{font-size:22px;font-weight:600;color:var(--navy);font-variant-numeric:tabular-nums;min-width:120px}
+.fx .fl{width:30px;height:20px;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.18);flex:none}
+.fx-rates{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:14px 0}
+.fx-card{border-radius:16px;padding:16px 18px;color:#fff;display:flex;flex-direction:column;gap:4px;box-shadow:0 6px 16px rgba(20,32,79,.16)}
+.fx-card.c-inr{background:linear-gradient(135deg,#E8731A 0%,#C25A0B 45%,#12722F 100%)}
+.fx-card.c-lkr{background:linear-gradient(135deg,#8D153A 0%,#6F0F2E 55%,#B07A00 100%)}
+.fx-card.c-lkr2{background:linear-gradient(135deg,#1D3A9C 0%,#4B2A86 50%,#8D153A 100%)}
+.fx-card.c-usd{background:linear-gradient(135deg,#B07A00 0%,#8D153A 50%,#C25A0B 100%)}
+.fx-pair{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600}
+.fx-pair i{font-style:normal;opacity:.8}
+.fx-card strong{font-size:34px;line-height:1.1;font-variant-numeric:tabular-nums;letter-spacing:-.5px}
+.fx-card small{font-size:14px;opacity:.92}
+.fx-conv{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:14px;border-radius:16px;background:linear-gradient(135deg,#EAF0FF,#FFF1DC);border:1px solid var(--rule)}
+.fx-box{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--rule);border-radius:12px;padding:8px 12px}
+.fx-box input{width:130px;border:0;font-size:22px;font-weight:600;color:var(--navy);background:transparent;outline:none;font-variant-numeric:tabular-nums}
+.fx-box select{border:0;background:#EEF1FA;border-radius:8px;padding:6px 8px;font-size:16px;font-weight:600;color:var(--navy)}
+.fx-box output{min-width:130px;font-size:22px;font-weight:700;color:#8D153A;font-variant-numeric:tabular-nums}
+.fx-res{background:#FFF8E6;border-color:#E3C26B}
+.fx-swap{width:42px;height:42px;border-radius:50%;border:0;background:var(--ink);color:#fff;font-size:22px;cursor:pointer;box-shadow:0 3px 8px rgba(29,58,156,.35)}
+.fx-swap:hover{filter:brightness(1.15)}
+.fx-quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.fx-quick button{border:1px solid var(--rule);background:var(--paper);color:var(--navy);border-radius:999px;padding:5px 12px;font-size:14px;cursor:pointer}
+.fx-quick button:hover{background:#fff}
 </style>
 <script>
 (function () {
-  var R = null, URL = "https://open.er-api.com/v6/latest/USD", KEY = "fxr";
+  var R = null, T = 0, STALE = false, URL = "https://open.er-api.com/v6/latest/USD", KEY = "fxr";
+  var $ = function (i) { return document.getElementById(i); };
   function rate(a, b) { return a === b ? 1 : R[b] / R[a]; }
   function fmt(n) { return n >= 100 ? n.toLocaleString("en-IN", {maximumFractionDigits: 2}) : n.toLocaleString("en-IN", {maximumFractionDigits: 4}); }
-  function render(note) {
+  function flags() { $("fl-a").firstElementChild.setAttribute("href", "#fl-" + $("fx-from").value); $("fl-b").firstElementChild.setAttribute("href", "#fl-" + $("fx-to").value); }
+  function quick() {
+    var f = $("fx-from").value, q = $("fx-quick"), v = f === "LKR" ? [1000, 5000, 10000] : f === "INR" ? [500, 1000, 5000] : [10, 50, 100];
+    q.innerHTML = ""; v.forEach(function (n) { var b = document.createElement("button"); b.type = "button"; b.textContent = n.toLocaleString("en-IN") + " " + f; b.onclick = function () { $("fx-amt").value = n; render(); }; q.appendChild(b); });
+  }
+  function render() {
+    if (!R) return;
     document.querySelectorAll("[data-fx]").forEach(function (e) { var p = e.getAttribute("data-fx").split("-"); e.textContent = fmt(rate(p[0], p[1])); });
-    var v = parseFloat(document.getElementById("fx-amt").value) || 0;
-    document.getElementById("fx-out").textContent = fmt(v * rate(document.getElementById("fx-from").value, document.getElementById("fx-to").value));
-    document.getElementById("fx-note").textContent = note;
+    var v = parseFloat($("fx-amt").value) || 0;
+    $("fx-out").textContent = fmt(v * rate($("fx-from").value, $("fx-to").value));
+    flags();
+    var t = new Date(T * 1000).toLocaleString("en-GB", {day: "numeric", month: "short", hour: "2-digit", minute: "2-digit"});
+    $("fx-note").textContent = (STALE ? "Could not refresh, showing the last saved rate from " : "Mid-market rate, updated daily by exchangerate-api.com. Last update ") + t + ". Banks and the hotel's card terminal add their own margin.";
   }
-  function ready(d, stale) {
-    R = d.rates;
-    var t = new Date(d.time_last_update_unix * 1000).toLocaleString("en-GB", {day: "numeric", month: "short", hour: "2-digit", minute: "2-digit"});
-    render((stale ? "Could not refresh, showing the last saved rate from " : "Mid-market rate, updated daily by exchangerate-api.com. Last update ") + t + ". Banks and the hotel's card terminal add their own margin.");
-  }
-  ["fx-amt", "fx-from", "fx-to"].forEach(function (i) { document.getElementById(i).addEventListener("input", function () { if (R) ready({rates: R, time_last_update_unix: window.__fxT}, window.__fxS); }); });
+  ["fx-amt", "fx-from", "fx-to"].forEach(function (i) { $(i).addEventListener("input", function () { if (i !== "fx-amt") quick(); render(); }); });
+  $("fx-swap").addEventListener("click", function () { var a = $("fx-from").value; $("fx-from").value = $("fx-to").value; $("fx-to").value = a; quick(); render(); });
+  quick(); flags();
+  function ready(d, stale) { R = d.rates; T = d.time_last_update_unix; STALE = stale; render(); }
   fetch(URL).then(function (r) { return r.json(); }).then(function (d) {
     if (d.result !== "success") throw 0;
-    window.__fxT = d.time_last_update_unix; window.__fxS = false;
     try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {}
     ready(d, false);
   }).catch(function () {
-    try { var d = JSON.parse(localStorage.getItem(KEY)); window.__fxT = d.time_last_update_unix; window.__fxS = true; ready(d, true); }
-    catch (e) { document.getElementById("fx-note").textContent = "Could not load the live rate. Check your connection."; }
+    try { ready(JSON.parse(localStorage.getItem(KEY)), true); }
+    catch (e) { $("fx-note").textContent = "Could not load the live rate. Check your connection."; }
   });
 })();
 </script>
