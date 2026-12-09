@@ -1,0 +1,23 @@
+plans/sri-lanka-bookings.html
+  s_cfb3d9fc65baa6::t_81fe8c49ab71d1 36
+plans/sri-lanka-reminders.html
+  s_cfb3d9fc65baa6::t_78139e42f9550a 36
+plans/sri-lanka.html
+  s_cfb3d9fc65baa6::t_f1d6f85f692a28 81,148,168
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "970258d0fe31e4f2b0d269208c68b0776e1809e0",
+  "prompts": {},
+  "sessions": {
+    "s_cfb3d9fc65baa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f17aae31-e0db-41bd-9aee-e49907ff7b6a",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
