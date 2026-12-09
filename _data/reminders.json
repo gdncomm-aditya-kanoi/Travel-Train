@@ -1,0 +1,156 @@
+[
+ {
+  "id": "eta",
+  "at": "2026-12-13T00:00:00+05:30",
+  "when": "Sun 13 Dec 2026",
+  "cat": "permit",
+  "title": "ETA applications open",
+  "detail": "The Sri Lanka ETA opens 90 days before we land (13 March). Apply for all 3 of us: passport details, flights and the first stay. Check the current fee and rules on the official site first.",
+  "link": "https://eta.gov.lk",
+  "linkText": "eta.gov.lk",
+  "note": "Open at 00:00"
+ },
+ {
+  "id": "drone",
+  "at": "2027-01-12T00:00:00+05:30",
+  "when": "Tue 12 Jan 2027",
+  "cat": "permit",
+  "title": "Drone permission opens (60 days before)",
+  "detail": "Ask CAASL for tourist drone permission for the DJI Neo 2: model, dates and places. Keep the replies and approval letters on your phone and on paper.",
+  "link": "https://www.caa.lk/en/drones",
+  "linkText": "caa.lk/drones",
+  "note": "Opens at 00:00"
+ },
+ {
+  "id": "train",
+  "at": "2027-02-15T00:00:00+05:30",
+  "when": "Mon 15 Feb 2027",
+  "cat": "booking",
+  "title": "Reserve the Nanu Oya to Ella train",
+  "detail": "Seats for Wed 17 Mar open 30 days ahead. Book the 09:00 train, 2nd class reserved, 3 seats, and check the time. Pay and print the ticket.",
+  "link": "https://seatreservation.railway.gov.lk/mtktwebslr",
+  "linkText": "seatreservation.railway.gov.lk",
+  "note": "Opens 15 Feb"
+ },
+ {
+  "id": "cancel-medalin",
+  "at": "2027-03-08T23:59:00+05:30",
+  "when": "Mon 8 Mar 2027, 23:59",
+  "cat": "payment",
+  "title": "Last free cancellation: Medalin Lake Gregory (Nuwara Eliya)",
+  "detail": "After this it costs US$38.48. Decide before the deadline. Local time, Sri Lanka.",
+  "link": null,
+  "linkText": null,
+  "note": "Until 23:59"
+ },
+ {
+  "id": "cancel-alma-kandy",
+  "at": "2027-03-11T23:59:00+05:30",
+  "when": "Thu 11 Mar 2027, 23:59",
+  "cat": "payment",
+  "title": "Last free cancellation: Alma Hostel (Colombo) and 360 Viewpoint (Kandy)",
+  "detail": "After this Alma costs US$14.40 per bed (US$43.20 for 3) and Kandy costs US$55.19. Local time, Sri Lanka.",
+  "link": null,
+  "linkText": null,
+  "note": "Until 23:59"
+ },
+ {
+  "id": "cancel-aura",
+  "at": "2027-03-12T23:59:00+05:30",
+  "when": "Fri 12 Mar 2027, 23:59",
+  "cat": "payment",
+  "title": "Last free cancellation: Aura Chalet Sigiriya",
+  "detail": "After this it costs US$31.68. Local time, Sri Lanka.",
+  "link": null,
+  "linkText": null,
+  "note": "Until 23:59"
+ },
+ {
+  "id": "pay-alma",
+  "at": "2027-03-13T14:00:00+05:30",
+  "when": "Sat 13 Mar 2027, 14:00",
+  "cat": "payment",
+  "title": "Pay Alma Boutique Hostel, Colombo",
+  "detail": "At check-in: US$43.20 for the 3 dorm beds, by Visa card, in USD. Check-in 14:00 to 22:00.",
+  "link": null,
+  "linkText": null,
+  "note": "Check-in 14:00"
+ },
+ {
+  "id": "pay-aura",
+  "at": "2027-03-14T13:00:00+05:30",
+  "when": "Sun 14 Mar 2027, 13:00",
+  "cat": "payment",
+  "title": "Pay Aura Chalet Sigiriya in cash",
+  "detail": "US$31.68, cash only, in USD. Carry the dollars. Check-in 13:00 to 23:00.",
+  "link": null,
+  "linkText": null,
+  "note": "Check-in 13:00"
+ },
+ {
+  "id": "pay-kandy",
+  "at": "2027-03-15T14:00:00+05:30",
+  "when": "Mon 15 Mar 2027, 14:00",
+  "cat": "payment",
+  "title": "Pay 360 Viewpoint, Kandy",
+  "detail": "US$65.12 at the property, Visa or Mastercard, in USD. Check-in 14:00 to 23:30.",
+  "link": null,
+  "linkText": null,
+  "note": "Check-in 14:00"
+ },
+ {
+  "id": "cab",
+  "at": "2027-03-15T18:00:00+05:30",
+  "when": "Mon 15 Mar 2027, 18:00",
+  "cat": "booking",
+  "title": "Confirm the 06:30 cab with Hello Kandy Taxi & Cabs",
+  "detail": "Confirm tomorrow's pick-up at the hotel and the LKR 16,000 price. Ask for Nuwara Eliya by 13:00, 13:15 at the latest. The tower opens at 07:30.",
+  "link": null,
+  "linkText": null,
+  "note": "Evening before"
+ },
+ {
+  "id": "pay-medalin",
+  "at": "2027-03-16T13:00:00+05:30",
+  "when": "Tue 16 Mar 2027, 13:00",
+  "cat": "payment",
+  "title": "Pay Medalin Lake Gregory, Nuwara Eliya",
+  "detail": "US$46.56 at the property. Check-in from 13:00.",
+  "link": null,
+  "linkText": null,
+  "note": "Check-in 13:00"
+ },
+ {
+  "id": "tera-ella",
+  "at": "2027-03-17T14:00:00+05:30",
+  "when": "Wed 17 Mar 2027, 14:00",
+  "cat": "payment",
+  "title": "Tera Ella Boutique Hotel, Ella",
+  "detail": "Non-refundable, US$53.32. The hotel can charge the full amount at any time, so check whether it has been charged. They asked for your arrival time in advance. Check-in 14:00 to 23:00.",
+  "link": null,
+  "linkText": null,
+  "note": "Check-in 14:00"
+ },
+ {
+  "id": "cancel-farm",
+  "at": "2027-03-18T14:00:00+05:30",
+  "when": "Thu 18 Mar 2027, 14:00",
+  "cat": "payment",
+  "title": "Last free cancellation: Farm Villa By Heritage (Kataragama)",
+  "detail": "Free until 14:00 on the check-in day. After that US$66.50. Local time, Sri Lanka.",
+  "link": null,
+  "linkText": null,
+  "note": "Until 14:00"
+ },
+ {
+  "id": "pay-farm",
+  "at": "2027-03-18T14:00:00+05:30",
+  "when": "Thu 18 Mar 2027, 14:00",
+  "cat": "payment",
+  "title": "Pay Farm Villa By Heritage, Kataragama",
+  "detail": "US$66.50 at the property. Check-in 14:00 to 22:00.",
+  "link": null,
+  "linkText": null,
+  "note": "Check-in 14:00"
+ }
+]

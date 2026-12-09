@@ -1,0 +1,286 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Travel Train//Sri Lanka reminders//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Sri Lanka 2027 reminders
+BEGIN:VEVENT
+UID:eta@travel-train-sri-lanka
+DTSTAMP:20261209T000000Z
+DTSTART:20261212T183000Z
+DTEND:20261212T190000Z
+SUMMARY:ETA applications open
+DESCRIPTION:The Sri Lanka ETA opens 90 days before we land (13 March). Apply for all 3 of us: passport details\, flights and the first stay. Check the current fee and rules on the official site first. https://eta.gov.lk
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:ETA applications open
+SUMMARY:ETA applications open
+END:VALARM
+BEGIN:VALARM
+ACTION:EMAIL
+TRIGGER:-P1D
+DESCRIPTION:ETA applications open
+SUMMARY:ETA applications open
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:drone@travel-train-sri-lanka
+DTSTAMP:20261209T000000Z
+DTSTART:20270111T183000Z
+DTEND:20270111T190000Z
+SUMMARY:Drone permission opens (60 days before)
+DESCRIPTION:Ask CAASL for tourist drone permission for the DJI Neo 2: model\, dates and places. Keep the replies and approval letters on your phone and on paper. https://www.caa.lk/en/drones
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Drone permission opens (60 days before)
+SUMMARY:Drone permission opens (60 days before)
+END:VALARM
+BEGIN:VALARM
+ACTION:EMAIL
+TRIGGER:-P1D
+DESCRIPTION:Drone permission opens (60 days before)
+SUMMARY:Drone permission opens (60 days before)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:train@travel-train-sri-lanka
+DTSTAMP:20261209T000000Z
+DTSTART:20270214T183000Z
+DTEND:20270214T190000Z
+SUMMARY:Reserve the Nanu Oya to Ella train
+DESCRIPTION:Seats for Wed 17 Mar open 30 days ahead. Book the 09:00 train\, 2nd class reserved\, 3 seats\, and check the time. Pay and print the ticket. https://seatreservation.railway.gov.lk/mtktwebslr
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Reserve the Nanu Oya to Ella train
+SUMMARY:Reserve the Nanu Oya to Ella train
+END:VALARM
+BEGIN:VALARM
+ACTION:EMAIL
+TRIGGER:-P1D
+DESCRIPTION:Reserve the Nanu Oya to Ella train
+SUMMARY:Reserve the Nanu Oya to Ella train
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cancel-medalin@travel-train-sri-lanka
+DTSTAMP:20261209T000000Z
+DTSTART:20270308T182900Z
+DTEND:20270308T185900Z
+SUMMARY:Last free cancellation: Medalin Lake Gregory (Nuwara Eliya)
+DESCRIPTION:After this it costs US$38.48. Decide before the deadline. Local time\, Sri Lanka.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Last free cancellation: Medalin Lake Gregory (Nuwara Eliya)
+SUMMARY:Last free cancellation: Medalin Lake Gregory (Nuwara Eliya)
+END:VALARM
+BEGIN:VALARM
+ACTION:EMAIL
+TRIGGER:-P1D
+DESCRIPTION:Last free cancellation: Medalin Lake Gregory (Nuwara Eliya)
+SUMMARY:Last free cancellation: Medalin Lake Gregory (Nuwara Eliya)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cancel-alma-kandy@travel-train-sri-lanka
+DTSTAMP:20261209T000000Z
+DTSTART:20270311T182900Z
+DTEND:20270311T185900Z
+SUMMARY:Last free cancellation: Alma Hostel (Colombo) and 360 Viewpoint (Kandy)
+DESCRIPTION:After this Alma costs US$14.40 per bed (US$43.20 for 3) and Kandy costs US$55.19. Local time\, Sri Lanka.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Last free cancellation: Alma Hostel (Colombo) and 360 Viewpoint (Kandy)
+SUMMARY:Last free cancellation: Alma Hostel (Colombo) and 360 Viewpoint (Kandy)
+END:VALARM
+BEGIN:VALARM
+ACTION:EMAIL
+TRIGGER:-P1D
+DESCRIPTION:Last free cancellation: Alma Hostel (Colombo) and 360 Viewpoint (Kandy)
+SUMMARY:Last free cancellation: Alma Hostel (Colombo) and 360 Viewpoint (Kandy)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cancel-aura@travel-train-sri-lanka
+DTSTAMP:20261209T000000Z
+DTSTART:20270312T182900Z
+DTEND:20270312T185900Z
+SUMMARY:Last free cancellation: Aura Chalet Sigiriya
+DESCRIPTION:After this it costs US$31.68. Local time\, Sri Lanka.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Last free cancellation: Aura Chalet Sigiriya
+SUMMARY:Last free cancellation: Aura Chalet Sigiriya
+END:VALARM
+BEGIN:VALARM
+ACTION:EMAIL
+TRIGGER:-P1D
+DESCRIPTION:Last free cancellation: Aura Chalet Sigiriya
+SUMMARY:Last free cancellation: Aura Chalet Sigiriya
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pay-alma@travel-train-sri-lanka
+DTSTAMP:20261209T000000Z
+DTSTART:20270313T083000Z
+DTEND:20270313T090000Z
+SUMMARY:Pay Alma Boutique Hostel\, Colombo
+DESCRIPTION:At check-in: US$43.20 for the 3 dorm beds\, by Visa card\, in USD. Check-in 14:00 to 22:00.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Pay Alma Boutique Hostel\, Colombo
+SUMMARY:Pay Alma Boutique Hostel\, Colombo
+END:VALARM
+BEGIN:VALARM
+ACTION:EMAIL
+TRIGGER:-P1D
+DESCRIPTION:Pay Alma Boutique Hostel\, Colombo
+SUMMARY:Pay Alma Boutique Hostel\, Colombo
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pay-aura@travel-train-sri-lanka
+DTSTAMP:20261209T000000Z
+DTSTART:20270314T073000Z
+DTEND:20270314T080000Z
+SUMMARY:Pay Aura Chalet Sigiriya in cash
+DESCRIPTION:US$31.68\, cash only\, in USD. Carry the dollars. Check-in 13:00 to 23:00.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Pay Aura Chalet Sigiriya in cash
+SUMMARY:Pay Aura Chalet Sigiriya in cash
+END:VALARM
+BEGIN:VALARM
+ACTION:EMAIL
+TRIGGER:-P1D
+DESCRIPTION:Pay Aura Chalet Sigiriya in cash
+SUMMARY:Pay Aura Chalet Sigiriya in cash
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pay-kandy@travel-train-sri-lanka
+DTSTAMP:20261209T000000Z
+DTSTART:20270315T083000Z
+DTEND:20270315T090000Z
+SUMMARY:Pay 360 Viewpoint\, Kandy
+DESCRIPTION:US$65.12 at the property\, Visa or Mastercard\, in USD. Check-in 14:00 to 23:30.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Pay 360 Viewpoint\, Kandy
+SUMMARY:Pay 360 Viewpoint\, Kandy
+END:VALARM
+BEGIN:VALARM
+ACTION:EMAIL
+TRIGGER:-P1D
+DESCRIPTION:Pay 360 Viewpoint\, Kandy
+SUMMARY:Pay 360 Viewpoint\, Kandy
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cab@travel-train-sri-lanka
+DTSTAMP:20261209T000000Z
+DTSTART:20270315T123000Z
+DTEND:20270315T130000Z
+SUMMARY:Confirm the 06:30 cab with Hello Kandy Taxi & Cabs
+DESCRIPTION:Confirm tomorrow's pick-up at the hotel and the LKR 16\,000 price. Ask for Nuwara Eliya by 13:00\, 13:15 at the latest. The tower opens at 07:30.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Confirm the 06:30 cab with Hello Kandy Taxi & Cabs
+SUMMARY:Confirm the 06:30 cab with Hello Kandy Taxi & Cabs
+END:VALARM
+BEGIN:VALARM
+ACTION:EMAIL
+TRIGGER:-P1D
+DESCRIPTION:Confirm the 06:30 cab with Hello Kandy Taxi & Cabs
+SUMMARY:Confirm the 06:30 cab with Hello Kandy Taxi & Cabs
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pay-medalin@travel-train-sri-lanka
+DTSTAMP:20261209T000000Z
+DTSTART:20270316T073000Z
+DTEND:20270316T080000Z
+SUMMARY:Pay Medalin Lake Gregory\, Nuwara Eliya
+DESCRIPTION:US$46.56 at the property. Check-in from 13:00.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Pay Medalin Lake Gregory\, Nuwara Eliya
+SUMMARY:Pay Medalin Lake Gregory\, Nuwara Eliya
+END:VALARM
+BEGIN:VALARM
+ACTION:EMAIL
+TRIGGER:-P1D
+DESCRIPTION:Pay Medalin Lake Gregory\, Nuwara Eliya
+SUMMARY:Pay Medalin Lake Gregory\, Nuwara Eliya
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tera-ella@travel-train-sri-lanka
+DTSTAMP:20261209T000000Z
+DTSTART:20270317T083000Z
+DTEND:20270317T090000Z
+SUMMARY:Tera Ella Boutique Hotel\, Ella
+DESCRIPTION:Non-refundable\, US$53.32. The hotel can charge the full amount at any time\, so check whether it has been charged. They asked for your arrival time in advance. Check-in 14:00 to 23:00.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tera Ella Boutique Hotel\, Ella
+SUMMARY:Tera Ella Boutique Hotel\, Ella
+END:VALARM
+BEGIN:VALARM
+ACTION:EMAIL
+TRIGGER:-P1D
+DESCRIPTION:Tera Ella Boutique Hotel\, Ella
+SUMMARY:Tera Ella Boutique Hotel\, Ella
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cancel-farm@travel-train-sri-lanka
+DTSTAMP:20261209T000000Z
+DTSTART:20270318T083000Z
+DTEND:20270318T090000Z
+SUMMARY:Last free cancellation: Farm Villa By Heritage (Kataragama)
+DESCRIPTION:Free until 14:00 on the check-in day. After that US$66.50. Local time\, Sri Lanka.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Last free cancellation: Farm Villa By Heritage (Kataragama)
+SUMMARY:Last free cancellation: Farm Villa By Heritage (Kataragama)
+END:VALARM
+BEGIN:VALARM
+ACTION:EMAIL
+TRIGGER:-P1D
+DESCRIPTION:Last free cancellation: Farm Villa By Heritage (Kataragama)
+SUMMARY:Last free cancellation: Farm Villa By Heritage (Kataragama)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pay-farm@travel-train-sri-lanka
+DTSTAMP:20261209T000000Z
+DTSTART:20270318T083000Z
+DTEND:20270318T090000Z
+SUMMARY:Pay Farm Villa By Heritage\, Kataragama
+DESCRIPTION:US$66.50 at the property. Check-in 14:00 to 22:00.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Pay Farm Villa By Heritage\, Kataragama
+SUMMARY:Pay Farm Villa By Heritage\, Kataragama
+END:VALARM
+BEGIN:VALARM
+ACTION:EMAIL
+TRIGGER:-P1D
+DESCRIPTION:Pay Farm Villa By Heritage\, Kataragama
+SUMMARY:Pay Farm Villa By Heritage\, Kataragama
+END:VALARM
+END:VEVENT
+END:VCALENDAR

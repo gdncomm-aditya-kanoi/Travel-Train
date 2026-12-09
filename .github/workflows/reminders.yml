@@ -1,0 +1,28 @@
+# Emails a reminder one day before each date in _data/reminders.json.
+# Setup (once): repo Settings > Secrets and variables > Actions, add
+#   MAIL_USERNAME  the Gmail address that sends the mail
+#   MAIL_PASSWORD  a Gmail app password for it (not the normal password)
+#   MAIL_TO        the address that receives the reminders
+# Run it by hand from the Actions tab with a date to test (needs the secrets).
+name: Trip reminders
+on:
+  schedule:
+    - cron: '30 3 * * *'   # 09:00 in Sri Lanka and India
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Pretend today is this date (YYYY-MM-DD), to test'
+        required: false
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Send reminders due tomorrow
+        env:
+          MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
+          MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          TEST_DATE: ${{ github.event.inputs.date }}
+        run: |
+          if [ -n "$TEST_DATE" ]; then python3 tools/send_reminders.py --date "$TEST_DATE"; else python3 tools/send_reminders.py; fi
