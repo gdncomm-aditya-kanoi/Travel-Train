@@ -1,0 +1,23 @@
+plans/sri-lanka.html
+  s_cfb3d9fc65baa6::t_9afc80a114570a 91,188
+plans/sri-lanka-day-4.html
+  s_cfb3d9fc65baa6::t_9afc80a114570a 24,35-42,52-55,81-87
+assets/plans/sri-lanka-places.csv
+  s_cfb3d9fc65baa6::t_3e399655d90684 17-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "54a03308f6d45b1104e981553633e89025b4a919",
+  "prompts": {},
+  "sessions": {
+    "s_cfb3d9fc65baa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f17aae31-e0db-41bd-9aee-e49907ff7b6a",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
