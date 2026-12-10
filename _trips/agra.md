@@ -11,7 +11,7 @@ stay_short: "Zostel Agra (for the 2-day plan)"
 
 cover: /assets/images/agra/cover.jpg
 cover_alt: "A collage of the Taj Mahal through a red arch with a minaret and pigeons, and the Agra Fort arches"
-cover_portrait: true          # show the cover and the card whole, not cropped
+cover_strip: true             # show the cover whole at full width
 card: /assets/images/agra/card.jpg
 banner: /assets/images/agra/banner.svg
 gallery: []
@@ -40,8 +40,8 @@ things_to_do:
   - "Stay 2 days and add Mehtab Bagh, Itimad-ud-Daulah, Akbar's Tomb and Fatehpur Sikri"
 things_to_skip:
   - "Doing it all in one day: I did, and I would not again"
-  - "Going on a Friday: the Taj Mahal is closed"
-  - "Carrying a big bag: only small bags go inside the Taj"
+  - "Going on a Friday: the Taj Mahal is closed (Agra Fort stays open, so plan the Fort for Friday)"
+  - "Carrying a big bag around: leave it at the free baggage keeping at the Taj"
 
 eat:
   - name: Aloo paratha and tea
@@ -63,7 +63,7 @@ details:
   - label: Agra Metro
     value: "₹10 for the ride I took"
   - label: Where to stay
-    value: "Zostel Agra on Fatehabad Road (for the 2-day plan, not tried on this trip)"
+    value: "Zostel Agra, Plot No. 11, Amar Lok Colony, Fatehabad Road (for the 2-day plan, not tried on this trip)"
   - label: Budget level
     value: "Backpacker"
 
@@ -98,7 +98,7 @@ days:
     stops:
       - name: Zostel Agra
         type: home
-        note: "Base for the 2 days, on Fatehabad Road. Check the exact location in Google Maps"
+        note: "Base for the 2 days, on Fatehabad Road. Map: https://maps.app.goo.gl/UFk5gKp1AuU2iT6EA"
         lat: 27.1680
         lng: 78.0420
       - name: Mehtab Bagh
@@ -133,27 +133,27 @@ I went from Hazrat Nizamuddin in Delhi to Agra Cantt on the Kongu Express (07:00
 
 ### Getting around
 
-The Agra Metro was a fun extra. I rode it from the first stop to the last for ₹10. I do not remember the stations, so check the current route and fare on the Agra Metro site: the open line runs from Taj East Gate to Mankameshwar. Autos and walking covered everything else.
+The Agra Metro was a fun extra. I rode it from the first stop to the last for ₹10. I do not remember the stations. The open line is the priority corridor, which opened on 6 March 2024 and runs from Taj East Gate to Mankameshwar, about 5 km. Most sources list six stations: Taj East Gate, Basai, Fatehabad Road, Taj Mahal, Dr. Ambedkar Chowk and Mankameshwar. Fares are quoted differently on different sites (about ₹10 for one station up to about ₹20 to ₹25 for the full line), so check the fare at the counter. Autos and walking covered everything else.
 
 ### Where to stay
 
-For the 2-day version, stay at **Zostel Agra**, on Fatehabad Road, a short way from the Taj Mahal. I did not stay there on my one-day trip, so I have no price or photos of my own and nothing here is first-hand. Check the current rate in the Zostel app.
+For the 2-day version, stay at **Zostel Agra** ([open it in Google Maps](https://maps.app.goo.gl/UFk5gKp1AuU2iT6EA)). The address is Plot No. 11, Amar Lok Colony, Fatehabad Road, near Jalma Hospital. Listings put it about 1.5 km from the Taj Mahal, and guests say it is roughly a 15 minute walk. It has dorms and private rooms, and breakfast is included. I did not stay there on my one-day trip, so I have no price or photos of my own and nothing here is first-hand. Check the current rate in the Zostel app.
 
 ### The days
 
 **Day 1: Taj Mahal and Agra Fort.** This is the day I actually did. We reached Agra at 09:10 and had aloo paratha (₹70 each) with tea. Then the Taj Mahal: ₹50 for the outer ticket and ₹200 more to go inside the main mausoleum, plus ₹10 for a footwear bag. Baggage keeping was free. After the Taj we went to Agra Fort (₹50). Lunch was chole bhature and noodles, and in the evening we took the train back to Delhi.
 
 <div class="shots">
-{% include shot.html file="taj-arches.jpg" class="tall" caption="The Taj Mahal, from the foot of the white marble" %}
-{% include shot.html file="taj-gate.jpg" class="tall" caption="The Great Gate, the red entrance to the Taj" %}
-{% include shot.html file="taj-tree.jpg" class="tall" caption="The Taj Mahal and a minaret behind the trees" %}
-{% include shot.html file="taj-minarets.jpg" class="tall" caption="Minarets and the dome" %}
+{% include shot.html file="taj-arches.jpg" class="full" caption="The Taj Mahal, from the foot of the white marble" %}
+{% include shot.html file="taj-gate.jpg" class="full" caption="The Great Gate, the red entrance to the Taj" %}
+{% include shot.html file="taj-tree.jpg" class="full" caption="The Taj Mahal and a minaret behind the trees" %}
+{% include shot.html file="taj-minarets.jpg" class="full" caption="Minarets and the dome" %}
 </div>
 
 <div class="shots">
-{% include shot.html file="fort-wall.jpg" class="tall" caption="The red sandstone walls of Agra Fort" %}
-{% include shot.html file="diwan-e-aam.jpg" class="tall" caption="Diwan-e-Aam, the hall of public audience in the Fort" %}
-{% include shot.html file="fort-view.jpg" class="tall" caption="The Taj in the distance from the Fort, on the bank of the Yamuna" %}
+{% include shot.html file="fort-wall.jpg" class="full" caption="The red sandstone walls of Agra Fort" %}
+{% include shot.html file="diwan-e-aam.jpg" class="full" caption="Diwan-e-Aam, the hall of public audience in the Fort" %}
+{% include shot.html file="fort-view.jpg" class="full" caption="The Taj in the distance from the Fort, on the bank of the Yamuna" %}
 </div>
 
 **Day 2: Mehtab Bagh, the tombs and Fatehpur Sikri (plan).** I have not done this day, but it is what I would do next time. Start at Itimad-ud-Daulah and Akbar's Tomb in the morning. Go to Fatehpur Sikri, about 40 km away, in the afternoon. End at Mehtab Bagh, the garden across the river, to see the Taj at sunset. Check the timings before you go.
@@ -163,8 +163,19 @@ For the 2-day version, stay at **Zostel Agra**, on Fatehabad Road, a short way f
 Aloo paratha with tea for breakfast, then chole bhature and noodles for lunch: simple, cheap, and enough to keep you walking. A paratha was ₹70.
 
 <div class="shots">
-{% include shot.html file="cafe.jpg" class="tall" caption="Old England Cafe, Agra" %}
+{% include shot.html file="cafe.jpg" class="full" caption="Old England Cafe, Agra" %}
 </div>
+
+### Timings and what to know
+
+<div class="table-scroll"><table class="timetable"><thead><tr><th>Place</th><th>When it is open</th><th>Good to know</th></tr></thead><tbody>
+<tr><td>Taj Mahal</td><td>30 minutes before sunrise to 30 minutes before sunset. Closed on Fridays</td><td>Reach in the morning. Buy the ₹50 ticket and the ₹200 mausoleum ticket together</td></tr>
+<tr><td>Agra Fort</td><td>Sunrise to sunset, every day including Friday</td><td>Ticket counters close about an hour early. ₹40 on Fridays instead of ₹50. Children under 15 are free</td></tr>
+<tr><td>Agra Fort light and sound show</td><td>In the evening, about 7:30 PM in Hindi and 8:30 PM in English</td><td>Timings change with the season, so check before you go</td></tr>
+<tr><td>Agra Metro</td><td>From about 6:00 AM</td><td>Taj East Gate to Mankameshwar, about 5 km</td></tr>
+</tbody></table></div>
+
+The Taj Mahal also has night viewing on some days, from about 8:00 PM, for about 30 minutes. The official site says how to book it, so read the rules there before you plan around it.
 
 ### Taj Mahal tickets
 
