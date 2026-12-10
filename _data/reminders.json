@@ -110,6 +110,17 @@
   "note": "Evening before"
  },
  {
+  "id": "cancel-altura",
+  "at": "2027-03-15T23:59:00+05:30",
+  "when": "Mon 15 Mar 2027, 23:59",
+  "cat": "payment",
+  "title": "Last free cancellation: Altura Ella (Ella)",
+  "detail": "After this it costs US$54. Local time, Sri Lanka.",
+  "link": null,
+  "linkText": null,
+  "note": "Until 23:59"
+ },
+ {
   "id": "pay-medalin",
   "at": "2027-03-16T13:00:00+05:30",
   "when": "Tue 16 Mar 2027, 13:00",
@@ -121,12 +132,12 @@
   "note": "Check-in 13:00"
  },
  {
-  "id": "tera-ella",
+  "id": "pay-altura",
   "at": "2027-03-17T14:00:00+05:30",
   "when": "Wed 17 Mar 2027, 14:00",
   "cat": "payment",
-  "title": "Tera Ella Boutique Hotel, Ella",
-  "detail": "Non-refundable, US$53.32. The hotel can charge the full amount at any time, so check whether it has been charged. They asked for your arrival time in advance. Check-in 14:00 to 23:00.",
+  "title": "Pay Altura Ella, Ella",
+  "detail": "US$63.72 at the property (₹5,897 with VAT). Check-in 14:00 to 18:00, so arrive by 18:00. Tell them we leave early on Thursday.",
   "link": null,
   "linkText": null,
   "note": "Check-in 14:00"

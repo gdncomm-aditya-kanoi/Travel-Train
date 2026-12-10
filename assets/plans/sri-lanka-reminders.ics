@@ -204,6 +204,26 @@ SUMMARY:Confirm the 06:30 cab with Hello Kandy Taxi & Cabs
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:cancel-altura@travel-train-sri-lanka
+DTSTAMP:20261209T000000Z
+DTSTART:20270315T182900Z
+DTEND:20270315T185900Z
+SUMMARY:Last free cancellation: Altura Ella (Ella)
+DESCRIPTION:After this it costs US$54. Local time\, Sri Lanka.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Last free cancellation: Altura Ella (Ella)
+SUMMARY:Last free cancellation: Altura Ella (Ella)
+END:VALARM
+BEGIN:VALARM
+ACTION:EMAIL
+TRIGGER:-P1D
+DESCRIPTION:Last free cancellation: Altura Ella (Ella)
+SUMMARY:Last free cancellation: Altura Ella (Ella)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:pay-medalin@travel-train-sri-lanka
 DTSTAMP:20261209T000000Z
 DTSTART:20270316T073000Z
@@ -224,23 +244,23 @@ SUMMARY:Pay Medalin Lake Gregory\, Nuwara Eliya
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:tera-ella@travel-train-sri-lanka
+UID:pay-altura@travel-train-sri-lanka
 DTSTAMP:20261209T000000Z
 DTSTART:20270317T083000Z
 DTEND:20270317T090000Z
-SUMMARY:Tera Ella Boutique Hotel\, Ella
-DESCRIPTION:Non-refundable\, US$53.32. The hotel can charge the full amount at any time\, so check whether it has been charged. They asked for your arrival time in advance. Check-in 14:00 to 23:00.
+SUMMARY:Pay Altura Ella\, Ella
+DESCRIPTION:US$63.72 at the property (₹5\,897 with VAT). Check-in 14:00 to 18:00\, so arrive by 18:00. Tell them we leave early on Thursday.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Tera Ella Boutique Hotel\, Ella
-SUMMARY:Tera Ella Boutique Hotel\, Ella
+DESCRIPTION:Pay Altura Ella\, Ella
+SUMMARY:Pay Altura Ella\, Ella
 END:VALARM
 BEGIN:VALARM
 ACTION:EMAIL
 TRIGGER:-P1D
-DESCRIPTION:Tera Ella Boutique Hotel\, Ella
-SUMMARY:Tera Ella Boutique Hotel\, Ella
+DESCRIPTION:Pay Altura Ella\, Ella
+SUMMARY:Pay Altura Ella\, Ella
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
