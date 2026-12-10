@@ -40,3 +40,5 @@ frames:
   - { file: chikmagalur-falls.jpg,   trip: chikmagalur,         line: "At the falls" }
   - { file: hampi-tank.jpg,         trip: hampi,               line: "Virupaksha Temple tank" }
   - { file: wayanad-campfire.jpg,   trip: wayanad,             line: "Around the campfire" }
+  - { file: agra-taj.jpg, trip: agra, line: "The Taj through the arch" }
+  - { file: agra-arches.jpg, trip: agra, line: "The Taj Mahal up close" }
