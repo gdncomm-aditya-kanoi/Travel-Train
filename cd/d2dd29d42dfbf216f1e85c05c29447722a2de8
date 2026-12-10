@@ -1,0 +1,21 @@
+_trips/agra.md
+  s_cfb3d9fc65baa6::t_a3f34f4bf93956 14,43-44,66,101,136,140,147-150,154-156,166,169-179
+assets/images/agra/banner.svg
+  s_cfb3d9fc65baa6::t_6efa617d3c5833 1,6,9-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "cdd2dd29d42dfbf216f1e85c05c29447722a2de8",
+  "prompts": {},
+  "sessions": {
+    "s_cfb3d9fc65baa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f17aae31-e0db-41bd-9aee-e49907ff7b6a",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
