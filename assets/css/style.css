@@ -727,10 +727,11 @@ html { scroll-behavior: smooth; }
 .planned-title a span { font-size: .7em; }
 
 
-/* Sri Lanka pages: the official trip card and a very light map watermark */
-.plan::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: .07;
-  background: url("../images/sri-lanka/sl-watermark.svg") no-repeat right 3vw center / auto min(88vh, 780px); }
-.trip-logo { float: right; width: 190px; margin: 0 0 18px 28px; transform: rotate(2.5deg); }
-.trip-logo img { display: block; width: 100%; height: auto; filter: drop-shadow(0 10px 18px rgba(29, 58, 156, .28)); }
-@media (max-width: 700px) { .trip-logo { float: none; width: 150px; margin: 0 auto 20px; } }
-@media print { .plan::before { display: none; } }
+/* Sri Lanka pages: the official trip card (straight, full colour) and a small map mark at the end of the page */
+.plan { position: relative; padding-bottom: 190px; }
+.plan::after { content: ""; position: absolute; right: 24px; bottom: 24px; width: 120px; height: 170px; pointer-events: none; opacity: .18;
+  background: url("../images/sri-lanka/sl-watermark.svg") no-repeat center / contain; }
+.trip-logo { float: right; width: 200px; margin: 0 0 18px 28px; }
+.trip-logo img { display: block; width: 100%; height: auto; }
+@media (max-width: 700px) { .trip-logo { float: none; width: 170px; margin: 0 auto 20px; } }
+@media print { .plan::after { display: none; } }
