@@ -55,6 +55,17 @@
   "note": "Until 23:59"
  },
  {
+  "id": "book-betaz",
+  "at": "2027-03-12T09:00:00+05:30",
+  "when": "Fri 12 Mar 2027, 09:00",
+  "cat": "booking",
+  "title": "Book Betaz Hostel Hiriketiya (night 7)",
+  "detail": "Book 7 days before check-in on Fri 19 Mar. The price we saw is ₹2,314, plus ₹347 per person (₹1,041 for 3). Check that it is still that price, and ask for early check-in and parking for the tuk-tuk.",
+  "link": null,
+  "linkText": null,
+  "note": "7 days before"
+ },
+ {
   "id": "cancel-aura",
   "at": "2027-03-12T23:59:00+05:30",
   "when": "Fri 12 Mar 2027, 23:59",

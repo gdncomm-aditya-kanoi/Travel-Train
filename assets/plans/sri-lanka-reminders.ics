@@ -104,6 +104,26 @@ SUMMARY:Last free cancellation: Alma Hostel (Colombo) and 360 Viewpoint (Kandy)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:book-betaz@travel-train-sri-lanka
+DTSTAMP:20261209T000000Z
+DTSTART:20270312T033000Z
+DTEND:20270312T040000Z
+SUMMARY:Book Betaz Hostel Hiriketiya (night 7)
+DESCRIPTION:Book 7 days before check-in on Fri 19 Mar. The price we saw is ₹2\,314\, plus ₹347 per person (₹1\,041 for 3). Check that it is still that price\, and ask for early check-in and parking for the tuk-tuk.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Book Betaz Hostel Hiriketiya (night 7)
+SUMMARY:Book Betaz Hostel Hiriketiya (night 7)
+END:VALARM
+BEGIN:VALARM
+ACTION:EMAIL
+TRIGGER:-P1D
+DESCRIPTION:Book Betaz Hostel Hiriketiya (night 7)
+SUMMARY:Book Betaz Hostel Hiriketiya (night 7)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:cancel-aura@travel-train-sri-lanka
 DTSTAMP:20261209T000000Z
 DTSTART:20270312T182900Z
