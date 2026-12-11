@@ -2,7 +2,7 @@
    click anywhere outside the card (or press Esc) to flip it back. */
 (function () {
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var imgs = document.querySelectorAll(".trip-logo img");
+  var imgs = document.querySelectorAll(".trip-logo img, .poster-reel img");
   if (!imgs.length) return;
   var busy = false;
 
@@ -75,4 +75,31 @@
       if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(img); }
     });
   });
+})();
+
+/* Main-page poster reel: the posters slide past one by one, looping */
+(function () {
+  var track = document.querySelector(".poster-reel-track");
+  if (!track || (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches)) return;
+  var paused = false, gap = 24;
+  var box = track.parentNode;
+  box.addEventListener("mouseenter", function () { paused = true; });
+  box.addEventListener("mouseleave", function () { paused = false; });
+  function step() {
+    if (paused || document.documentElement.classList.contains("poster-open") || document.hidden) return;
+    var first = track.firstElementChild;
+    var w = first.getBoundingClientRect().width + gap;
+    track.style.transition = "transform .9s cubic-bezier(.4,0,.2,1)";
+    track.style.transform = "translateX(" + (-w) + "px)";
+    var done = false;
+    function end() {
+      if (done) return; done = true;
+      track.style.transition = "none";
+      track.appendChild(first);
+      track.style.transform = "translateX(0)";
+    }
+    track.addEventListener("transitionend", end, { once: true });
+    setTimeout(end, 1100);
+  }
+  setInterval(step, 2800);
 })();
