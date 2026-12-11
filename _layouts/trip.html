@@ -140,7 +140,7 @@ layout: default
           <h3>Trip map PDF</h3>
           <p class="small">Every day of the planner on paper. Save it to your phone for when the network drops.</p>
           <div class="btn-row">
-            {% if page.map_pdf and page.map_pdf != "" %}<a class="btn btn-solid" href="{{ page.map_pdf | relative_url }}" download>Download map PDF</a>{% endif %}
+            {% if page.map_pdf and page.map_pdf != "" %}<a class="btn btn-solid" href="{{ page.map_pdf | relative_url }}" target="_blank" rel="noopener">Open map PDF</a>{% endif %}
             <button type="button" class="btn {% if page.map_pdf and page.map_pdf != '' %}btn-outline-dark{% else %}btn-solid{% endif %}" data-print-map>Print or save as PDF</button>
           </div>
         </div>
