@@ -751,3 +751,21 @@ html { scroll-behavior: smooth; }
 @keyframes dfly3 { 0% { transform: translate(20vw, 105vh) rotate(0deg); } 35% { transform: translate(44vw, 78vh) rotate(8deg); } 70% { transform: translate(78vw, 90vh) rotate(-8deg); } 100% { transform: translate(96vw, 40vh) rotate(4deg); } }
 @media (prefers-reduced-motion: reduce) { .drone-sky .fly, .drone-sky .r { animation: none; } .drone-sky .f1 { transform: translate(80vw, 14vh); } .drone-sky .f2 { transform: translate(8vw, 70vh); } .drone-sky .f3 { display: none; } }
 @media print { .drone-sky { display: none; } }
+
+/* Poster cards: click to flip up to the middle of the screen */
+.poster-thumb { cursor: zoom-in; transition: transform .2s ease; }
+.poster-thumb:hover { transform: translateY(-2px); }
+.poster-lb {
+  position: fixed; inset: 0; z-index: 1000; display: flex; align-items: center; justify-content: center;
+  perspective: 1400px; cursor: zoom-out;
+  background: rgba(20, 32, 79, .38);
+  -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+}
+.poster-card {
+  display: block; width: auto; height: auto; max-width: 90vw; max-height: 88vh;
+  border-radius: 6px; box-shadow: 0 24px 70px rgba(0, 0, 0, .45);
+  will-change: transform;
+}
+html.poster-open { overflow: hidden; }
+@media print { .poster-lb { display: none; } }
+.poster-thumb:focus:not(:focus-visible) { outline: none; }
