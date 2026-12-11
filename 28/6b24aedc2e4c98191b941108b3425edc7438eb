@@ -1,0 +1,23 @@
+_data/reminders.json
+  s_cfb3d9fc65baa6::t_d9d5df7529c2d1 63
+assets/plans/sri-lanka-reminders.ics
+  s_cfb3d9fc65baa6::t_b895043aa82151 112
+plans/sri-lanka.html
+  s_cfb3d9fc65baa6::t_58eac4c0dbe554 194
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "286b24aedc2e4c98191b941108b3425edc7438eb",
+  "prompts": {},
+  "sessions": {
+    "s_cfb3d9fc65baa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f17aae31-e0db-41bd-9aee-e49907ff7b6a",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
