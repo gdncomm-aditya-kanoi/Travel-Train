@@ -831,3 +831,36 @@ html.poster-open { overflow: hidden; }
 .cb-sub { margin-top: 6px; font-size: 15px; color: #333; }
 .cb-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #2f8f4e; margin-right: 4px; }
 .cb-vg > .cb-row .cb-name::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #2f8f4e; margin-right: 8px; vertical-align: 1px; }
+
+/* Restaurant cards and the Open menu popup */
+.rc-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: stretch; }
+.rc { display: flex; flex-direction: column; border: 1.5px solid #202354; border-radius: 4px; background: #fffefd; }
+.rc-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; padding: 14px 18px; border-bottom: 1.5px solid #202354; background: #f3f2f8; }
+.rest-page.cb .rc-head h3 { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 700; margin: 0; color: #000; }
+.rc-day { font-size: 12px; font-weight: 700; letter-spacing: .06em; color: #202354; text-decoration: none; border: 1px solid #202354; border-radius: 999px; padding: 3px 10px; white-space: nowrap; }
+.rc-info { margin: 0; padding: 0 18px; }
+.rc-info > div { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 14px; padding: 12px 0; border-bottom: 1px solid #b9b9b9; }
+.rc-info > div:last-child { border-bottom: 0; }
+.rc-info dt { font-size: 11px; font-weight: 700; letter-spacing: .08em; color: #202354; padding-top: 3px; }
+.rc-info dd { margin: 0; font-size: 15px; line-height: 1.45; }
+.rc-info ul { margin: 0; padding: 0; list-style: none; }
+.rc-info li { padding: 5px 0; border-top: 1px dotted #b9b9b9; }
+.rc-info li:first-child { padding-top: 0; border-top: 0; }
+.rc-note { margin: 0 18px 12px; font-size: 14px; line-height: 1.4; color: #202354; }
+.rc .cb-must { margin: 0 18px 14px; padding: 12px 14px; border: 1.5px solid #2f8f4e; border-radius: 4px; background: #f3faf5; }
+.rc .cb-must b { color: #2f8f4e; }
+.rc-actions { display: flex; align-items: center; gap: 18px; margin-top: auto; padding: 14px 18px; border-top: 1.5px solid #202354; }
+.rc-btn { font: inherit; font-size: 13px; font-weight: 700; letter-spacing: .08em; background: #202354; color: #fff; border: 0; border-radius: 3px; padding: 10px 18px; cursor: pointer; }
+.rc-btn:hover { background: #000; }
+.rc-soon { font-size: 12px; font-weight: 700; letter-spacing: .08em; color: #8a8a8a; border: 1px dashed #b9b9b9; border-radius: 3px; padding: 9px 14px; }
+.rc-map { font-size: 12px; font-weight: 700; letter-spacing: .06em; color: #202354; text-decoration: none; border-bottom: 1px solid currentColor; }
+.rm-lb { position: fixed; inset: 0; z-index: 9999; display: flex; align-items: center; justify-content: center; background: rgba(10, 12, 30, .45); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); perspective: 1400px; }
+.rm-card { position: relative; width: min(1040px, 94vw); max-height: 90vh; overflow: auto; background: #fffefd; color: #000; border-radius: 6px; padding: 28px 32px 36px; box-shadow: 0 30px 80px rgba(0,0,0,.45); font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+.rm-close { position: sticky; top: 0; float: right; z-index: 2; font: inherit; font-size: 12px; font-weight: 700; letter-spacing: .08em; background: #202354; color: #fff; border: 0; border-radius: 3px; padding: 8px 14px; cursor: pointer; }
+.rm-title { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 40px; font-weight: 700; letter-spacing: -.02em; margin: 0 0 10px; color: #000; }
+.rm-card .cb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+html.rm-open { overflow: hidden; }
+@media (max-width: 800px) { .rc-grid, .rm-card .cb-grid { grid-template-columns: 1fr; } .rc-info > div { grid-template-columns: 1fr; gap: 4px; } .rm-card { padding: 20px 16px 28px; } }
+@media print { .rm-lb { display: none; } }
+.rm-card h3 { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color: #000; font-size: 18px; font-weight: 700; letter-spacing: 0; text-transform: none; margin: 30px 0 4px; padding-top: 14px; border-top: 1.5px solid #202354; }
+.rm-card .cb-item { padding: 12px 0 14px; }
