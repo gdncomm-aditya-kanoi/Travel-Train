@@ -1,0 +1,19 @@
+plans/sri-lanka-day-9.html
+  s_cfb3d9fc65baa6::t_0485b7f1cc1cc8 24,35-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "f1922272a51f918dd7e1fe6e0f3e1e2354f0704d",
+  "prompts": {},
+  "sessions": {
+    "s_cfb3d9fc65baa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f17aae31-e0db-41bd-9aee-e49907ff7b6a",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
