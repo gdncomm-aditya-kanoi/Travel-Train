@@ -935,3 +935,12 @@ html.rm-open { overflow: hidden; }
 .sg3d .sg-cdd{margin-top:-6px;font:400 11px var(--sg-mono);color:var(--sg-ink3)}
 .sg3d .sg-cdd summary{cursor:pointer;padding:2px 0}
 .sg3d .sg-cdd .sg-credit{margin:2px 0 0}
+
+.rc-tags { display: flex; flex-wrap: wrap; gap: 8px; padding: 10px 18px 0; }
+.rc-tag { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; letter-spacing: .03em; border-radius: 999px; padding: 4px 11px 4px 8px; border: 1px solid currentColor; background: #fff; line-height: 1.2; }
+.rc-tag svg { width: 16px; height: 16px; flex: none; }
+.rc-tag.t-sea { color: #0a6fa8; background: #e8f4fb; }
+.rc-tag.t-rock { color: #7a4a1c; background: #f6ede2; }
+.rc-tag.t-train { color: #5a3fa0; background: #efeafa; }
+.rc-tag.t-none { color: #6d6d6d; background: #f1f1f1; }
+.rc-tag.t-cheap { color: #1d7a3a; background: #e6f5ea; }
