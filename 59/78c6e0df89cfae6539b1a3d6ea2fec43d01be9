@@ -1,0 +1,21 @@
+assets/css/style.css
+  s_cfb3d9fc65baa6::t_31dbbff5a54717 867
+plans/sri-lanka-restaurants.html
+  s_cfb3d9fc65baa6::t_44892bcc608f9a 13,22-27,59,66-67,71,79,97-98,105-108,115-116,121-131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "5978c6e0df89cfae6539b1a3d6ea2fec43d01be9",
+  "prompts": {},
+  "sessions": {
+    "s_cfb3d9fc65baa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f17aae31-e0db-41bd-9aee-e49907ff7b6a",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
