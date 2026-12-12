@@ -794,3 +794,13 @@ html.poster-open { overflow: hidden; }
 @media (max-width: 700px) { .poster-reel img { height: 240px; } }
 @media (prefers-reduced-motion: reduce) { .poster-reel { overflow-x: auto; } }
 @media print { .poster-reel { display: none; } }
+
+/* Restaurants page */
+.rest-jump { display: flex; flex-wrap: wrap; gap: 8px 10px; margin: 0 0 26px; }
+.rest-jump a { padding: 6px 14px; border: 1px solid #cfc3a5; border-radius: 999px; font-size: 15px; text-decoration: none; color: var(--navy); background: #fffdf6; }
+.rest-jump a:hover { background: #f3ecd8; }
+.rest-card { padding: 20px 0; border-top: 1px solid #cfc3a5; }
+.rest-card h3 { margin: 0 0 6px; }
+.rest-card p { margin: 8px 0; }
+.rest-card .menu-img { display: block; max-width: 360px; width: 100%; height: auto; border: 1px solid #cfc3a5; border-radius: 6px; }
+.rest-card .must-try { background: #f6efdc; border-left: 4px solid #b8892b; padding: 10px 14px; border-radius: 4px; }
