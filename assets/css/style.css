@@ -866,3 +866,15 @@ html.rm-open { overflow: hidden; }
 .rm-card .cb-item { padding: 12px 0 14px; }
 .cb-price small, .cb-pick span small { display: block; font-size: 12px; font-weight: 400; color: #202354; text-align: right; }
 .rc-day.rc-sug { border-style: dashed; color: #8a8a8a; border-color: #8a8a8a; }
+
+/* cute food art, restaurants header */
+.cb-head { position: relative; }
+.cb-art { position: absolute; right: 0; top: 40px; width: min(36vw, 420px); height: auto; pointer-events: none; }
+.cb-art .f1 { animation: cbBob 4s ease-in-out infinite; transform-origin: center; }
+.cb-art .f2 { animation: cbBob 5s ease-in-out -1s infinite; }
+.cb-art .f3 { animation: cbBob 4.5s ease-in-out -2s infinite; }
+.cb-art .f4 { animation: cbBob 5.5s ease-in-out -3s infinite; }
+.cb-art .f5 { animation: cbBob 4.2s ease-in-out -.5s infinite; }
+@keyframes cbBob { 50% { transform: translateY(-8px); } }
+@media (max-width: 900px) { .cb-art { display: none; } }
+@media (prefers-reduced-motion: reduce) { .cb-art * { animation: none !important; } }
