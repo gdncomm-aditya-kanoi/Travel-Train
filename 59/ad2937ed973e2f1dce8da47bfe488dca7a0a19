@@ -1,0 +1,21 @@
+assets/js/sigiriya3d.js
+  s_cfb3d9fc65baa6::t_a0b40aa3d6c17b 1-3,9,12,14-15,18,21,23-24,26-27,29,43,48,52,58,63,72,76,80-141,143-145,147-156,159-161,163,165-170,172-177,179-180,182-187,189-197,199-200,202-211,213-219,221,223-228,230-236,238-242,258-260,265,268-274,300,308-309,317,319-320,322,325
+plans/sri-lanka-day-3.html
+  s_cfb3d9fc65baa6::t_b8a758f3a636e8 56,61,74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "59ad2937ed973e2f1dce8da47bfe488dca7a0a19",
+  "prompts": {},
+  "sessions": {
+    "s_cfb3d9fc65baa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f17aae31-e0db-41bd-9aee-e49907ff7b6a",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
