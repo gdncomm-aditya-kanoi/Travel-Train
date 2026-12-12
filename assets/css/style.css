@@ -923,3 +923,14 @@ html.rm-open { overflow: hidden; }
 .sg3d.no-gl .no-gl-msg{display:flex}
 .sg3d .sg-intro{margin:0 0 12px;color:var(--sg-ink2)}
 @media (max-width:820px){.sg3d .sg-card{grid-template-columns:minmax(0,1fr)}.sg3d .sg-stage{min-height:0;height:460px}}
+
+/* Photo credits tucked into a dropdown */
+.credits-dd > summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px}
+.credits-dd > summary::-webkit-details-marker{display:none}
+.credits-dd > summary h2{margin:0}
+.credits-dd > summary::after{content:"";flex:none;width:8px;height:8px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .2s;margin:-3px 0 0 4px}
+.credits-dd[open] > summary::after{transform:rotate(-135deg);margin-top:4px}
+.credits-dd[open] > summary{margin-bottom:16px}
+.sg3d .sg-cdd{margin-top:-6px;font:400 11px var(--sg-mono);color:var(--sg-ink3)}
+.sg3d .sg-cdd summary{cursor:pointer;padding:2px 0}
+.sg3d .sg-cdd .sg-credit{margin:2px 0 0}
