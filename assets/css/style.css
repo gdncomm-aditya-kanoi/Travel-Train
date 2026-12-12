@@ -876,5 +876,7 @@ html.rm-open { overflow: hidden; }
 .cb-art .a3 { grid-column: 2; }
 @media (max-width: 900px) { .cb-art { display: none; } }
 .cb-head p { max-width: min(720px, 55%); }
-.rc-pic { background: #f4f1ea; border-bottom: 1.5px solid #202354; text-align: center; }
-.rc-pic img { height: 260px; width: auto; max-width: 100%; object-fit: contain; display: inline-block; vertical-align: top; }
+.rc-pic { background: #f4f1ea; border-bottom: 1.5px solid #202354; display: flex; gap: 2px; justify-content: center; align-items: flex-start; }
+.rc-pic img { height: 200px; width: auto; max-width: 100%; min-width: 0; object-fit: contain; display: block; }
+.rc-pic.n3 img { flex: 0 1 auto; max-width: 33.3%; height: auto; max-height: 220px; }
+.rc-pic.n1 { padding: 0; }
