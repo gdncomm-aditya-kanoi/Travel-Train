@@ -1,0 +1,22 @@
+assets/sigiriya-3d/index.html
+  s_cfb3d9fc65baa6::t_79b82c508bb259 1-318
+  s_cfb3d9fc65baa6::t_4455414dca5fca 319
+plans/sri-lanka-day-3.html
+  s_cfb3d9fc65baa6::t_41b6b03a7ff62c 66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "b951c72f47a1613ce20b6efa2dd4e5be5260304c",
+  "prompts": {},
+  "sessions": {
+    "s_cfb3d9fc65baa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f17aae31-e0db-41bd-9aee-e49907ff7b6a",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
