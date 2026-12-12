@@ -878,7 +878,8 @@ html.rm-open { overflow: hidden; }
 .cb-head p { max-width: min(720px, 55%); }
 .rc-pic { background: #f4f1ea; border-bottom: 1.5px solid #202354; display: flex; gap: 2px; justify-content: center; align-items: flex-start; }
 .rc-pic img { height: 200px; width: auto; max-width: 100%; min-width: 0; object-fit: contain; display: block; }
-.rc-pic.n3 img { flex: 0 1 auto; max-width: 33.3%; height: auto; max-height: 220px; }
+.rc-pic.n3 img { flex: 1 1 0; width: 33.3%; max-width: none; height: 240px; object-fit: cover; }
+@media (max-width: 640px) { .rc-pic.n3 img { height: 150px; } }
 .rc-pic.n1 { padding: 0; }
 
 /* ---- Sigiriya 3D (inline on Day 3): clean paper theme ---- */
