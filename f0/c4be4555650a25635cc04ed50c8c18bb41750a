@@ -1,0 +1,59 @@
+assets/css/style.css
+  s_cfb3d9fc65baa6::t_b312accdbb773f 948-949
+plans/sri-lanka-day-2.html
+  s_cfb3d9fc65baa6::t_895f2928655544 70,75
+plans/sri-lanka-day-3.html
+  s_cfb3d9fc65baa6::t_e64311c6fcd166 90-91
+plans/sri-lanka-day-7.html
+  s_cfb3d9fc65baa6::t_6957da17935cda 69
+plans/sri-lanka-day-8.html
+  s_cfb3d9fc65baa6::t_59b0bae81a0282 68-69,71,73
+plans/sri-lanka-day-9.html
+  s_cfb3d9fc65baa6::t_131322a5f72bca 75,81
+plans/sri-lanka-menu-barefoot-garden-cafe.html
+  s_cfb3d9fc65baa6::t_eb635d75a99bca 1-17
+plans/sri-lanka-menu-coffee-brunch.html
+  s_cfb3d9fc65baa6::t_324df8bf3916d2 1-17
+plans/sri-lanka-menu-firebeach.html
+  s_cfb3d9fc65baa6::t_96e201d351ef31 1-17
+plans/sri-lanka-menu-flow-cafe.html
+  s_cfb3d9fc65baa6::t_ed0d4275d24b99 1-17
+plans/sri-lanka-menu-hawwa.html
+  s_cfb3d9fc65baa6::t_1544fbbd154459 1-17
+plans/sri-lanka-menu-hey-mama.html
+  s_cfb3d9fc65baa6::t_eaa349bac63c77 1-17
+plans/sri-lanka-menu-kiri-kopi.html
+  s_cfb3d9fc65baa6::t_47a5af51e5c715 1-29
+plans/sri-lanka-menu-kixi.html
+  s_cfb3d9fc65baa6::t_8ce34f5aebb45f 1-17
+plans/sri-lanka-menu-n-ice-cream.html
+  s_cfb3d9fc65baa6::t_abe3deebf1f64f 1-17
+plans/sri-lanka-menu-pearl-beach.html
+  s_cfb3d9fc65baa6::t_52a23b4d80ba54 1-17
+plans/sri-lanka-menu-pradeep.html
+  s_cfb3d9fc65baa6::t_3e856308027802 1-17
+plans/sri-lanka-menu-ranbath.html
+  s_cfb3d9fc65baa6::t_c16600fb6ff934 1-17
+plans/sri-lanka-menu-seed.html
+  s_cfb3d9fc65baa6::t_bd4301b58872ec 1-17
+plans/sri-lanka-menu-soul-food.html
+  s_cfb3d9fc65baa6::t_8499e4f9120183 1-17
+plans/sri-lanka-menu-sri-lien.html
+  s_cfb3d9fc65baa6::t_9b4a9ec25554fc 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "f0c4be4555650a25635cc04ed50c8c18bb41750a",
+  "prompts": {},
+  "sessions": {
+    "s_cfb3d9fc65baa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f17aae31-e0db-41bd-9aee-e49907ff7b6a",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
