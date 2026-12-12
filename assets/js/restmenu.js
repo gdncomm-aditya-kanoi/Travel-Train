@@ -38,4 +38,10 @@
     }
   }
   for (var i = 0; i < btns.length; i++) (function (b) { b.addEventListener("click", function () { show(b.getAttribute("data-menu"), b); }); })(btns[i]);
+  /* A link such as restaurants/#menu-soul-food opens that menu straight away. */
+  var h = location.hash.replace("#", "");
+  if (h.indexOf("menu-") === 0) {
+    var b = document.querySelector('[data-menu="' + h + '"]');
+    if (b) { var card = b.closest(".rc"); if (card && card.scrollIntoView) card.scrollIntoView(); setTimeout(function () { show(h, b); }, 300); }
+  }
 })();

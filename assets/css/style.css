@@ -944,3 +944,4 @@ html.rm-open { overflow: hidden; }
 .rc-tag.t-train { color: #5a3fa0; background: #efeafa; }
 .rc-tag.t-none { color: #6d6d6d; background: #f1f1f1; }
 .rc-tag.t-cheap { color: #1d7a3a; background: #e6f5ea; }
+.place-meta a.menu-link { font-weight: 700; margin-right: 14px; }
