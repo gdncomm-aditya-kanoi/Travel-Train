@@ -795,12 +795,28 @@ html.poster-open { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) { .poster-reel { overflow-x: auto; } }
 @media print { .poster-reel { display: none; } }
 
-/* Restaurants page */
-.rest-jump { display: flex; flex-wrap: wrap; gap: 8px 10px; margin: 0 0 26px; }
-.rest-jump a { padding: 6px 14px; border: 1px solid #cfc3a5; border-radius: 999px; font-size: 15px; text-decoration: none; color: var(--navy); background: #fffdf6; }
-.rest-jump a:hover { background: #f3ecd8; }
-.rest-card { padding: 20px 0; border-top: 1px solid #cfc3a5; }
-.rest-card h3 { margin: 0 0 6px; }
-.rest-card p { margin: 8px 0; }
-.rest-card .menu-img { display: block; max-width: 360px; width: 100%; height: auto; border: 1px solid #cfc3a5; border-radius: 6px; }
-.rest-card .must-try { background: #f6efdc; border-left: 4px solid #b8892b; padding: 10px 14px; border-radius: 4px; }
+/* Restaurants page, in the style of the Coffee Brunch menu */
+.rest-page.cb { background: #fffefd; color: #000; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; padding-bottom: 60px; }
+.cb-head { padding: 28px 0 8px; }
+.cb-head h1 { font-size: clamp(40px, 8vw, 96px); font-weight: 700; letter-spacing: -.03em; line-height: .95; margin: 0 0 16px; }
+.cb-head p { max-width: 720px; font-size: 17px; line-height: 1.45; margin: 0; }
+.cb-jump { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 26px 0 8px; font-size: 14px; font-weight: 600; letter-spacing: .02em; }
+.cb-jump a { color: #000; text-decoration: none; }
+.cb-jump a:hover { text-decoration: underline; }
+.cb-city { border-top: 1px solid #aeaec4; margin-top: 44px; padding-top: 16px; }
+.cb-city h2 { font-size: 22px; font-weight: 700; letter-spacing: -.01em; margin: 0 0 18px; }
+.cb-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 48px; align-items: start; }
+.cb-item { padding: 14px 0 16px; border-bottom: 1px solid #b9b9b9; }
+.cb-row { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; }
+.cb-name { font-size: 17px; font-weight: 500; }
+.cb-price { font-size: 14px; text-align: right; max-width: 42%; }
+.cb-desc { margin-top: 8px; font-size: 16px; line-height: 1.4; color: #8a8a8a; }
+.cb-note { margin: 8px 0 0; font-size: 14px; line-height: 1.4; color: #202354; }
+.cb-links { display: flex; gap: 18px; margin-top: 10px; font-size: 12px; font-weight: 600; letter-spacing: .06em; }
+.cb-links a { color: #202354; text-decoration: none; border-bottom: 1px solid currentColor; }
+.cb-menu { display: block; width: 100%; max-width: 420px; height: auto; margin-top: 14px; border: 1px solid #b9b9b9; }
+.cb-must { margin-top: 12px; padding: 10px 0 0; border-top: 1px solid #202354; }
+.cb-must b { display: block; font-size: 12px; letter-spacing: .08em; margin-bottom: 4px; color: #202354; }
+@media (max-width: 800px) { .cb-grid { grid-template-columns: 1fr; } }
+.rest-page.cb .cb-head h1, .rest-page.cb .cb-city h2 { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color: #000; text-transform: none; }
+.rest-page.cb .cb-head h1 { font-weight: 700; }
