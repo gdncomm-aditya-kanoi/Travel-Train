@@ -2,7 +2,7 @@
    click anywhere outside the card (or press Esc) to flip it back. */
 (function () {
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var imgs = document.querySelectorAll(".trip-logo img, .poster-reel img, .cb-menus img");
+  var imgs = document.querySelectorAll(".trip-logo img, .poster-reel img");
   if (!imgs.length) return;
   var busy = false;
 

@@ -824,5 +824,10 @@ html.poster-open { overflow: hidden; }
 .cb-pick span:last-child { white-space: nowrap; font-weight: 400; }
 .cb-pick.cb-no { color: #a33; }
 .cb-pdesc { font-size: 14px; line-height: 1.4; color: #8a8a8a; }
-.cb-menus { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 14px; align-items: start; }
-.cb-menus img { width: 100%; height: auto; border: 1px solid #b9b9b9; cursor: zoom-in; display: block; }
+.cb-fm { margin-top: 30px; border-top: 1px solid #202354; }
+.cb-fm summary { cursor: pointer; padding: 14px 0; font-size: 15px; font-weight: 700; letter-spacing: .04em; color: #202354; }
+.cb-fm h3 { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color: #000; font-size: 18px; font-weight: 700; margin: 34px 0 4px; padding-top: 14px; border-top: 1px solid #aeaec4; }
+.cb-sec, .cb-legend { font-size: 14px; color: #8a8a8a; margin: 0 0 8px; line-height: 1.4; }
+.cb-sub { margin-top: 6px; font-size: 15px; color: #333; }
+.cb-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #2f8f4e; margin-right: 4px; }
+.cb-vg > .cb-row .cb-name::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #2f8f4e; margin-right: 8px; vertical-align: 1px; }
