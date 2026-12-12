@@ -1,0 +1,55 @@
+tools/build_mobile.py
+  s_cfb3d9fc65baa6::t_d38376ef5e1e54 1-382
+  s_cfb3d9fc65baa6::t_020d9c6cc1ce91 383-385
+  s_cfb3d9fc65baa6::t_72abc0abed545f 386-404
+m/app.css
+  s_cfb3d9fc65baa6::t_40a1e5d5538c89 1-129
+m/app.js
+  s_cfb3d9fc65baa6::t_382a7e6d71eb06 1-49
+m/manifest.webmanifest
+  s_cfb3d9fc65baa6::t_81dffe9c389e51 1
+m/day-1.html
+  s_cfb3d9fc65baa6::t_00a8e79f3a7735 1-69
+m/day-2.html
+  s_cfb3d9fc65baa6::t_960fc30ecd94a8 1-69
+m/day-3.html
+  s_cfb3d9fc65baa6::t_7f7da4dd9082e6 1-69
+m/day-4.html
+  s_cfb3d9fc65baa6::t_dbdce03c221dea 1-73
+m/day-5.html
+  s_cfb3d9fc65baa6::t_ebfe9297035488 1-66
+m/day-6.html
+  s_cfb3d9fc65baa6::t_bb2acf7716b8ad 1-67
+m/day-7.html
+  s_cfb3d9fc65baa6::t_037815c612fc50 1-64
+m/day-8.html
+  s_cfb3d9fc65baa6::t_e457391b4bca0c 1-69
+m/day-9.html
+  s_cfb3d9fc65baa6::t_8059392b14ba58 1-65
+m/eat.html
+  s_cfb3d9fc65baa6::t_bb8f9abd29c755 1-66
+m/index.html
+  s_cfb3d9fc65baa6::t_3cfc22389e9572 1-41
+m/more.html
+  s_cfb3d9fc65baa6::t_9d14de76b5363f 1-63
+m/precache.json
+  s_cfb3d9fc65baa6::t_a7d971fa4c601e 1-98
+m/sw.js
+  s_cfb3d9fc65baa6::t_0c32265df29d89 1-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "1d88e0a1c16f64330d8702b7fa49af8703421d90",
+  "prompts": {},
+  "sessions": {
+    "s_cfb3d9fc65baa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f17aae31-e0db-41bd-9aee-e49907ff7b6a",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
