@@ -1,0 +1,39 @@
+_layouts/trip.html
+  s_cfb3d9fc65baa6::t_9871f9092d8e5b 164,167
+assets/css/style.css
+  s_cfb3d9fc65baa6::t_7437c8e5e23d7a 926-936
+plans/sri-lanka-day-1.html
+  s_cfb3d9fc65baa6::t_d46c1d690fb593 108-109
+plans/sri-lanka-day-2.html
+  s_cfb3d9fc65baa6::t_0f18ed477da981 105-106
+plans/sri-lanka-day-3.html
+  s_cfb3d9fc65baa6::t_0e56c3c304e9fd 67,128-129
+plans/sri-lanka-day-4.html
+  s_cfb3d9fc65baa6::t_6dd49e492780da 122-123
+plans/sri-lanka-day-5.html
+  s_cfb3d9fc65baa6::t_abe63e4e313200 99-100
+plans/sri-lanka-day-6.html
+  s_cfb3d9fc65baa6::t_6a338dc1c2067d 103-104
+plans/sri-lanka-day-8.html
+  s_cfb3d9fc65baa6::t_fd982a1a8dc7c8 105-106
+plans/sri-lanka-day-9.html
+  s_cfb3d9fc65baa6::t_fcfe462bf7112a 115-116
+plans/sri-lanka.html
+  s_cfb3d9fc65baa6::t_d42ae188927255 339,341
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "64958cd6a95dee2962cce43c03162ac3a2c7c015",
+  "prompts": {},
+  "sessions": {
+    "s_cfb3d9fc65baa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f17aae31-e0db-41bd-9aee-e49907ff7b6a",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
