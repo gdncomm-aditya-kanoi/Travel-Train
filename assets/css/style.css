@@ -820,3 +820,9 @@ html.poster-open { overflow: hidden; }
 @media (max-width: 800px) { .cb-grid { grid-template-columns: 1fr; } }
 .rest-page.cb .cb-head h1, .rest-page.cb .cb-city h2 { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color: #000; text-transform: none; }
 .rest-page.cb .cb-head h1 { font-weight: 700; }
+.cb-pick { display: flex; justify-content: space-between; gap: 16px; margin-top: 8px; font-size: 16px; font-weight: 500; }
+.cb-pick span:last-child { white-space: nowrap; font-weight: 400; }
+.cb-pick.cb-no { color: #a33; }
+.cb-pdesc { font-size: 14px; line-height: 1.4; color: #8a8a8a; }
+.cb-menus { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 14px; align-items: start; }
+.cb-menus img { width: 100%; height: auto; border: 1px solid #b9b9b9; cursor: zoom-in; display: block; }
