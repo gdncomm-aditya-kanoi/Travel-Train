@@ -1,0 +1,31 @@
+assets/css/style.css
+  s_cfb3d9fc65baa6::t_f254d4126e0f17 967-968
+plans/sri-lanka-day-7.html
+  s_cfb3d9fc65baa6::t_3265ca4ba30e06 92-94,96
+plans/sri-lanka-menu-avocado-toast.html
+  s_cfb3d9fc65baa6::t_9e01f21bcdf9bc 1-17
+plans/sri-lanka-menu-bunch.html
+  s_cfb3d9fc65baa6::t_b2e48a16ad1e93 1-17
+plans/sri-lanka-menu-dots-bay-house.html
+  s_cfb3d9fc65baa6::t_92056cb403f69b 1-17
+plans/sri-lanka-menu-dunis-hoppers.html
+  s_cfb3d9fc65baa6::t_af37b6582c82df 1-17
+plans/sri-lanka-restaurants.html
+  s_cfb3d9fc65baa6::t_5f8d8bed36aa9c 101-103,105,171-174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "438ccadca82397426ce7c975981707f6b6d96d06",
+  "prompts": {},
+  "sessions": {
+    "s_cfb3d9fc65baa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f17aae31-e0db-41bd-9aee-e49907ff7b6a",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
