@@ -1,0 +1,21 @@
+plans/sri-lanka-day-7.html
+  s_cfb3d9fc65baa6::t_05ed3f09c4a3d0 24,42,92-103
+plans/sri-lanka-restaurants.html
+  s_cfb3d9fc65baa6::t_9679847f90646f 30,101-112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "c250e475cb61145083032b750b4f1ea396932c15",
+  "prompts": {},
+  "sessions": {
+    "s_cfb3d9fc65baa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f17aae31-e0db-41bd-9aee-e49907ff7b6a",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
