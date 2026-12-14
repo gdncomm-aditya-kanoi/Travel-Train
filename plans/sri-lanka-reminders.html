@@ -17,8 +17,8 @@ permalink: /plans/sri-lanka/reminders/
 
 <section id="next" class="cb-city">
 <h2>NEXT UP</h2>
-<div class="rc-grid">
-<article class="rc rem-next" id="rem-hero" aria-live="polite"><div class="rem-loading">Loading...</div></article>
+<div class="rc-grid rem-top">
+<div class="rem-hero-slot" id="rem-hero" aria-live="polite"><article class="rc"><div class="rem-loading">Loading...</div></article></div>
 <article class="rc"><header class="rc-head"><h3>Add all to your calendar</h3><span class="rc-day">.ICS</span></header><dl class="rc-info"><div><dt>ABOUT</dt><dd>One file with every date below. It works with Google Calendar and Apple Calendar, and each date has an alert one day before.</dd></div></dl><div class="rc-actions"><a class="rc-btn rem-dl" href="{{ '/assets/plans/sri-lanka-reminders.ics' | relative_url }}" download>DOWNLOAD CALENDAR</a></div></article>
 </div>
 </section>
@@ -43,7 +43,7 @@ permalink: /plans/sri-lanka/reminders/
 <script>
 (function () {
   var D = JSON.parse(document.getElementById("rem-data").textContent);
-  D.forEach(function (d) { d.t = new Date(d.at).getTime(); });
+  D.forEach(function (d) { d.t = new Date(d.at).getTime(); d.u = d.until ? new Date(d.until).getTime() : 0; });
   var CAT = {permit: "Permit", booking: "Booking", payment: "Payment"};
   var TAG = {permit: "t-cheap", booking: "t-lake", payment: "t-expensive"};
   function parts(ms) {
@@ -64,16 +64,24 @@ permalink: /plans/sri-lanka/reminders/
   }).join("");
   var cards = list.querySelectorAll(".rem-card"), hero = document.getElementById("rem-hero");
   function tick() {
-    var now = Date.now(), next = null;
+    var now = Date.now(), next = null, act = [];
     D.forEach(function (d, i) {
       var c = cards[i], left = c.querySelector("[data-left]"), diff = d.t - now;
-      if (diff <= 0) { c.classList.add("past"); left.textContent = "PASSED"; }
-      else { c.classList.remove("past"); left.textContent = "IN " + short(diff).toUpperCase(); if (!next) next = d; }
+      c.classList.remove("past", "active"); left.classList.remove("rem-act");
+      if (diff <= 0 && d.u && now < d.u) { c.classList.add("active"); left.classList.add("rem-act"); left.textContent = "ACTIVE, " + short(d.u - now).toUpperCase() + " LEFT"; act.push(d); }
+      else if (diff <= 0) { c.classList.add("past"); left.textContent = "PASSED"; }
+      else { left.textContent = "IN " + short(diff).toUpperCase(); if (!next) next = d; }
     });
-    if (!next) { hero.innerHTML = '<div class="rem-loading">All dates have passed. Have a great trip.</div>'; return; }
-    var p = parts(next.t - now);
-    hero.innerHTML = '<header class="rc-head"><h3>' + esc(next.title) + '</h3><span class="rc-day">NEXT</span></header><dl class="rc-info"><div><dt>TAGS</dt><dd><div class="rc-tags">' + tag(next.cat) + '</div></dd></div><div><dt>WHEN</dt><dd>' + esc(next.when) + '</dd></div><div><dt>COUNTDOWN</dt><dd><div class="rem-clock">' +
-      [[p.d, "days"], [p.h, "hours"], [p.m, "min"], [p.s, "sec"]].map(function (x) { return '<div><b>' + p2(x[0]) + '</b><span>' + x[1] + '</span></div>'; }).join("") + '</div></dd></div><div><dt>ABOUT</dt><dd>' + esc(next.detail) + '</dd></div></dl>' + link(next);
+    var h = act.map(function (d) {
+      return '<article class="rc rem-next active"><header class="rc-head"><h3>' + esc(d.title) + '</h3><span class="rc-day rem-act">ACTIVE NOW</span></header><dl class="rc-info"><div><dt>TAGS</dt><dd><div class="rc-tags">' + tag(d.cat) + '</div></dd></div><div><dt>OPEN UNTIL</dt><dd>' + esc(new Date(d.u).toLocaleDateString("en-GB", {weekday: "short", day: "numeric", month: "short", year: "numeric"})) + ', ' + short(d.u - now) + ' left</dd></div><div><dt>ABOUT</dt><dd>' + esc(d.detail) + '</dd></div></dl>' + link(d) + '</article>';
+    }).join("");
+    if (next) {
+      var p = parts(next.t - now);
+      h += '<article class="rc rem-next"><header class="rc-head"><h3>' + esc(next.title) + '</h3><span class="rc-day">NEXT</span></header><dl class="rc-info"><div><dt>TAGS</dt><dd><div class="rc-tags">' + tag(next.cat) + '</div></dd></div><div><dt>WHEN</dt><dd>' + esc(next.when) + '</dd></div><div><dt>COUNTDOWN</dt><dd><div class="rem-clock">' +
+        [[p.d, "days"], [p.h, "hours"], [p.m, "min"], [p.s, "sec"]].map(function (x) { return '<div><b>' + p2(x[0]) + '</b><span>' + x[1] + '</span></div>'; }).join("") + '</div></dd></div><div><dt>ABOUT</dt><dd>' + esc(next.detail) + '</dd></div></dl>' + link(next) + '</article>';
+    }
+    if (!h) h = '<article class="rc"><div class="rem-loading">All dates have passed. Have a great trip.</div></article>';
+    hero.innerHTML = h;
   }
   tick(); setInterval(tick, 1000);
 })();

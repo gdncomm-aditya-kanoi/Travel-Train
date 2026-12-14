@@ -4,11 +4,12 @@
   "at": "2026-12-13T00:00:00+05:30",
   "when": "Sun 13 Dec 2026",
   "cat": "permit",
-  "title": "ETA applications open",
-  "detail": "The Sri Lanka ETA opens 90 days before we land (13 March). Apply for all 3 of us: passport details, flights and the first stay. Check the current fee and rules on the official site first.",
+  "title": "ETA applications open (apply any day until 12 Mar)",
+  "detail": "The Sri Lanka ETA can be applied for from 90 days before we land (13 March) until the day before. It is open now, so apply for all 3 of us: passport details, flights and the first stay. Check the current fee and rules on the official site first.",
   "link": "https://eta.gov.lk",
   "linkText": "eta.gov.lk",
-  "note": "Open at 00:00"
+  "note": "Open until 12 Mar",
+  "until": "2027-03-12T23:59:00+05:30"
  },
  {
   "id": "drone",
@@ -19,7 +20,8 @@
   "detail": "Ask CAASL for tourist drone permission for the DJI Neo 2: model, dates and places. Keep the replies and approval letters on your phone and on paper.",
   "link": "https://www.caa.lk/en/drones",
   "linkText": "caa.lk/drones",
-  "note": "Opens at 00:00"
+  "note": "Opens at 00:00",
+  "until": "2027-03-12T23:59:00+05:30"
  },
  {
   "id": "train",
@@ -30,7 +32,8 @@
   "detail": "Seats for Wed 17 Mar open 30 days ahead. Book the 09:00 train, 2nd class reserved, 3 seats, and check the time. Pay and print the ticket.",
   "link": "https://seatreservation.railway.gov.lk/mtktwebslr",
   "linkText": "seatreservation.railway.gov.lk",
-  "note": "Opens 15 Feb"
+  "note": "Opens 15 Feb",
+  "until": "2027-03-16T23:59:00+05:30"
  },
  {
   "id": "cancel-medalin",
