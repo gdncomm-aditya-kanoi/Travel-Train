@@ -1005,3 +1005,4 @@ html.rm-open { overflow: hidden; }
 .rc-info dd b { font-weight: 700; color: #000; }
 .rem-hero-slot { display: contents; }
 .dr-dl { margin: 16px 0 0; }
+.rc-tag.t-act-post { color: #a32d2d; background: #fbe6e6; }
