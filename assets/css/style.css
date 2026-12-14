@@ -800,7 +800,8 @@ html.poster-open { overflow: hidden; }
 .cb-head { padding: 28px 0 8px; }
 .cb-head h1 { font-size: clamp(40px, 8vw, 96px); font-weight: 700; letter-spacing: -.03em; line-height: .95; margin: 0 0 16px; }
 .cb-head p { max-width: 720px; font-size: 17px; line-height: 1.45; margin: 0; }
-.cb-jump { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 26px 0 8px; font-size: 14px; font-weight: 600; letter-spacing: .02em; }
+.cb-jump { position: sticky; top: 0; z-index: 30; display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 26px 0 8px; padding: 12px 0; background: #fffefc; border-bottom: 1px solid #ddd; font-size: 14px; font-weight: 600; letter-spacing: .02em; }
+.cb h2[id], .cb-city { scroll-margin-top: 64px; }
 .cb-jump a { color: #000; text-decoration: none; }
 .cb-jump a:hover { text-decoration: underline; }
 .cb-city { border-top: 1px solid #aeaec4; margin-top: 44px; padding-top: 16px; }
