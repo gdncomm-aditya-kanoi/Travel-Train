@@ -1,0 +1,23 @@
+assets/css/style.css
+  s_cfb3d9fc65baa6::t_b6d0518636f4bb 983-995
+plans/sri-lanka-drone.html
+  s_cfb3d9fc65baa6::t_03ab5b6b7553e1 7,11-13,16,18,20-42,44-55,57
+plans/sri-lanka-reminders.html
+  s_cfb3d9fc65baa6::t_4eae9487fc1a60 7,11-13,16,18-23,26-29,32-39,48,59-60,63,70-71,73,75-76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "17d3459cc8729376bee314ab47a91c635da84794",
+  "prompts": {},
+  "sessions": {
+    "s_cfb3d9fc65baa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f17aae31-e0db-41bd-9aee-e49907ff7b6a",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
