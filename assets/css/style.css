@@ -937,6 +937,10 @@ html.rm-open { overflow: hidden; }
 .sg3d .sg-cdd .sg-credit{margin:2px 0 0}
 
 .rc-tags { display: flex; flex-wrap: wrap; gap: 8px; padding: 10px 18px 0; }
+.rc-head .rc-tags { flex: 1 1 auto; padding: 0; align-items: center; justify-content: flex-start; margin: 0 4px; }
+.rc-head .rc-day { align-self: flex-start; margin-left: auto; }
+.rc-head .rc-tags + .rc-day { margin-left: 0; }
+@media (max-width: 640px) { .rc-head { flex-wrap: wrap; } .rc-head .rc-tags { order: 3; flex-basis: 100%; margin: 4px 0 0; } .rc-head .rc-day { order: 2; margin-left: auto; } }
 .rc-tag { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; letter-spacing: .03em; border-radius: 999px; padding: 4px 11px 4px 8px; border: 1px solid currentColor; background: #fff; line-height: 1.2; }
 .rc-tag svg { width: 16px; height: 16px; flex: none; }
 .rc-tag.t-sea { color: #0a6fa8; background: #e8f4fb; }
@@ -949,3 +953,14 @@ html.rm-open { overflow: hidden; }
 .menu-back { margin: 18px 0 14px; font-weight: 700; }
 .rc-tag.t-lake { color: #0b7a75; background: #e5f5f4; }
 .rc-tag.t-city { color: #2f4a8a; background: #e9eefa; }
+
+/* meal tags and priority tags (added when the data is ready) */
+.rc-tag.t-breakfast { color: #a35a00; background: #fff3dd; }
+.rc-tag.t-brunch { color: #9a3b6b; background: #fbe9f2; }
+.rc-tag.t-lunch { color: #3f7a1d; background: #eef7e3; }
+.rc-tag.t-dinner { color: #3b3a8f; background: #ececfb; }
+.rc-tag.rc-pri { font-weight: 800; }
+.rc-tag.p1 { color: #fff; background: #1d7a3a; border-color: #1d7a3a; }
+.rc-tag.p2 { color: #1d5fa8; background: #e5f0fb; }
+.rc-tag.p3 { color: #8a6100; background: #fdf3d6; }
+.rc-tag.p4 { color: #777; background: #f1f1f1; border-style: dashed; }
