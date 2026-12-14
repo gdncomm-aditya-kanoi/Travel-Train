@@ -947,3 +947,5 @@ html.rm-open { overflow: hidden; }
 .place-meta a.menu-link { font-weight: 700; margin-right: 14px; }
 .rm-card.rm-static { max-height: none; overflow: visible; margin: 0 auto 40px; box-shadow: none; border: 1.5px solid #202354; }
 .menu-back { margin: 18px 0 14px; font-weight: 700; }
+.rc-tag.t-lake { color: #0b7a75; background: #e5f5f4; }
+.rc-tag.t-city { color: #2f4a8a; background: #e9eefa; }
