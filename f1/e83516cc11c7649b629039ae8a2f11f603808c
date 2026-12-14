@@ -1,0 +1,23 @@
+plans/sri-lanka-day-7.html
+  s_cfb3d9fc65baa6::t_21994e55bca16c 69-71,93
+plans/sri-lanka-menu-malu-poke.html
+  s_cfb3d9fc65baa6::t_08d0595637a7a3 1-17
+plans/sri-lanka-restaurants.html
+  s_cfb3d9fc65baa6::t_ecf53c24232016 101,161
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "f1e83516cc11c7649b629039ae8a2f11f603808c",
+  "prompts": {},
+  "sessions": {
+    "s_cfb3d9fc65baa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f17aae31-e0db-41bd-9aee-e49907ff7b6a",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
