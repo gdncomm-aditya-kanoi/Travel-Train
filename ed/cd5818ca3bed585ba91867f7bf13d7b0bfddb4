@@ -1,0 +1,21 @@
+assets/css/style.css
+  s_cfb3d9fc65baa6::t_fa2bcfdca144e6 1008
+plans/sri-lanka-activities.html
+  s_cfb3d9fc65baa6::t_a31ef25606682b 16,25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "edcd5818ca3bed585ba91867f7bf13d7b0bfddb4",
+  "prompts": {},
+  "sessions": {
+    "s_cfb3d9fc65baa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f17aae31-e0db-41bd-9aee-e49907ff7b6a",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
