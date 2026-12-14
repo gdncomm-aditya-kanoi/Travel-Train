@@ -964,3 +964,5 @@ html.rm-open { overflow: hidden; }
 .rc-tag.p4 { color: #777; background: #f1f1f1; border-style: dashed; }
 .rc-tag.t-coffee { color: #6b4423; background: #f3e9df; }
 .rc-tag.t-icecream { color: #b0306a; background: #fde8f1; }
+
+.rm-mascot { float: right; width: 110px; height: auto; margin: 0 0 8px 14px; }
