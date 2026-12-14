@@ -1,0 +1,27 @@
+_data/reminders.json
+  s_cfb3d9fc65baa6::t_53709604a6e004 7-8,11-12,23-24,35-36,181
+assets/css/style.css
+  s_cfb3d9fc65baa6::t_a01f12aa5678c3 884-886,988,998-1007
+plans/sri-lanka-activities.html
+  s_cfb3d9fc65baa6::t_b3572e9d5e726a 21-22,34
+plans/sri-lanka-drone.html
+  s_cfb3d9fc65baa6::t_21dec66072b78d 16,18-49,54-60,66-73,79-84
+plans/sri-lanka-reminders.html
+  s_cfb3d9fc65baa6::t_ed7196d97642d5 20-21,46,67,70-73,75-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "4abefe204df9102e7a0bc31fbdf78c230148abc8",
+  "prompts": {},
+  "sessions": {
+    "s_cfb3d9fc65baa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f17aae31-e0db-41bd-9aee-e49907ff7b6a",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
