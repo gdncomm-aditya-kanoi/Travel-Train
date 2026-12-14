@@ -1,0 +1,27 @@
+assets/css/style.css
+  s_cfb3d9fc65baa6::t_9f4aa3066648b3 950-951
+plans/sri-lanka-day-3.html
+  s_cfb3d9fc65baa6::t_d39331ab58add1 124,126-127
+plans/sri-lanka-menu-marinate.html
+  s_cfb3d9fc65baa6::t_8785bed54c7e34 1-17
+plans/sri-lanka-menu-temple-brew.html
+  s_cfb3d9fc65baa6::t_37e30ab875d869 1-17
+plans/sri-lanka-restaurants.html
+  s_cfb3d9fc65baa6::t_4e58e99f0fa9d9 47-49,58,60-61,163-164
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "2594cd111aa6a4ab64c0619c466ef51dc0c192c8",
+  "prompts": {},
+  "sessions": {
+    "s_cfb3d9fc65baa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f17aae31-e0db-41bd-9aee-e49907ff7b6a",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
