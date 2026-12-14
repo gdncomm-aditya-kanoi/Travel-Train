@@ -980,3 +980,16 @@ html.rm-open { overflow: hidden; }
 .rc-tag.t-act-boat { color: #1d6fa5; background: #e4f0f8; }
 /* plan nav wraps and centres instead of scrolling */
 .plan-nav { flex-wrap: wrap; overflow-x: visible; justify-content: center; }
+
+/* drone + reminders pages in the restaurants style */
+.dr-rules { margin: 20px 0 0; padding: 14px 18px; border: 1.5px solid #202354; border-radius: 4px; background: #f3f2f8; max-width: 900px; font-size: 15px; line-height: 1.5; }
+.dr-rules b { display: block; font-size: 12px; letter-spacing: .08em; margin-bottom: 6px; color: #202354; }
+.dr-src { margin-top: 36px; max-width: 900px; }
+.rem-legend { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 16px; }
+.rem-clock { display: flex; gap: 10px; flex-wrap: wrap; }
+.rem-clock > div { border: 1.5px solid #202354; border-radius: 4px; padding: 6px 12px; min-width: 70px; text-align: center; background: #fff; }
+.rem-clock b { display: block; font-size: 26px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.rem-clock span { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; }
+.rem-loading { padding: 18px; }
+.rem-card.past { opacity: .5; }
+.rem-dl { text-decoration: none; display: inline-block; }
