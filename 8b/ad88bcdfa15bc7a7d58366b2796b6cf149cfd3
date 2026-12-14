@@ -1,0 +1,23 @@
+plans/sri-lanka-day-8.html
+  s_cfb3d9fc65baa6::t_c8e9472fd82080 68,96
+plans/sri-lanka-menu-shady-lane.html
+  s_cfb3d9fc65baa6::t_8b0f10a336516a 1-17
+plans/sri-lanka-restaurants.html
+  s_cfb3d9fc65baa6::t_5099c62ef5a468 117,165
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "8bad88bcdfa15bc7a7d58366b2796b6cf149cfd3",
+  "prompts": {},
+  "sessions": {
+    "s_cfb3d9fc65baa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f17aae31-e0db-41bd-9aee-e49907ff7b6a",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
