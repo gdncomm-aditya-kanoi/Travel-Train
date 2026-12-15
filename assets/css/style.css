@@ -1140,3 +1140,7 @@ html.rm-open { overflow: hidden; }
  .rt-bar dl{grid-template-columns:1fr 1fr}
  .rt-bar dl div:nth-child(n+3){display:none}
 }
+
+.drone-page .rt-art{width:min(34vw,460px);top:0;display:block}
+.drone-page .cb-head p{max-width:min(620px,52%)}
+@media(max-width:900px){.drone-page .rt-art{display:none}.drone-page .cb-head p{max-width:none}}
