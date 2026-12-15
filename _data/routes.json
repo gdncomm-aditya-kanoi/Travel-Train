@@ -1,0 +1,1149 @@
+{
+ "whole": "https://www.google.com/maps/dir/?api=1&origin=Bandaranaike+International+Airport&destination=Bandaranaike+International+Airport&waypoints=Colombo+Central+Bus+Stand+Pettah%7CDambulla+Cave+Temple%7CSigiriya%7CKandy%7CElla%7CYala+National+Park%7CHiriketiya%7CMirissa%7CGalle&travelmode=driving",
+ "days": [
+  {
+   "n": 1,
+   "date": "Sat 13 Mar",
+   "title": "Land in Colombo",
+   "city": "Colombo",
+   "how": "Bus or PickMe, then tuk-tuk and walking",
+   "loop": true,
+   "stops": [
+    {
+     "name": "Bandaranaike Airport",
+     "q": "Bandaranaike International Airport",
+     "ll": [
+      7.1808,
+      79.8841
+     ],
+     "t": "12:25",
+     "dur": "1 h",
+     "kind": "place",
+     "leg": "start"
+    },
+    {
+     "name": "Alma Boutique Hostel (our stay)",
+     "q": "Alma Boutique Hostel School Lane Colombo 5",
+     "ll": [
+      6.8935,
+      79.8566
+     ],
+     "t": "15:00",
+     "dur": "45 min",
+     "kind": "stay",
+     "leg": "bus",
+     "legmin": 80,
+     "note": "Route 187 bus or PickMe, 1 to 1.5 h"
+    },
+    {
+     "name": "Gangaramaya Temple",
+     "q": "Gangaramaya Temple Colombo",
+     "ll": [
+      6.9167,
+      79.8561
+     ],
+     "t": "16:00",
+     "dur": "45 min",
+     "kind": "place",
+     "leg": "tuk"
+    },
+    {
+     "name": "Seema Malaka",
+     "q": "Seema Malaka Temple Colombo",
+     "ll": [
+      6.9164,
+      79.8548
+     ],
+     "t": "16:50",
+     "dur": "20 min",
+     "kind": "place",
+     "leg": "walk"
+    },
+    {
+     "name": "Viharamahadevi Park and Town Hall",
+     "q": "Viharamahadevi Park Colombo",
+     "ll": [
+      6.9143,
+      79.8613
+     ],
+     "t": "17:20",
+     "dur": "30 min",
+     "kind": "place",
+     "leg": "walk"
+    },
+    {
+     "name": "Old Parliament Building",
+     "q": "Old Parliament Building Colombo",
+     "ll": [
+      6.9334,
+      79.8433
+     ],
+     "t": "18:00",
+     "dur": "15 min",
+     "kind": "place",
+     "leg": "tuk"
+    },
+    {
+     "name": "Galle Face Green, sunset",
+     "q": "Galle Face Green Colombo",
+     "ll": [
+      6.927,
+      79.8445
+     ],
+     "t": "18:15",
+     "dur": "45 min",
+     "kind": "place",
+     "leg": "walk"
+    },
+    {
+     "name": "Port City Colombo",
+     "q": "Port City Colombo",
+     "ll": [
+      6.938,
+      79.8405
+     ],
+     "t": "20:15",
+     "dur": "1 h 15 min",
+     "kind": "place",
+     "leg": "walk"
+    },
+    {
+     "name": "Alma Boutique Hostel (our stay)",
+     "q": "Alma Boutique Hostel School Lane Colombo 5",
+     "ll": [
+      6.8935,
+      79.8566
+     ],
+     "t": "21:45",
+     "dur": "",
+     "kind": "stay",
+     "leg": "tuk"
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&origin=Bandaranaike+International+Airport&destination=Alma+Boutique+Hostel+School+Lane+Colombo+5&waypoints=Alma+Boutique+Hostel+School+Lane+Colombo+5%7CGangaramaya+Temple+Colombo%7CSeema+Malaka+Temple+Colombo%7CViharamahadevi+Park+Colombo%7COld+Parliament+Building+Colombo%7CGalle+Face+Green+Colombo%7CPort+City+Colombo&travelmode=driving",
+   "start": "Bandaranaike Airport",
+   "end": "Alma Boutique Hostel (our stay)",
+   "nstops": 8,
+   "nfood": 0
+  },
+  {
+   "n": 2,
+   "date": "Sun 14 Mar",
+   "title": "Colombo to Sigiriya",
+   "city": "Colombo to Sigiriya",
+   "how": "Train, tuk-tuk, walking, bus, then tuk-tuk",
+   "loop": false,
+   "stops": [
+    {
+     "name": "Alma Boutique Hostel (our stay)",
+     "q": "Alma Boutique Hostel School Lane Colombo 5",
+     "ll": [
+      6.8935,
+      79.8566
+     ],
+     "t": "06:15",
+     "dur": "",
+     "kind": "stay",
+     "leg": "start"
+    },
+    {
+     "name": "Kollupitiya station, train to Bambalapitiya",
+     "q": "Kollupitiya Railway Station Colombo",
+     "ll": [
+      6.9113,
+      79.8483
+     ],
+     "t": "06:30",
+     "dur": "5 min",
+     "kind": "place",
+     "leg": "tuk",
+     "note": "Train 06:06 or 06:44, 3 min, LKR 20 (3rd class)"
+    },
+    {
+     "name": "Independence Square",
+     "q": "Independence Square Colombo",
+     "ll": [
+      6.902,
+      79.868
+     ],
+     "t": "06:50",
+     "dur": "45 min",
+     "kind": "place",
+     "leg": "tuk"
+    },
+    {
+     "name": "Kiri Kōpi, Flower Road (breakfast)",
+     "q": "Kiri Kopi Flower Road Colombo",
+     "ll": [
+      6.9051,
+      79.86
+     ],
+     "t": "07:45",
+     "dur": "1 h",
+     "kind": "food",
+     "leg": "tuk"
+    },
+    {
+     "name": "Fort: Old Lighthouse and Clock Tower",
+     "q": "Colombo Lighthouse Clock Tower",
+     "ll": [
+      6.934,
+      79.8421
+     ],
+     "t": "09:00",
+     "dur": "30 min",
+     "kind": "place",
+     "leg": "tuk"
+    },
+    {
+     "name": "Pettah Floating Market",
+     "q": "Pettah Floating Market Colombo",
+     "ll": [
+      6.9353,
+      79.851
+     ],
+     "t": "09:35",
+     "dur": "1 h",
+     "kind": "place",
+     "leg": "walk"
+    },
+    {
+     "name": "Alma Boutique Hostel (our stay)",
+     "q": "Alma Boutique Hostel School Lane Colombo 5",
+     "ll": [
+      6.8935,
+      79.8566
+     ],
+     "t": "10:45",
+     "dur": "collect bags",
+     "kind": "stay",
+     "leg": "tuk"
+    },
+    {
+     "name": "Colombo Central Bus Stand, Pettah",
+     "q": "Colombo Central Bus Stand Pettah",
+     "ll": [
+      6.934,
+      79.857
+     ],
+     "t": "12:00",
+     "dur": "bus 4 to 5 h",
+     "kind": "place",
+     "leg": "tuk"
+    },
+    {
+     "name": "Dambulla Royal Cave Temple",
+     "q": "Dambulla Cave Temple",
+     "ll": [
+      7.8567,
+      80.6489
+     ],
+     "t": "16:30",
+     "dur": "1.5 h",
+     "kind": "place",
+     "leg": "bus",
+     "legmin": 270
+    },
+    {
+     "name": "Aura Chalet Sigiriya (our stay)",
+     "q": "Aura Chalet Sigiriya",
+     "ll": [
+      7.954,
+      80.757
+     ],
+     "t": "19:00",
+     "dur": "30 min",
+     "kind": "stay",
+     "leg": "tuk",
+     "legmin": 30
+    },
+    {
+     "name": "Soul Food, Sigiriya (dinner)",
+     "q": "Soul Food 97/1 Hotel Road Sigiriya Sri Lanka",
+     "ll": [
+      7.953,
+      80.756
+     ],
+     "t": "19:30",
+     "dur": "1 h 15 min",
+     "kind": "food",
+     "leg": "walk"
+    },
+    {
+     "name": "Aura Chalet Sigiriya (our stay)",
+     "q": "Aura Chalet Sigiriya",
+     "ll": [
+      7.954,
+      80.757
+     ],
+     "t": "21:00",
+     "dur": "",
+     "kind": "stay",
+     "leg": "walk"
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&origin=Alma+Boutique+Hostel+School+Lane+Colombo+5&destination=Aura+Chalet+Sigiriya&waypoints=Kollupitiya+Railway+Station+Colombo%7CIndependence+Square+Colombo%7CKiri+Kopi+Flower+Road+Colombo%7CColombo+Lighthouse+Clock+Tower%7CPettah+Floating+Market+Colombo%7CAlma+Boutique+Hostel+School+Lane+Colombo+5%7CColombo+Central+Bus+Stand+Pettah%7CDambulla+Cave+Temple%7CAura+Chalet+Sigiriya&travelmode=driving",
+   "start": "Alma Boutique Hostel (our stay)",
+   "end": "Aura Chalet Sigiriya (our stay)",
+   "nstops": 11,
+   "nfood": 2
+  },
+  {
+   "n": 3,
+   "date": "Mon 15 Mar",
+   "title": "Sigiriya to Kandy",
+   "city": "Sigiriya to Kandy",
+   "how": "Walk, tuk-tuk, bus, then tuk-tuk and walking",
+   "loop": false,
+   "stops": [
+    {
+     "name": "Aura Chalet Sigiriya (our stay)",
+     "q": "Aura Chalet Sigiriya",
+     "ll": [
+      7.954,
+      80.757
+     ],
+     "t": "06:00",
+     "dur": "",
+     "kind": "stay",
+     "leg": "start"
+    },
+    {
+     "name": "Sigiriya Lion Rock",
+     "q": "Sigiriya Rock Fortress",
+     "ll": [
+      7.957,
+      80.7603
+     ],
+     "t": "06:30",
+     "dur": "3 h",
+     "kind": "place",
+     "leg": "tuk"
+    },
+    {
+     "name": "Coffee with Hawwa (breakfast)",
+     "q": "Coffee with Hawwa Sigiriya Sri Lanka",
+     "ll": [
+      7.952,
+      80.7575
+     ],
+     "t": "09:45",
+     "dur": "45 min",
+     "kind": "food",
+     "leg": "tuk"
+    },
+    {
+     "name": "Aura Chalet Sigiriya (our stay)",
+     "q": "Aura Chalet Sigiriya",
+     "ll": [
+      7.954,
+      80.757
+     ],
+     "t": "10:30",
+     "dur": "30 min, bags",
+     "kind": "stay",
+     "leg": "walk"
+    },
+    {
+     "name": "Dambulla bus stand",
+     "q": "Dambulla Bus Stand Sri Lanka",
+     "ll": [
+      7.874,
+      80.651
+     ],
+     "t": "11:00",
+     "dur": "tuk 40 min",
+     "kind": "place",
+     "leg": "tuk"
+    },
+    {
+     "name": "Kandy stay, 360 View Point",
+     "q": "360 View Point by Queens Mount Kandy Sri Lanka",
+     "ll": [
+      7.2925,
+      80.6385
+     ],
+     "t": "14:45",
+     "dur": "30 min, check in",
+     "kind": "stay",
+     "leg": "bus",
+     "legmin": 165,
+     "note": "Bus Dambulla to Kandy, 2.5 to 3 h"
+    },
+    {
+     "name": "Mandiya (late lunch)",
+     "q": "Mandiya Kandy Sri Lanka",
+     "ll": [
+      7.2935,
+      80.639
+     ],
+     "t": "15:15",
+     "dur": "1 h",
+     "kind": "food",
+     "leg": "tuk"
+    },
+    {
+     "name": "Bahirawakanda Buddha",
+     "q": "Bahirawakanda Vihara Buddha Statue Kandy",
+     "ll": [
+      7.301,
+      80.633
+     ],
+     "t": "16:30",
+     "dur": "1 h",
+     "kind": "place",
+     "leg": "tuk"
+    },
+    {
+     "name": "Temple of the Sacred Tooth Relic",
+     "q": "Temple of the Sacred Tooth Relic Kandy",
+     "ll": [
+      7.2937,
+      80.64
+     ],
+     "t": "17:45",
+     "dur": "1 to 1.5 h",
+     "kind": "place",
+     "leg": "tuk"
+    },
+    {
+     "name": "Kandy Lake",
+     "q": "Kandy Lake",
+     "ll": [
+      7.293,
+      80.642
+     ],
+     "t": "19:15",
+     "dur": "1.5 h, dinner",
+     "kind": "place",
+     "leg": "walk"
+    },
+    {
+     "name": "Kandy stay, 360 View Point",
+     "q": "360 View Point by Queens Mount Kandy Sri Lanka",
+     "ll": [
+      7.2925,
+      80.6385
+     ],
+     "t": "20:45",
+     "dur": "",
+     "kind": "stay",
+     "leg": "walk"
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&origin=Aura+Chalet+Sigiriya&destination=360+View+Point+by+Queens+Mount+Kandy+Sri+Lanka&waypoints=Sigiriya+Rock+Fortress%7CCoffee+with+Hawwa+Sigiriya+Sri+Lanka%7CAura+Chalet+Sigiriya%7CDambulla+Bus+Stand+Sri+Lanka%7C360+View+Point+by+Queens+Mount+Kandy+Sri+Lanka%7CMandiya+Kandy+Sri+Lanka%7CBahirawakanda+Vihara+Buddha+Statue+Kandy%7CTemple+of+the+Sacred+Tooth+Relic+Kandy%7CKandy+Lake&travelmode=driving",
+   "start": "Aura Chalet Sigiriya (our stay)",
+   "end": "Kandy stay, 360 View Point",
+   "nstops": 10,
+   "nfood": 2
+  },
+  {
+   "n": 4,
+   "date": "Tue 16 Mar",
+   "title": "Kandy to Nuwara Eliya by cab",
+   "city": "Kandy to Nuwara Eliya",
+   "how": "Private cab, then tuk-tuk in town",
+   "loop": false,
+   "stops": [
+    {
+     "name": "Kandy stay, 360 View Point",
+     "q": "360 View Point by Queens Mount Kandy Sri Lanka",
+     "ll": [
+      7.2925,
+      80.6385
+     ],
+     "t": "06:30",
+     "dur": "cab pick-up",
+     "kind": "stay",
+     "leg": "start"
+    },
+    {
+     "name": "Ambuluwawa Tower",
+     "q": "Ambuluwawa Tower Gampola Sri Lanka",
+     "ll": [
+      7.1745,
+      80.537
+     ],
+     "t": "07:30",
+     "dur": "1 h 45 min",
+     "kind": "place",
+     "leg": "cab"
+    },
+    {
+     "name": "Ramboda Falls",
+     "q": "Ramboda Falls Sri Lanka",
+     "ll": [
+      7.063,
+      80.702
+     ],
+     "t": "10:30",
+     "dur": "30 min",
+     "kind": "place",
+     "leg": "cab"
+    },
+    {
+     "name": "Labookellie Tea Centre",
+     "q": "Labookellie Tea Lounge Labugolla Sri Lanka",
+     "ll": [
+      6.989,
+      80.741
+     ],
+     "t": "11:15",
+     "dur": "1 h",
+     "kind": "place",
+     "leg": "cab"
+    },
+    {
+     "name": "Medalin Lake Gregory (our stay)",
+     "q": "Medalin Lake Gregory Nuwara Eliya Sri Lanka",
+     "ll": [
+      6.9585,
+      80.776
+     ],
+     "t": "13:00",
+     "dur": "30 min, check in",
+     "kind": "stay",
+     "leg": "cab"
+    },
+    {
+     "name": "Ambaal's Pure Vegetarian Hotel (lunch)",
+     "q": "Ambaal's Pure Vegetarian Hotel Nuwara Eliya",
+     "ll": [
+      6.9705,
+      80.7665
+     ],
+     "t": "13:30",
+     "dur": "1 h",
+     "kind": "food",
+     "leg": "tuk"
+    },
+    {
+     "name": "Grand Hotel and Hill Club (colonial walk)",
+     "q": "Grand Hotel Nuwara Eliya",
+     "ll": [
+      6.968,
+      80.7655
+     ],
+     "t": "15:00",
+     "dur": "45 min",
+     "kind": "place",
+     "leg": "tuk"
+    },
+    {
+     "name": "Nuwara Eliya Post Office",
+     "q": "Nuwara Eliya Post Office",
+     "ll": [
+      6.9702,
+      80.7658
+     ],
+     "t": "15:45",
+     "dur": "30 min",
+     "kind": "place",
+     "leg": "walk"
+    },
+    {
+     "name": "Gregory Lake",
+     "q": "Gregory Lake Nuwara Eliya Sri Lanka",
+     "ll": [
+      6.96,
+      80.775
+     ],
+     "t": "16:30",
+     "dur": "1 h 15 min",
+     "kind": "place",
+     "leg": "tuk"
+    },
+    {
+     "name": "Medalin Lake Gregory (our stay)",
+     "q": "Medalin Lake Gregory Nuwara Eliya Sri Lanka",
+     "ll": [
+      6.9585,
+      80.776
+     ],
+     "t": "18:00",
+     "dur": "dinner nearby",
+     "kind": "stay",
+     "leg": "walk"
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&origin=360+View+Point+by+Queens+Mount+Kandy+Sri+Lanka&destination=Medalin+Lake+Gregory+Nuwara+Eliya+Sri+Lanka&waypoints=Ambuluwawa+Tower+Gampola+Sri+Lanka%7CRamboda+Falls+Sri+Lanka%7CLabookellie+Tea+Lounge+Labugolla+Sri+Lanka%7CMedalin+Lake+Gregory+Nuwara+Eliya+Sri+Lanka%7CAmbaal%27s+Pure+Vegetarian+Hotel+Nuwara+Eliya%7CGrand+Hotel+Nuwara+Eliya%7CNuwara+Eliya+Post+Office%7CGregory+Lake+Nuwara+Eliya+Sri+Lanka&travelmode=driving",
+   "start": "Kandy stay, 360 View Point",
+   "end": "Medalin Lake Gregory (our stay)",
+   "nstops": 9,
+   "nfood": 1
+  },
+  {
+   "n": 5,
+   "date": "Wed 17 Mar",
+   "title": "Nuwara Eliya to Ella by train",
+   "city": "Nuwara Eliya to Ella",
+   "how": "Tuk-tuk, the 09:00 train, then walking and tuk-tuk",
+   "loop": false,
+   "stops": [
+    {
+     "name": "Medalin Lake Gregory (our stay)",
+     "q": "Medalin Lake Gregory Nuwara Eliya Sri Lanka",
+     "ll": [
+      6.9585,
+      80.776
+     ],
+     "t": "08:15",
+     "dur": "",
+     "kind": "stay",
+     "leg": "start"
+    },
+    {
+     "name": "Nanu Oya railway station",
+     "q": "Nanu Oya Railway Station",
+     "ll": [
+      6.9445,
+      80.729
+     ],
+     "t": "08:30",
+     "dur": "30 min",
+     "kind": "place",
+     "leg": "tuk"
+    },
+    {
+     "name": "Ella railway station",
+     "q": "Ella Railway Station",
+     "ll": [
+      6.8661,
+      81.0466
+     ],
+     "t": "12:00",
+     "dur": "arrive",
+     "kind": "place",
+     "leg": "train",
+     "legmin": 180,
+     "note": "Train 09:00, 2nd class reserved, about 3 h"
+    },
+    {
+     "name": "Altura Ella (our stay)",
+     "q": "Altura Ella Sri Lanka",
+     "ll": [
+      6.876,
+      81.045
+     ],
+     "t": "12:15",
+     "dur": "45 min, bags",
+     "kind": "stay",
+     "leg": "tuk"
+    },
+    {
+     "name": "Little Adam's Peak",
+     "q": "Little Adams Peak Ella Sri Lanka",
+     "ll": [
+      6.8725,
+      81.056
+     ],
+     "t": "14:15",
+     "dur": "1.5 to 2 h",
+     "kind": "place",
+     "leg": "tuk"
+    },
+    {
+     "name": "Asanka Cafe (train-view coffee)",
+     "q": "Asanka Cafe Ella Sri Lanka",
+     "ll": [
+      6.8665,
+      81.0464
+     ],
+     "t": "16:30",
+     "dur": "30 min",
+     "kind": "food",
+     "leg": "tuk"
+    },
+    {
+     "name": "Nine Arch Bridge",
+     "q": "Nine Arches Bridge Ella Sri Lanka",
+     "ll": [
+      6.8768,
+      81.0605
+     ],
+     "t": "17:30",
+     "dur": "1 h 15 min",
+     "kind": "place",
+     "leg": "tuk"
+    },
+    {
+     "name": "Altura Ella (our stay)",
+     "q": "Altura Ella Sri Lanka",
+     "ll": [
+      6.876,
+      81.045
+     ],
+     "t": "19:15",
+     "dur": "dinner in Ella",
+     "kind": "stay",
+     "leg": "tuk"
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&origin=Medalin+Lake+Gregory+Nuwara+Eliya+Sri+Lanka&destination=Altura+Ella+Sri+Lanka&waypoints=Nanu+Oya+Railway+Station%7CElla+Railway+Station%7CAltura+Ella+Sri+Lanka%7CLittle+Adams+Peak+Ella+Sri+Lanka%7CAsanka+Cafe+Ella+Sri+Lanka%7CNine+Arches+Bridge+Ella+Sri+Lanka&travelmode=driving",
+   "start": "Medalin Lake Gregory (our stay)",
+   "end": "Altura Ella (our stay)",
+   "nstops": 7,
+   "nfood": 1
+  },
+  {
+   "n": 6,
+   "date": "Thu 18 Mar",
+   "title": "Ella to Kataragama and Yala",
+   "city": "Ella to Kataragama",
+   "how": "Walk, then our own tuk-tuk, then a safari jeep",
+   "loop": false,
+   "stops": [
+    {
+     "name": "Altura Ella (our stay)",
+     "q": "Altura Ella Sri Lanka",
+     "ll": [
+      6.876,
+      81.045
+     ],
+     "t": "06:15",
+     "dur": "",
+     "kind": "stay",
+     "leg": "start"
+    },
+    {
+     "name": "Mahamevnawa Monastery",
+     "q": "Mahamevnawa Buddhist Monastery Ella Sri Lanka",
+     "ll": [
+      6.8805,
+      81.047
+     ],
+     "t": "06:30",
+     "dur": "45 min",
+     "kind": "place",
+     "leg": "tuk"
+    },
+    {
+     "name": "Collect the tuk-tuk, Ella",
+     "q": "Ella Railway Station",
+     "ll": [
+      6.8667,
+      81.0466
+     ],
+     "t": "07:30",
+     "dur": "30 min",
+     "kind": "place",
+     "leg": "tuk"
+    },
+    {
+     "name": "Ravana Falls",
+     "q": "Ravana Falls Ella",
+     "ll": [
+      6.8393,
+      81.0511
+     ],
+     "t": "08:00",
+     "dur": "about 40 min",
+     "kind": "place",
+     "leg": "tuk"
+    },
+    {
+     "name": "Farm Villa, Kataragama (our stay)",
+     "q": "Farm Villa By Heritage Kataragama",
+     "ll": [
+      6.416,
+      81.334
+     ],
+     "t": "12:15",
+     "dur": "30 min, bags and lunch",
+     "kind": "stay",
+     "leg": "tuk",
+     "note": "3 to 3.5 h drive"
+    },
+    {
+     "name": "Kiri Vehera",
+     "q": "Kiri Vehera Kataragama",
+     "ll": [
+      6.4125,
+      81.337
+     ],
+     "t": "12:45",
+     "dur": "30 to 45 min",
+     "kind": "place",
+     "leg": "tuk"
+    },
+    {
+     "name": "Yala National Park (jeep from Kiri Vehera)",
+     "q": "Yala National Park Sri Lanka",
+     "ll": [
+      6.2977,
+      81.413
+     ],
+     "t": "14:00",
+     "dur": "about 4 h",
+     "kind": "place",
+     "leg": "cab",
+     "note": "Safari jeep picks us up at Kiri Vehera"
+    },
+    {
+     "name": "Kiri Vehera, evening",
+     "q": "Kiri Vehera Kataragama",
+     "ll": [
+      6.4125,
+      81.337
+     ],
+     "t": "18:45",
+     "dur": "30 min",
+     "kind": "place",
+     "leg": "cab"
+    },
+    {
+     "name": "Farm Villa, Kataragama (our stay)",
+     "q": "Farm Villa By Heritage Kataragama",
+     "ll": [
+      6.416,
+      81.334
+     ],
+     "t": "19:30",
+     "dur": "dinner",
+     "kind": "stay",
+     "leg": "tuk"
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&origin=Altura+Ella+Sri+Lanka&destination=Farm+Villa+By+Heritage+Kataragama&waypoints=Mahamevnawa+Buddhist+Monastery+Ella+Sri+Lanka%7CElla+Railway+Station%7CRavana+Falls+Ella%7CFarm+Villa+By+Heritage+Kataragama%7CKiri+Vehera+Kataragama%7CYala+National+Park+Sri+Lanka%7CKiri+Vehera+Kataragama&travelmode=driving",
+   "start": "Altura Ella (our stay)",
+   "end": "Farm Villa, Kataragama (our stay)",
+   "nstops": 8,
+   "nfood": 0
+  },
+  {
+   "n": 7,
+   "date": "Fri 19 Mar",
+   "title": "Kataragama to Hiriketiya",
+   "city": "Kataragama to Hiriketiya",
+   "how": "Our own tuk-tuk, coast road",
+   "loop": false,
+   "stops": [
+    {
+     "name": "Farm Villa, Kataragama (our stay)",
+     "q": "Farm Villa By Heritage Kataragama",
+     "ll": [
+      6.416,
+      81.334
+     ],
+     "t": "07:00",
+     "dur": "",
+     "kind": "stay",
+     "leg": "start"
+    },
+    {
+     "name": "Tissamaharama Raja Maha Vihara",
+     "q": "Tissamaharama Raja Maha Vihara",
+     "ll": [
+      6.2858,
+      81.29
+     ],
+     "t": "07:40",
+     "dur": "45 min",
+     "kind": "place",
+     "leg": "tuk"
+    },
+    {
+     "name": "Wewurukannala Vihara, Dikwella",
+     "q": "Wewurukannala Vihara Dikwella",
+     "ll": [
+      5.968,
+      80.691
+     ],
+     "t": "10:45",
+     "dur": "45 min",
+     "kind": "place",
+     "leg": "tuk"
+    },
+    {
+     "name": "Betaz, Hiriketiya (lunch)",
+     "q": "Betaz Hiriketiya Sri Lanka",
+     "ll": [
+      5.955,
+      80.702
+     ],
+     "t": "12:15",
+     "dur": "1 h 15 min",
+     "kind": "food",
+     "leg": "tuk"
+    },
+    {
+     "name": "Hiriketiya Beach",
+     "q": "Hiriketiya Beach Sri Lanka",
+     "ll": [
+      5.9555,
+      80.703
+     ],
+     "t": "13:45",
+     "dur": "1 h 15 min",
+     "kind": "place",
+     "leg": "walk"
+    },
+    {
+     "name": "Nilwella (Blue) Beach",
+     "q": "Nilwella Beach Dikwella Sri Lanka",
+     "ll": [
+      5.956,
+      80.712
+     ],
+     "t": "15:00",
+     "dur": "1 h 30 min",
+     "kind": "place",
+     "leg": "tuk"
+    },
+    {
+     "name": "Our stay, Hiriketiya",
+     "q": "Hiriketiya Beach Sri Lanka",
+     "ll": [
+      5.9565,
+      80.7025
+     ],
+     "t": "16:30",
+     "dur": "1 h 15 min, rest",
+     "kind": "stay",
+     "leg": "tuk"
+    },
+    {
+     "name": "Sunset and dinner on Hiriketiya beach",
+     "q": "Hiriketiya Beach Sri Lanka",
+     "ll": [
+      5.9555,
+      80.703
+     ],
+     "t": "17:45",
+     "dur": "2 h 30 min",
+     "kind": "food",
+     "leg": "walk"
+    },
+    {
+     "name": "Our stay, Hiriketiya",
+     "q": "Hiriketiya Beach Sri Lanka",
+     "ll": [
+      5.9565,
+      80.7025
+     ],
+     "t": "20:15",
+     "dur": "",
+     "kind": "stay",
+     "leg": "walk"
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&origin=Farm+Villa+By+Heritage+Kataragama&destination=Hiriketiya+Beach+Sri+Lanka&waypoints=Tissamaharama+Raja+Maha+Vihara%7CWewurukannala+Vihara+Dikwella%7CBetaz+Hiriketiya+Sri+Lanka%7CHiriketiya+Beach+Sri+Lanka%7CNilwella+Beach+Dikwella+Sri+Lanka%7CHiriketiya+Beach+Sri+Lanka%7CHiriketiya+Beach+Sri+Lanka&travelmode=driving",
+   "start": "Farm Villa, Kataragama (our stay)",
+   "end": "Our stay, Hiriketiya",
+   "nstops": 8,
+   "nfood": 2
+  },
+  {
+   "n": 8,
+   "date": "Sat 20 Mar",
+   "title": "Hiriketiya to Mirissa and Weligama",
+   "city": "Hiriketiya to Mirissa",
+   "how": "Our own tuk-tuk, short hops",
+   "loop": false,
+   "stops": [
+    {
+     "name": "Our stay, Hiriketiya",
+     "q": "Hiriketiya Beach Sri Lanka",
+     "ll": [
+      5.9565,
+      80.7025
+     ],
+     "t": "06:45",
+     "dur": "",
+     "kind": "stay",
+     "leg": "start"
+    },
+    {
+     "name": "Coconut Tree Hill, Mirissa",
+     "q": "Coconut Tree Hill Mirissa",
+     "ll": [
+      5.939,
+      80.465
+     ],
+     "t": "07:45",
+     "dur": "45 min",
+     "kind": "place",
+     "leg": "tuk"
+    },
+    {
+     "name": "Shady Lane (breakfast)",
+     "q": "Shady Lane Mirissa",
+     "ll": [
+      5.948,
+      80.46
+     ],
+     "t": "08:30",
+     "dur": "45 min",
+     "kind": "food",
+     "leg": "tuk"
+    },
+    {
+     "name": "Turtle snorkelling, Mirissa",
+     "q": "Mirissa Beach Sri Lanka",
+     "ll": [
+      5.944,
+      80.456
+     ],
+     "t": "09:15",
+     "dur": "3 h at most",
+     "kind": "place",
+     "leg": "tuk"
+    },
+    {
+     "name": "Kai Beach Pool Club, Weligama (lunch)",
+     "q": "Kai Beach Pool Club Mirissa Sri Lanka",
+     "ll": [
+      5.968,
+      80.435
+     ],
+     "t": "12:50",
+     "dur": "1.5 h",
+     "kind": "food",
+     "leg": "tuk"
+    },
+    {
+     "name": "Taprobane Island viewpoint",
+     "q": "Taprobane Island Weligama",
+     "ll": [
+      5.972,
+      80.4285
+     ],
+     "t": "14:20",
+     "dur": "20 min",
+     "kind": "place",
+     "leg": "tuk"
+    },
+    {
+     "name": "flow café, Weligama",
+     "q": "flow cafe Weligama Weligama",
+     "ll": [
+      5.973,
+      80.43
+     ],
+     "t": "14:50",
+     "dur": "45 min",
+     "kind": "food",
+     "leg": "walk"
+    },
+    {
+     "name": "Our stay, Mirissa",
+     "q": "Mirissa Beach Sri Lanka",
+     "ll": [
+      5.948,
+      80.457
+     ],
+     "t": "17:00",
+     "dur": "1 h, check in",
+     "kind": "stay",
+     "leg": "tuk"
+    },
+    {
+     "name": "Lava Mirissa (dinner)",
+     "q": "Lava Mirissa Sri Lanka",
+     "ll": [
+      5.945,
+      80.459
+     ],
+     "t": "18:15",
+     "dur": "1.5 h",
+     "kind": "food",
+     "leg": "walk"
+    },
+    {
+     "name": "Our stay, Mirissa",
+     "q": "Mirissa Beach Sri Lanka",
+     "ll": [
+      5.948,
+      80.457
+     ],
+     "t": "20:00",
+     "dur": "",
+     "kind": "stay",
+     "leg": "walk"
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&origin=Hiriketiya+Beach+Sri+Lanka&destination=Mirissa+Beach+Sri+Lanka&waypoints=Coconut+Tree+Hill+Mirissa%7CShady+Lane+Mirissa%7CMirissa+Beach+Sri+Lanka%7CKai+Beach+Pool+Club+Mirissa+Sri+Lanka%7CTaprobane+Island+Weligama%7Cflow+cafe+Weligama+Weligama%7CMirissa+Beach+Sri+Lanka%7CLava+Mirissa+Sri+Lanka&travelmode=driving",
+   "start": "Our stay, Hiriketiya",
+   "end": "Our stay, Mirissa",
+   "nstops": 9,
+   "nfood": 4
+  },
+  {
+   "n": 9,
+   "date": "Sun 21 Mar",
+   "title": "Mirissa to Galle to the airport",
+   "city": "Mirissa to the airport",
+   "how": "Our own tuk-tuk, no expressways, drop at the airport",
+   "loop": false,
+   "stops": [
+    {
+     "name": "Our stay, Mirissa",
+     "q": "Mirissa Beach Sri Lanka",
+     "ll": [
+      5.948,
+      80.457
+     ],
+     "t": "07:30",
+     "dur": "",
+     "kind": "stay",
+     "leg": "start"
+    },
+    {
+     "name": "Cactus, Ahangama (breakfast)",
+     "q": "Cactus Ahangama Sri Lanka",
+     "ll": [
+      5.97,
+      80.364
+     ],
+     "t": "08:00",
+     "dur": "40 min",
+     "kind": "food",
+     "leg": "tuk"
+    },
+    {
+     "name": "Galle Fort walking loop",
+     "q": "Galle Fort Sri Lanka",
+     "ll": [
+      6.0268,
+      80.217
+     ],
+     "t": "09:30",
+     "dur": "3 h 30 min",
+     "kind": "place",
+     "leg": "tuk"
+    },
+    {
+     "name": "KiXi Fort Galle (lunch)",
+     "q": "KiXi Fort Galle Galle",
+     "ll": [
+      6.0285,
+      80.217
+     ],
+     "t": "12:00",
+     "dur": "1 h",
+     "kind": "food",
+     "leg": "walk"
+    },
+    {
+     "name": "Bandaranaike Airport (drop the tuk-tuk)",
+     "q": "Bandaranaike International Airport",
+     "ll": [
+      7.1808,
+      79.8841
+     ],
+     "t": "19:30",
+     "dur": "flight 21:50",
+     "kind": "place",
+     "leg": "tuk",
+     "legmin": 360,
+     "note": "About 6 h by tuk-tuk on the coast road, no expressways"
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&origin=Mirissa+Beach+Sri+Lanka&destination=Bandaranaike+International+Airport&waypoints=Cactus+Ahangama+Sri+Lanka%7CGalle+Fort+Sri+Lanka%7CKiXi+Fort+Galle+Galle&travelmode=driving",
+   "start": "Our stay, Mirissa",
+   "end": "Bandaranaike Airport (drop the tuk-tuk)",
+   "nstops": 4,
+   "nfood": 2
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+---
+layout: default
+title: "Sri Lanka: day routes"
+summary: "One map per day, from our stay and back, with stops, restaurants, time estimates and a live Google Maps link."
+permalink: /plans/sri-lanka/routes/
+---
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha384-c6Rcwz4e4CITMbu/NBmnNS8yN2sC3cUElMEMfP3vqqKFp7GOYaaBBCqmaWBjmkjb" crossorigin="anonymous">
+<article class="trip wrap plan rt-page">
+
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/#planned' | relative_url }}">Planned for 2027</a> / <a href="{{ '/plans/sri-lanka/' | relative_url }}">Sri Lanka</a> / <span aria-current="page">Day routes</span></nav>
+
+<header class="rt-head">
+<h1>Day routes</h1>
+<p>Pick a day. The map starts at our stay and ends there again, with every stop and every restaurant we decided on, in order. Press <b>Open live route</b> in the morning: Google Maps then shows the traffic and the time of that moment. Times on this page are planning estimates.</p>
+</header>
+
+<div class="rt-app" id="rt-app">
+<aside class="rt-side">
+<div class="rt-side-top"><h2>Routes</h2><a class="rt-whole" href="{{ site.data.routes.whole }}" target="_blank" rel="noopener">Whole trip</a></div>
+<div class="rt-list" id="rt-list"></div>
+</aside>
+<section class="rt-mapwrap">
+<div id="rt-map" aria-label="Map of the selected day"></div>
+<div class="rt-bar" id="rt-bar" aria-live="polite"></div>
+</section>
+</div>
+
+<p class="small rt-note">How the times are worked out: road legs come from a free routing service (no live traffic, so I add a margin for tuk-tuks), train and bus legs use my own planned times, and walking uses 4.5 km an hour. Pin positions are approximate. Our stays in Hiriketiya and Mirissa are shown at the beach until the names are added. The Google Maps links use the place names, so Google finds the right pins.</p>
+
+</article>
+
+<script id="rt-data" type="application/json">{{ site.data.routes | jsonify }}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" integrity="sha384-NElt3Op+9NBMCYaef5HxeJmU4Xeard/Lku8ek6hoPTvYkQPh3zLIrJP7KiRocsxO" crossorigin="anonymous"></script>
+<script>
+(function(){
+var D=JSON.parse(document.getElementById('rt-data').textContent);
+var days=D.days, byId={}, cur=null;
+var COL=['#111','#0a7','#d62','#27c','#a3c','#c28','#880','#07a','#e50'];
+var map=L.map('rt-map',{zoomControl:false,scrollWheelZoom:false}).setView([7.5,80.7],8);
+L.control.zoom({position:'topright'}).addTo(map);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'&copy; OpenStreetMap contributors',maxZoom:18}).addTo(map);
+var layer=L.layerGroup().addTo(map);
+function hav(a,b){var R=6371,r=Math.PI/180,dl=(b[0]-a[0])*r,dg=(b[1]-a[1])*r,x=Math.sin(dl/2)*Math.sin(dl/2)+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dg/2)*Math.sin(dg/2);return 2*R*Math.asin(Math.sqrt(x));}
+function fmt(m){m=Math.round(m);if(m<60)return m+' min';var h=Math.floor(m/60),r=m%60;return h+' h'+(r?' '+r+' min':'');}
+var ROAD={tuk:1.3,cab:1.12,bus:1.5,walk:1};
+function legTime(s,km,sec){
+  if(s.legmin) return s.legmin;
+  if(s.leg==='walk') return Math.max(2,km*1.3/4.5*60);
+  if(sec==null) sec=km*1.4/(s.leg==='cab'?45:30)*3600;
+  return Math.max(3,sec/60*(ROAD[s.leg]||1.3)+(s.leg==='tuk'?2:0));
+}
+function osrm(pts){
+  var c=pts.map(function(p){return p[1]+','+p[0]}).join(';');
+  return fetch('https://router.project-osrm.org/route/v1/driving/'+c+'?overview=full&geometries=geojson').then(function(r){return r.json()}).then(function(j){if(!j.routes||!j.routes[0])throw 0;return j.routes[0]});
+}
+function pin(n,s){
+  var cls='rt-pin '+(s.kind==='stay'?'stay':s.kind==='food'?'food':'');
+  var lab=s.kind==='stay'?'H':n;
+  return L.marker(s.ll,{icon:L.divIcon({className:'',html:'<span class="'+cls+'">'+lab+'</span>',iconSize:[28,28],iconAnchor:[14,14]})});
+}
+function list(f){
+  var h='';
+  days.forEach(function(d){
+    h+='<article class="rt-card" id="day-'+d.n+'" data-n="'+d.n+'"><button type="button" class="rt-card-h"><span class="rt-t">Day '+d.n+' <i>→</i> '+d.city+'</span><span class="rt-s">'+d.date+'</span></button><div class="rt-card-b"></div></article>';
+  });
+  document.getElementById('rt-list').innerHTML=h;
+  [].forEach.call(document.querySelectorAll('.rt-card-h'),function(b){b.onclick=function(){sel(+b.parentNode.dataset.n,true)}});
+  if(cur)mark();
+}
+function mark(){[].forEach.call(document.querySelectorAll('.rt-card'),function(c){c.classList.toggle('on',+c.dataset.n===cur)});}
+function body(d,info){
+  var h='<p class="rt-how">'+d.how+'</p><ol class="rt-stops">';
+  d.stops.forEach(function(s,i){
+    if(i>0){var m=info.legs[i-1];h+='<li class="rt-leg"><span>'+({tuk:'Tuk-tuk',cab:'Cab',bus:'Bus',walk:'Walk',train:'Train'}[s.leg]||'Go')+' · about '+fmt(m.min)+(m.km?' · '+m.km.toFixed(m.km<10?1:0)+' km':'')+(s.note?' · '+s.note:'')+'</span></li>';}
+    h+='<li class="rt-stop '+s.kind+'"><b class="rt-n">'+(s.kind==='stay'?'H':i)+'</b><span class="rt-tm">'+s.t+'</span><span class="rt-nm">'+s.name+(s.dur?'<small>'+s.dur+'</small>':'')+'</span></li>';
+  });
+  h+='</ol><a class="rt-go" href="'+d.gmaps+'" target="_blank" rel="noopener">Open live route in Google Maps</a>';
+  return h;
+}
+function sel(n,scroll){
+  cur=n; var d=byId[n]; mark();
+  [].forEach.call(document.querySelectorAll('.rt-card-b'),function(x){x.innerHTML=''});
+  var card=document.getElementById('day-'+n); if(!card)return;
+  var info={legs:[]};
+  d.stops.forEach(function(s,i){if(i>0){var km=hav(d.stops[i-1].ll,s.ll)*1.35;info.legs.push({km:km,min:legTime(s,km,null)})}});
+  card.querySelector('.rt-card-b').innerHTML=body(d,info);
+  history.replaceState(null,'','#day-'+n);
+  if(scroll)card.scrollIntoView({block:'nearest',behavior:'smooth'});
+  draw(d,card,info);
+}
+function bar(d,info,pending){
+  var km=0,mv=0;info.legs.forEach(function(l){km+=l.km;mv+=l.min});
+  var food=d.stops.filter(function(s){return s.kind==='food'}).length;
+  var s0=d.stops[0],s1=d.stops[d.stops.length-1];
+  document.getElementById('rt-bar').innerHTML=
+   '<div class="rt-bar-t"><b>Day '+d.n+' · '+d.date+'</b><span class="rt-pill">'+(d.n===1?'LANDING DAY':d.n===9?'FLIGHT HOME':'NEW STAY TONIGHT')+'</span>'+(pending?'<em>checking road times…</em>':'')+'<a class="rt-contact" href="'+d.gmaps+'" target="_blank" rel="noopener">Open live route</a></div>'+
+   '<dl><div><dt>From</dt><dd>'+s0.name+'</dd></div><div><dt>To</dt><dd>'+s1.name+'</dd></div><div><dt>Stops</dt><dd>'+(d.stops.length-2)+', '+food+' to eat</dd></div><div><dt>Moving time</dt><dd>about '+fmt(mv)+'</dd></div><div><dt>Distance</dt><dd>about '+Math.round(km)+' km</dd></div></dl>';
+}
+function draw(d,card,info){
+  layer.clearLayers();
+  var pts=d.stops.map(function(s){return s.ll}),col=COL[(d.n-1)%COL.length];
+  d.stops.forEach(function(s,i){pin(i,s).bindTooltip(s.t+'  '+s.name).addTo(layer)});
+  var b=L.latLngBounds(pts); map.fitBounds(b,{paddingTopLeft:[40,40],paddingBottomRight:[40,190],maxZoom:14});
+  bar(d,info,true);
+  // build road segments
+  var segs=[],run=null;
+  d.stops.forEach(function(s,i){
+    if(i===0)return;
+    var road=s.leg!=='train'&&!(s.leg==='bus'&&hav(d.stops[i-1].ll,s.ll)>60)&&!(s.legmin&&hav(d.stops[i-1].ll,s.ll)>60);
+    if(road){ if(!run){run={from:i-1,to:i};segs.push(run)} else run.to=i; } else { run=null; segs.push({from:i-1,to:i,dash:true}); }
+  });
+  var tok=cur,jobs=segs.map(function(sg){
+    var p=pts.slice(sg.from,sg.to+1);
+    if(sg.dash){L.polyline(p,{color:col,weight:3,dashArray:'6 8'}).addTo(layer);return Promise.resolve();}
+    return osrm(p).then(function(r){
+      if(tok!==cur)return;
+      L.geoJSON(r.geometry,{style:{color:col,weight:4,opacity:.9}}).addTo(layer);
+      r.legs.forEach(function(lg,k){var i=sg.from+k+1,s=d.stops[i],km=lg.distance/1000;info.legs[i-1]={km:km,min:legTime(s,km,lg.duration)};});
+    }).catch(function(){L.polyline(p,{color:col,weight:3,dashArray:'4 6'}).addTo(layer);});
+  });
+  Promise.all(jobs).then(function(){
+    if(tok!==cur)return; bar(d,info,false);
+    card.querySelector('.rt-card-b').innerHTML=body(d,info);
+  });
+}
+days.forEach(function(d){byId[d.n]=d});
+list('all');
+var m=/day-(\d)/.exec(location.hash);
+sel(m?+m[1]:1,false);
+})();
+</script>
