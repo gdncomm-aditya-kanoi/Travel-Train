@@ -134,7 +134,7 @@ function draw(d,info){
     var far=hav(d.stops[i-1].ll,s.ll)>60;
     if(s.leg==='train'){run=null;segs.push({from:i-1,to:i,train:true});return;}
     if(s.via||s.hl){run=null;segs.push({from:i-1,to:i,via:s.via,hl:s.hl});return;}
-    if(s.legmin&&far&&s.leg==='bus'){run=null;segs.push({from:i-1,to:i,dash:true});return;}
+    if(s.legmin&&far&&s.leg==='bus'){run=null;segs.push({from:i-1,to:i});return;}
     if(!run){run={from:i-1,to:i};segs.push(run)} else run.to=i;
   });
   var tok=cur,jobs=segs.map(function(sg){
