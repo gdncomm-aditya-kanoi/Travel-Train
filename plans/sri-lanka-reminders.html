@@ -11,6 +11,13 @@ permalink: /plans/sri-lanka/reminders/
 <header class="cb-head">
 <h1>REMINDERS</h1>
 <p>Every date for bookings, payments and permits, with a countdown. A mail goes out one day before each date. Sri Lanka, 13 to 21 March 2027.</p>
+<div class="cb-clocks" aria-label="Live clocks">
+<div class="cb-clock"><span class="cc-lbl">IST &middot; India</span><strong data-tz="Asia/Kolkata">--:--:--</strong><small data-tzd="Asia/Kolkata"></small></div>
+<div class="cb-clock"><span class="cc-lbl">SLST &middot; Sri Lanka</span><strong data-tz="Asia/Colombo">--:--:--</strong><small data-tzd="Asia/Colombo"></small></div>
+</div>
+<script>
+(function(){function t(){var n=new Date();document.querySelectorAll("[data-tz]").forEach(function(e){e.textContent=n.toLocaleTimeString("en-GB",{timeZone:e.getAttribute("data-tz"),hour12:false})});document.querySelectorAll("[data-tzd]").forEach(function(e){e.textContent=n.toLocaleDateString("en-GB",{timeZone:e.getAttribute("data-tzd"),weekday:"short",day:"numeric",month:"short"})})}t();setInterval(t,1000)})();
+</script>
 </header>
 
 <nav class="cb-jump" aria-label="Sections"><a href="#next">NEXT UP</a> <a href="#all">ALL DATES (16)</a> <a href="#undated">STILL TO BOOK (4)</a></nav>

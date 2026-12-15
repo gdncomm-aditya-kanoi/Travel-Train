@@ -1249,3 +1249,11 @@ html.rm-open { overflow: hidden; }
 .dr-ul{margin:0;padding-left:20px}.dr-ul li{margin:4px 0;line-height:1.55}
 .bp-logo{display:block;width:170px;height:auto;margin:0 auto 26px;object-fit:contain}
 .bp-pro h3{margin-top:0}
+
+/* Reminders: live clocks */
+.cb-clocks{position:absolute;right:0;top:34px;display:flex;gap:16px}
+.cb-clock{min-width:190px;border:1.5px solid #202354;border-radius:14px;padding:16px 22px;text-align:center;background:#fff}
+.cb-clock .cc-lbl{display:block;font:700 12px "Helvetica Neue",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#4a4f6b}
+.cb-clock strong{display:block;font:700 40px/1.15 "SF Mono",Menlo,Consolas,monospace;font-variant-numeric:tabular-nums;color:#202354;margin:8px 0 4px;letter-spacing:.02em}
+.cb-clock small{font-size:13px;color:#6b6f88}
+@media(max-width:900px){.cb-clocks{position:static;margin:18px 0 0;flex-wrap:wrap}}
