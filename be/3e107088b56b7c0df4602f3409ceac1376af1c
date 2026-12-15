@@ -1,0 +1,19 @@
+index.html
+  s_751a42cb704e0d::t_b3024ca5e02fcb 54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "be3e107088b56b7c0df4602f3409ceac1376af1c",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
