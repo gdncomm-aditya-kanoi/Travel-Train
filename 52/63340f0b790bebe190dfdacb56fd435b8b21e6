@@ -1,0 +1,29 @@
+plans/sri-lanka-routes.html
+  s_cfb3d9fc65baa6::t_5fcb1011227a4a 7
+  s_cfb3d9fc65baa6::t_318a112a30f8d8 33
+  s_cfb3d9fc65baa6::t_47ea901b3899ec 1-6,8-32,34-131
+_data/routes.json
+  s_cfb3d9fc65baa6::t_d60bfacc397b2d 1-1149
+assets/css/style.css
+  s_cfb3d9fc65baa6::t_852d5bb1d57783 1009-1131
+plans/sri-lanka-activities.html
+  s_cfb3d9fc65baa6::t_a9dbc8180203f1 4,7,11-15,18,20-26,28-39,41,44-55,57-90
+plans/sri-lanka.html
+  s_cfb3d9fc65baa6::t_ee7d5b9b58a7e5 87,116-121
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "5263340f0b790bebe190dfdacb56fd435b8b21e6",
+  "prompts": {},
+  "sessions": {
+    "s_cfb3d9fc65baa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f17aae31-e0db-41bd-9aee-e49907ff7b6a",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
