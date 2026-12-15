@@ -1,0 +1,23 @@
+_trips/hampta-pass.md
+  s_751a42cb704e0d::t_8d9358fcd3376c 1-302
+_trips/manali.md
+  s_751a42cb704e0d::t_0adc11309be061 130
+_trips/naggar-jana.md
+  s_751a42cb704e0d::t_19a5b6c3079061 223
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "846563543c5d2232c76b9e08a2e374f5c95088db",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
