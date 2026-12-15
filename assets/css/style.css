@@ -1233,3 +1233,14 @@ html.rm-open { overflow: hidden; }
 .fl-wrap{grid-template-columns:minmax(300px,540px) minmax(0,1fr)}
 #fl-map{height:620px}
 @media(max-width:900px){.fl-wrap{grid-template-columns:1fr}}
+
+/* Bookings: calm tickets panel */
+.bp-pro{background:#fffefd;color:#202354;border:1px solid #d9d3c3;border-radius:20px;box-shadow:0 2px 10px rgba(32,35,84,.06);text-align:center;align-items:stretch;padding:36px 30px}
+.bp-pro::after{display:none}
+.bp-pro h3{color:#202354;font-size:22px;letter-spacing:.14em;margin:0 0 14px}
+.bp-pro p{color:#4a4f6b;font-size:15px;line-height:1.7;margin:0 0 26px}
+.bp-btns{gap:12px}
+.bp-btn{background:#202354;color:#fff !important;border-radius:10px;font-size:15px;padding:14px 18px;font-weight:600}
+.bp-btn2{background:#fff;color:#202354 !important;border:1px solid #202354}
+.bp-btn:hover{filter:none;background:#2f3478;color:#fff !important}
+.bp-btn2:hover{background:#f1efe8;color:#202354 !important}
