@@ -1244,3 +1244,6 @@ html.rm-open { overflow: hidden; }
 .bp-btn2{background:#fff;color:#202354 !important;border:1px solid #202354}
 .bp-btn:hover{filter:none;background:#2f3478;color:#fff !important}
 .bp-btn2:hover{background:#f1efe8;color:#202354 !important}
+
+/* Drone page: bullet lists inside tables */
+.dr-ul{margin:0;padding-left:20px}.dr-ul li{margin:4px 0;line-height:1.55}
