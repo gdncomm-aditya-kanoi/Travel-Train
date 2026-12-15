@@ -1247,3 +1247,5 @@ html.rm-open { overflow: hidden; }
 
 /* Drone page: bullet lists inside tables */
 .dr-ul{margin:0;padding-left:20px}.dr-ul li{margin:4px 0;line-height:1.55}
+.bp-logo{display:block;width:170px;height:auto;margin:0 auto 26px;object-fit:contain}
+.bp-pro h3{margin-top:0}
