@@ -1,16 +1,16 @@
 ---
 title: Hampta Pass
 state: Himachal Pradesh
-date: 2025-09-28            # used to sort trips, newest first (the trek started on 28 September 2025, per the booking receipt)
-summary: "A 5-day guided camping trek from Manali over the 14,065 ft Hampta Pass, from green Kullu valley to the barren moonscape of Lahaul, ending at Chandratal Lake."
-month: "September – October 2025"
+date: 2025-09-28            # used to sort trips, newest first (not shown on the page)
+summary: "A 5-day guided camping trek from Manali over the 14,065 ft Hampta Pass, from the green Kullu valley to the barren moonscape of Lahaul, ending at Chandratal Lake."
+month: "End of September to early October 2025"
 days_count: 5
 best_season: "Jun – Oct (I went at the end of September, with snow already on the peaks)"
 cost_note: "per person, the trek itself (the Manali stay and the Delhi bus are on the Manali page)"
 stay_short: "Tents on the trail (Chika, Balu ka Ghera, Shea Goru, Chatru)"
 
 cover: /assets/images/hampta-pass/cover.jpg
-cover_alt: "Four trekkers posing at the top of the pass, orange tents under a snowy peak, and a trekker with arms out beside a river"
+cover_alt: "Orange tents beside a river under a snow-dusted peak on the Hampta Pass trail"
 cover_strip: true             # show the cover whole at full width
 card: /assets/images/hampta-pass/card.jpg
 gallery: []
@@ -22,22 +22,22 @@ series_label: "Days 3 to 7 · Hampta Pass"
 
 instagram: []
 
-expenses:                   # rupees per person, from my own sheet (a group of 5 booked with Him Trek)
+expenses:                   # rupees per person, from my own sheet (a group of 4 booked with Him Trek, every cost split 4 ways)
   - category: Him Trek package
-    note: "Guided trek with tents, meals, guide and Chandratal. My share from the sheet; the ₹2,000 advance per person was paid online on 26 August 2025"
-    amount: 15600
+    note: "Guided trek with tents, meals, guide and Chandratal. ₹15,600 for the 4 of us, split 4 ways; the advance was paid online a month before"
+    amount: 3900
   - category: Cab to the base camp
-    note: "Manali to the start of the trek"
-    amount: 700
+    note: "Manali to the start of the trek, ₹700 for the 4 of us"
+    amount: 175
   - category: Breakfast at Him Trek
-    note: "Before leaving Manali"
-    amount: 380
+    note: "Before leaving Manali, ₹380 for the 4 of us"
+    amount: 95
   - category: Maggi at Jobra
-    note: "On the first day"
-    amount: 100
+    note: "On the first day, ₹100 for the 4 of us"
+    amount: 25
   - category: Snacks at Chandratal
-    note: "₹600 in all, paid by a friend, so not counted in my total"
-    amount: 0
+    note: "₹600 for the 4 of us, paid by one friend and split 4 ways"
+    amount: 150
 
 things_to_do:
   - "Book with a trek operator that has good recent reviews, and check what the package includes: Chandratal transport, meals, tents, sleeping bags, permits and the guide ratio"
@@ -54,9 +54,9 @@ things_to_skip:
 
 eat:
   - name: Breakfast at the Him Trek office, Manali
-    note: "Before the drive to Jobra, ₹380"
+    note: "Before the drive to Jobra, ₹95 each"
   - name: Maggi shop at Jobra
-    note: "A snack stop on day 1, ₹100"
+    note: "A snack stop on day 1, ₹25 each"
   - name: Tea and pasta at Chika camp
     note: "The evening meal on the first night, then dinner"
   - name: Camp stall at Chatru
@@ -151,7 +151,7 @@ days:
         return: true
 ---
 
-Hampta Pass is a guided camping trek from Manali that crosses a 14,065 ft pass between two valleys: the green, wet Kullu side where you start, and the dry, stony Lahaul side where you finish. It is the second half of the Himachal trip, after [Manali]({{ '/trips/manali/' | relative_url }}) and [Naggar and Jana]({{ '/trips/naggar-jana/' | relative_url }}). A group of 5 of us booked with Him Trek, and the costs below are per person.
+Hampta Pass is a guided camping trek from Manali that crosses a 14,065 ft pass between two valleys: the green, wet Kullu side where you start, and the dry, stony Lahaul side where you finish. It is the second half of the Himachal trip, after [Manali]({{ '/trips/manali/' | relative_url }}) and [Naggar and Jana]({{ '/trips/naggar-jana/' | relative_url }}). Four of us booked with Him Trek, and the costs below are per person, with every cost split 4 ways.
 
 <div class="callout"><strong>The trek in one line.</strong> Drive to Jobra, walk to Chika the first evening, climb to Balu ka Ghera, cross the pass the next day, then walk down to Chatru and take a vehicle to Chandratal. Five days, four nights in tents, about 27 km.</div>
 
@@ -173,14 +173,14 @@ These are my own itinerary slides from Instagram, in order. They carry the same 
 
 ### Booking
 
-I booked with Him Trek Tours and Travel, picked for its good recent reviews and fair prices. We paid a ₹2,000 advance each online on 26 August 2025, a month before the start, for a trek date of 28 September 2025. The package covers the guide, tents, meals on the trail and the Chandratal day, but what is included varies by operator, so ask before you book.
+I booked with Him Trek Tours and Travel, picked for its good recent reviews and fair prices. We paid a ₹10,000 advance online about a month before the start. The package covers the guide, tents, meals on the trail and the Chandratal day, but what is included varies by operator, so ask before you book.
 
 <div class="table-scroll"><table class="timetable"><thead><tr><th>What</th><th>Mine</th></tr></thead><tbody>
 <tr><td>Operator</td><td>Him Trek Tours and Travel</td></tr>
-<tr><td>Trek start</td><td>28 September 2025</td></tr>
-<tr><td>Group size</td><td>5 of us</td></tr>
-<tr><td>Advance</td><td>₹2,000 each, paid on 26 August 2025</td></tr>
-<tr><td>My total for the package</td><td>₹15,600 from my sheet</td></tr>
+<tr><td>When</td><td>End of September to early October 2025</td></tr>
+<tr><td>Group size</td><td>4 of us</td></tr>
+<tr><td>Advance</td><td>₹10,000 for the group, paid online a month before</td></tr>
+<tr><td>Package, whole group</td><td>₹15,600 (₹3,900 each)</td></tr>
 <tr><td>Rentals on my sheet</td><td>Pole ₹500, shoes ₹2,000, poncho ₹250</td></tr>
 </tbody></table></div>
 
@@ -287,7 +287,7 @@ We got back to Manali in the afternoon and I took a cheap hostel bed in Old Mana
 
 ### What others budget
 
-<div class="callout"><strong>From reading around, not from my own trip</strong>, so check current prices: a trek package runs about ₹8,000 to ₹13,500 from Manali, depending on the operator and what is included. Add ₹2,500 to ₹4,000 for the Delhi to Manali bus both ways, a hostel night or two in Manali, gear rental of ₹1,000 to ₹2,500 and a buffer of ₹2,000 to ₹3,000. Most people land between ₹15,000 and ₹23,000 from Delhi. My own package was higher, as the costs above show.</div>
+<div class="callout"><strong>From reading around, not from my own trip</strong>, so check current prices: a trek package runs about ₹8,000 to ₹13,500 from Manali, depending on the operator and what is included. Add ₹2,500 to ₹4,000 for the Delhi to Manali bus both ways, a hostel night or two in Manali, gear rental of ₹1,000 to ₹2,500 and a buffer of ₹2,000 to ₹3,000. Most people land between ₹15,000 and ₹23,000 from Delhi. Ours came to about ₹3,900 each for the package, as the costs above show.</div>
 
 ### What I'd add to this plan
 
