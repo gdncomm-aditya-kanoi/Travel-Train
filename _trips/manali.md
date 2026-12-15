@@ -127,7 +127,7 @@ days:
         return: true
 ---
 
-Manali is the base for this whole trip. I came in on the Delhi bus before the Hampta Pass trek and came back through it after, so this page covers both visits. The next page is [Naggar and Jana]({{ '/trips/naggar-jana/' | relative_url }}), the day I spent on a bike. The costs below are per person.
+Manali is the base for this whole trip. I came in on the Delhi bus before the [Hampta Pass trek]({{ '/trips/hampta-pass/' | relative_url }}) and came back through it after, so this page covers both visits. The next page is [Naggar and Jana]({{ '/trips/naggar-jana/' | relative_url }}), the day I spent on a bike. The costs below are per person.
 
 <div class="callout"><strong>The short version.</strong> Overnight bus from Delhi, a dorm bed in Old Manali, Hidimba Devi in the morning, cafés by the river in the evening, a rented bike the next day. After the trek, a cheap hostel, the monastery and Sissu.</div>
 

@@ -1,0 +1,302 @@
+---
+title: Hampta Pass
+state: Himachal Pradesh
+date: 2025-09-28            # used to sort trips, newest first (the trek started on 28 September 2025, per the booking receipt)
+summary: "A 5-day guided camping trek from Manali over the 14,065 ft Hampta Pass, from green Kullu valley to the barren moonscape of Lahaul, ending at Chandratal Lake."
+month: "September – October 2025"
+days_count: 5
+best_season: "Jun – Oct (I went at the end of September, with snow already on the peaks)"
+cost_note: "per person, the trek itself (the Manali stay and the Delhi bus are on the Manali page)"
+stay_short: "Tents on the trail (Chika, Balu ka Ghera, Shea Goru, Chatru)"
+
+cover: /assets/images/hampta-pass/cover.jpg
+cover_alt: "Four trekkers posing at the top of the pass, orange tents under a snowy peak, and a trekker with arms out beside a river"
+cover_strip: true             # show the cover whole at full width
+card: /assets/images/hampta-pass/card.jpg
+gallery: []
+
+series: himachal-trip
+series_order: 3
+series_title: "The Himachal trip"
+series_label: "Days 3 to 7 · Hampta Pass"
+
+instagram: []
+
+expenses:                   # rupees per person, from my own sheet (a group of 5 booked with Him Trek)
+  - category: Him Trek package
+    note: "Guided trek with tents, meals, guide and Chandratal. My share from the sheet; the ₹2,000 advance per person was paid online on 26 August 2025"
+    amount: 15600
+  - category: Cab to the base camp
+    note: "Manali to the start of the trek"
+    amount: 700
+  - category: Breakfast at Him Trek
+    note: "Before leaving Manali"
+    amount: 380
+  - category: Maggi at Jobra
+    note: "On the first day"
+    amount: 100
+  - category: Snacks at Chandratal
+    note: "₹600 in all, paid by a friend, so not counted in my total"
+    amount: 0
+
+things_to_do:
+  - "Book with a trek operator that has good recent reviews, and check what the package includes: Chandratal transport, meals, tents, sleeping bags, permits and the guide ratio"
+  - "Spend a night in Old Manali before the trek and keep a buffer night after it"
+  - "Rent poles, shoes or a poncho from the agency if you do not own them, since the base camp does it"
+  - "Carry only one power bank: there is no network on the trek, so the phone mostly sits in your bag"
+  - "Cover your ears and neck on pass day: the wind on the top is cold and strong"
+  - "Keep your water bottle full, there is a stream beside the trail to refill from"
+things_to_skip:
+  - "Choosing an operator only because it is ₹1,000 to ₹2,000 cheaper"
+  - "Carrying extra weight: the pass day is long and every kilo counts"
+  - "Wearing cotton: it stays wet in the rain and cold"
+  - "Treating a moderate trek lightly: the weather changes within minutes at 14,000 ft"
+
+eat:
+  - name: Breakfast at the Him Trek office, Manali
+    note: "Before the drive to Jobra, ₹380"
+  - name: Maggi shop at Jobra
+    note: "A snack stop on day 1, ₹100"
+  - name: Tea and pasta at Chika camp
+    note: "The evening meal on the first night, then dinner"
+  - name: Camp stall at Chatru
+    note: "Coffee, egg omelette and a fire-cooked meal"
+
+details:
+  - label: Highest point
+    value: "Hampta Pass, 14,065 ft"
+  - label: Distance
+    value: "About 27 km (my watch logged 27.42 km, with 4,267 m of total climbing)"
+  - label: Duration
+    value: "5 days, 4 nights in tents"
+  - label: Difficulty
+    value: "Moderate, with a hard pass day and a loose-rock descent"
+  - label: Operator
+    value: "Him Trek Tours and Travel (himtrek.co.in)"
+  - label: Phone signal
+    value: "None on the trail, so download offline maps first"
+  - label: Budget level
+    value: "Backpacker to mid-range"
+
+# Coordinates are approximate, picked by eye from the map. Check them in Google Maps before you rely on them.
+# "route" opens in Google Maps with every stop in order.
+days:
+  - title: Manali to Jobra to Chika
+    route: "https://www.google.com/maps/dir/?api=1&origin=32.2432,77.1892&destination=32.2780,77.2680&waypoints=32.2700,77.2400&travelmode=driving"
+    stops:
+      - name: Manali, Him Trek office
+        type: town
+        note: "Breakfast, gear rental, leave the extra bag"
+        lat: 32.2432
+        lng: 77.1892
+      - name: Jobra
+        type: town
+        note: "The road ends here, the trek starts at about 9,000 ft"
+        lat: 32.2700
+        lng: 77.2400
+      - name: Chika camp
+        type: hill
+        note: "About 4.5 km, 4 to 5 hours, tents on the river, 11,005 ft"
+        lat: 32.2780
+        lng: 77.2680
+  - title: Chika to Balu ka Ghera
+    route: "https://www.google.com/maps/dir/?api=1&origin=32.2780,77.2680&destination=32.2850,77.3350&travelmode=walking"
+    stops:
+      - name: Chika camp
+        type: hill
+        note: "Start after breakfast"
+        lat: 32.2780
+        lng: 77.2680
+      - name: Balu ka Ghera
+        type: hill
+        note: "About 9 km, 4 to 5 hours, 12,220 ft. A clear sky and the Milky Way at night"
+        lat: 32.2850
+        lng: 77.3350
+  - title: Balu ka Ghera over the pass to Shea Goru
+    route: "https://www.google.com/maps/dir/?api=1&origin=32.2850,77.3350&destination=32.3150,77.3900&waypoints=32.3010,77.3650&travelmode=walking"
+    stops:
+      - name: Balu ka Ghera
+        type: hill
+        note: "Leave after an early breakfast"
+        lat: 32.2850
+        lng: 77.3350
+      - name: Hampta Pass
+        type: peak
+        note: "14,065 ft, about 4 to 5 hours up. Stay 10 to 15 minutes at most, it is windy"
+        lat: 32.3010
+        lng: 77.3650
+      - name: Shea Goru
+        type: hill
+        note: "About 9 km in all, then a loose-rock descent to the camp, 12,000 ft or so"
+        lat: 32.3150
+        lng: 77.3900
+  - title: Shea Goru to Chatru to Chandratal
+    route: "https://www.google.com/maps/dir/?api=1&origin=32.3150,77.3900&destination=32.4755,77.6150&waypoints=32.3860,77.4640&travelmode=driving"
+    stops:
+      - name: Shea Goru
+        type: hill
+        note: "River crossing first, then an easy walk"
+        lat: 32.3150
+        lng: 77.3900
+      - name: Chatru
+        type: town
+        note: "About 7 km, 4 to 5 hours, 10,785 ft. Lunch at the camp, then a bus or jeep up"
+        lat: 32.3860
+        lng: 77.4640
+      - name: Chandratal Lake
+        type: hill
+        note: "About 2 hours by road, the entry fee is about ₹150 a head. Back to Chatru for dinner and a fire"
+        lat: 32.4755
+        lng: 77.6150
+        return: true
+---
+
+Hampta Pass is a guided camping trek from Manali that crosses a 14,065 ft pass between two valleys: the green, wet Kullu side where you start, and the dry, stony Lahaul side where you finish. It is the second half of the Himachal trip, after [Manali]({{ '/trips/manali/' | relative_url }}) and [Naggar and Jana]({{ '/trips/naggar-jana/' | relative_url }}). A group of 5 of us booked with Him Trek, and the costs below are per person.
+
+<div class="callout"><strong>The trek in one line.</strong> Drive to Jobra, walk to Chika the first evening, climb to Balu ka Ghera, cross the pass the next day, then walk down to Chatru and take a vehicle to Chandratal. Five days, four nights in tents, about 27 km.</div>
+
+### How the three pages fit together
+
+- **[Manali]({{ '/trips/manali/' | relative_url }}) (Day 1):** the Delhi bus, the hostel in Old Manali, Hidimba Devi and where to eat. It is also where you stay again after the trek.
+- **[Naggar and Jana]({{ '/trips/naggar-jana/' | relative_url }}) (Day 2):** a day on a rented bike before the trek.
+- **Hampta Pass (this page):** the booking, the five trail days, the cost and what to carry.
+
+### My itinerary, as I posted it
+
+These are my own itinerary slides from Instagram, in order. They carry the same detail as the day-by-day text further down.
+
+<div class="shots stories">
+{% include shot.html file="plan-1.jpg" class="full" caption="The route: Manali, Jobra, Chika, Balu ka Ghera, Shea Goru, Hampta Pass, Chatru, Chandratal" %}
+{% include shot.html file="plan-2.jpg" class="full" caption="Day 1: Delhi to Manali" %}
+{% include shot.html file="plan-3.jpg" class="full" caption="Day 2: Manali to Jobra" %}
+</div>
+
+### Booking
+
+I booked with Him Trek Tours and Travel, picked for its good recent reviews and fair prices. We paid a ₹2,000 advance each online on 26 August 2025, a month before the start, for a trek date of 28 September 2025. The package covers the guide, tents, meals on the trail and the Chandratal day, but what is included varies by operator, so ask before you book.
+
+<div class="table-scroll"><table class="timetable"><thead><tr><th>What</th><th>Mine</th></tr></thead><tbody>
+<tr><td>Operator</td><td>Him Trek Tours and Travel</td></tr>
+<tr><td>Trek start</td><td>28 September 2025</td></tr>
+<tr><td>Group size</td><td>5 of us</td></tr>
+<tr><td>Advance</td><td>₹2,000 each, paid on 26 August 2025</td></tr>
+<tr><td>My total for the package</td><td>₹15,600 from my sheet</td></tr>
+<tr><td>Rentals on my sheet</td><td>Pole ₹500, shoes ₹2,000, poncho ₹250</td></tr>
+</tbody></table></div>
+
+### Day 1: Delhi to Manali
+
+I took the overnight bus from Delhi, which is about ₹1,000 to ₹1,500 for a seat (the details and the stay are on the [Manali]({{ '/trips/manali/' | relative_url }}) page). Old Manali is calmer than the town, has hundreds of hostels and homestays from about ₹250 a bed, and its cafés are good. Keep the day easy, because the trek starts the next morning.
+
+### Day 2: Manali to Jobra to Chika
+
+We had breakfast at the Him Trek office, dropped our extra luggage there and rented what we needed. A small car took us to Jobra, where the trek starts, and we stopped for Maggi. The walk to Chika is short and easy, about 4.5 km in 4 to 5 hours, through forest with a few wooden bridges. The camp is by the river at about 11,005 ft, three to a tent, with dry toilets and no lights, so carry toilet paper. Two meals were served, tea and pasta in the evening and then dinner. The night drops to about 5 degrees. Wash your tiffin and plate in the cold water.
+
+<div class="shots stories">
+{% include shot.html file="plan-4.jpg" class="full" caption="Day 2: Jobra to Chika" %}
+{% include shot.html file="camp-1.jpg" class="full" caption="My first camping experience" %}
+{% include shot.html file="camp-3.jpg" class="full" caption="Cold stream, white sneakers" %}
+</div>
+
+### Day 3: Chika to Balu ka Ghera
+
+This is the first real walking day: 9 km, 4 to 5 hours, from 11,005 to 12,220 ft. The first part is flat, past horses, with a Maggi shop on the way. We left around 8 or 9 AM and stopped for lunch near 12:30. The climb is steady, not tiring if you keep your own pace. The evening gives the best view of the Milky Way, and the camp dogs keep you company.
+
+<div class="shots stories">
+{% include shot.html file="plan-5.jpg" class="full" caption="Day 3: Chika to Balu ka Ghera" %}
+{% include shot.html file="camp-4.jpg" class="full" caption="Rough terrain at about 12,000 ft" %}
+{% include shot.html file="camp-5.jpg" class="full" caption="Orange tents under the peaks" %}
+</div>
+
+<div class="shots stories">
+{% include shot.html file="trek-3.jpg" class="full" caption="The start, us and the top" %}
+{% include shot.html file="trek-4.jpg" class="full" caption="Fuel for the journey" %}
+{% include shot.html file="camp-6.jpg" class="full" caption="The view from the tent door" %}
+</div>
+
+### Day 4: Balu ka Ghera over the pass to Shea Goru
+
+The hardest day, and the reason for the trek. After an early breakfast we climbed for about 4 to 5 hours to Hampta Pass at 14,065 ft. The stones are large, the wind is cold, and the weather turns quickly, so cover your ears and neck and take only one power bank. The pass is half the height of Mount Everest, and it is so windy that you stay 10 to 15 minutes. On the other side the terrain is dry, with no plants, and the descent to Shea Goru is loose rock and steep. Drink plenty of water; the river runs beside the trail.
+
+<div class="shots stories">
+{% include shot.html file="plan-6.jpg" class="full" caption="Day 4: Balu ka Ghera to Shea Goru" %}
+{% include shot.html file="plan-7.jpg" class="full" caption="Day 4: Hampta Pass, 14,065 ft" %}
+{% include shot.html file="trek-5.jpg" class="full" caption="Summit, with incredible views" %}
+</div>
+
+<div class="shots stories">
+{% include shot.html file="camp-7.jpg" class="full" caption="Dragonflies and a breeze on the way up" %}
+{% include shot.html file="camp-8.jpg" class="full" caption="Brunch food from the trek group" %}
+{% include shot.html file="camp-9.jpg" class="full" caption="Mapping with no network: paper maps" %}
+</div>
+
+<div class="shots stories">
+{% include shot.html file="camp-10.jpg" class="full" caption="Campsite, with a patch of snow by the tent" %}
+{% include shot.html file="camp-12.jpg" class="full" caption="Nature is a better painter than Van Gogh" %}
+{% include shot.html file="trek-2.jpg" class="full" caption="Stars at 11 PM, fisheye" %}
+</div>
+
+### Day 5: Shea Goru to Chatru to Chandratal
+
+The last day on foot is easy: 7 km, 4 to 5 hours, from 12,695 down to 10,785 ft. A river crossing first, then a walk beside the dry Lahaul valley, and you can see the Manali to Leh highway and the Spiti valley at the end. Chatru is the only camp not on a river, and it has a few shops. After lunch a bus or jeep took us to Chandratal, about 2 hours on a rough road with almost nothing on the way. The vehicle collects a ₹150 entry fee a head, so carry small cash. The lake is a sacred spot for Hindus and Buddhists and a stunning place for a view. We came back to Chatru for dinner and a fire. Coffee and egg omelettes are sold at a small stall there.
+
+<div class="shots stories">
+{% include shot.html file="plan-8.jpg" class="full" caption="Day 5: Shea Goru to Chatru" %}
+{% include shot.html file="plan-9.jpg" class="full" caption="Day 5: Chatru to Chandratal" %}
+{% include shot.html file="trek-7.jpg" class="full" caption="Majestic dogs on the way down" %}
+</div>
+
+<div class="shots stories">
+{% include shot.html file="trek-8.jpg" class="full" caption="Happy, the hike is nearly over" %}
+{% include shot.html file="camp-13.jpg" class="full" caption="Homeland" %}
+{% include shot.html file="camp-11.jpg" class="full" caption="Random stuff I found on the pass" %}
+</div>
+
+### After the trek
+
+We got back to Manali in the afternoon and I took a cheap hostel bed in Old Manali to rest; the rest of that stay is on the [Manali]({{ '/trips/manali/' | relative_url }}) page. I recommend keeping one buffer day after the trek, since mountain roads and weather can delay the return.
+
+<div class="shots stories">
+{% include shot.html file="plan-10.jpg" class="full" caption="Hampta Pass is awaiting in 2026" %}
+{% include shot.html file="trek-1.jpg" class="full" caption="My watch: 27.42 km, 4,267 m climbed" %}
+{% include shot.html file="camp-2.jpg" class="full" caption="Camping essentials" %}
+</div>
+
+### What to carry
+
+- A 50 L backpack, a 1 L bottle and trekking poles
+- A warm down jacket, thermal gloves and cargo pants that dry fast
+- Trekking shoes with grip, extra socks and a poncho or rain jacket
+- A headlamp, a steel mug and Crocs to wear in camp
+- Printed maps and a compass, since there is no network
+- Energy bars, a tiffin for lunch and snacks you can eat in the cold
+- One power bank, sunscreen, sunglasses and personal medicine
+- Waterproof bags for electronics and clothes
+
+<div class="shots stories">
+{% include shot.html file="trek-6.jpg" class="full" caption="Gear I wore, from the trek" %}
+</div>
+
+### Questions I got asked
+
+- **How hard is it?** Moderate. Day 4 is the toughest because of the climb and the loose-rock descent, but the other days are manageable.
+- **Is there phone signal?** No, not on the trek. Download offline maps first.
+- **What about the cold?** About 5 degrees at Chika at night, and colder higher up. Carry a down jacket and thermals.
+- **Is it for beginners?** Yes, if you are fit, with a good operator and the right gear.
+- **When should I go?** Late June to October. I went at the end of September, when the peaks already had snow.
+
+### What others budget
+
+<div class="callout"><strong>From reading around, not from my own trip</strong>, so check current prices: a trek package runs about ₹8,000 to ₹13,500 from Manali, depending on the operator and what is included. Add ₹2,500 to ₹4,000 for the Delhi to Manali bus both ways, a hostel night or two in Manali, gear rental of ₹1,000 to ₹2,500 and a buffer of ₹2,000 to ₹3,000. Most people land between ₹15,000 and ₹23,000 from Delhi. My own package was higher, as the costs above show.</div>
+
+### What I'd add to this plan
+
+<div class="callout"><strong>A few things worth adding</strong>, from reading around rather than from my own trip, so check them locally:
+<ul>
+<li><strong>Check the operator's inclusions.</strong> Chandratal transport, sleeping bags, permits, medical kit and the guide-to-trekker ratio all change the price.</li>
+<li><strong>Keep a buffer day.</strong> Rain, snow or a blocked road can delay the way back.</li>
+<li><strong>Take it slowly on day 3 and 4.</strong> Altitude affects everyone, so drink water and tell your guide if you feel unwell.</li>
+<li><strong>Weather flips fast.</strong> Rain gear, gloves and ear cover are not optional.</li>
+</ul></div>
+
+**Previous:** [Naggar and Jana]({{ '/trips/naggar-jana/' | relative_url }}).

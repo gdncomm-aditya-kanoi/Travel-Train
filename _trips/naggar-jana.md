@@ -220,4 +220,4 @@ From reading around rather than from my own trip, so check the timings locally.
 <li><strong>Leave Jana by 4 PM</strong> so the Manali road is not in the dark.</li>
 </ul></div>
 
-**Previous:** [Manali]({{ '/trips/manali/' | relative_url }}). **Next:** the Hampta Pass trek.
+**Previous:** [Manali]({{ '/trips/manali/' | relative_url }}). **Next:** [the Hampta Pass trek]({{ '/trips/hampta-pass/' | relative_url }}).
