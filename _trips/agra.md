@@ -16,7 +16,11 @@ card: /assets/images/agra/card.jpg
 banner: /assets/images/agra/banner.svg
 gallery: []
 
-instagram: []
+instagram:
+  - https://www.instagram.com/p/DQOFevQicgY/
+  - https://www.instagram.com/p/DQZRYNviU-1/?img_index=1
+  - https://www.instagram.com/p/DQWjkMOCaUr/?img_index=1
+  - https://www.instagram.com/p/DcnJGmKCMtl/?img_index=1
 
 expenses:                   # rupees per person, for the one day I did (2 of us; the two train tickets cost ₹2,015.40 in all)
   - category: Getting there and back
