@@ -1081,8 +1081,12 @@ html.rm-open { overflow: hidden; }
 .rt-key{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0 0 14px;font-size:13.5px;color:#222}
 .rt-key span{display:inline-flex;align-items:center;gap:6px}
 .rt-k-food .ri{color:#2e7d32}
-.rt-app{display:grid;grid-template-columns:420px minmax(0,1fr);height:min(80vh,800px);min-height:560px;background:#fff;border:1.5px solid #202354;border-radius:0;overflow:hidden}
-.rt-side{overflow:auto;padding:18px 20px 22px;border-right:1.5px solid #202354;background:#fffefd}
+.rt-page .rt-art{width:min(40vw,540px);top:0;display:block}
+.rt-page .rt-art img{}
+.rt-page .cb-head p{max-width:min(620px,46%)}
+.rt-days{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;z-index:2000;margin-bottom:10px}
+.rt-app{display:grid;grid-template-columns:420px minmax(0,1fr);align-items:start;background:#fff;border:1.5px solid #202354;isolation:isolate}
+.rt-side{padding:18px 20px 22px;border-right:1.5px solid #202354;background:#fffefd;min-height:calc(100vh - 100px)}
 .rt-sh h2{display:flex;align-items:center;gap:10px;font:700 24px "Helvetica Neue",Helvetica,Arial,sans-serif;margin:0 0 2px;color:#000}
 .rt-sh .ri{width:1.3em;height:1.3em;color:#202354}
 .rt-city{margin:0 0 6px;font-weight:600;color:#202354}
@@ -1106,7 +1110,7 @@ html.rm-open { overflow: hidden; }
 .rt-leg.hl-tuk{border-left:4px solid #f08a00;background:#fff3e0;padding:7px 10px 7px 16px;margin-left:10px;color:#7a4300}
 .rt-leg.hl-tuk .ri{color:#f08a00}
 .rt-go{display:block;text-align:center;padding:13px 14px !important}
-.rt-mapwrap{position:relative;min-height:0}
+.rt-mapwrap{position:sticky;top:74px;height:calc(100vh - 90px);min-height:520px;z-index:0;isolation:isolate}
 #rt-map{position:absolute;inset:0;background:#e9ecef}
 .rt-bar{position:absolute;left:14px;right:14px;bottom:14px;z-index:500;background:#fff;border:1.5px solid #202354;box-shadow:0 6px 20px rgba(0,0,0,.14)}
 .rt-bar-t{display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid #ddd;flex-wrap:wrap}
@@ -1127,9 +1131,11 @@ html.rm-open { overflow: hidden; }
 .rt-tag.tk{background:#f08a00}
 .rt-note{margin-top:14px}
 @media(max-width:860px){
- .rt-app{grid-template-columns:1fr;grid-template-rows:56vh auto;height:auto}
- .rt-mapwrap{order:-1;min-height:56vh}
- .rt-side{border-right:0;border-top:1.5px solid #202354;max-height:none}
+ .rt-app{grid-template-columns:1fr}
+ .rt-mapwrap{order:-1;position:relative;top:0;height:56vh;min-height:0}
+ .rt-page .rt-art{display:none}
+ .rt-page .cb-head p{max-width:none}
+ .rt-side{border-right:0;border-top:1.5px solid #202354;min-height:0}
  .rt-bar{left:8px;right:8px;bottom:8px}
  .rt-bar dl{grid-template-columns:1fr 1fr}
  .rt-bar dl div:nth-child(n+3){display:none}
