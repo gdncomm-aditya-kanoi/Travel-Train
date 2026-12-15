@@ -10,7 +10,7 @@
    "loop": true,
    "stops": [
     {
-     "name": "Bandaranaike Airport",
+     "name": "Bandaranaike Airport (land from Bengaluru)",
      "q": "Bandaranaike International Airport",
      "ll": [
       7.1808,
@@ -121,7 +121,7 @@
     }
    ],
    "gmaps": "https://www.google.com/maps/dir/?api=1&origin=Bandaranaike+International+Airport&destination=Alma+Boutique+Hostel+School+Lane+Colombo+5&waypoints=Alma+Boutique+Hostel+School+Lane+Colombo+5%7CGangaramaya+Temple+Colombo%7CSeema+Malaka+Temple+Colombo%7CViharamahadevi+Park+Colombo%7COld+Parliament+Building+Colombo%7CGalle+Face+Green+Colombo%7CPort+City+Colombo&travelmode=driving",
-   "start": "Bandaranaike Airport",
+   "start": "Bandaranaike Airport (land from Bengaluru)",
    "end": "Alma Boutique Hostel (our stay)",
    "nstops": 8,
    "nfood": 0
@@ -141,23 +141,37 @@
       6.8935,
       79.8566
      ],
-     "t": "06:15",
+     "t": "05:40",
      "dur": "",
      "kind": "stay",
      "leg": "start"
     },
     {
-     "name": "Kollupitiya station, train to Bambalapitiya",
+     "name": "Kollupitiya station (board the train)",
      "q": "Kollupitiya Railway Station Colombo",
      "ll": [
       6.9113,
       79.8483
      ],
-     "t": "06:30",
+     "t": "06:00",
+     "dur": "train at 06:06",
+     "kind": "place",
+     "leg": "tuk"
+    },
+    {
+     "name": "Bambalapitiya station (get off)",
+     "q": "Bambalapitiya Railway Station Colombo",
+     "ll": [
+      6.8912,
+      79.8548
+     ],
+     "t": "06:10",
      "dur": "5 min",
      "kind": "place",
-     "leg": "tuk",
-     "note": "Train 06:06 or 06:44, 3 min, LKR 20 (3rd class)"
+     "leg": "train",
+     "legmin": 3,
+     "note": "Train 06:06 or 06:44, LKR 20 in 3rd class",
+     "hl": "train"
     },
     {
      "name": "Independence Square",
@@ -282,10 +296,10 @@
      "leg": "walk"
     }
    ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&origin=Alma+Boutique+Hostel+School+Lane+Colombo+5&destination=Aura+Chalet+Sigiriya&waypoints=Kollupitiya+Railway+Station+Colombo%7CIndependence+Square+Colombo%7CKiri+Kopi+Flower+Road+Colombo%7CColombo+Lighthouse+Clock+Tower%7CPettah+Floating+Market+Colombo%7CAlma+Boutique+Hostel+School+Lane+Colombo+5%7CColombo+Central+Bus+Stand+Pettah%7CDambulla+Cave+Temple%7CAura+Chalet+Sigiriya&travelmode=driving",
+   "gmaps": "https://www.google.com/maps/dir/?api=1&origin=Alma+Boutique+Hostel+School+Lane+Colombo+5&destination=Aura+Chalet+Sigiriya&waypoints=Kollupitiya+Railway+Station+Colombo%7CBambalapitiya+Railway+Station+Colombo%7CIndependence+Square+Colombo%7CKiri+Kopi+Flower+Road+Colombo%7CColombo+Lighthouse+Clock+Tower%7CPettah+Floating+Market+Colombo%7CAlma+Boutique+Hostel+School+Lane+Colombo+5%7CColombo+Central+Bus+Stand+Pettah%7CDambulla+Cave+Temple&travelmode=driving",
    "start": "Alma Boutique Hostel (our stay)",
    "end": "Aura Chalet Sigiriya (our stay)",
-   "nstops": 11,
+   "nstops": 12,
    "nfood": 2
   },
   {
@@ -616,7 +630,8 @@
      "kind": "place",
      "leg": "train",
      "legmin": 180,
-     "note": "Train 09:00, 2nd class reserved, about 3 h"
+     "note": "Train 09:00, 2nd class reserved, about 3 h",
+     "hl": "train"
     },
     {
      "name": "Altura Ella (our stay)",
@@ -1125,7 +1140,7 @@
      "leg": "walk"
     },
     {
-     "name": "Bandaranaike Airport (drop the tuk-tuk)",
+     "name": "Bandaranaike Airport (drop the tuk-tuk, fly 21:50)",
      "q": "Bandaranaike International Airport",
      "ll": [
       7.1808,
@@ -1136,12 +1151,43 @@
      "kind": "place",
      "leg": "tuk",
      "legmin": 360,
-     "note": "About 6 h by tuk-tuk on the coast road, no expressways"
+     "note": "Galle to Colombo and on to the airport by tuk-tuk, about 6 h on the old coast road (A2), no expressways",
+     "via": [
+      [
+       6.14,
+       80.1
+      ],
+      [
+       6.426,
+       79.997
+      ],
+      [
+       6.583,
+       79.96
+      ],
+      [
+       6.713,
+       79.904
+      ],
+      [
+       6.828,
+       79.863
+      ],
+      [
+       6.9344,
+       79.8428
+      ],
+      [
+       7.21,
+       79.838
+      ]
+     ],
+     "hl": "tuk"
     }
    ],
    "gmaps": "https://www.google.com/maps/dir/?api=1&origin=Mirissa+Beach+Sri+Lanka&destination=Bandaranaike+International+Airport&waypoints=Cactus+Ahangama+Sri+Lanka%7CGalle+Fort+Sri+Lanka%7CKiXi+Fort+Galle+Galle&travelmode=driving",
    "start": "Our stay, Mirissa",
-   "end": "Bandaranaike Airport (drop the tuk-tuk)",
+   "end": "Bandaranaike Airport (drop the tuk-tuk, fly 21:50)",
    "nstops": 4,
    "nfood": 2
   }

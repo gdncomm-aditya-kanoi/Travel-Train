@@ -5,27 +5,46 @@ summary: "One map per day, from our stay and back, with stops, restaurants, time
 permalink: /plans/sri-lanka/routes/
 ---
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha384-c6Rcwz4e4CITMbu/NBmnNS8yN2sC3cUElMEMfP3vqqKFp7GOYaaBBCqmaWBjmkjb" crossorigin="anonymous">
-<article class="trip wrap plan rt-page">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="r-plane" viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></symbol>
+<symbol id="r-train" viewBox="0 0 24 24"><path d="M12 2c-4 0-8 .5-8 4v9.5C4 17.43 5.57 19 7.5 19L6 20.5v.5h2l2-2h4l2 2h2v-.5L16.5 19c1.93 0 3.5-1.57 3.5-3.5V6c0-3.5-3.58-4-8-4zM7.5 17c-.83 0-1.5-.67-1.5-1.5S6.67 14 7.5 14s1.5.67 1.5 1.5S8.33 17 7.5 17zM11 10H6V6h5v4zm2 0V6h5v4h-5zm3.5 7c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></symbol>
+<symbol id="r-bus" viewBox="0 0 24 24"><path d="M4 16c0 .88.39 1.67 1 2.22V20c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h8v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1.78c.61-.55 1-1.34 1-2.22V6c0-3.5-3.58-4-8-4s-8 .5-8 4v10zm3.5 1c-.83 0-1.5-.67-1.5-1.5S6.67 14 7.5 14s1.5.67 1.5 1.5S8.33 17 7.5 17zm9 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM18 11H6V6h12v5z"/></symbol>
+<symbol id="r-car" viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/></symbol>
+<symbol id="r-tuk" viewBox="0 0 24 24"><path d="M2 15V8.5L6 5h7l3 4h3.5L22 12.5V17h-2.2a2.8 2.8 0 0 0-5.600 0H9.800a2.800 2.800 0 0 0-5.600 0H2zm6-8.500L4.500 9H8V6.500zM10 6.500V9h4.800L13 6.500h-3z"/><circle cx="7" cy="17.500" r="2"/><circle cx="17" cy="17.500" r="2"/></symbol>
+<symbol id="r-walk" viewBox="0 0 24 24"><path d="M13.500 5.500c1.100 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zM9.800 8.900L7 23h2.100l1.800-8 2.100 2v6h2v-7.500l-2.100-2 .6-3C14.800 12 16.800 13 19 13v-2c-1.900 0-3.500-1-4.300-2.400l-1-1.600c-.4-.6-1-1-1.700-1-.3 0-.5.1-.8.1L6 8.300V13h2V9.600l1.800-.7"/></symbol>
+<symbol id="r-bike" viewBox="0 0 24 24"><circle cx="5.500" cy="16.500" r="3.500" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18.500" cy="16.500" r="3.500" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5.500 16.500 9 9h6l3.500 7.500M9 9l3 7.500M7.500 9h3M14 6h2.500" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="r-fork" viewBox="0 0 24 24"><path d="M11 9H9V2H7v7H5V2H3v7c0 2.12 1.66 3.84 3.75 3.97V22h2.5v-9.03C11.34 12.84 13 11.12 13 9V2h-2v7zm5-3v8h2.5v8H21V2c-2.76 0-5 2.24-5 4z"/></symbol>
+<symbol id="r-bed" viewBox="0 0 24 24"><path d="M7 13c1.66 0 3-1.34 3-3S8.66 7 7 7s-3 1.34-3 3 1.34 3 3 3zm12-6h-8v7H3V5H1v15h2v-3h18v3h2v-9c0-2.21-1.79-4-4-4z"/></symbol>
+</defs></svg>
+<article class="trip wrap plan rest-page cb rt-page">
 
 <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/#planned' | relative_url }}">Planned for 2027</a> / <a href="{{ '/plans/sri-lanka/' | relative_url }}">Sri Lanka</a> / <span aria-current="page">Day routes</span></nav>
 
-<header class="rt-head">
-<h1>Day routes</h1>
-<p>Pick a day. The map starts at our stay and ends there again, with every stop and every restaurant we decided on, in order. Press <b>Open live route</b> in the morning: Google Maps then shows the traffic and the time of that moment. Times on this page are planning estimates.</p>
+<header class="cb-head">
+<h1>ROUTES</h1>
+<p>One map for each day. It starts at the stay we leave that morning and ends at tonight's stay, with every stop and every restaurant we decided on, in order. In the morning press <b>OPEN LIVE ROUTE</b>: Google Maps then shows the traffic of that moment. The times here are planning estimates.</p>
 </header>
 
+<nav class="cb-jump rt-days" id="rt-days" aria-label="Days"></nav>
+
+<div class="rt-key" aria-label="Legend">
+<span><svg class="ri"><use href="#r-train"/></svg><b>Train</b> blue dotted line</span>
+<span><svg class="ri"><use href="#r-tuk"/></svg><b>Tuk-tuk</b> orange line (Galle to the airport)</span>
+<span><svg class="ri"><use href="#r-car"/></svg><b>Cab, bus, tuk-tuk</b> dark line</span>
+<span><svg class="ri"><use href="#r-walk"/></svg><b>Walk</b> short hops</span>
+<span><svg class="ri"><use href="#r-fork"/></svg><b>Restaurant</b> green pin</span>
+<span><svg class="ri"><use href="#r-bed"/></svg><b>Stay</b> H pin</span>
+</div>
+
 <div class="rt-app" id="rt-app">
-<aside class="rt-side">
-<div class="rt-side-top"><h2>Routes</h2><a class="rt-whole" href="{{ site.data.routes.whole }}" target="_blank" rel="noopener">Whole trip</a></div>
-<div class="rt-list" id="rt-list"></div>
-</aside>
+<aside class="rt-side" id="rt-side" aria-live="polite"></aside>
 <section class="rt-mapwrap">
 <div id="rt-map" aria-label="Map of the selected day"></div>
 <div class="rt-bar" id="rt-bar" aria-live="polite"></div>
 </section>
 </div>
 
-<p class="small rt-note">How the times are worked out: road legs come from a free routing service (no live traffic, so I add a margin for tuk-tuks), train and bus legs use my own planned times, and walking uses 4.5 km an hour. Pin positions are approximate. Our stays in Hiriketiya and Mirissa are shown at the beach until the names are added. The Google Maps links use the place names, so Google finds the right pins.</p>
+<p class="small rt-note">How the times are worked out: road legs come from a free routing service (no live traffic, so I add a margin for tuk-tuks), train and bus legs use my own planned times, and walking uses 4.5 km an hour. Pin positions are approximate. Our stays in Hiriketiya and Mirissa are shown at the beach until the names are added. The Google Maps links use the place names, so Google finds the right pins. <a href="{{ site.data.routes.whole }}" target="_blank" rel="noopener">Whole trip in Google Maps</a>.</p>
 
 </article>
 
@@ -35,13 +54,19 @@ permalink: /plans/sri-lanka/routes/
 (function(){
 var D=JSON.parse(document.getElementById('rt-data').textContent);
 var days=D.days, byId={}, cur=null;
-var COL=['#111','#0a7','#d62','#27c','#a3c','#c28','#880','#07a','#e50'];
+var DAYICO={1:'plane',2:'train',3:'bus',4:'car',5:'train',6:'tuk',7:'tuk',8:'tuk',9:'plane'};
+var COL='#202354', TRAINC='#1565d8', TUKC='#f08a00';
 var map=L.map('rt-map',{zoomControl:false,scrollWheelZoom:false}).setView([7.5,80.7],8);
 L.control.zoom({position:'topright'}).addTo(map);
-L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'&copy; OpenStreetMap contributors',maxZoom:18}).addTo(map);
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}',{attribution:'Tiles &copy; Esri',maxZoom:16}).addTo(map);
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}',{maxZoom:16,pane:'shadowPane'}).addTo(map);
 var layer=L.layerGroup().addTo(map);
+function ico(n,c){return '<svg class="ri '+(c||'')+'" aria-hidden="true"><use href="#r-'+n+'"/></svg>'}
 function hav(a,b){var R=6371,r=Math.PI/180,dl=(b[0]-a[0])*r,dg=(b[1]-a[1])*r,x=Math.sin(dl/2)*Math.sin(dl/2)+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dg/2)*Math.sin(dg/2);return 2*R*Math.asin(Math.sqrt(x));}
 function fmt(m){m=Math.round(m);if(m<60)return m+' min';var h=Math.floor(m/60),r=m%60;return h+' h'+(r?' '+r+' min':'');}
+function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+var EM=/\b(Uber|PickMe|Route 187 bus|tuk-tuk|tuk|cab|car|cycle|bicycle|train|plane|flight|fly|walk|bus)\b/gi;
+function emph(t){return esc(t).replace(EM,'<b>$1</b>')}
 var ROAD={tuk:1.3,cab:1.12,bus:1.5,walk:1};
 function legTime(s,km,sec){
   if(s.legmin) return s.legmin;
@@ -55,77 +80,86 @@ function osrm(pts){
 }
 function pin(n,s){
   var cls='rt-pin '+(s.kind==='stay'?'stay':s.kind==='food'?'food':'');
-  var lab=s.kind==='stay'?'H':n;
-  return L.marker(s.ll,{icon:L.divIcon({className:'',html:'<span class="'+cls+'">'+lab+'</span>',iconSize:[28,28],iconAnchor:[14,14]})});
+  var inner=s.kind==='stay'?'H':(s.kind==='food'?'<svg class="ri"><use href="#r-fork"/></svg>':n);
+  return L.marker(s.ll,{icon:L.divIcon({className:'',html:'<span class="'+cls+'">'+inner+'</span>',iconSize:[30,30],iconAnchor:[15,15]})});
 }
-function list(f){
-  var h='';
-  days.forEach(function(d){
-    h+='<article class="rt-card" id="day-'+d.n+'" data-n="'+d.n+'"><button type="button" class="rt-card-h"><span class="rt-t">Day '+d.n+' <i>→</i> '+d.city+'</span><span class="rt-s">'+d.date+'</span></button><div class="rt-card-b"></div></article>';
-  });
-  document.getElementById('rt-list').innerHTML=h;
-  [].forEach.call(document.querySelectorAll('.rt-card-h'),function(b){b.onclick=function(){sel(+b.parentNode.dataset.n,true)}});
-  if(cur)mark();
+function tag(c,txt){return L.marker(c,{interactive:false,icon:L.divIcon({className:'',html:'<span class="rt-tag '+txt[0]+'">'+txt[1]+'</span>',iconSize:[0,0]})})}
+function chips(){
+  document.getElementById('rt-days').innerHTML=days.map(function(d){
+    return '<a href="#day-'+d.n+'" data-n="'+d.n+'">'+ico(DAYICO[d.n])+'DAY '+d.n+' · '+d.city.split(' to ').pop().toUpperCase()+'</a>';
+  }).join(' ');
+  [].forEach.call(document.querySelectorAll('#rt-days a'),function(a){a.onclick=function(e){e.preventDefault();sel(+a.dataset.n)}});
 }
-function mark(){[].forEach.call(document.querySelectorAll('.rt-card'),function(c){c.classList.toggle('on',+c.dataset.n===cur)});}
 function body(d,info){
-  var h='<p class="rt-how">'+d.how+'</p><ol class="rt-stops">';
+  var h='<div class="rt-sh"><h2>'+ico(DAYICO[d.n])+'Day '+d.n+' · '+esc(d.date)+'</h2><p class="rt-city">'+esc(d.city)+'</p><p class="rt-how">'+emph(d.how)+'</p></div><ol class="rt-stops">';
   d.stops.forEach(function(s,i){
-    if(i>0){var m=info.legs[i-1];h+='<li class="rt-leg"><span>'+({tuk:'Tuk-tuk',cab:'Cab',bus:'Bus',walk:'Walk',train:'Train'}[s.leg]||'Go')+' · about '+fmt(m.min)+(m.km?' · '+m.km.toFixed(m.km<10?1:0)+' km':'')+(s.note?' · '+s.note:'')+'</span></li>';}
-    h+='<li class="rt-stop '+s.kind+'"><b class="rt-n">'+(s.kind==='stay'?'H':i)+'</b><span class="rt-tm">'+s.t+'</span><span class="rt-nm">'+s.name+(s.dur?'<small>'+s.dur+'</small>':'')+'</span></li>';
+    if(i>0){
+      var m=info.legs[i-1],L_={tuk:['tuk','Tuk-tuk'],cab:['car','Cab'],bus:['bus','Bus'],walk:['walk','Walk'],train:['train','Train']}[s.leg]||['car','Go'];
+      var c='rt-leg '+s.leg+(s.hl?' hl-'+s.hl:'');
+      h+='<li class="'+c+'"><span>'+ico(L_[0])+'<b>'+L_[1].toUpperCase()+'</b> · about <b>'+fmt(m.min)+'</b>'+(m.km?' · '+m.km.toFixed(m.km<10?1:0)+' km':'')+(s.note?'<em>'+emph(s.note)+'</em>':'')+'</span></li>';
+    }
+    var air=/Airport/.test(s.name);
+    h+='<li class="rt-stop '+s.kind+'"><b class="rt-n">'+(s.kind==='stay'?'H':s.kind==='food'?'<svg class="ri"><use href="#r-fork"/></svg>':i)+'</b><span class="rt-tm">'+s.t+'</span><span class="rt-nm"><strong>'+(air?ico('plane'):'')+emph(s.name)+'</strong>'+(s.dur?'<small>'+emph(s.dur)+'</small>':'')+'</span></li>';
   });
-  h+='</ol><a class="rt-go" href="'+d.gmaps+'" target="_blank" rel="noopener">Open live route in Google Maps</a>';
+  h+='</ol><a class="rc-map rt-go" href="'+d.gmaps+'" target="_blank" rel="noopener">OPEN LIVE ROUTE IN GOOGLE MAPS</a>';
   return h;
 }
-function sel(n,scroll){
+function mark(){[].forEach.call(document.querySelectorAll('#rt-days a'),function(a){a.classList.toggle('on',+a.dataset.n===cur)});}
+function sel(n){
   cur=n; var d=byId[n]; mark();
-  [].forEach.call(document.querySelectorAll('.rt-card-b'),function(x){x.innerHTML=''});
-  var card=document.getElementById('day-'+n); if(!card)return;
   var info={legs:[]};
   d.stops.forEach(function(s,i){if(i>0){var km=hav(d.stops[i-1].ll,s.ll)*1.35;info.legs.push({km:km,min:legTime(s,km,null)})}});
-  card.querySelector('.rt-card-b').innerHTML=body(d,info);
   history.replaceState(null,'','#day-'+n);
-  if(scroll)card.scrollIntoView({block:'nearest',behavior:'smooth'});
-  draw(d,card,info);
+  draw(d,info);
 }
 function bar(d,info,pending){
   var km=0,mv=0;info.legs.forEach(function(l){km+=l.km;mv+=l.min});
   var food=d.stops.filter(function(s){return s.kind==='food'}).length;
   var s0=d.stops[0],s1=d.stops[d.stops.length-1];
   document.getElementById('rt-bar').innerHTML=
-   '<div class="rt-bar-t"><b>Day '+d.n+' · '+d.date+'</b><span class="rt-pill">'+(d.n===1?'LANDING DAY':d.n===9?'FLIGHT HOME':'NEW STAY TONIGHT')+'</span>'+(pending?'<em>checking road times…</em>':'')+'<a class="rt-contact" href="'+d.gmaps+'" target="_blank" rel="noopener">Open live route</a></div>'+
-   '<dl><div><dt>From</dt><dd>'+s0.name+'</dd></div><div><dt>To</dt><dd>'+s1.name+'</dd></div><div><dt>Stops</dt><dd>'+(d.stops.length-2)+', '+food+' to eat</dd></div><div><dt>Moving time</dt><dd>about '+fmt(mv)+'</dd></div><div><dt>Distance</dt><dd>about '+Math.round(km)+' km</dd></div></dl>';
+   '<div class="rt-bar-t"><b>Day '+d.n+' · '+d.date+'</b><span class="rt-pill">'+(d.n===1?'LANDING DAY':d.n===9?'FLIGHT HOME':'NEW STAY TONIGHT')+'</span>'+(pending?'<em>checking road times…</em>':'')+'<a class="rt-contact" href="'+d.gmaps+'" target="_blank" rel="noopener">OPEN LIVE ROUTE</a></div>'+
+   '<dl><div><dt>From</dt><dd>'+esc(s0.name)+'</dd></div><div><dt>To</dt><dd>'+esc(s1.name)+'</dd></div><div><dt>Stops</dt><dd>'+(d.stops.length-2)+', '+food+' to eat</dd></div><div><dt>Moving time</dt><dd>about '+fmt(mv)+'</dd></div><div><dt>Distance</dt><dd>about '+Math.round(km)+' km</dd></div></dl>';
 }
-function draw(d,card,info){
+function draw(d,info){
   layer.clearLayers();
-  var pts=d.stops.map(function(s){return s.ll}),col=COL[(d.n-1)%COL.length];
+  var pts=d.stops.map(function(s){return s.ll});
   d.stops.forEach(function(s,i){pin(i,s).bindTooltip(s.t+'  '+s.name).addTo(layer)});
-  var b=L.latLngBounds(pts); map.fitBounds(b,{paddingTopLeft:[40,40],paddingBottomRight:[40,190],maxZoom:14});
+  map.fitBounds(L.latLngBounds(pts),{paddingTopLeft:[40,40],paddingBottomRight:[40,190],maxZoom:14});
   bar(d,info,true);
-  // build road segments
+  document.getElementById('rt-side').innerHTML=body(d,info);
   var segs=[],run=null;
   d.stops.forEach(function(s,i){
     if(i===0)return;
-    var road=s.leg!=='train'&&!(s.leg==='bus'&&hav(d.stops[i-1].ll,s.ll)>60)&&!(s.legmin&&hav(d.stops[i-1].ll,s.ll)>60);
-    if(road){ if(!run){run={from:i-1,to:i};segs.push(run)} else run.to=i; } else { run=null; segs.push({from:i-1,to:i,dash:true}); }
+    var far=hav(d.stops[i-1].ll,s.ll)>60;
+    if(s.leg==='train'){run=null;segs.push({from:i-1,to:i,train:true});return;}
+    if(s.via||s.hl){run=null;segs.push({from:i-1,to:i,via:s.via,hl:s.hl});return;}
+    if(s.legmin&&far&&s.leg==='bus'){run=null;segs.push({from:i-1,to:i,dash:true});return;}
+    if(!run){run={from:i-1,to:i};segs.push(run)} else run.to=i;
   });
   var tok=cur,jobs=segs.map(function(sg){
     var p=pts.slice(sg.from,sg.to+1);
-    if(sg.dash){L.polyline(p,{color:col,weight:3,dashArray:'6 8'}).addTo(layer);return Promise.resolve();}
+    if(sg.via){p=[pts[sg.from]].concat(sg.via,[pts[sg.to]])}
+    var mid=function(){return p[Math.floor(p.length/2)]};
+    if(sg.train){L.polyline(p,{color:TRAINC,weight:5,dashArray:'2 9',lineCap:'round'}).addTo(layer);tag(mid(),['tr','TRAIN']).addTo(layer);return Promise.resolve();}
+    if(sg.dash){L.polyline(p,{color:COL,weight:3,dashArray:'6 8'}).addTo(layer);return Promise.resolve();}
+    var col=sg.hl==='tuk'?TUKC:COL;
     return osrm(p).then(function(r){
       if(tok!==cur)return;
-      L.geoJSON(r.geometry,{style:{color:col,weight:4,opacity:.9}}).addTo(layer);
-      r.legs.forEach(function(lg,k){var i=sg.from+k+1,s=d.stops[i],km=lg.distance/1000;info.legs[i-1]={km:km,min:legTime(s,km,lg.duration)};});
+      L.geoJSON(r.geometry,{style:{color:'#fff',weight:8,opacity:.9}}).addTo(layer);
+      L.geoJSON(r.geometry,{style:{color:col,weight:4.5,opacity:1}}).addTo(layer);
+      if(sg.hl==='tuk')tag(p[Math.floor(p.length/2)],['tk','TUK-TUK TO THE AIRPORT']).addTo(layer);
+      if(sg.via){var dist=0,dur=0;r.legs.forEach(function(lg){dist+=lg.distance;dur+=lg.duration});var s=d.stops[sg.to];info.legs[sg.to-1]={km:dist/1000,min:legTime(s,dist/1000,dur)};}
+      else r.legs.forEach(function(lg,k){var i=sg.from+k+1,s=d.stops[i],km=lg.distance/1000;info.legs[i-1]={km:km,min:legTime(s,km,lg.duration)};});
     }).catch(function(){L.polyline(p,{color:col,weight:3,dashArray:'4 6'}).addTo(layer);});
   });
   Promise.all(jobs).then(function(){
     if(tok!==cur)return; bar(d,info,false);
-    card.querySelector('.rt-card-b').innerHTML=body(d,info);
+    document.getElementById('rt-side').innerHTML=body(d,info);
   });
 }
 days.forEach(function(d){byId[d.n]=d});
-list('all');
+chips();
 var m=/day-(\d)/.exec(location.hash);
-sel(m?+m[1]:1,false);
+sel(m?+m[1]:1);
 })();
 </script>
