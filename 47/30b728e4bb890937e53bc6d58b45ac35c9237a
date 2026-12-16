@@ -1,0 +1,27 @@
+m/app.css
+  s_751a42cb704e0d::t_cb8525a99808b2 372-397
+m/app.js
+  s_751a42cb704e0d::t_4d46251d4bbc3f 222,262-263
+m/precache.json
+  s_751a42cb704e0d::t_801551499fad39 2
+m/sw.js
+  s_751a42cb704e0d::t_ef7902e4dcf786 2
+tools/build_mobile.py
+  s_751a42cb704e0d::t_ca4fbe1745b7c6 120-124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "4730b728e4bb890937e53bc6d58b45ac35c9237a",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
