@@ -173,10 +173,10 @@
       $$("table", v).forEach(function (t) { try { cardify(t); } catch (e) {} });
       $$("a[href]", v).forEach(function (a) { var h = a.getAttribute("href"); if (/^\/assets\//.test(h)) a.setAttribute("href", ".." + h); });
       $$("img", v).forEach(function (i) { var s = i.getAttribute("src"); if (/^\/assets\//.test(s)) i.setAttribute("src", ".." + s); });
-      try { sessionStorage.setItem("bk", pin); if (keep) localStorage.setItem("sl-bk", pin); } catch (e) {}
+      try { sessionStorage.setItem("bk", pin); if (keep) localStorage.setItem("sl-bk", JSON.stringify({p: pin, t: Date.now() + 30 * 864e5})); } catch (e) {}
       if (window.L === undefined && navigator.onLine && $("#fl-map")) {
-        var l = document.createElement("link"); l.rel = "stylesheet"; l.href = "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"; document.head.appendChild(l);
-        var s = document.createElement("script"); s.src = "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"; s.onload = function () { try { initFlightMap(); } catch (e) {} }; document.head.appendChild(s);
+        var l = document.createElement("link"); l.rel = "stylesheet"; l.href = "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"; l.integrity = "sha384-c6Rcwz4e4CITMbu/NBmnNS8yN2sC3cUElMEMfP3vqqKFp7GOYaaBBCqmaWBjmkjb"; l.crossOrigin = "anonymous"; document.head.appendChild(l);
+        var s = document.createElement("script"); s.src = "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"; s.integrity = "sha384-NElt3Op+9NBMCYaef5HxeJmU4Xeard/Lku8ek6hoPTvYkQPh3zLIrJP7KiRocsxO"; s.crossOrigin = "anonymous"; s.onload = function () { try { initFlightMap(); } catch (e) {} }; document.head.appendChild(s);
       } else { try { initFlightMap(); } catch (e) {} }
       $$("a.enc-link", v).forEach(function (a) {
         a.addEventListener("click", async function (e) {
@@ -198,7 +198,7 @@
       e.preventDefault(); var err = $("#lockerr"); err.textContent = "Unlocking...";
       try { await unlock($("#pin").value, $("#remember").checked); err.textContent = ""; } catch (x) { err.textContent = "Wrong password."; }
     });
-    try { var sp = sessionStorage.getItem("bk") || localStorage.getItem("sl-bk"); if (sp) unlock(sp, !!localStorage.getItem("sl-bk")).catch(function () {}); } catch (e) {}
+    try { var kept = null; try { kept = JSON.parse(localStorage.getItem("sl-bk")); } catch (x) {} if (kept && kept.t < Date.now()) { localStorage.removeItem("sl-bk"); kept = null; } var sp = sessionStorage.getItem("bk") || (kept && kept.p); if (sp) unlock(sp, !!kept).catch(function () {}); } catch (e) {}
   }
 
   /* ---- offline saving */
