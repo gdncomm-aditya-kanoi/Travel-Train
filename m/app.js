@@ -256,6 +256,19 @@
         });
       });
       var lk = document.createElement("p"); lk.className = "muted"; lk.innerHTML = '<a href="#" id="relock">Lock this page</a>'; v.appendChild(lk);
+      var dbg = document.createElement("div"); dbg.className = "dbg";
+      dbg.innerHTML = '<button type="button" class="btn ghost" id="skel">Copy layout (no personal text)</button><textarea id="skelout" readonly hidden rows="6"></textarea>';
+      v.appendChild(dbg);
+      $("#skel").addEventListener("click", function () {
+        function sk(n, d) {
+          if (n.nodeType === 3) { var t = n.textContent.trim(); return t ? t.slice(0, 3).replace(/[A-Za-z]/g, "a").replace(/[0-9]/g, "9") + "~" : ""; }
+          if (n.nodeType !== 1 || /^(SCRIPT|STYLE|SVG|IMG)$/i.test(n.tagName)) return n.nodeType === 1 ? "<" + n.tagName.toLowerCase() + "/>" : "";
+          var a = n.getAttribute("class") ? ' class="' + n.getAttribute("class") + '"' : "", c = n.getAttribute("colspan") ? ' colspan="' + n.getAttribute("colspan") + '"' : "";
+          return "<" + n.tagName.toLowerCase() + a + c + ">" + Array.prototype.map.call(n.childNodes, function (x) { return sk(x, d + 1); }).join("") + "</" + n.tagName.toLowerCase() + ">";
+        }
+        var out = sk($("#vault"), 0).replace(/<div class="dbg">.*$/s, ""), ta = $("#skelout"); ta.value = out; ta.hidden = false; ta.select();
+        try { navigator.clipboard.writeText(out); $("#skel").textContent = "Copied. Paste it to me"; } catch (e) { $("#skel").textContent = "Select all in the box and copy"; }
+      });
       $("#relock").addEventListener("click", function (e) { e.preventDefault(); try { sessionStorage.removeItem("bk"); localStorage.removeItem("sl-bk"); } catch (x) {} location.reload(); });
     };
     $("#lockform").addEventListener("submit", async function (e) {
