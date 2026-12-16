@@ -155,6 +155,8 @@ Hampta Pass is a guided camping trek from Manali that crosses a 14,065 ft pass b
 
 <div class="callout"><strong>The trek in one line.</strong> Drive to Jobra, walk to Chika the first evening, climb to Balu ka Ghera, cross the pass the next day, then walk down to Chatru and take a vehicle to Chandratal. Five days, four nights in tents, about 27 km.</div>
 
+### Postcards from the Hampta Pass trek
+
 {% include postcards.html label="Postcards from the Hampta Pass trek" items="camp-5.jpg|Orange tents under the peaks;;trek-5.jpg|Summit, with incredible views;;trek-7.jpg|Majestic dogs on the way down;;camp-4.jpg|Rough terrain at about 12,000 ft;;trek-8.jpg|Happy, the hike is nearly over;;camp-6.jpg|The view from the tent door;;trek-3.jpg|The start, us and the top;;camp-13.jpg|Homeland" %}
 
 ### How the three pages fit together
