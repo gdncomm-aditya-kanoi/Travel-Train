@@ -1082,7 +1082,7 @@ html.rm-open { overflow: hidden; }
 .rt-page .rt-art{width:min(40vw,540px);top:0;display:block}
 .rt-page .rt-art img{}
 .rt-page .cb-head p{max-width:min(620px,46%)}
-.rt-days{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;z-index:2000;margin-bottom:10px}
+.rt-days{flex-wrap:wrap;justify-content:flex-start;overflow:visible;z-index:2000;margin-bottom:10px}
 .rt-app{display:grid;grid-template-columns:420px minmax(0,1fr);align-items:start;background:#fff;border:1.5px solid #202354;isolation:isolate}
 .rt-side{padding:18px 20px 22px;border-right:1.5px solid #202354;background:#fffefd;min-height:calc(100vh - 100px)}
 .rt-sh h2{display:flex;align-items:center;gap:10px;font:700 24px "Helvetica Neue",Helvetica,Arial,sans-serif;margin:0 0 2px;color:#000}
@@ -1264,3 +1264,38 @@ html.rm-open { overflow: hidden; }
 .credits-dd > summary:hover h2,.credits-dd > summary:focus-visible h2{text-decoration-color:currentColor}
 .poster-cover figure{margin:0 auto;max-width:560px}
 .poster-cover img{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 8px 28px rgba(32,35,84,.18)}
+
+
+/* Drone checklist: a small drone flies inside the art box only */
+.drone-page .dr-box { height: auto; aspect-ratio: 3 / 2; overflow: hidden; }
+.dr-fly { position: absolute; left: 4%; top: 34%; width: 44%; animation: drwander 18s ease-in-out infinite; will-change: left, top, transform; }
+.dr-svg { width: 100%; height: auto; display: block; overflow: visible; animation: drbob 2.2s ease-in-out infinite; }
+.dr-svg .bl { animation: dspin .16s linear infinite; }
+@keyframes dspin { to { transform: rotate(360deg); } }
+@keyframes drbob { 0%, 100% { transform: translateY(-3px); } 50% { transform: translateY(4px); } }
+@keyframes drwander {
+  0%   { left: 3%;  top: 34%; transform: rotate(-4deg); }
+  20%  { left: 52%; top: 3%;  transform: rotate(6deg); }
+  40%  { left: 54%; top: 46%; transform: rotate(-6deg); }
+  60%  { left: 26%; top: 56%; transform: rotate(5deg); }
+  80%  { left: 6%;  top: 10%; transform: rotate(-5deg); }
+  100% { left: 3%;  top: 34%; transform: rotate(-4deg); }
+}
+@media (prefers-reduced-motion: reduce) { .dr-fly, .dr-svg, .dr-svg .bl { animation: none; } .dr-fly { left: 28%; top: 26%; } }
+
+
+/* Routes page: a tuk-tuk drives and a plane flies inside the art box only */
+.rt-scene { position: absolute; aspect-ratio: 2 / 1; overflow: hidden; }
+.rt-scene .sc-plane { position: absolute; left: 0; top: 14%; fill: #111; transform: rotate(90deg); animation: scplane 16s linear infinite; }
+.rt-scene .sc-trail { position: absolute; left: 0; top: calc(14% + 16px); height: 0; width: 70px; border-top: 2px dashed #aaa; opacity: .7; animation: sctrail 16s linear infinite; }
+.rt-scene .sc-road { position: absolute; left: 0; right: 0; bottom: 14%; height: 3px; opacity: .35; background: repeating-linear-gradient(90deg, #111 0 14px, transparent 14px 28px); animation: scroad .5s linear infinite; }
+.rt-scene .sc-tuk { position: absolute; left: 0; bottom: calc(14% + 2px); width: 26%; animation: sctuk 11s linear infinite; }
+.rt-scene .sc-tuk svg { width: 100%; height: auto; display: block; overflow: visible; }
+.rt-scene .tk-body { animation: scbump .5s ease-in-out infinite; }
+.rt-scene .tk-spin { animation: dspin .6s linear infinite; }
+@keyframes sctuk { from { left: -30%; } to { left: 104%; } }
+@keyframes scplane { 0% { left: -10%; top: 22%; } 50% { top: 8%; } 100% { left: 104%; top: 20%; } }
+@keyframes sctrail { 0% { left: -24%; } 100% { left: 90%; } }
+@keyframes scroad { to { background-position: -28px 0; } }
+@keyframes scbump { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-1.5px); } }
+@media (prefers-reduced-motion: reduce) { .rt-scene .sc-plane, .rt-scene .sc-trail, .rt-scene .sc-tuk, .rt-scene .tk-body, .rt-scene .tk-spin { animation: none; } .rt-scene .sc-plane { left: 60%; } .rt-scene .sc-tuk { left: 30%; } .rt-scene .sc-trail { display: none; } }
