@@ -13,6 +13,70 @@
     var pb = $("#preview"); if (pb) pb.addEventListener("click", function () { try { sessionStorage.setItem("sl-preview", "1"); } catch (e) {} b.hidden = true; });
   }
 
+
+  /* ---- full-screen sheet (menus) and in-app PDF viewer */
+  var sheet = null, lastFocus = null;
+  function closeSheet() { if (sheet) { sheet.remove(); sheet = null; document.documentElement.classList.remove("lock"); if (lastFocus) try { lastFocus.focus(); } catch (e) {} } }
+  function openSheet(title, inner, cls) {
+    closeSheet(); lastFocus = document.activeElement;
+    sheet = document.createElement("div"); sheet.className = "sheet " + (cls || ""); sheet.setAttribute("role", "dialog"); sheet.setAttribute("aria-modal", "true");
+    sheet.innerHTML = '<div class="sheet-bar"><button type="button" class="sheet-x" aria-label="Close">&larr; Close</button><span class="sheet-t">' + esc(title) + '</span><span class="sheet-tools"></span></div><div class="sheet-body"></div>';
+    document.body.appendChild(sheet); document.documentElement.classList.add("lock");
+    $(".sheet-x", sheet).addEventListener("click", closeSheet);
+    if (inner) $(".sheet-body", sheet).innerHTML = inner;
+    return sheet;
+  }
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeSheet(); });
+  document.addEventListener("click", function (e) {
+    var m = e.target.closest && e.target.closest("[data-menu]");
+    if (m && m.tagName === "A") {
+      e.preventDefault();
+      var t = document.getElementById(m.getAttribute("data-menu")); if (!t) return;
+      var card = m.closest(".rc"), name = card && $("h3", card) ? $("h3", card).textContent : "Menu";
+      var sh = openSheet(name, '<div class="rm-card">' + t.innerHTML + "</div>", "menu-sheet");
+      var tt = $(".rm-title", sh); if (tt) tt.remove();
+      return;
+    }
+    var a = e.target.closest && e.target.closest('a[href$=".pdf"]');
+    if (a && !a.hasAttribute("data-enc")) {
+      e.preventDefault();
+      var tl = a.querySelector("b,strong"); openPdf(a.href, tl ? tl.textContent : a.textContent.trim().split("\n")[0] || "Document");
+    }
+  });
+  var pdfLib = null;
+  function loadPdf() {
+    if (!pdfLib) pdfLib = import("./pdfjs/pdf.min.mjs").then(function (m) { m.GlobalWorkerOptions.workerSrc = new URL("./pdfjs/pdf.worker.min.mjs", location.href).href; return m; });
+    return pdfLib;
+  }
+  async function openPdf(src, title) {
+    var sh = openSheet(title, '<p class="muted pdf-msg">Opening...</p>', "pdf-sheet");
+    var tools = $(".sheet-tools", sh);
+    var body = $(".sheet-body", sh), msg = $(".pdf-msg", sh), zoom = 1;
+    try {
+      var data;
+      if (typeof src === "string") { var r = await fetch(src); if (!r.ok) throw 0; data = new Uint8Array(await r.arrayBuffer()); } else data = src;
+      var lib = await loadPdf();
+      var doc = await lib.getDocument({ data: data.slice() }).promise;
+      if (!sheet || sheet !== sh) return;
+      body.innerHTML = ""; var wrap = document.createElement("div"); wrap.className = "pdf-pages"; body.appendChild(wrap);
+      tools.innerHTML = '<button type="button" data-z="-1" aria-label="Zoom out">&minus;</button><button type="button" data-z="1" aria-label="Zoom in">+</button>';
+      tools.addEventListener("click", function (e) {
+        var z = e.target.getAttribute && e.target.getAttribute("data-z"); if (!z) return;
+        zoom = Math.max(1, Math.min(3, zoom + (+z) * 0.5)); wrap.style.width = (zoom * 100) + "%";
+      });
+      var dpr = Math.min(window.devicePixelRatio || 2, 3), w = Math.min(body.clientWidth || 393, 700) * dpr * 1.6;
+      for (var i = 1; i <= doc.numPages; i++) {
+        var pg = await doc.getPage(i), vp0 = pg.getViewport({ scale: 1 }), sc = w / vp0.width, vp = pg.getViewport({ scale: sc });
+        var cv = document.createElement("canvas"); cv.width = vp.width; cv.height = vp.height; wrap.appendChild(cv);
+        await pg.render({ canvasContext: cv.getContext("2d"), viewport: vp }).promise;
+        if (!sheet || sheet !== sh) return;
+      }
+    } catch (err) {
+      body.innerHTML = '<p class="muted" style="padding:20px">Could not open this file. Open it once with signal and it will work offline.</p>';
+    }
+  }
+  window.slOpenPdf = openPdf;
+
   /* ---- time helpers (Sri Lanka time) */
   var TZ = "Asia/Colombo";
   function slNow() {
@@ -185,8 +249,7 @@
           try {
             var r = await fetch(BASE + a.getAttribute("data-enc") + ".enc");
             var pdf = await dec(new Uint8Array(await r.arrayBuffer()), cur);
-            var url = URL.createObjectURL(new Blob([pdf], { type: "application/pdf" }));
-            var w = window.open(url, "_blank"); if (!w) location.href = url;
+            openPdf(pdf, a.textContent.trim() || "Ticket");
           } catch (err) { alert("Could not open the file. Open it once with signal, then it works offline."); }
           a.textContent = old;
         });
