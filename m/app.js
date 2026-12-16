@@ -235,10 +235,10 @@
       var html = new TextDecoder().decode(await dec(b64(DATA), pin));
       var v = $("#vault"); v.innerHTML = html; v.hidden = false; $("#lock").hidden = true; cur = pin;
       $$("img[data-logo]", v).forEach(function (i) { i.src = LOGO; });
-      $$("table", v).forEach(function (t) { try { cardify(t); } catch (e) {} });
+      $$("table", v).forEach(function (t) { var h = t.parentNode; if (!(h.classList && h.classList.contains("table-scroll"))) { var w = document.createElement("div"); w.className = "table-scroll"; h.insertBefore(w, t); w.appendChild(t); } });
       $$("a[href]", v).forEach(function (a) { var h = a.getAttribute("href"); if (/^\/assets\//.test(h)) a.setAttribute("href", ".." + h); });
       $$("img", v).forEach(function (i) { var s = i.getAttribute("src"); if (/^\/assets\//.test(s)) i.setAttribute("src", ".." + s); });
-      try { sessionStorage.setItem("bk", pin); if (keep) localStorage.setItem("sl-bk", JSON.stringify({p: pin, t: Date.now() + 30 * 864e5})); } catch (e) {}
+      try { sessionStorage.setItem("bk", pin); if (keep) localStorage.setItem("sl-bk", JSON.stringify({p: pin, t: Date.now() + 400 * 864e5})); } catch (e) {}
       if (window.L === undefined && navigator.onLine && $("#fl-map")) {
         var l = document.createElement("link"); l.rel = "stylesheet"; l.href = "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"; l.integrity = "sha384-c6Rcwz4e4CITMbu/NBmnNS8yN2sC3cUElMEMfP3vqqKFp7GOYaaBBCqmaWBjmkjb"; l.crossOrigin = "anonymous"; document.head.appendChild(l);
         var s = document.createElement("script"); s.src = "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"; s.integrity = "sha384-NElt3Op+9NBMCYaef5HxeJmU4Xeard/Lku8ek6hoPTvYkQPh3zLIrJP7KiRocsxO"; s.crossOrigin = "anonymous"; s.onload = function () { try { initFlightMap(); } catch (e) {} }; document.head.appendChild(s);

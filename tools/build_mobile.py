@@ -476,10 +476,10 @@ def build_wallet():
 <ul class="plain"><li>Entry tickets at the big sites are paid in cash (LKR), so carry small notes.</li><li>Tuk-tuk and market prices are cash only. Agree the price before you get in.</li><li>Cards work in most cafés and hotels, and the shop adds its own margin.</li><li>The rate here is the mid-market rate. Banks and card terminals add 2 to 4%.</li></ul>"""
     body = [hero("Sri Lanka 2027", "Wallet", "Tickets and documents, money and the guides, all in one place for when you are out."),
             '<nav class="seg" aria-label="Wallet"><a href="#tickets" data-t="tickets">Tickets</a><a href="#money" data-t="money">Money</a><a href="#guides" data-t="guides">Guides</a></nav>',
-            '<section id="tickets" class="wtab"><h2>Tickets and documents</h2><p class="muted">Locked with the same password as the website. Once opened here they work without signal.</p>'
+            '<section id="tickets" class="wtab"><h2>Tickets and documents</h2><p class="muted">Enter the website password once. This phone remembers it, so it opens by itself after that, and works without signal.</p>'
             '<div id="lock" class="lockcard"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p>This page is locked.</p>'
             '<form id="lockform" autocomplete="off"><input id="pin" type="password" inputmode="numeric" placeholder="Password" aria-label="Password"><button type="submit" class="btn">Unlock</button></form>'
-            '<label class="rem"><input type="checkbox" id="remember"> Keep it unlocked on this phone</label><p id="lockerr" class="err" role="alert"></p></div>'
+            '<label class="rem"><input type="checkbox" id="remember" checked> Remember it on this phone</label><p id="lockerr" class="err" role="alert"></p></div>'
             '<div id="vault" class="vault" hidden></div></section>',
             '<section id="money" class="wtab" hidden><h2>Currency</h2>%s</section>' % fx,
             '<section id="guides" class="wtab" hidden><h2>Guides and files</h2><div class="guides">%s'
