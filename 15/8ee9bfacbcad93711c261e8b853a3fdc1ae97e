@@ -1,0 +1,55 @@
+m/activities.html
+  s_751a42cb704e0d::t_b6b16263dd54ff 32
+m/app.css
+  s_751a42cb704e0d::t_42748a0ba66200 262-359
+m/app.js
+  s_751a42cb704e0d::t_1f387812137c3a 16-79,252
+m/day-1.html
+  s_751a42cb704e0d::t_e00b2838512df4 32,34
+m/day-2.html
+  s_751a42cb704e0d::t_d9cb213a77d842 32,34
+m/day-3.html
+  s_751a42cb704e0d::t_7f9d345577e63a 32
+m/day-4.html
+  s_751a42cb704e0d::t_a3b0ddde2df327 32,34
+m/day-5.html
+  s_751a42cb704e0d::t_49921a5d51e7d4 32,34
+m/day-6.html
+  s_751a42cb704e0d::t_0505875a037f30 32,34
+m/day-7.html
+  s_751a42cb704e0d::t_a0c1205f5d600f 32,34
+m/day-8.html
+  s_751a42cb704e0d::t_76eaacab20b859 32,34
+m/day-9.html
+  s_751a42cb704e0d::t_4314961ed3d6d3 32,34
+m/drone.html
+  s_751a42cb704e0d::t_f7332a6cc8c20a 32
+m/eat.html
+  s_751a42cb704e0d::t_7b190fed4a2b90 39-51,63
+m/pdfjs/pdf.min.mjs
+  s_751a42cb704e0d::t_760ece421df251 1-21
+m/pdfjs/pdf.worker.min.mjs
+  s_751a42cb704e0d::t_9ac215a6c32e40 1-21
+m/precache.json
+  s_751a42cb704e0d::t_ed1c7699b4acb4 2
+m/sw.js
+  s_751a42cb704e0d::t_a952c2042b7c26 2-3
+tools/build_mobile.py
+  s_751a42cb704e0d::t_7af9fad146111b 224,265,314,331-333,337,343,357,562
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "158ee9bfacbcad93711c261e8b853a3fdc1ae97e",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
