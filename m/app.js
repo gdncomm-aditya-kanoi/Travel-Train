@@ -215,17 +215,30 @@
       var key = await crypto.subtle.deriveKey({ name: "PBKDF2", salt: salt, iterations: 600000, hash: "SHA-256" }, km, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
       return new Uint8Array(await crypto.subtle.decrypt({ name: "AES-GCM", iv: iv }, key, ct));
     };
+    /* every table becomes clean cards: title, money boxes, notes, buttons */
     var cardify = function (tbl) {
-      var heads = $$("thead th", tbl).map(function (t) { return t.textContent.trim(); }), wrap = document.createElement("div"); wrap.className = "cards";
+      var heads = [];
+      $$("thead th", tbl).forEach(function (th) { var n = +(th.getAttribute("colspan") || 1); for (var k = 0; k < n; k++) heads.push(th.textContent.trim()); });
+      var wrap = document.createElement("div"); wrap.className = "cards";
       $$("tbody tr", tbl).forEach(function (tr) {
         var tds = $$("td", tr); if (!tds.length) return;
         if (tr.classList.contains("band") || tds.length === 1) { var bh = document.createElement("h4"); bh.className = "bandh"; bh.textContent = tds[0].textContent.trim(); wrap.appendChild(bh); return; }
         var card = document.createElement("div"); card.className = "rowcard " + (tr.className || "");
         var t = document.createElement("div"); t.className = "rc-t"; t.innerHTML = tds[0].innerHTML; card.appendChild(t);
-        tds.slice(1).forEach(function (td, i) {
-          if (!td.textContent.trim() && !td.querySelector("a,img")) return;
-          var f = document.createElement("div"); f.className = "rc-f"; f.innerHTML = '<span class="k">' + esc(heads[i + 1] || "") + '</span><span class="v">' + td.innerHTML + "</span>"; card.appendChild(f);
+        var col = +(tds[0].getAttribute("colspan") || 1), money = document.createElement("div"), rows = document.createElement("div"), acts = document.createElement("div");
+        money.className = "mgrid"; rows.className = "rc-rows"; acts.className = "rc-acts";
+        tds.slice(1).forEach(function (td) {
+          var label = heads[col] || ""; col += +(td.getAttribute("colspan") || 1);
+          var txt = td.textContent.trim(), links = $$("a", td);
+          if (!txt || /^[-–—]$/.test(txt)) return;
+          if (links.length && links[0].textContent.trim() === txt) { links.forEach(function (a) { a.classList.add("bp-btn"); acts.appendChild(a); }); return; }
+          var f = document.createElement("div");
+          if (td.classList.contains("num") || /^[\u2212-]?\u20b9/.test(txt)) { f.className = "mf"; f.innerHTML = '<span class="k">' + esc(label) + '</span><span class="v">' + td.innerHTML + "</span>"; money.appendChild(f); }
+          else { f.className = "rc-f"; f.innerHTML = (label ? '<span class="k">' + esc(label) + "</span>" : "") + '<span class="v">' + td.innerHTML + "</span>"; rows.appendChild(f); }
         });
+        if (money.children.length) { money.classList.add("m" + Math.min(money.children.length, 4)); card.appendChild(money); }
+        if (rows.children.length) card.appendChild(rows);
+        if (acts.children.length) card.appendChild(acts);
         wrap.appendChild(card);
       });
       var holder = tbl.parentNode; if (holder.classList && holder.classList.contains("table-scroll")) { holder.parentNode.replaceChild(wrap, holder); } else { holder.replaceChild(wrap, tbl); }
@@ -235,7 +248,8 @@
       var html = new TextDecoder().decode(await dec(b64(DATA), pin));
       var v = $("#vault"); v.innerHTML = html; v.hidden = false; $("#lock").hidden = true; cur = pin;
       $$("img[data-logo]", v).forEach(function (i) { i.src = LOGO; });
-      $$("table", v).forEach(function (t) { var h = t.parentNode; if (!(h.classList && h.classList.contains("table-scroll"))) { var w = document.createElement("div"); w.className = "table-scroll"; h.insertBefore(w, t); w.appendChild(t); } });
+      $$("table", v).forEach(function (t) { try { cardify(t); } catch (e) {} });
+      $$("a[href]", v).forEach(function (a) { if (/^\/plans\//.test(a.getAttribute("href"))) { var pp = a.closest("p") || a; pp.hidden = true; } });
       $$("a[href]", v).forEach(function (a) { var h = a.getAttribute("href"); if (/^\/assets\//.test(h)) a.setAttribute("href", ".." + h); });
       $$("img", v).forEach(function (i) { var s = i.getAttribute("src"); if (/^\/assets\//.test(s)) i.setAttribute("src", ".." + s); });
       try { sessionStorage.setItem("bk", pin); if (keep) localStorage.setItem("sl-bk", JSON.stringify({p: pin, t: Date.now() + 400 * 864e5})); } catch (e) {}
@@ -256,19 +270,6 @@
         });
       });
       var lk = document.createElement("p"); lk.className = "muted"; lk.innerHTML = '<a href="#" id="relock">Lock this page</a>'; v.appendChild(lk);
-      var dbg = document.createElement("div"); dbg.className = "dbg";
-      dbg.innerHTML = '<button type="button" class="btn ghost" id="skel">Copy layout (no personal text)</button><textarea id="skelout" readonly hidden rows="6"></textarea>';
-      v.appendChild(dbg);
-      $("#skel").addEventListener("click", function () {
-        function sk(n, d) {
-          if (n.nodeType === 3) { var t = n.textContent.trim(); return t ? t.slice(0, 3).replace(/[A-Za-z]/g, "a").replace(/[0-9]/g, "9") + "~" : ""; }
-          if (n.nodeType !== 1 || /^(SCRIPT|STYLE|SVG|IMG)$/i.test(n.tagName)) return n.nodeType === 1 ? "<" + n.tagName.toLowerCase() + "/>" : "";
-          var a = n.getAttribute("class") ? ' class="' + n.getAttribute("class") + '"' : "", c = n.getAttribute("colspan") ? ' colspan="' + n.getAttribute("colspan") + '"' : "";
-          return "<" + n.tagName.toLowerCase() + a + c + ">" + Array.prototype.map.call(n.childNodes, function (x) { return sk(x, d + 1); }).join("") + "</" + n.tagName.toLowerCase() + ">";
-        }
-        var out = sk($("#vault"), 0).replace(/<div class="dbg">.*$/s, ""), ta = $("#skelout"); ta.value = out; ta.hidden = false; ta.select();
-        try { navigator.clipboard.writeText(out); $("#skel").textContent = "Copied. Paste it to me"; } catch (e) { $("#skel").textContent = "Select all in the box and copy"; }
-      });
       $("#relock").addEventListener("click", function (e) { e.preventDefault(); try { sessionStorage.removeItem("bk"); localStorage.removeItem("sl-bk"); } catch (x) {} location.reload(); });
     };
     $("#lockform").addEventListener("submit", async function (e) {
