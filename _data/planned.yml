@@ -19,6 +19,7 @@
   region: "Abroad"
   url: "/plans/sri-lanka/"
   button: "View plan"
+  when: "13 to 21 March 2027"
   stops: ["Colombo", "Sigiriya", "Kandy", "Ella", "Yala", "Mirissa", "Galle"]
 - title: "Himachal Hill Villages"
   region: "Himachal Pradesh"

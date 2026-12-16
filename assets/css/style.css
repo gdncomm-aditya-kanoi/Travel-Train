@@ -1283,19 +1283,30 @@ html.rm-open { overflow: hidden; }
 }
 @media (prefers-reduced-motion: reduce) { .dr-fly, .dr-svg, .dr-svg .bl { animation: none; } .dr-fly { left: 28%; top: 26%; } }
 
+/* Routes page: the ink vehicles roll slowly through the art box, a compass sways above */
+.rt-scene { position: absolute; aspect-ratio: 2 / 1; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); }
+.rt-scene .sc-track { position: absolute; left: 0; bottom: 8%; height: 50%; display: flex; width: max-content; animation: sc-roll 48s linear infinite; }
+.rt-scene .sc-set { display: flex; height: 100%; flex: none; }
+.rt-scene .sc-set img { height: 100%; width: auto; margin-right: 12%; flex: none; }
+.rt-scene .sc-compass { position: absolute; right: 9%; top: 9%; width: 10%; height: auto; opacity: .85; animation: sc-sway 7s ease-in-out infinite; transform-origin: 50% 50%; }
+@keyframes sc-roll { to { transform: translateX(-50%); } }
+@keyframes sc-sway { 0%, 100% { transform: rotate(-14deg); } 50% { transform: rotate(14deg); } }
+@media (prefers-reduced-motion: reduce) { .rt-scene .sc-track, .rt-scene .sc-compass { animation: none; } }
 
-/* Routes page: a tuk-tuk drives and a plane flies inside the art box only */
-.rt-scene { position: absolute; aspect-ratio: 2 / 1; overflow: hidden; }
-.rt-scene .sc-plane { position: absolute; left: 0; top: 14%; fill: #111; transform: rotate(90deg); animation: scplane 16s linear infinite; }
-.rt-scene .sc-trail { position: absolute; left: 0; top: calc(14% + 16px); height: 0; width: 70px; border-top: 2px dashed #aaa; opacity: .7; animation: sctrail 16s linear infinite; }
-.rt-scene .sc-road { position: absolute; left: 0; right: 0; bottom: 14%; height: 3px; opacity: .35; background: repeating-linear-gradient(90deg, #111 0 14px, transparent 14px 28px); animation: scroad .5s linear infinite; }
-.rt-scene .sc-tuk { position: absolute; left: 0; bottom: calc(14% + 2px); width: 26%; animation: sctuk 11s linear infinite; }
-.rt-scene .sc-tuk svg { width: 100%; height: auto; display: block; overflow: visible; }
-.rt-scene .tk-body { animation: scbump .5s ease-in-out infinite; }
-.rt-scene .tk-spin { animation: dspin .6s linear infinite; }
-@keyframes sctuk { from { left: -30%; } to { left: 104%; } }
-@keyframes scplane { 0% { left: -10%; top: 22%; } 50% { top: 8%; } 100% { left: 104%; top: 20%; } }
-@keyframes sctrail { 0% { left: -24%; } 100% { left: 90%; } }
-@keyframes scroad { to { background-position: -28px 0; } }
-@keyframes scbump { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-1.5px); } }
-@media (prefers-reduced-motion: reduce) { .rt-scene .sc-plane, .rt-scene .sc-trail, .rt-scene .sc-tuk, .rt-scene .tk-body, .rt-scene .tk-spin { animation: none; } .rt-scene .sc-plane { left: 60%; } .rt-scene .sc-tuk { left: 30%; } .rt-scene .sc-trail { display: none; } }
+
+/* Planned for 2027 as a table, with a Page button column */
+.planned-table { width: 100%; min-width: 640px; border-collapse: collapse; margin-top: 28px; font-size: 15px; border-top: 1px solid var(--rule); }
+.planned-table th { text-align: left; font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); padding: 14px 16px 12px 0; border-bottom: 1.5px solid var(--navy); }
+.planned-table td { padding: 20px 16px 20px 0; border-bottom: 1px dashed var(--rule); vertical-align: middle; color: var(--navy); }
+.planned-table tbody tr:hover td { background: rgba(31, 58, 154, .04); }
+.pt-num { width: 56px; font-family: var(--serif); font-size: 24px; color: var(--ink); }
+.pt-trip { min-width: 200px; }
+.pt-trip .planned-region { display: block; margin-bottom: 4px; }
+.pt-trip strong { font-family: var(--serif); font-size: 21px; font-weight: 500; line-height: 1.2; }
+.pt-route { line-height: 1.5; }
+.pt-opt { display: block; }
+.pt-when { white-space: nowrap; }
+.pt-muted, .pt-soon { color: var(--muted); font-size: 14px; }
+.pt-page { width: 150px; white-space: nowrap; }
+.pt-btn { display: inline-flex; align-items: center; gap: 6px; padding: 9px 16px; border-radius: 999px; background: var(--ink); color: #fff; font-weight: 600; font-size: 14px; text-decoration: none; transition: background .12s, transform .12s; }
+.pt-btn:hover, .pt-btn:focus-visible { background: var(--navy); color: #fff; transform: translateY(-1px); }
