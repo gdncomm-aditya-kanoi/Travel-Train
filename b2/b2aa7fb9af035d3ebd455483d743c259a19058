@@ -1,0 +1,27 @@
+assets/css/style.css
+  s_751a42cb704e0d::t_26ab554c2751d5 1313-1321
+plans/sri-lanka-day-5.html
+  s_751a42cb704e0d::t_11af7cb041997a 39-40
+plans/sri-lanka-nine-arch-bridge.html
+  s_751a42cb704e0d::t_c79391a8d57fba 1-69
+plans/sri-lanka-restaurants.html
+  s_751a42cb704e0d::t_e78c8e181053b3 78
+plans/sri-lanka.html
+  s_751a42cb704e0d::t_f87b39f6a9ed14 40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "b2b2aa7fb9af035d3ebd455483d743c259a19058",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
