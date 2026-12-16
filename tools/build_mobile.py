@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Build the separate iPhone version of the Sri Lanka plan into /m/.
+"""Build the separate iPhone app version of the Sri Lanka plan into /m/.
 
-Reads the desktop pages (plans/sri-lanka*.html) and writes plain static pages.
-The desktop files are never changed and nothing on the desktop site links here.
+Reads the desktop pages (plans/sri-lanka*.html, _data/*.json) and writes plain static pages
+in the same look as the Restaurants, Drone and Routes pages. The desktop files are never changed
+and nothing on the desktop site links here.
 Run:  python3 tools/build_mobile.py
 """
 import re, json, hashlib, datetime
@@ -15,6 +16,9 @@ OUT = ROOT / "m"
 OUT.mkdir(exist_ok=True)
 START = datetime.date(2027, 3, 13)
 IMAGES = set()
+ROUTES = json.loads((ROOT / "_data" / "routes.json").read_text(encoding="utf-8"))
+REMINDERS = json.loads((ROOT / "_data" / "reminders.json").read_text(encoding="utf-8"))
+RATES_FALLBACK = {"USD": 1, "INR": 92.08, "LKR": 333.21, "asof": "16 Dec 2026"}
 
 
 # ---------------------------------------------------------------- helpers
@@ -45,15 +49,12 @@ def frag(s):
     return LH.fragment_fromstring("<div>%s</div>" % s)
 
 
-def unwrap(a):
-    parent = a.getparent()
-    if parent is None:
-        return
-    prev = a.getprevious()
-    txt = a.text or ""
-    for c in list(a):
-        pass
-    a.drop_tag()
+def esc(s):
+    return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def text(el):
+    return re.sub(r"\s+", " ", "".join(el.itertext())).strip()
 
 
 def fix_path(p):
@@ -64,29 +65,33 @@ def fix_path(p):
         return ".." + p
     m = re.match(r"^/plans/sri-lanka/day-(\d)/?(#.*)?$", p)
     if m:
-        return "day-%s.html" % m.group(1)
-    if re.match(r"^/plans/sri-lanka/restaurants/?", p):
-        return "eat.html"
+        return "day-%s.html%s" % (m.group(1), m.group(2) or "")
+    m = re.match(r"^/plans/sri-lanka/restaurants/?(#.*)?$", p)
+    if m:
+        return "eat.html%s" % (m.group(1) or "")
+    for page, out in (("activities", "activities.html"), ("drone", "drone.html"), ("reminders", "reminders.html"),
+                      ("routes", "routes.html"), ("bookings", "wallet.html#tickets")):
+        if re.match(r"^/plans/sri-lanka/%s/?$" % page, p):
+            return out
     if re.match(r"^/plans/sri-lanka/?$", p):
-        return "more.html"
+        return "info.html"
     return None
 
 
 def clean(el, keep_h2=False):
-    """Make a fragment safe and local: no svg, desktop links unwrapped, paths fixed."""
-    for bad in el.xpath(".//svg | .//script | .//style | .//button | .//template | .//iframe"):
+    """Make a fragment safe and local: no scripts/buttons, desktop links fixed, paths fixed."""
+    for bad in el.xpath(".//svg[not(ancestor::span[contains(@class,'rc-tag')])] | .//script | .//style | .//button | .//template | .//iframe | .//form"):
         bad.drop_tree()
     for a in el.xpath(".//a[@href]"):
         h = a.get("href")
         if h.startswith("#"):
-            a.drop_tag()
             continue
         n = fix_path(h)
         if n is None:
             a.drop_tag()
         else:
             a.set("href", n)
-            if n.startswith("http"):
+            if n.startswith("http") or n.endswith(".pdf") or n.endswith(".ics"):
                 a.set("target", "_blank"); a.set("rel", "noopener")
     for img in el.xpath(".//img"):
         src = img.get("src") or ""
@@ -106,13 +111,15 @@ def clean(el, keep_h2=False):
 def cards_from_tables(el):
     """Turn every table into stacked cards that read well on a phone."""
     for tbl in el.xpath(".//table"):
-        heads = [re.sub(r"\s+", " ", "".join(th.itertext())).strip() for th in tbl.xpath(".//thead//th")]
+        heads = [text(th) for th in tbl.xpath(".//thead//th")]
         wrap = LH.fragment_fromstring('<div class="cards"></div>')
         for tr in tbl.xpath(".//tbody/tr"):
             tds = tr.xpath("./td")
             if not tds:
                 continue
             card = LH.fragment_fromstring('<div class="rowcard"></div>')
+            if tr.get("class"):
+                card.set("class", "rowcard " + tr.get("class"))
             t = LH.fragment_fromstring('<div class="rc-t"></div>')
             t.text = tds[0].text
             for c in tds[0]:
@@ -120,7 +127,8 @@ def cards_from_tables(el):
             card.append(t)
             for i, td in enumerate(tds[1:], 1):
                 txt = "".join(td.itertext()).strip()
-                if not txt or txt in ("-", "–", "—"):
+                has_inp = bool(td.xpath(".//input"))
+                if (not txt and not has_inp) or txt in ("-", "–", "—"):
                     continue
                 f = LH.fragment_fromstring('<div class="rc-f"></div>')
                 k = LH.fragment_fromstring('<span class="k"></span>')
@@ -143,34 +151,31 @@ def tidy(html_str, keep_h2=False):
     el = frag(html_str)
     clean(el, keep_h2)
     cards_from_tables(el)
-    for node in el.iter():
-        if node.tag in ("table", "div", "span", "p", "ul", "li", "h3", "h4", "strong", "a", "img", "figure", "figcaption", "article", "header", "ol", "details", "summary", "dl", "dt", "dd", "small", "b", "em", "i", "br", "button", "section", "nav"):
-            pass
     return inner(el)
 
 
-def esc(s):
-    return (s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;"))
-
-
-def text(el):
-    return re.sub(r"\s+", " ", "".join(el.itertext())).strip()
+def maps_q(q):
+    return "https://www.google.com/maps/search/?api=1&query=" + q.replace(" ", "+")
 
 
 # ---------------------------------------------------------------- shell
-NAV = [("index.html", "Home", '<path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/>'),
-       ("eat.html", "Eat", '<path d="M7 3v8M4 3v5a3 3 0 0 0 6 0V3M7 11v10M17 3c-2 2-3 5-3 8h3v10"/>'),
-       ("more.html", "Info", '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>')]
+ICONS = {
+    "today": '<path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/>',
+    "days": '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+    "eat": '<path d="M7 3v8M4 3v5a3 3 0 0 0 6 0V3M7 11v10M17 3c-2 2-3 5-3 8h3v10"/>',
+    "wallet": '<rect x="3" y="6" width="18" height="14" rx="2"/><path d="M3 10h18M16 15h2"/>',
+    "more": '<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>',
+}
+TABS = [("index.html", "Today", "today"), ("days.html", "Days", "days"), ("eat.html", "Eat", "eat"),
+        ("wallet.html", "Wallet", "wallet"), ("more.html", "More", "more")]
 
 
-def shell(title, body, active, day_nav=None, desc=""):
-    tabs = "".join(
-        '<a href="%s"%s><svg viewBox="0 0 24 24" aria-hidden="true">%s</svg><span>%s</span></a>'
-        % (h, ' aria-current="page"' if h == active else "", ic, lbl) for h, lbl, ic in NAV)
-    chips = ""
-    if day_nav:
-        chips = '<nav class="chips" aria-label="Days">' + "".join(
-            '<a href="day-%d.html"%s>%d</a>' % (d, ' aria-current="page"' if d == day_nav else "", d) for d in range(1, 10)) + "</nav>"
+def shell(title, body, tab, desc="", back=None, extra_head="", bodycls=""):
+    tabs = "".join('<a href="%s"%s><svg viewBox="0 0 24 24" aria-hidden="true">%s</svg><span>%s</span></a>'
+                   % (h, ' aria-current="page"' if h == tab else "", ICONS[ic], lbl) for h, lbl, ic in TABS)
+    topbar = ""
+    if back:
+        topbar = '<a class="back" href="%s"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>%s</a>' % back
     return """<!doctype html>
 <html lang="en">
 <head>
@@ -189,16 +194,16 @@ def shell(title, body, active, day_nav=None, desc=""):
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" href="icon-192.png">
 <link rel="stylesheet" href="app.css">
-</head>
-<body>
+%(extra_head)s</head>
+<body class="%(bodycls)s">
 <div class="deskblock" hidden>
 <div><h1>This is the phone version</h1>
 <p>Open this link on your iPhone. On a computer, use the full site.</p>
 <p><a class="btn" href="../plans/sri-lanka/">Open the full site</a></p>
-<p><button type="button" id="preview">Preview here anyway</button></p></div>
+<p><button type="button" id="preview" class="btn ghost">Preview here anyway</button></p></div>
 </div>
 <div class="app">
-%(chips)s
+%(topbar)s
 <main>
 %(body)s
 </main>
@@ -207,11 +212,25 @@ def shell(title, body, active, day_nav=None, desc=""):
 <script src="app.js"></script>
 </body>
 </html>
-""" % dict(title=esc(title), desc=esc(desc), body=body, tabs=tabs, chips=chips)
+""" % dict(title=esc(title), desc=esc(desc), body=body, tabs=tabs, topbar=topbar, extra_head=extra_head, bodycls=bodycls)
+
+
+def hero(kick, title, sub="", extra=""):
+    return ('<header class="hero"><p class="kick">%s</p><h1>%s</h1>%s%s</header>'
+            % (kick, title, ('<p class="sub">%s</p>' % sub) if sub else "", extra))
+
+
+def jump(items):
+    return '<nav class="jump" aria-label="Sections">' + "".join('<a href="#%s">%s</a>' % (i, esc(t)) for i, t in items) + "</nav>"
 
 
 # ---------------------------------------------------------------- day pages
 DAYS = []
+LEG = {"train": "Train", "tuk": "Tuk-tuk", "walk": "Walk", "cab": "Cab", "bus": "Bus", "start": "Start"}
+
+
+def day_route(n):
+    return ROUTES["days"][n - 1]
 
 
 def parse_day(n):
@@ -229,12 +248,13 @@ def parse_day(n):
 def build_day(n):
     raw, info = parse_day(n)
     DAYS.append(info)
+    r = day_route(n)
     parts = []
-    # hero
-    route = ' <span class="ar">to</span> '.join(esc(s) for s in info["stops"])
-    parts.append('<header class="hero"><p class="kick">Day %d · %s</p><h1>%s</h1><p class="route">%s</p><p class="muted">%s</p></header>'
-                 % (n, info["date"].strftime("%a %d %b"), esc(info["short"]), route, esc(info["meta"])))
-    # posters
+    route = ' <span class="ar">&rarr;</span> '.join(esc(s) for s in info["stops"])
+    parts.append(hero("Day %d of 9 · %s" % (n, info["date"].strftime("%a %d %b")), esc(info["short"]), route,
+                      ('<p class="meta">%s</p>' % esc(info["meta"])) if info["meta"] else ""))
+    parts.append('<div class="actions"><a class="act primary" href="%s" target="_blank" rel="noopener">Open live route</a>'
+                 '<a class="act" href="routes.html#day-%d">Stops and times</a><a class="act" href="#eat">Where we eat</a></div>' % (esc(r["gmaps"]), n))
     posters = re.findall(r'<figure class="trip-logo"><img src="([^"]+)" alt="([^"]*)"', raw)
     if posters:
         figs = ""
@@ -243,142 +263,293 @@ def build_day(n):
             IMAGES.add(p.split("?")[0])
             figs += '<a href="%s" target="_blank" rel="noopener"><img src="%s" alt="%s" loading="lazy"></a>' % (p, p, alt)
         parts.append('<div class="posters">%s</div>' % figs)
-    # weather
     w = re.search(r'<p class="day-weather">(.*?)</p>', raw, re.S)
     if w:
         parts.append('<p class="weather">%s</p>' % tidy('<p>' + w.group(1) + '</p>').replace("<p>", "").replace("</p>", ""))
-    # timeline
     tl = ""
     for sid, body in all_sections(raw):
         if sid != "times":
             continue
         t = frag(body)
-        heads = [text(h).lower() for h in t.xpath(".//table[contains(@class,'tl-times')]//th")]
         rows = []
         for tr in t.xpath(".//table[contains(@class,'tl-times')]//tbody/tr"):
             tds = tr.xpath("./td")
             if len(tds) < 2:
                 continue
             clean(tr)
-            def cell(i):
-                return inner(tds[i]) if i < len(tds) else ""
+            cell = lambda i: inner(tds[i]) if i < len(tds) else ""
             rows.append((cell(0), cell(1), cell(2) if len(tds) > 2 else "", cell(3) if len(tds) > 3 else ""))
         if rows:
             tl = '<ol class="timeline">' + "".join(
                 '<li><div class="tm">%s</div><div class="tb"><h3>%s</h3>%s%s</div></li>' % (
                     a, b, ('<p class="du">%s</p>' % c) if text(frag(c)) else "", ('<p class="nt">%s</p>' % d) if text(frag(d)) else "")
                 for a, b, c, d in rows) + "</ol>"
-    parts.append('<section><h2>The day</h2>%s</section>' % tl)
-    # about
+    parts.append('<section id="plan"><h2>The day</h2>%s</section>' % tl)
     a = re.search(r'<div class="about-text">(.*?)</div>', raw, re.S)
     if a:
-        parts.append('<section><h2>About</h2>%s</section>' % tidy(a.group(1)))
-    # map
+        parts.append('<section id="about"><h2>About</h2>%s</section>' % tidy(a.group(1)))
     mp = re.search(r'<div class="day-maps">(.*?)</div>', raw, re.S)
     if mp:
-        img = re.search(r'<img src="([^"]+)"', mp.group(1))
-        mimg = fix_path(img.group(1)); IMAGES.add(mimg)
+        imgs = re.findall(r'<img src="([^"]+)"', mp.group(1))
+        figs = ""
+        for src in imgs:
+            mimg = fix_path(src); IMAGES.add(mimg)
+            figs += '<a class="map" href="%s" target="_blank" rel="noopener"><img src="%s" alt="Map of day %d" loading="lazy"></a>' % (mimg, mimg, n)
         key = re.search(r'<ul class="mkey">(.*?)</ul>', section(raw, "map"), re.S)
         small = re.search(r'<p class="small">(.*?)</p>', section(raw, "map"), re.S)
-        parts.append('<section><h2>Map</h2><a class="map" href="%s" target="_blank" rel="noopener"><img src="%s" alt="Map of day %d" loading="lazy"></a><p class="muted">Tap the map for the full size, then pinch to zoom.</p>%s%s</section>'
-                     % (mimg, mimg, n, ('<p class="muted">%s</p>' % tidy('<p>' + small.group(1) + '</p>').replace("<p>", "").replace("</p>", "")) if small else "",
+        parts.append('<section id="map"><h2>Map</h2>%s<p class="muted">Tap a map for the full size, then pinch to zoom.</p>%s%s</section>'
+                     % (figs, ('<p class="muted">%s</p>' % tidy('<p>' + small.group(1) + '</p>').replace("<p>", "").replace("</p>", "")) if small else "",
                         ('<details class="key"><summary>Map key</summary><ul>%s</ul></details>' % tidy('<ul>' + key.group(1) + '</ul>').replace("<ul>", "").replace("</ul>", "")) if key else ""))
-    # places, tickets, eat and any other sections
     skip = {"glance", "times", "about", "map", "credits", "sigiriya-3d"}
-    titles = {"places": "The places", "tickets": "Entry charges and tickets", "eat": "Where we eat"}
+    titles = {"places": "The places", "tickets": "Entry charges and tickets", "eat": "Where we eat", "nine-arch": "Nine Arch Bridge"}
+    jumps = [("plan", "Plan")]
+    if mp:
+        jumps.append(("map", "Map"))
     for sid, body in all_sections(raw):
         if sid in skip:
             continue
         h2 = re.search(r"<h2[^>]*>(.*?)</h2>", body, re.S)
         title = re.sub(r"<[^>]+>", "", h2.group(1)).strip() if h2 else titles.get(sid, sid)
         parts.append('<section id="%s"><h2>%s</h2>%s</section>' % (sid, esc(title), tidy(body)))
-    # credits
+        jumps.append((sid, {"nine-arch": "Bridge", "tickets": "Tickets", "places": "Places", "eat": "Eat"}.get(sid, title.split(":")[0][:14])))
     cr = section(raw, "credits")
     if cr:
         parts.append('<details class="credits"><summary>Photo credits</summary>%s</details>' % tidy(cr))
-    # prev / next
     pn = '<nav class="pn">'
     pn += ('<a href="day-%d.html">&larr; Day %d</a>' % (n - 1, n - 1)) if n > 1 else "<span></span>"
     pn += ('<a href="day-%d.html">Day %d &rarr;</a>' % (n + 1, n + 1)) if n < 9 else "<span></span>"
     pn += "</nav>"
     parts.append(pn)
+    parts.insert(1, '<nav class="dchips" aria-label="Days">' + "".join(
+        '<a href="day-%d.html"%s>%d</a>' % (d, ' aria-current="page"' if d == n else "", d) for d in range(1, 10)) + "</nav>")
+    parts.insert(2, jump(jumps))
     (OUT / ("day-%d.html" % n)).write_text(
-        shell("Day %d · %s" % (n, info["short"]), "\n".join(parts), "index.html", day_nav=n, desc=info["lede"]), encoding="utf-8")
+        shell("Day %d · %s" % (n, info["short"]), "\n".join(parts), "days.html", desc=info["lede"], back=("days.html", "Days")), encoding="utf-8")
 
 
-# ---------------------------------------------------------------- eat page
+# ---------------------------------------------------------------- card pages (eat, activities, drone)
+def card_html(card, templates):
+    btn = re.search(r'data-menu="([^"]+)"', card)
+    menu = templates.get(btn.group(1)) if btn else None
+    card = re.sub(r"<button.*?</button>", "", card, flags=re.S)
+    tid = re.search(r'id="([^"]+)"', card)
+    h = tidy(card)
+    h = re.sub(r"^<article[^>]*>|</article>$", "", h.strip())
+    if menu:
+        h += '<details class="menu"><summary>Open the menu</summary>%s</details>' % tidy(menu, keep_h2=True)
+    return '<article class="rc"%s>%s</article>' % ((' id="%s"' % tid.group(1)) if tid else "", h)
+
+
 def build_eat():
     raw = read("sri-lanka-restaurants.html")
     templates = dict(re.findall(r'<template id="([^"]+)">(.*?)</template>', raw, re.S))
     cities = re.findall(r'<section id="([^"]+)" class="cb-city">\s*<h2>(.*?)</h2>(.*?)</section>', raw, re.S)
-    chips = '<nav class="jump">' + "".join('<a href="#%s">%s</a>' % (cid, esc(t.title())) for cid, t, _ in cities) + "</nav>"
-    body = ['<header class="hero"><p class="kick">Sri Lanka 2027</p><h1>Where we eat</h1><p class="muted">We are all vegetarian. Prices are in LKR with INR, at 1 INR = 3.56 LKR. Tap Menu on a card for the full menu.</p></header>', chips]
+    body = [hero("Sri Lanka 2027", "Where we eat", "We are all vegetarian. Prices in LKR with INR, at 1 INR = 3.56 LKR. Open the menu from a card."),
+            '<div class="search"><input id="q" type="search" placeholder="Search a place, dish or town" aria-label="Search restaurants" autocomplete="off"><p class="muted" id="qn"></p></div>',
+            jump([(c, t.title()) for c, t, _ in cities])]
     for cid, title, inner_html in cities:
-        cards = []
-        for m in re.finditer(r'<article class="rc"[^>]*>.*?</article>', inner_html, re.S):
-            card = m.group(0)
-            btn = re.search(r'data-menu="([^"]+)"', card)
-            menu = templates.get(btn.group(1)) if btn else None
-            card = re.sub(r"<button.*?</button>", "", card, flags=re.S)
-            card = re.sub(r'<div class="rc-actions">(.*?)</div>', lambda mm: '<div class="rc-actions">%s</div>' % mm.group(1), card, flags=re.S)
-            tid = re.search(r'id="([^"]+)"', card).group(1)
-            h = tidy(card)
-            if menu:
-                h = h.replace('</article>', '')
-                h = re.sub(r"</div>\s*$", "", h) if False else h
-                h += '<details class="menu"><summary>Menu</summary>%s</details>' % tidy(menu, keep_h2=True)
-            cards.append('<article class="rest" id="%s">%s</article>' % (tid, re.sub(r"^<article[^>]*>|</article>$", "", h.strip())))
-        body.append('<section id="%s"><h2>%s</h2>%s</section>' % (cid, esc(title.title()), "".join(cards)))
-    (OUT / "eat.html").write_text(shell("Where we eat · Sri Lanka", "\n".join(body), "eat.html", desc="Restaurants and menus"), encoding="utf-8")
+        cards = "".join(card_html(m.group(0), templates) for m in re.finditer(r'<article class="rc"[^>]*>.*?</article>', inner_html, re.S))
+        body.append('<section id="%s" class="city"><h2>%s</h2><div class="rc-list">%s</div></section>' % (cid, esc(title.title()), cards))
+    (OUT / "eat.html").write_text(shell("Where we eat · Sri Lanka", "\n".join(body), "eat.html", desc="Restaurants and menus", bodycls="searchable"), encoding="utf-8")
 
 
-# ---------------------------------------------------------------- info page
-def build_more():
+def build_activities():
+    raw = read("sri-lanka-activities.html")
+    secs = re.findall(r'<section id="([^"]+)" class="cb-city">\s*<h2>(.*?)</h2>(.*?)</section>', raw, re.S)
+    lead = re.search(r"<header class=\"cb-head\">.*?<p>(.*?)</p>", raw, re.S)
+    body = [hero("Sri Lanka 2027", "Activities", re.sub(r"<[^>]+>", "", lead.group(1)) if lead else ""),
+            '<div class="search"><input id="q" type="search" placeholder="Search an activity" aria-label="Search activities" autocomplete="off"><p class="muted" id="qn"></p></div>',
+            jump([(c, t.title()) for c, t, _ in secs])]
+    for cid, title, inner_html in secs:
+        cards = "".join(card_html(m.group(0), {}) for m in re.finditer(r'<article class="rc"[^>]*>.*?</article>', inner_html, re.S))
+        body.append('<section id="%s" class="city"><h2>%s</h2><div class="rc-list">%s</div></section>' % (cid, esc(title.title()), cards))
+    (OUT / "activities.html").write_text(shell("Activities · Sri Lanka", "\n".join(body), "more.html", desc="Things to do", back=("more.html", "More"), bodycls="searchable"), encoding="utf-8")
+
+
+def build_drone():
+    raw = read("sri-lanka-drone.html")
+    secs = re.findall(r'<section id="([^"]+)" class="cb-city">\s*<h2>(.*?)</h2>(.*?)</section>', raw, re.S)
+    rules = re.search(r'<div class="dr-rules">(.*?)</div>', raw, re.S)
+    body = [hero("Sri Lanka 2027", "Drone checklist", "DJI Neo 2: the permission to ask for, what to pack and the rules for flying."),
+            ('<div class="callout">%s</div>' % tidy(rules.group(1)).replace("<b>RULES FIRST</b>", '<b class="cl">RULES FIRST</b><br>')) if rules else "",
+            jump([(c, re.sub(r"\s*\(\d+\)", "", t).title()) for c, t, _ in secs])]
+    for cid, title, inner_html in secs:
+        body.append('<section id="%s" class="city"><h2>%s</h2>%s</section>' % (cid, esc(title.title()), tidy(inner_html)))
+    (OUT / "drone.html").write_text(shell("Drone checklist · Sri Lanka", "\n".join(body), "more.html", desc="Drone rules", back=("more.html", "More")), encoding="utf-8")
+
+
+# ---------------------------------------------------------------- info (overview sections)
+def build_info():
     raw = read("sri-lanka.html")
-    body = ['<header class="hero"><p class="kick">Sri Lanka 2027</p><h1>Info</h1><p class="muted">Budget, entry prices, tips and backup plans.</p></header>']
-    for sid, ttl in (("tips", "Travel tips"), ("budget", "Budget"), ("saarc", "SAARC entry prices"), ("backup", "Backup plans")):
-        body.append('<section id="%s"><h2>%s</h2>%s</section>' % (sid, ttl, tidy(section(raw, sid))))
-    (OUT / "more.html").write_text(shell("Info · Sri Lanka 2027", "\n".join(body), "more.html", desc="Budget, tips and backup plans"), encoding="utf-8")
+    order = [("budget", "Budget"), ("stay", "Where to sleep"), ("to-book", "What to book"), ("book", "Where to book"), ("saarc", "SAARC prices"),
+             ("tips", "Travel tips"), ("checks", "Check first"), ("backup", "Backup plans"), ("more", "More places"), ("maps", "Google Maps")]
+    body = [hero("Sri Lanka 2027", "Plan info", "Budget, sleeping, what to book, entry prices, tips and backup plans."), jump([(i, t) for i, t in order])]
+    for sid, ttl in order:
+        s = section(raw, sid)
+        if not s:
+            continue
+        body.append('<section id="%s" class="city"><h2>%s</h2>%s</section>' % (sid, ttl, tidy(s)))
+    (OUT / "info.html").write_text(shell("Plan info · Sri Lanka 2027", "\n".join(body), "more.html", desc="Budget, tips and backup plans", back=("more.html", "More"), bodycls="checks"), encoding="utf-8")
 
 
-# ---------------------------------------------------------------- home
+# ---------------------------------------------------------------- routes
+def build_routes():
+    days = ROUTES["days"]
+    chips = '<nav class="dchips rchips" aria-label="Days">' + "".join(
+        '<a href="#day-%d" data-d="%d">%d</a>' % (d["n"], d["n"], d["n"]) for d in days) + "</nav>"
+    panels = ""
+    for d in days:
+        n = d["n"]
+        stops = ""
+        for s in d["stops"]:
+            leg = LEG.get(s.get("leg"), "")
+            mins = s.get("legmin")
+            legtxt = ("%s%s" % (leg, (" · %d min" % mins) if mins else "")) if leg and s.get("leg") != "start" else ""
+            kind = s.get("kind", "place")
+            stops += ('<li class="stop k-%s">%s<div class="stime">%s</div><div class="sbody"><h3>%s</h3>%s%s<a class="smap" href="%s" target="_blank" rel="noopener">Open in Maps</a></div></li>'
+                      % (kind, ('<div class="sleg">%s</div>' % legtxt) if legtxt else "", esc(s.get("t", "")), esc(s["name"]),
+                         ('<p class="du">%s</p>' % esc(s["dur"])) if s.get("dur") else "",
+                         ('<p class="nt">%s</p>' % esc(s["note"])) if s.get("note") else "", maps_q(s.get("q", s["name"]))))
+        panels += ('<section id="day-%d" class="rpanel" data-n="%d"><div class="rhead"><p class="kick">Day %d · %s</p><h2>%s</h2><p class="muted">%s. %d stops, %d places to eat.</p>'
+                   '<a class="act primary" href="%s" target="_blank" rel="noopener">Open live route</a></div><ol class="stops">%s</ol>'
+                   '<a class="mapthumb" href="../assets/images/sri-lanka/maps/day-%d.webp" target="_blank" rel="noopener"><img src="../assets/images/sri-lanka/maps/day-%d.webp" alt="Map of day %d" loading="lazy"></a>'
+                   '<p class="pn"><a href="day-%d.html">Full plan for day %d</a></p></section>'
+                   % (n, n, n, esc(d["date"]), esc(d["title"]), esc(d["how"]), d["nstops"], d["nfood"], esc(d["gmaps"]), stops, n, n, n, n, n))
+        IMAGES.add("../assets/images/sri-lanka/maps/day-%d.webp" % n)
+    body = [hero("Sri Lanka 2027", "Routes", "One list for each day: the stay we leave, every stop and restaurant in order. In the morning press Open live route so Google Maps shows that moment's traffic. Times are planning estimates."),
+            '<a class="act wide" href="%s" target="_blank" rel="noopener">Open the whole trip in Google Maps</a>' % esc(ROUTES["whole"]), chips, panels]
+    (OUT / "routes.html").write_text(shell("Routes · Sri Lanka", "\n".join(body), "more.html", desc="Day routes", back=("more.html", "More"), bodycls="routes"), encoding="utf-8")
+
+
+# ---------------------------------------------------------------- reminders
+def build_reminders():
+    data = json.dumps(REMINDERS, ensure_ascii=False)
+    body = [hero("Sri Lanka 2027", "Reminders", "Every date for bookings, payments and permits, with a countdown."),
+            '<div class="clocks"><div class="clock"><span>India</span><b data-tz="Asia/Kolkata">--:--</b></div><div class="clock"><span>Sri Lanka</span><b data-tz="Asia/Colombo">--:--</b></div></div>',
+            '<a class="act wide" href="../assets/plans/sri-lanka-reminders.ics" target="_blank" rel="noopener">Add all dates to my calendar (.ics)</a>',
+            '<section id="next" class="city"><h2>Next up</h2><div id="rem-next"></div></section>',
+            '<section id="all" class="city"><h2>All dates</h2><div id="rem-all"></div></section>',
+            '<script type="application/json" id="rem-data">%s</script>' % data.replace("</", "<\\/")]
+    (OUT / "reminders.html").write_text(shell("Reminders · Sri Lanka", "\n".join(body), "more.html", desc="Booking and permit dates", back=("more.html", "More"), bodycls="rem"), encoding="utf-8")
+
+
+# ---------------------------------------------------------------- wallet (tickets, money, guides)
 GUIDES = [("sri-lanka-travel-guide.pdf", "Travel guide", "The whole trip, printable"),
-          ("sri-lanka-sigiriya-guide.pdf", "Sigiriya guide book", "For the climb"),
+          ("sri-lanka-booking-checklist.pdf", "Booking checklist", "What to book"),
+          ("sri-lanka-stay-planner.pdf", "Stay planner", "Where we sleep"),
+          ("sri-lanka-places.pdf", "Places list", "One page"),
+          ("sri-lanka-sigiriya-guide.pdf", "Sigiriya guide", "For the climb"),
           ("sri-lanka-dambulla-guide.pdf", "Dambulla guide", "Cave temple"),
           ("sri-lanka-kandy-map.pdf", "Kandy map", "Days 3 and 4"),
           ("sri-lanka-nuwara-eliya-guide.pdf", "Nuwara Eliya guide", "Day 4"),
           ("sri-lanka-yala-guide.pdf", "Yala guide", "Safari"),
           ("sri-lanka-galle-guide.pdf", "Galle guide", "Day 9"),
-          ("sri-lanka-colombo-cycle-map.pdf", "Colombo cycle map", "Day 1 and 2"),
-          ("sri-lanka-places.pdf", "Places list", "One page"),
-          ("sri-lanka-booking-checklist.pdf", "Booking checklist", "What to book")]
+          ("sri-lanka-colombo-cycle-map.pdf", "Colombo cycle map", "Days 1 and 2"),
+          ("sri-lanka-drone-airspace.pdf", "Drone airspace map", "No-fly zones")]
 
 
-def build_home():
+def build_wallet():
+    bk = read("sri-lanka-bookings.html")
+    data = re.search(r'var DATA = "([^"]+)"', bk).group(1)
+    fmap = re.search(r"function initFlightMap\(\) \{.*?\n\}\n", bk, re.S).group(0)
+    guides = "".join('<a class="guide" href="../assets/plans/%s" target="_blank" rel="noopener"><strong>%s</strong><small>%s</small></a>' % (f, t, s) for f, t, s in GUIDES)
+    fx = """<div class="fxcard"><div class="fxrow"><div class="fxbox"><img class="fl" id="fl-a" src="../assets/images/flags/in.svg" alt="" width="30" height="20"><input id="fx-amt" type="number" inputmode="decimal" min="0" step="any" value="1000" aria-label="Amount"><select id="fx-from" aria-label="From"><option>USD</option><option selected>INR</option><option>LKR</option></select></div>
+<button type="button" id="fx-swap" class="swap" aria-label="Swap currencies">&#8645;</button>
+<div class="fxbox res"><img class="fl" id="fl-b" src="../assets/images/flags/lk.svg" alt="" width="30" height="20"><output id="fx-out">...</output><select id="fx-to" aria-label="To"><option>USD</option><option>INR</option><option selected>LKR</option></select></div></div>
+<p class="muted" id="fx-note">Loading the latest rate...</p></div>
+<div class="fxgrid"><div class="fxc"><span>1 INR</span><b data-fx="INR-LKR">...</b><small>LKR</small></div><div class="fxc"><span>1 USD</span><b data-fx="USD-LKR">...</b><small>LKR</small></div><div class="fxc"><span>1 USD</span><b data-fx="USD-INR">...</b><small>INR</small></div><div class="fxc"><span>1 LKR</span><b data-fx="LKR-INR">...</b><small>INR</small></div></div>
+<h3 class="sh">Quick price check</h3>
+<p class="muted">Tap a price in Sri Lankan rupees to see it in Indian rupees, and what each of the 3 of us pays if we split it.</p>
+<div class="chiprow" id="fx-quick"><button type="button" data-v="500">500</button><button type="button" data-v="1000">1,000</button><button type="button" data-v="2000">2,000</button><button type="button" data-v="3500">3,500</button><button type="button" data-v="5000">5,000</button><button type="button" data-v="10000">10,000</button></div>
+<div class="fxcard" id="fx-split" hidden></div>
+<h3 class="sh">Cash and cards</h3>
+<ul class="plain"><li>Entry tickets at the big sites are paid in cash (LKR), so carry small notes.</li><li>Tuk-tuk and market prices are cash only. Agree the price before you get in.</li><li>Cards work in most cafés and hotels, and the shop adds its own margin.</li><li>The rate here is the mid-market rate. Banks and card terminals add 2 to 4%.</li></ul>"""
+    body = [hero("Sri Lanka 2027", "Wallet", "Tickets and documents, money and the guides, all in one place for when you are out."),
+            '<nav class="seg" aria-label="Wallet"><a href="#tickets" data-t="tickets">Tickets</a><a href="#money" data-t="money">Money</a><a href="#guides" data-t="guides">Guides</a></nav>',
+            '<section id="tickets" class="wtab"><h2>Tickets and documents</h2><p class="muted">Locked with the same password as the website. Once opened here they work without signal.</p>'
+            '<div id="lock" class="lockcard"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p>This page is locked.</p>'
+            '<form id="lockform" autocomplete="off"><input id="pin" type="password" inputmode="numeric" placeholder="Password" aria-label="Password"><button type="submit" class="btn">Unlock</button></form>'
+            '<label class="rem"><input type="checkbox" id="remember"> Keep it unlocked on this phone</label><p id="lockerr" class="err" role="alert"></p></div>'
+            '<div id="vault" class="vault" hidden></div></section>',
+            '<section id="money" class="wtab" hidden><h2>Currency</h2>%s</section>' % fx,
+            '<section id="guides" class="wtab" hidden><h2>Guides and files</h2><div class="guides">%s'
+            '<a class="guide" href="../assets/plans/sri-lanka-reminders.ics" target="_blank" rel="noopener"><strong>Calendar file</strong><small>Every booking and permit date (.ics)</small></a></div>'
+            '<h3 class="sh">Offline</h3><p class="muted">Save the pages and photos now, on Wi-Fi, so everything works without signal. The tickets above are saved too.</p>'
+            '<div class="btnrow"><button class="btn" id="offline" type="button">Save pages and photos</button><button class="btn ghost" id="offline-pdf" type="button">Also save the guide PDFs (30 MB)</button></div><p class="muted" id="offmsg" role="status"></p></section>' % guides,
+            '<script>window.BK_DATA="%s";window.RATES=%s;</script>' % (data, json.dumps(RATES_FALLBACK)),
+            '<script>%s</script>' % fmap]
+    (OUT / "wallet.html").write_text(shell("Wallet · Sri Lanka", "\n".join(body), "wallet.html", desc="Tickets, money and guides", bodycls="wallet"), encoding="utf-8")
+
+
+# ---------------------------------------------------------------- days list, today, more
+def build_days():
     cards = ""
     for d in sorted(DAYS, key=lambda x: x["n"]):
-        cards += ('<a class="day" href="day-%d.html" data-day="%d" data-date="%s"><b>%d</b><span><strong>%s</strong><small>%s · %s</small></span></a>'
-                  % (d["n"], d["n"], d["date"].isoformat(), d["n"], esc(d["short"]), d["date"].strftime("%a %d %b"), esc(d["meta"])))
-    guides = "".join('<a class="guide" href="../assets/plans/%s" target="_blank" rel="noopener"><strong>%s</strong><small>%s</small></a>' % (f, t, s) for f, t, s in GUIDES)
-    body = """<header class="hero home"><p class="kick">13 to 21 March 2027</p><h1>Sri Lanka</h1><p class="muted">Aditya, Rishikesh and Shashank. Nine days by bus, train and tuk-tuk.</p>
-<div id="today" class="today" hidden></div></header>
-<section><h2>The 9 days</h2><div class="days">%s</div></section>
-<section><h2>Guides to download</h2><div class="guides">%s</div></section>
-<section><h2>Offline</h2><p class="muted">Save the photos and maps now, on Wi-Fi, so everything works without signal.</p><button class="btn" id="offline" type="button">Save for offline</button><p class="muted" id="offmsg"></p></section>
-""" % (cards, guides)
-    (OUT / "index.html").write_text(shell("Sri Lanka 2027", body, "index.html", desc="Sri Lanka 13 to 21 March 2027"), encoding="utf-8")
+        r = day_route(d["n"])
+        stay = next((s["name"] for s in reversed(r["stops"]) if s.get("kind") == "stay"), "")
+        cards += ('<a class="day" href="day-%d.html" data-day="%d" data-date="%s"><b>%d</b><span><strong>%s</strong><small>%s · %s</small><em>%s</em><u>%d stops · %d places to eat</u></span></a>'
+                  % (d["n"], d["n"], d["date"].isoformat(), d["n"], esc(d["short"]), d["date"].strftime("%a %d %b"), esc(r["city"]),
+                     ("Sleep: " + esc(re.sub(r"\s*\(.*?\)", "", stay))) if stay else "", r["nstops"], r["nfood"]))
+    body = [hero("13 to 21 March 2027", "The 9 days", "Tap a day for the plan, places, tickets and where we eat."), '<div class="days">%s</div>' % cards]
+    (OUT / "days.html").write_text(shell("The 9 days · Sri Lanka", "\n".join(body), "days.html", desc="Nine days"), encoding="utf-8")
+
+
+def build_today():
+    days = []
+    for d in ROUTES["days"]:
+        days.append(dict(n=d["n"], date=d["date"], title=d["title"], city=d["city"], how=d["how"], gmaps=d["gmaps"],
+                         stops=[dict(t=s.get("t", ""), name=s["name"], kind=s.get("kind", ""), dur=s.get("dur", ""), note=s.get("note", ""), leg=s.get("leg", "")) for s in d["stops"]]))
+    tiles = [("wallet.html#tickets", "Tickets", "Flights and stays", '<rect x="3" y="7" width="18" height="10" rx="2"/><path d="M9 7v10" stroke-dasharray="2 2"/>'),
+             ("wallet.html#money", "Money", "INR, LKR, USD", '<circle cx="12" cy="12" r="9"/><path d="M14.8 9.3c-.5-.9-1.5-1.3-2.8-1.3-1.7 0-2.8.9-2.8 2.1 0 3 5.8 1.3 5.8 4.4 0 1.3-1.2 2.2-3 2.2-1.4 0-2.5-.5-3-1.5M12 6.5V8m0 8v1.5"/>'),
+             ("routes.html", "Routes", "Stops and times", '<circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h6a3 3 0 0 0 0-6h-4a3 3 0 0 1 0-6h6"/>'),
+             ("reminders.html", "Reminders", "Dates and deadlines", '<path d="M6 17V11a6 6 0 0 1 12 0v6l2 2H4zM10 21h4"/>'),
+             ("activities.html", "Activities", "Things to do", '<path d="M2 9c2.5-2 4.5-2 7 0s4.5 2 7 0 3-1.5 6 0M2 15c2.5-2 4.5-2 7 0s4.5 2 7 0 3-1.5 6 0"/>'),
+             ("drone.html", "Drone", "Rules and zones", '<circle cx="12" cy="12" r="2"/><path d="M7 7l3 3M17 7l-3 3M7 17l3-3M17 17l-3-3"/><circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/>')]
+    tl = "".join('<a class="tile" href="%s"><svg viewBox="0 0 24 24" aria-hidden="true">%s</svg><b>%s</b><small>%s</small></a>' % (h, ic, t, s) for h, t, s, ic in tiles)
+    body = [hero("13 to 21 March 2027", "Sri Lanka", "Aditya, Rishikesh and Shashank. Nine days by bus, train and tuk-tuk."),
+            '<div id="today" class="todaycard"><p class="muted">Loading...</p></div>',
+            '<div class="tiles">%s</div>' % tl,
+            '<section class="city"><h2>Coming up</h2><div id="upnext"></div><p class="morelink"><a href="reminders.html">All reminders</a></p></section>',
+            '<section class="city"><h2>Offline</h2><p class="muted">Open Wallet, then Guides, and save the pages and photos on Wi-Fi. Add this app to your Home Screen from the Share button.</p><a class="act" href="wallet.html#guides">Go to offline settings</a></section>',
+            '<script type="application/json" id="trip-data">%s</script>' % json.dumps(days, ensure_ascii=False).replace("</", "<\\/"),
+            '<script type="application/json" id="rem-data">%s</script>' % json.dumps(REMINDERS, ensure_ascii=False).replace("</", "<\\/")]
+    (OUT / "index.html").write_text(shell("Sri Lanka 2027", "\n".join(body), "index.html", desc="Sri Lanka 13 to 21 March 2027", bodycls="today"), encoding="utf-8")
+
+
+def build_more():
+    items = [("routes.html", "Routes", "Every stop and time, with live Google Maps"), ("activities.html", "Activities", "Things to do, planned and maybe"),
+             ("reminders.html", "Reminders", "Booking, payment and permit dates"), ("drone.html", "Drone checklist", "Permission, packing and no-fly zones"),
+             ("day-5.html#nine-arch", "Nine Arch Bridge", "Train times for Ella"), ("info.html#budget", "Budget", "What each of us spends"),
+             ("info.html#stay", "Where to sleep", "Check in and out times"), ("info.html#to-book", "What to book", "With tick boxes"),
+             ("info.html#saarc", "SAARC entry prices", "Cheaper tickets with the Indian passport"), ("info.html#tips", "Travel tips", "Weather, money and safety"),
+             ("info.html#backup", "Backup plans", "If something goes wrong"), ("info.html#checks", "Check before booking", "Things that changed"),
+             ("info.html#more", "More places", "If there is time"), ("../plans/sri-lanka/", "Full website", "The desktop version of this plan")]
+    li = "".join('<a class="row" href="%s"><span><strong>%s</strong><small>%s</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>' % (h, t, s) for h, t, s in items)
+    body = [hero("Sri Lanka 2027", "More", "Everything else from the plan."), '<div class="rows">%s</div>' % li]
+    (OUT / "more.html").write_text(shell("More · Sri Lanka 2027", "\n".join(body), "more.html", desc="More"), encoding="utf-8")
 
 
 # ---------------------------------------------------------------- run
 for n in range(1, 10):
     build_day(n)
+build_days()
+build_today()
 build_eat()
+build_activities()
+build_drone()
+build_info()
+build_routes()
+build_reminders()
+build_wallet()
 build_more()
-build_home()
 
 files = sorted(p.name for p in OUT.glob("*.html"))
-version = hashlib.sha1("".join((OUT / f).read_text() for f in files).encode()).hexdigest()[:10]
-(OUT / "precache.json").write_text(json.dumps({"version": version, "pages": files, "images": sorted(IMAGES)}, indent=0))
+ENC = sorted("../assets/plans/bookings/%s" % p.name for p in (ROOT / "assets" / "plans" / "bookings").glob("*.enc"))
+PDFS = sorted("../assets/plans/%s" % p.name for p in (ROOT / "assets" / "plans").glob("*.pdf"))
+FLAGS = ["../assets/images/flags/in.svg", "../assets/images/flags/lk.svg", "../assets/images/flags/us.svg", "../assets/images/indigo-logo.png"]
+(OUT / "app.css").touch(); (OUT / "app.js").touch()
+version = hashlib.sha1("".join((OUT / f).read_text() for f in files).encode() + (OUT / "app.css").read_bytes() + (OUT / "app.js").read_bytes()).hexdigest()[:10]
+(OUT / "precache.json").write_text(json.dumps({"version": version, "pages": files, "images": sorted(IMAGES | set(FLAGS)), "docs": ENC, "pdfs": PDFS}, indent=0))
 print("built", len(files), "pages,", len(IMAGES), "images, version", version)
 
 sw = """/* generated by tools/build_mobile.py */
