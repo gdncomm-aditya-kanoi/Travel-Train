@@ -658,8 +658,8 @@
      "leg": "tuk"
     },
     {
-     "name": "Asanka Cafe (train-view coffee)",
-     "q": "Asanka Cafe Ella Sri Lanka",
+     "name": "Cafe Soul (train-view coffee)",
+     "q": "Cafe Soul Ella Sri Lanka",
      "ll": [
       6.8665,
       81.0464
@@ -694,7 +694,7 @@
      "leg": "tuk"
     }
    ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&origin=Medalin+Lake+Gregory+Nuwara+Eliya+Sri+Lanka&destination=Altura+Ella+Sri+Lanka&waypoints=Nanu+Oya+Railway+Station%7CElla+Railway+Station%7CAltura+Ella+Sri+Lanka%7CLittle+Adams+Peak+Ella+Sri+Lanka%7CAsanka+Cafe+Ella+Sri+Lanka%7CNine+Arches+Bridge+Ella+Sri+Lanka&travelmode=driving",
+   "gmaps": "https://www.google.com/maps/dir/?api=1&origin=Medalin+Lake+Gregory+Nuwara+Eliya+Sri+Lanka&destination=Altura+Ella+Sri+Lanka&waypoints=Nanu+Oya+Railway+Station%7CElla+Railway+Station%7CAltura+Ella+Sri+Lanka%7CLittle+Adams+Peak+Ella+Sri+Lanka%7CCafe+Soul+Ella+Sri+Lanka%7CNine+Arches+Bridge+Ella+Sri+Lanka&travelmode=driving",
    "start": "Medalin Lake Gregory (our stay)",
    "end": "Altura Ella (our stay)",
    "nstops": 7,
