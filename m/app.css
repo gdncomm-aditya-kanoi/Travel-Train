@@ -357,3 +357,15 @@ html.lock,html.lock body{overflow:hidden}
 .day{padding:18px}
 .row{min-height:72px}
 @media (max-width:359px){.jump.fit a{font-size:11.5px}}
+
+/* round 3: tabs keep natural size and scroll only if needed; labels centred */
+.jump.fit{display:flex;grid-auto-flow:unset;overflow-x:auto;gap:8px}
+.jump.fit a{flex:1 0 auto;min-width:0;padding:0 16px;font-size:13px;letter-spacing:.02em}
+.dchips{overflow-x:auto;justify-content:flex-start}
+.dchips a{flex:1 0 auto;width:42px;max-width:none;height:42px}
+.rc-f{align-items:center;grid-template-columns:104px minmax(0,1fr)}
+.rc-f .k{padding-top:0;text-align:center;align-self:center}
+.rc-f .v{align-self:center}
+.rc-info>div{grid-template-columns:104px minmax(0,1fr);align-items:center;gap:14px}
+.rc-info dt{text-align:center;align-self:center}
+.rc-info dd{align-self:center}
