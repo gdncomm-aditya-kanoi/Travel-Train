@@ -1,0 +1,21 @@
+plans/sri-lanka-day-5.html
+  s_751a42cb704e0d::t_1586eaedca7233 12,67
+plans/sri-lanka-nine-arch-bridge.html
+  s_751a42cb704e0d::t_a196b5e4351f95 46-47,49-52,54,63-65,72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "bc97e8e665d288103586d5026ece68b5a90c489d",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
