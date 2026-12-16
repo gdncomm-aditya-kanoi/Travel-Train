@@ -395,3 +395,33 @@ html.lock,html.lock body{overflow:hidden}
 .vault img[data-logo]{height:auto;max-height:26px;width:auto;max-width:110px}
 .rc-info,.rc-f{padding-left:14px;padding-right:14px}
 .rc-info>div,.rc-f{grid-template-columns:86px minmax(0,1fr);gap:12px}
+.rc-tag { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; letter-spacing: .03em; border-radius: 999px; padding: 4px 11px 4px 8px; border: 1px solid currentColor; background: #fff; line-height: 1.2; }
+.rc-tag svg { width: 16px; height: 16px; flex: none; }
+.rc-tag.t-sea { color: #0a6fa8; background: #e8f4fb; }
+.rc-tag.t-rock { color: #7a4a1c; background: #f6ede2; }
+.rc-tag.t-train { color: #5a3fa0; background: #efeafa; }
+.rc-tag.t-none { color: #6d6d6d; background: #f1f1f1; }
+.rc-tag.t-cheap { color: #1d7a3a; background: #e6f5ea; }
+.rc-tag.t-lake { color: #0b7a75; background: #e5f5f4; }
+.rc-tag.t-city { color: #2f4a8a; background: #e9eefa; }
+.rc-tag.t-breakfast { color: #a35a00; background: #fff3dd; }
+.rc-tag.t-brunch { color: #9a3b6b; background: #fbe9f2; }
+.rc-tag.t-lunch { color: #3f7a1d; background: #eef7e3; }
+.rc-tag.t-dinner { color: #3b3a8f; background: #ececfb; }
+.rc-tag.rc-pri { font-weight: 800; }
+.rc-tag.p1 { color: #fff; background: #1d7a3a; border-color: #1d7a3a; }
+.rc-tag.p2 { color: #1d5fa8; background: #e5f0fb; }
+.rc-tag.p3 { color: #8a6100; background: #fdf3d6; }
+.rc-tag.p4 { color: #777; background: #f1f1f1; border-style: dashed; }
+.rc-tag.t-coffee { color: #6b4423; background: #f3e9df; }
+.rc-tag.t-icecream { color: #b0306a; background: #fde8f1; }
+.rc-tag.t-expensive { color: #8a6100; background: #fdf0c4; border-color: #c99a00; }
+.rc-tag.t-act-cycle { color: #b85a10; background: #fdebdc; }
+.rc-tag.t-act-rail { color: #5a3fa0; background: #efeafa; }
+.rc-tag.t-act-tea { color: #5a7a12; background: #eef3da; }
+.rc-tag.t-act-safari { color: #8a6100; background: #fbf0cc; }
+.rc-tag.t-act-water { color: #0a6fa8; background: #e8f4fb; }
+.rc-tag.t-act-ice { color: #2f62b0; background: #e6effb; }
+.rc-tag.t-act-swing { color: #b0306a; background: #fde8f1; }
+.rc-tag.t-act-boat { color: #1d6fa5; background: #e4f0f8; }
+.rc-tag.t-act-post { color: #a32d2d; background: #fbe6e6; }
