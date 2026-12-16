@@ -1,0 +1,25 @@
+_data/planned.yml
+  s_751a42cb704e0d::t_b016027453305a 22
+assets/css/style.css
+  s_751a42cb704e0d::t_08f22fda8fdf97 1286-1312
+index.html
+  s_751a42cb704e0d::t_524b7e5df4980b 57-60,62-68,70-72
+plans/sri-lanka-routes.html
+  s_751a42cb704e0d::t_1dc71c563a5b9d 25-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "e0a581928bd3954f8f77920c87ebb0e1bc30b9c8",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
