@@ -1,0 +1,23 @@
+m/app.js
+  s_751a42cb704e0d::t_c162d3dfa06edc 259-271
+m/precache.json
+  s_751a42cb704e0d::t_7501fb938192f7 2
+m/sw.js
+  s_751a42cb704e0d::t_4528879c62ea12 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "26a2c537ac070298a06b47db18722ea3135c9f81",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
