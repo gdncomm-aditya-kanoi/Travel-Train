@@ -425,3 +425,15 @@ html.lock,html.lock body{overflow:hidden}
 .rc-tag.t-act-swing { color: #b0306a; background: #fde8f1; }
 .rc-tag.t-act-boat { color: #1d6fa5; background: #e4f0f8; }
 .rc-tag.t-act-post { color: #a32d2d; background: #fbe6e6; }
+
+/* clean lists: no bullets, roomy rows with hairlines */
+main ul:not([class]),.callout ul,.weather ul{list-style:none;padding:0;margin:6px 0 10px}
+main ul:not([class])>li,.callout ul>li{position:relative;padding:13px 0 13px 18px;border-bottom:1px solid #d9d9e4;line-height:1.6;font-size:15.5px}
+main ul:not([class])>li:last-child,.callout ul>li:last-child{border-bottom:0}
+main ul:not([class])>li::before,.callout ul>li::before{content:"";position:absolute;left:2px;top:22px;width:7px;height:7px;border-radius:50%;background:var(--navy)}
+.callout{padding:6px 18px}
+.callout>p:first-child{margin-top:12px}
+.callout ul>li b,.callout ul>li strong{display:block;margin-bottom:2px;color:var(--ink)}
+main ol:not([class]){padding-left:0;list-style:none;counter-reset:n}
+main ol:not([class])>li{counter-increment:n;position:relative;padding:13px 0 13px 34px;border-bottom:1px solid #d9d9e4;line-height:1.6;font-size:15.5px}
+main ol:not([class])>li::before{content:counter(n);position:absolute;left:0;top:13px;width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;font:700 13px/24px var(--sans);text-align:center}
