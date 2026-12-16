@@ -369,3 +369,29 @@ html.lock,html.lock body{overflow:hidden}
 .rc-info>div{grid-template-columns:104px minmax(0,1fr);align-items:center;gap:14px}
 .rc-info dt{text-align:center;align-self:center}
 .rc-info dd{align-self:center}
+
+/* round 4: wallet and activities */
+.bandh{margin:26px 0 2px;padding:0 2px 8px;font:700 12.5px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--navy);border-bottom:1.5px solid var(--navy)}
+.cards>.bandh:first-child{margin-top:6px}
+.rowcard.sub .rc-t{background:#e8e8f0}
+.vault .fl-wrap{display:block}
+.vault .fl-mapbox{position:static}
+.vault #fl-map,.vault .fl-map{height:320px;border-radius:10px}
+.vault .fl-list li{grid-template-columns:58px 62px minmax(0,1fr);gap:12px;padding:18px 0;align-items:start}
+.vault .fl-b{line-height:1.55;font-size:15px;color:#333}
+.vault .fl-b strong,.vault .fl-b b{display:block;font-size:17px;color:var(--ink);margin-bottom:5px;line-height:1.3}
+.vault .fl-t{font-size:15.5px}
+.vault .fl-legend{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;font-size:13px}
+.vault .fl-legend span{display:inline-block;width:22px;height:0;border-top:3px dotted var(--navy);margin-left:6px}
+.vault .fl-legend span.lg-o{border-top:5px solid var(--orange)}
+.vault img[data-logo]{height:26px;width:auto;margin:6px 0 4px}
+.vault p{line-height:1.6;margin:0 0 14px}
+.vault p:has(.enc-link){display:flex;flex-direction:column;gap:10px;align-items:stretch}
+.vault a.enc-link{justify-content:center;margin:0;min-height:50px}
+.vault .small{font-size:13.5px;color:var(--muted)}
+.vault h2{border-top:1px solid #aeaec4;padding-top:20px}
+.leaflet-container{font-family:var(--sans)}
+.fl-tip{background:rgba(255,255,255,.95);border:0;border-radius:6px;box-shadow:0 1px 4px rgba(0,0,0,.25);font-weight:600;font-size:12px;padding:2px 7px}
+.vault img[data-logo]{height:auto;max-height:26px;width:auto;max-width:110px}
+.rc-info,.rc-f{padding-left:14px;padding-right:14px}
+.rc-info>div,.rc-f{grid-template-columns:86px minmax(0,1fr);gap:12px}

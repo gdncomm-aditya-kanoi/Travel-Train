@@ -117,6 +117,11 @@ def cards_from_tables(el):
             tds = tr.xpath("./td")
             if not tds:
                 continue
+            if "band" in (tr.get("class") or "") or len(tds) == 1:
+                bh = LH.fragment_fromstring('<h4 class="bandh"></h4>')
+                bh.text = text(tds[0])
+                wrap.append(bh)
+                continue
             card = LH.fragment_fromstring('<div class="rowcard"></div>')
             if tr.get("class"):
                 card.set("class", "rowcard " + tr.get("class"))

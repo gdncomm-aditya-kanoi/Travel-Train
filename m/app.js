@@ -219,6 +219,7 @@
       var heads = $$("thead th", tbl).map(function (t) { return t.textContent.trim(); }), wrap = document.createElement("div"); wrap.className = "cards";
       $$("tbody tr", tbl).forEach(function (tr) {
         var tds = $$("td", tr); if (!tds.length) return;
+        if (tr.classList.contains("band") || tds.length === 1) { var bh = document.createElement("h4"); bh.className = "bandh"; bh.textContent = tds[0].textContent.trim(); wrap.appendChild(bh); return; }
         var card = document.createElement("div"); card.className = "rowcard " + (tr.className || "");
         var t = document.createElement("div"); t.className = "rc-t"; t.innerHTML = tds[0].innerHTML; card.appendChild(t);
         tds.slice(1).forEach(function (td, i) {
@@ -258,8 +259,8 @@
       $("#relock").addEventListener("click", function (e) { e.preventDefault(); try { sessionStorage.removeItem("bk"); localStorage.removeItem("sl-bk"); } catch (x) {} location.reload(); });
     };
     $("#lockform").addEventListener("submit", async function (e) {
-      e.preventDefault(); var err = $("#lockerr"); err.textContent = "Unlocking...";
-      try { await unlock($("#pin").value, $("#remember").checked); err.textContent = ""; } catch (x) { err.textContent = "Wrong password."; }
+      e.preventDefault(); var err = $("#lockerr"); err.textContent = "Unlocking..."; err.className = "muted";
+      try { await unlock($("#pin").value, $("#remember").checked); err.textContent = ""; } catch (x) { err.className = "err"; err.textContent = "Wrong password."; }
     });
     try { var kept = null; try { kept = JSON.parse(localStorage.getItem("sl-bk")); } catch (x) {} if (kept && kept.t < Date.now()) { localStorage.removeItem("sl-bk"); kept = null; } var sp = sessionStorage.getItem("bk") || (kept && kept.p); if (sp) unlock(sp, !!kept).catch(function () {}); } catch (e) {}
   }
