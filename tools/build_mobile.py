@@ -516,7 +516,9 @@ def build_today():
              ("activities.html", "Activities", "Things to do", '<path d="M2 9c2.5-2 4.5-2 7 0s4.5 2 7 0 3-1.5 6 0M2 15c2.5-2 4.5-2 7 0s4.5 2 7 0 3-1.5 6 0"/>'),
              ("drone.html", "Drone", "Rules and zones", '<circle cx="12" cy="12" r="2"/><path d="M7 7l3 3M17 7l-3 3M7 17l3-3M17 17l-3-3"/><circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/>')]
     tl = "".join('<a class="tile" href="%s"><svg viewBox="0 0 24 24" aria-hidden="true">%s</svg><b>%s</b><small>%s</small></a>' % (h, ic, t, s) for h, t, s, ic in tiles)
-    body = [hero("13 to 21 March 2027", "Sri Lanka", "Aditya, Rishikesh and Shashank. Nine days by bus, train and tuk-tuk."),
+    IMAGES.add("../assets/images/sri-lanka/app-poster.webp")
+    body = ['<figure class="poster"><img src="../assets/images/sri-lanka/app-poster.webp" alt="Sri Lanka poster: Aditya, Hrishikesh and Shashank" width="832" height="1176"></figure>',
+            '<p class="kick center">13 to 21 March 2027 &middot; Nine days by bus, train and tuk-tuk</p>',
             '<div id="today" class="todaycard"><p class="muted">Loading...</p></div>',
             '<div class="tiles">%s</div>' % tl,
             '<section class="city"><h2>Coming up</h2><div id="upnext"></div><p class="morelink"><a href="reminders.html">All reminders</a></p></section>',
