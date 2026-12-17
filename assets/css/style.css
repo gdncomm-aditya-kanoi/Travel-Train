@@ -1323,7 +1323,7 @@ html.rm-open { overflow: hidden; }
 .scam-page .rt-art{width:min(24vw,270px);top:6px;right:24px}
 .scam-page .rt-art img{width:100%;height:auto}
 .rc-tags{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
-.rc-tag.t-high{color:#fff;background:#c0161b;border-color:#c0161b}
+.rc-tag.t-rare{color:#1d7a3a;background:#e6f5ea;border-color:#7cc194}
 .rc-tag.t-vcommon{color:#9a3d00;background:#ffe6d0;border-color:#e07a2a}
 .rc-tag.t-common{color:#8a6100;background:#fdf0c4;border-color:#c99a00}
 .rk-legend{margin:16px 0 0;font-size:14px;line-height:2;max-width:900px}
