@@ -1,0 +1,49 @@
+m/app.css
+  s_751a42cb704e0d::t_3df276152c8b70 546-578
+m/app.js
+  s_751a42cb704e0d::t_fb64fbe15b7d14 37,80-140,365-367
+m/day-1.html
+  s_751a42cb704e0d::t_66c6075c9b02c9 37
+m/day-2.html
+  s_751a42cb704e0d::t_4f8fc2ca509a58 37
+m/day-3.html
+  s_751a42cb704e0d::t_8073de8703ba15 37
+m/day-4.html
+  s_751a42cb704e0d::t_a6c9daa0c0a2a0 37
+m/day-5.html
+  s_751a42cb704e0d::t_d7909246f3a38f 37
+m/day-6.html
+  s_751a42cb704e0d::t_5b4b73ecf2e692 37
+m/day-7.html
+  s_751a42cb704e0d::t_fca3f0e4484e23 37
+m/day-8.html
+  s_751a42cb704e0d::t_fe8cb167396780 37
+m/day-9.html
+  s_751a42cb704e0d::t_f91c26e2d24ef0 37
+m/info.html
+  s_751a42cb704e0d::t_41dbb87f703ae1 30-31,35,45,51,59,63,75,86,89,92,107
+m/more.html
+  s_751a42cb704e0d::t_fe88b4adbba3e0 31
+m/precache.json
+  s_751a42cb704e0d::t_f07051ac946456 2
+m/sw.js
+  s_751a42cb704e0d::t_a3378b4ed02565 2
+tools/build_mobile.py
+  s_751a42cb704e0d::t_a0877f2a334b49 295,396-397,402-403,534-536
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "0dddf1004e97a88aaef16a5681f591fc505495c5",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
