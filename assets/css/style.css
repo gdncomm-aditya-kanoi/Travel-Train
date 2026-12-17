@@ -1319,3 +1319,6 @@ html.rm-open { overflow: hidden; }
 .bridge-shots img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; border-radius: 4px; }
 .bridge-shots figcaption { font-size: 13px; color: var(--muted); margin-top: 6px; }
 @media (max-width: 700px) { .bridge-shots { grid-template-columns: 1fr; } .bridge-shots img { aspect-ratio: 4 / 3; } }
+.scam-page .cb-head{min-height:270px}
+.scam-page .rt-art{width:min(24vw,270px);top:6px;right:24px}
+.scam-page .rt-art img{width:100%;height:auto}
