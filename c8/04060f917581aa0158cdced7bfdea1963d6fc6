@@ -1,0 +1,21 @@
+assets/images/sri-lanka/scam-art.svg
+  s_751a42cb704e0d::t_1af24f8dc7f13a 1
+plans/sri-lanka-scams.html
+  s_751a42cb704e0d::t_a7afe18401ee06 7,12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "c804060f917581aa0158cdced7bfdea1963d6fc6",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
