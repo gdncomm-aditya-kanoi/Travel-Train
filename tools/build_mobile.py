@@ -397,7 +397,7 @@ def build_scams():
             jump([(c, re.sub(r"\s*\(\d+\)", "", t).title()) for c, t, _ in secs])]
     for cid, title, inner_html in secs:
         body.append('<section id="%s" class="city"><h2>%s</h2>%s</section>' % (cid, esc(re.sub(r"\s*\(\d+\)", "", title).title()), tidy(inner_html)))
-    (OUT / "scams.html").write_text(shell("Scams to avoid · Sri Lanka", "\n".join(body), "more.html", desc="Scams to avoid", back=("more.html", "More"), bodycls="scams")), encoding="utf-8")
+    (OUT / "scams.html").write_text(shell("Scams to avoid · Sri Lanka", "\n".join(body), "more.html", desc="Scams to avoid", back=("more.html", "More"), bodycls="scams"), encoding="utf-8")
 
 
 # ---------------------------------------------------------------- info (overview sections)
