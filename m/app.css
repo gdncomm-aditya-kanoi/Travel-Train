@@ -576,3 +576,13 @@ html{scroll-padding-top:calc(var(--tkh) + 64px)}
 #about.acc{margin-top:30px}
 .dchips{gap:5px;justify-content:space-between}
 .dchips a{flex:0 0 34px;width:34px;height:34px;font-size:15px}
+
+/* wallet: fewer lines, icons visible, everything left aligned */
+.wtab>h2{border-top:0;padding-top:6px;margin-bottom:10px}
+.vault h2{border-top:0;margin:46px 0 4px;padding-top:0;justify-content:flex-start;text-align:left}
+.vault .bk-sec:first-child>h2{margin-top:12px}
+.vault h3.bk-h3{border-bottom:0;padding-bottom:0;margin:26px 0 12px;font-size:12px}
+.vault h2 svg{width:30px!important;height:30px!important;padding:5px;border-radius:9px;background:var(--soft);stroke:var(--navy);fill:none}
+.vault .bp-stub{align-items:center;text-align:left}
+.vault .bp-stub b{flex:1;min-width:0}
+.vault .bandh{border-bottom:0;margin-top:22px}

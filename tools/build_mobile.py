@@ -476,7 +476,8 @@ def build_wallet():
 <div class="fxcard" id="fx-split" hidden></div>
 <h3 class="sh">Cash and cards</h3>
 <ul class="plain"><li>Entry tickets at the big sites are paid in cash (LKR), so carry small notes.</li><li>Tuk-tuk and market prices are cash only. Agree the price before you get in.</li><li>Cards work in most cafés and hotels, and the shop adds its own margin.</li><li>The rate here is the mid-market rate. Banks and card terminals add 2 to 4%.</li></ul>"""
-    body = [hero("Sri Lanka 2027", "Wallet", "Tickets and documents, money and the guides, all in one place for when you are out."),
+    sprite = re.search(r'<svg width="0" height="0".*?</svg>\n', bk, re.S).group(0)
+    body = [sprite, hero("Sri Lanka 2027", "Wallet", "Tickets and documents, money and the guides, all in one place for when you are out."),
             '<nav class="seg" aria-label="Wallet"><a href="#tickets" data-t="tickets">Tickets</a><a href="#money" data-t="money">Money</a><a href="#guides" data-t="guides">Guides</a></nav>',
             '<section id="tickets" class="wtab"><h2>Tickets and documents</h2><p class="muted">Enter the website password once. This phone remembers it, so it opens by itself after that, and works without signal.</p>'
             '<div id="lock" class="lockcard"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p>This page is locked.</p>'
