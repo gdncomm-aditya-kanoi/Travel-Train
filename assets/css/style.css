@@ -1322,3 +1322,4 @@ html.rm-open { overflow: hidden; }
 .scam-page .cb-head{min-height:270px}
 .scam-page .rt-art{width:min(24vw,270px);top:6px;right:24px}
 .scam-page .rt-art img{width:100%;height:auto}
+.scam-page .cb-head h1{color:#c0161b}
