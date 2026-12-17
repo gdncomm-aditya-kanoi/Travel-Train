@@ -305,7 +305,7 @@ def build_day(n):
         parts.append('<section id="map"><h2>Map</h2>%s<p class="muted">Tap a map for the full size, then pinch to zoom.</p>%s%s</section>'
                      % (figs, ('<p class="muted">%s</p>' % tidy('<p>' + small.group(1) + '</p>').replace("<p>", "").replace("</p>", "")) if small else "",
                         ('<details class="key"><summary>Map key</summary><ul>%s</ul></details>' % tidy('<ul>' + key.group(1) + '</ul>').replace("<ul>", "").replace("</ul>", "")) if key else ""))
-    skip = {"glance", "times", "about", "map", "credits", "sigiriya-3d"}
+    skip = {"glance", "times", "about", "map", "credits", "sigiriya-3d", "kandy-3d"}
     titles = {"places": "The places", "tickets": "Entry charges and tickets", "eat": "Where we eat", "nine-arch": "Nine Arch Bridge"}
     jumps = [("plan", "Plan")]
     if mp:
