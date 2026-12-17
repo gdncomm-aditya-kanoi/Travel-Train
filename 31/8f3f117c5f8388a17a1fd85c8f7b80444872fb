@@ -1,0 +1,25 @@
+m/precache.json
+  s_751a42cb704e0d::t_c87de5e36284d8 2
+m/scams.html
+  s_751a42cb704e0d::t_30f9beed43bfaf 20
+m/sw.js
+  s_751a42cb704e0d::t_4beba15d99fa43 2
+tools/build_mobile.py
+  s_751a42cb704e0d::t_3d12dccccc16e5 400
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "318f3f117c5f8388a17a1fd85c8f7b80444872fb",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
