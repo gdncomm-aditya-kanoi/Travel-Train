@@ -69,7 +69,7 @@ def fix_path(p):
     m = re.match(r"^/plans/sri-lanka/restaurants/?(#.*)?$", p)
     if m:
         return "eat.html%s" % (m.group(1) or "")
-    for page, out in (("activities", "activities.html"), ("drone", "drone.html"), ("reminders", "reminders.html"),
+    for page, out in (("activities", "activities.html"), ("drone", "drone.html"), ("reminders", "reminders.html"), ("scams", "scams.html"),
                       ("routes", "routes.html"), ("bookings", "wallet.html#tickets")):
         if re.match(r"^/plans/sri-lanka/%s/?$" % page, p):
             return out
@@ -388,6 +388,18 @@ def build_drone():
     (OUT / "drone.html").write_text(shell("Drone checklist · Sri Lanka", "\n".join(body), "more.html", desc="Drone rules", back=("more.html", "More")), encoding="utf-8")
 
 
+def build_scams():
+    raw = read("sri-lanka-scams.html")
+    secs = re.findall(r'<section id="([^"]+)" class="cb-city">\s*<h2>(.*?)</h2>(.*?)</section>', raw, re.S)
+    rules = re.search(r'<div class="dr-rules">(.*?)</div>', raw, re.S)
+    body = [hero("Sri Lanka 2027", "Scams to avoid", "Common hustles on our route, fair prices and how to break big notes."),
+            ('<div class="callout">%s</div>' % tidy(rules.group(1)).replace("<b>ONE NUMBER TO SAVE</b>", '<b class="cl">ONE NUMBER TO SAVE</b><br>')) if rules else "",
+            jump([(c, re.sub(r"\s*\(\d+\)", "", t).title()) for c, t, _ in secs])]
+    for cid, title, inner_html in secs:
+        body.append('<section id="%s" class="city"><h2>%s</h2>%s</section>' % (cid, esc(re.sub(r"\s*\(\d+\)", "", title).title()), tidy(inner_html)))
+    (OUT / "scams.html").write_text(shell("Scams to avoid · Sri Lanka", "\n".join(body), "more.html", desc="Scams to avoid", back=("more.html", "More")), encoding="utf-8")
+
+
 # ---------------------------------------------------------------- info (overview sections)
 def build_info():
     raw = read("sri-lanka.html")
@@ -533,7 +545,7 @@ def build_today():
 
 def build_more():
     items = [("routes.html", "Routes", "Stops and times, with live maps"), ("activities.html", "Activities", "Things to do"),
-             ("reminders.html", "Reminders", "Booking, payment and permit dates"), ("drone.html", "Drone", "Rules, permit and packing"),
+             ("reminders.html", "Reminders", "Booking, payment and permit dates"), ("drone.html", "Drone", "Rules, permit and packing"), ("scams.html", "Scams to avoid", "Hustles, fair prices, small notes"),
              ("info.html", "Plan info", "Budget, stays, tips and backups"), ("../plans/sri-lanka/", "Full website", "Desktop version")]
     li = "".join('<a class="row" href="%s"><span><strong>%s</strong><small>%s</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>' % (h, t, s) for h, t, s in items)
     body = [hero("Sri Lanka 2027", "More", "Everything else from the plan."), '<div class="rows">%s</div>' % li]
@@ -548,6 +560,7 @@ build_today()
 build_eat()
 build_activities()
 build_drone()
+build_scams()
 build_info()
 build_routes()
 build_reminders()

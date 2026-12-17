@@ -1,5 +1,5 @@
 {
-"version": "c6e2b42cd2",
+"version": "016fd99bfd",
 "pages": [
 "activities.html",
 "day-1.html",
@@ -19,6 +19,7 @@
 "more.html",
 "reminders.html",
 "routes.html",
+"scams.html",
 "wallet.html"
 ],
 "images": [
