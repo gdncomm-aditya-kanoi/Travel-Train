@@ -1,0 +1,29 @@
+assets/css/style.css
+  s_751a42cb704e0d::t_ae0b1539a9ff97 1342-1347
+plans/sri-lanka-packing.html
+  s_751a42cb704e0d::t_daf4f50ba830a9 1-51
+plans/sri-lanka.html
+  s_751a42cb704e0d::t_db0acfccffcddc 40
+tools/build_packing.py
+  s_751a42cb704e0d::t_83f80e69da6993 1-13
+tools/packing/content.html
+  s_751a42cb704e0d::t_324624d3956dad 1-47
+tools/packing/shell.html
+  s_751a42cb704e0d::t_1e060462814825 1-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "8299dc7b10f6e532ae8bafacc1a3785a766292bf",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
