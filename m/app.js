@@ -34,7 +34,7 @@
       var t = document.getElementById(m.getAttribute("data-menu")); if (!t) return;
       var card = m.closest(".rc"), name = card && $("h3", card) ? $("h3", card).textContent : "Menu";
       var sh = openSheet(name, '<div class="rm-card">' + t.innerHTML + "</div>", "menu-sheet");
-      var tt = $(".rm-title", sh); if (tt) tt.remove();
+      var tt = $(".rm-title", sh); if (tt) tt.remove(); annotate(sh);
       return;
     }
     var a = e.target.closest && e.target.closest('a[href$=".pdf"]');
@@ -76,6 +76,67 @@
     }
   }
   window.slOpenPdf = openPdf;
+
+  /* ---- live rate ticker (every page) and INR next to every LKR price */
+  var FXKEY = "sl-fx", LIVE = { rates: null, live: false, t: 0 };
+  function fxFmt(n, d) { return n.toLocaleString("en-IN", { maximumFractionDigits: d }); }
+  function lkrToInr() { var r = LIVE.rates; return r && r.INR && r.LKR ? r.INR / r.LKR : 0; }
+  function annotate(root) {
+    var k = lkrToInr(); if (!k || !root) return;
+    var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null), nodes = [], n;
+    while ((n = w.nextNode())) {
+      if (!/LKR\s?\d/.test(n.nodeValue)) continue;
+      var pe = n.parentNode; if (pe.closest && pe.closest("script,style,template,.vault,.fxcard,.ticker,.inr,textarea,input,[data-noinr]")) continue;
+      nodes.push(n);
+    }
+    var re = /LKR\s?(\d[\d,]*(?:\.\d+)?)(?:\s*(?:to|-|–)\s*(\d[\d,]*(?:\.\d+)?))?/g;
+    nodes.forEach(function (tn) {
+      var t = tn.nodeValue, out = document.createDocumentFragment(), last = 0, m, changed = false;
+      re.lastIndex = 0;
+      while ((m = re.exec(t))) {
+        var end = re.lastIndex, blk = tn.parentNode.closest ? tn.parentNode.closest("p,li,dd,td,div,h3,h4,summary,article,section") : null;
+        var full = blk ? blk.textContent : t, pos = full.indexOf(t); if (pos < 0) pos = 0;
+        var win = full.slice(Math.max(0, pos + m.index - 60), pos + end + 40);
+        if (/\u20b9|INR/.test(win)) continue;
+        var a = parseFloat(m[1].replace(/,/g, "")) * k, b = m[2] ? parseFloat(m[2].replace(/,/g, "")) * k : 0;
+        if (!(a >= 1)) continue;
+        var txt = "(₹" + fxFmt(Math.round(a), 0) + (b ? " to ₹" + fxFmt(Math.round(b), 0) : "") + ")";
+        out.appendChild(document.createTextNode(t.slice(last, end)));
+        var sp = document.createElement("span"); sp.className = "inr"; sp.textContent = " " + txt; out.appendChild(sp);
+        last = end; changed = true;
+      }
+      if (!changed) return;
+      out.appendChild(document.createTextNode(t.slice(last))); tn.parentNode.replaceChild(out, tn);
+    });
+  }
+  window.slAnnotate = annotate;
+  function paintTicker() {
+    var tk = $(".ticker"); if (!tk || !LIVE.rates) return;
+    var r = LIVE.rates, usdInr = r.INR, usdLkr = r.LKR, inrLkr = r.LKR / r.INR, lkrInr = r.INR / r.LKR;
+    var items = [["USD", "₹" + fxFmt(usdInr, 2)], ["USD", "LKR " + fxFmt(usdLkr, 2)], ["INR", "LKR " + fxFmt(inrLkr, 3)], ["LKR", "₹" + fxFmt(lkrInr, 4)], ["₹1,000", "LKR " + fxFmt(inrLkr * 1000, 0)], ["LKR 1,000", "₹" + fxFmt(lkrInr * 1000, 0)]];
+    var html = items.map(function (i) { return "<span><i>" + esc(i[0]) + "</i> <b>" + esc(i[1]) + "</b></span>"; }).join("");
+    $(".tk-run", tk).innerHTML = "<div>" + html + "</div><div aria-hidden=\"true\">" + html + "</div>";
+    $(".tk-badge", tk).textContent = LIVE.live ? "Live" : "Saved"; tk.classList.toggle("off", !LIVE.live);
+  }
+  (function () {
+    var tk = document.createElement("div"); tk.className = "ticker"; tk.setAttribute("role", "status"); tk.setAttribute("aria-label", "Exchange rates");
+    tk.innerHTML = '<span class="tk-badge">Live</span><div class="tk-run"></div>'; document.body.insertBefore(tk, document.body.firstChild);
+    var fb = window.RATES || { INR: 92.08, LKR: 333.21 };
+    LIVE.rates = { USD: 1, INR: fb.INR, LKR: fb.LKR };
+    try { var sv = JSON.parse(localStorage.getItem(FXKEY)); if (sv && sv.rates && sv.rates.INR) LIVE.rates = sv.rates; } catch (e) {}
+    paintTicker(); annotate($("main"));
+    function pull() {
+      fetch("https://open.er-api.com/v6/latest/USD", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (d) {
+        if (d.result !== "success") throw 0;
+        var before = lkrToInr(); LIVE.rates = d.rates; LIVE.live = true;
+        try { localStorage.setItem(FXKEY, JSON.stringify({ rates: d.rates, t: d.time_last_update_unix })); } catch (e) {}
+        paintTicker();
+        if (Math.abs(lkrToInr() - before) / (before || 1) > 0.002) { $$(".inr").forEach(function (x) { var p = x.parentNode; x.replaceWith(document.createTextNode("")); }); annotate($("main")); }
+      }).catch(function () { LIVE.live = false; paintTicker(); });
+    }
+    pull(); setInterval(pull, 300000);
+    document.addEventListener("visibilitychange", function () { if (!document.hidden) pull(); });
+  })();
 
   /* ---- time helpers (Sri Lanka time) */
   var TZ = "Asia/Colombo";
@@ -300,6 +361,9 @@
     btn.addEventListener("click", function () { run("img", "files", btn); });
     if (btn2) btn2.addEventListener("click", function () { run("pdfs", "PDFs", btn2); });
   } else if (btn) { btn.hidden = true; if (btn2) btn2.hidden = true; }
+
+  function openAcc() { var id = decodeURIComponent((location.hash || "").slice(1)); var d = id && document.getElementById(id); if (d && d.tagName === "DETAILS") { d.open = true; setTimeout(function () { d.scrollIntoView(); }, 50); } }
+  window.addEventListener("hashchange", openAcc); openAcc(); annotate($("main"));
 
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(function () {});
 })();

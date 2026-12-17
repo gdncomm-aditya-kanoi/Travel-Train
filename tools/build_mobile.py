@@ -292,7 +292,7 @@ def build_day(n):
     parts.append('<section id="plan"><h2>The day</h2>%s</section>' % tl)
     a = re.search(r'<div class="about-text">(.*?)</div>', raw, re.S)
     if a:
-        parts.append('<section id="about"><h2>About</h2>%s</section>' % tidy(a.group(1)))
+        parts.append('<details id="about" class="acc"><summary>About this day</summary><div class="acc-b">%s</div></details>' % tidy(a.group(1)))
     mp = re.search(r'<div class="day-maps">(.*?)</div>', raw, re.S)
     if mp:
         imgs = re.findall(r'<img src="([^"]+)"', mp.group(1))
@@ -393,12 +393,14 @@ def build_info():
     raw = read("sri-lanka.html")
     order = [("budget", "Budget"), ("stay", "Where to sleep"), ("to-book", "What to book"), ("book", "Where to book"), ("saarc", "SAARC prices"),
              ("tips", "Travel tips"), ("checks", "Check first"), ("backup", "Backup plans"), ("more", "More places"), ("maps", "Google Maps")]
-    body = [hero("Sri Lanka 2027", "Plan info", "Budget, sleeping, what to book, entry prices, tips and backup plans."), jump([(i, t) for i, t in order])]
+    body = [hero("Sri Lanka 2027", "Plan info", "Tap a topic to open it.")]
+    accs = ""
     for sid, ttl in order:
         s = section(raw, sid)
         if not s:
             continue
-        body.append('<section id="%s" class="city"><h2>%s</h2>%s</section>' % (sid, ttl, tidy(s)))
+        accs += '<details id="%s" class="acc"><summary>%s</summary><div class="acc-b">%s</div></details>' % (sid, ttl, tidy(s))
+    body.append('<div class="accs">%s</div>' % accs)
     (OUT / "info.html").write_text(shell("Plan info · Sri Lanka 2027", "\n".join(body), "more.html", desc="Budget, tips and backup plans", back=("more.html", "More"), bodycls="checks"), encoding="utf-8")
 
 
@@ -529,13 +531,9 @@ def build_today():
 
 
 def build_more():
-    items = [("routes.html", "Routes", "Every stop and time, with live Google Maps"), ("activities.html", "Activities", "Things to do, planned and maybe"),
-             ("reminders.html", "Reminders", "Booking, payment and permit dates"), ("drone.html", "Drone checklist", "Permission, packing and no-fly zones"),
-             ("day-5.html#nine-arch", "Nine Arch Bridge", "Train times for Ella"), ("info.html#budget", "Budget", "What each of us spends"),
-             ("info.html#stay", "Where to sleep", "Check in and out times"), ("info.html#to-book", "What to book", "With tick boxes"),
-             ("info.html#saarc", "SAARC entry prices", "Cheaper tickets with the Indian passport"), ("info.html#tips", "Travel tips", "Weather, money and safety"),
-             ("info.html#backup", "Backup plans", "If something goes wrong"), ("info.html#checks", "Check before booking", "Things that changed"),
-             ("info.html#more", "More places", "If there is time"), ("../plans/sri-lanka/", "Full website", "The desktop version of this plan")]
+    items = [("routes.html", "Routes", "Stops and times, with live maps"), ("activities.html", "Activities", "Things to do"),
+             ("reminders.html", "Reminders", "Booking, payment and permit dates"), ("drone.html", "Drone", "Rules, permit and packing"),
+             ("info.html", "Plan info", "Budget, stays, tips and backups"), ("../plans/sri-lanka/", "Full website", "Desktop version")]
     li = "".join('<a class="row" href="%s"><span><strong>%s</strong><small>%s</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>' % (h, t, s) for h, t, s in items)
     body = [hero("Sri Lanka 2027", "More", "Everything else from the plan."), '<div class="rows">%s</div>' % li]
     (OUT / "more.html").write_text(shell("More · Sri Lanka 2027", "\n".join(body), "more.html", desc="More"), encoding="utf-8")
