@@ -394,7 +394,8 @@ def build_scams():
     rules = re.search(r'<div class="dr-rules">(.*?)</div>', raw, re.S)
     body = [hero("Sri Lanka 2027", "Scams to avoid", "Common hustles on our route, fair prices and how to break big notes."),
             ('<div class="callout">%s</div>' % tidy(rules.group(1)).replace("<b>ONE NUMBER TO SAVE</b>", '<b class="cl">ONE NUMBER TO SAVE</b><br>')) if rules else "",
-            jump([(c, re.sub(r"\s*\(\d+\)", "", t).title()) for c, t, _ in secs])]
+            jump([(c, re.sub(r"\s*\(\d+\)", "", t).title()) for c, t, _ in secs]),
+            '<p class="rk-legend"><span class="rc-tag t-high">High risk</span> costly or risky <span class="rc-tag t-vcommon">Very common</span> likely to meet <span class="rc-tag t-common">Common</span> reported often</p>']
     for cid, title, inner_html in secs:
         body.append('<section id="%s" class="city"><h2>%s</h2>%s</section>' % (cid, esc(re.sub(r"\s*\(\d+\)", "", title).title()), tidy(inner_html)))
     (OUT / "scams.html").write_text(shell("Scams to avoid · Sri Lanka", "\n".join(body), "more.html", desc="Scams to avoid", back=("more.html", "More"), bodycls="scams"), encoding="utf-8")
