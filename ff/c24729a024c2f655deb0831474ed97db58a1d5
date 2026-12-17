@@ -1,0 +1,27 @@
+m/app.css
+  s_751a42cb704e0d::t_88e937ae7837db 579-588
+m/precache.json
+  s_751a42cb704e0d::t_0d07d316e5167f 2
+m/sw.js
+  s_751a42cb704e0d::t_2fdd822bf60b09 2
+m/wallet.html
+  s_751a42cb704e0d::t_91851937ef9db0 30-31
+tools/build_mobile.py
+  s_751a42cb704e0d::t_b18bcf9b64b911 479-480
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "ffc24729a024c2f655deb0831474ed97db58a1d5",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
