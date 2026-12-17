@@ -1,0 +1,25 @@
+m/eat.html
+  s_751a42cb704e0d::t_dbc224c77ba164 44,63-65
+m/precache.json
+  s_751a42cb704e0d::t_e61e6a005b5396 2,111-112
+m/sw.js
+  s_751a42cb704e0d::t_70a26862fc0dac 2
+plans/sri-lanka-restaurants.html
+  s_751a42cb704e0d::t_8a6264088a51c5 79,153-155
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "bc577b26784739b08680d288e7556b5a4d8c9f21",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
