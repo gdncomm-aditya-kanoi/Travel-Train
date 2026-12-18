@@ -1,0 +1,31 @@
+assets/css/style.css
+  s_751a42cb704e0d::t_0e268e17240042 1342-1351
+m/app.css
+  s_751a42cb704e0d::t_5ec6efce4378ef 661-670
+m/day-3.html
+  s_751a42cb704e0d::t_b3554b0e1fb29f 73
+m/precache.json
+  s_751a42cb704e0d::t_75befb56c85855 2,178
+m/sw.js
+  s_751a42cb704e0d::t_1ad2a37f2d45dc 2
+plans/sri-lanka-day-3.html
+  s_751a42cb704e0d::t_832092164fa537 91
+tools/build_mobile.py
+  s_751a42cb704e0d::t_fee3ee07d18fd2 93-95
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "77f9ec7a0df261445c346d29f382d21fdf535593",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
