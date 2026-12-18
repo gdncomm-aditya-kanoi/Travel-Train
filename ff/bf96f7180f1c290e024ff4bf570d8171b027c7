@@ -1,0 +1,29 @@
+assets/css/style.css
+  s_751a42cb704e0d::t_58a3f9d6d14b69 1352-1366
+m/app.css
+  s_751a42cb704e0d::t_7094e7e581ba19 671-684
+m/precache.json
+  s_751a42cb704e0d::t_95a2654e9b52db 2
+m/sw.js
+  s_751a42cb704e0d::t_f3b0fd81879adb 2
+m/wallet.html
+  s_751a42cb704e0d::t_059699b44fe01e 47
+plans/sri-lanka-bookings.html
+  s_751a42cb704e0d::t_5003a9c49dd390 65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "ffbf96f7180f1c290e024ff4bf570d8171b027c7",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
