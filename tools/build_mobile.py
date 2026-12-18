@@ -90,6 +90,9 @@ def threed_section(raw, sid):
         return ""
     inner_html = re.sub(r"<link[^>]*>|<script[^>]*src=[^>]*></script>|<svg.*?</svg>", "", inner_html, flags=re.S)
     inner_html = re.sub(r'/assets/(sri-dalada-maligawa\.glb|galle-fort-real-3d\.glb)', lambda m: "models/" + m.group(1), inner_html)
+    if "kandy-3d-banner.jpg" in inner_html:
+        inner_html = inner_html.replace('src="/assets/images/sri-lanka/kandy-3d-banner.jpg"', 'src="../assets/images/sri-lanka/kandy-3d-banner.jpg"')
+        IMAGES.add("../assets/images/sri-lanka/kandy-3d-banner.jpg")
     cls, _ = THREED[sid]
     attr = ' data-img="../assets/images/sri-lanka/"' if sid == "sigiriya-3d" else ""
     if sid == "sigiriya-3d":
