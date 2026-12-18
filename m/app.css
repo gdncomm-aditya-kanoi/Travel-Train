@@ -682,3 +682,25 @@ html{scroll-padding-top:calc(var(--tkh) + 64px)}
 .sp-row.best .sp-seat{background:#2d6b58;border-color:#2d6b58;color:#fff}
 .sp-row.ok .sp-seat{background:#e3f0ea;border-color:#2d6b58;color:#1d4a3d}
 .sp-row.no .sp-seat{background:#fbe9e6;border-color:#c0341d;color:#9a2615;text-decoration:line-through}
+.sp-row>div{flex:1 1 220px}.sp-row b{display:block}
+.sp-seat{min-width:44px;text-align:center;padding:6px 8px;border-radius:8px;font-weight:700;font-size:13px;border:1.5px solid #888;background:#fff}
+.sp-row.best .sp-seat{background:#2d6b58;border-color:#2d6b58;color:#fff}
+.sp-row.ok .sp-seat{background:#e3f0ea;border-color:#2d6b58;color:#1d4a3d}
+.sp-row.no .sp-seat{background:#fbe9e6;border-color:#c0341d;color:#9a2615;text-decoration:line-through}
+.seat-map{margin-top:18px;background:#fff;color:#1c2330;border-radius:16px;padding:16px;position:relative;z-index:1;text-align:left}
+.seat-map h4{margin:0 0 4px;font-size:14px;letter-spacing:.1em;color:#202354}
+.seat-map p{color:#44495a;font-size:13.5px;line-height:1.4;margin:0 0 10px}
+.sm-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid #e4e1da;border-radius:10px}
+.sm-fig{position:relative;min-width:760px}
+.sm-fig img{display:block;width:100%;height:auto}
+.sm-s{position:absolute;transform:translate(-50%,-50%);display:inline-grid;place-content:center;min-width:20px;height:19px;padding:0 1px;border-radius:6px;font:700 9.5px/1 "Helvetica Neue",Arial,sans-serif;font-style:normal;border:2px solid #2d6b58;box-sizing:border-box}
+.sm-key .sm-s{position:static;transform:none;display:inline-grid;vertical-align:middle;margin-right:4px;min-width:30px;height:24px;font-size:11.5px}
+.sm-s.best{background:#1d7a4f;color:#fff;border-color:#0f5a37;box-shadow:0 0 0 4px rgba(29,122,79,.28)}
+.sm-s.good{background:#2d6b58;color:#fff}
+.sm-s.ok{background:#e3f0ea;color:#1d4a3d}
+.sm-s.mate{background:#fff;color:#2d6b58;border-style:dashed}
+.sm-wing{position:absolute;top:0;bottom:0;right:0;background:repeating-linear-gradient(135deg,rgba(192,52,29,.10) 0 10px,rgba(192,52,29,.18) 10px 20px);border-left:2px dashed #c0341d;color:#9a2615;font:700 11px "Helvetica Neue",Arial,sans-serif;letter-spacing:.08em;padding:8px 10px;pointer-events:none}
+.sm-nose{position:absolute;top:6px;font:700 10px "Helvetica Neue",Arial,sans-serif;letter-spacing:.1em;color:#6b6f80}
+.sm-side{position:absolute;left:46%;bottom:4px;font:700 10px "Helvetica Neue",Arial,sans-serif;letter-spacing:.08em;color:#1d4a3d;background:rgba(255,255,255,.85);padding:2px 6px;border-radius:6px}
+.sm-key{display:flex;flex-wrap:wrap;gap:6px 16px;margin:10px 0 6px;font-size:13px}
+.seat-map .sm-note{margin:6px 0 0;font-size:13px}

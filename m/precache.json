@@ -1,5 +1,5 @@
 {
-"version": "236230bd79",
+"version": "47adf0d6b9",
 "pages": [
 "activities.html",
 "day-1.html",
@@ -27,6 +27,7 @@
 "../assets/images/flags/lk.svg",
 "../assets/images/flags/us.svg",
 "../assets/images/indigo-logo.png",
+"../assets/images/seatmap-front.png",
 "../assets/images/sri-lanka/activity-colombo-cycle-2.webp",
 "../assets/images/sri-lanka/activity-colombo-cycle.webp",
 "../assets/images/sri-lanka/activity-maha-1.webp",

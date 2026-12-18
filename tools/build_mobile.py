@@ -605,7 +605,7 @@ build_more()
 files = sorted(p.name for p in OUT.glob("*.html"))
 ENC = sorted("../assets/plans/bookings/%s" % p.name for p in (ROOT / "assets" / "plans" / "bookings").glob("*.enc"))
 PDFS = sorted("../assets/plans/%s" % p.name for p in (ROOT / "assets" / "plans").glob("*.pdf"))
-FLAGS = ["../assets/images/flags/in.svg", "../assets/images/flags/lk.svg", "../assets/images/flags/us.svg", "../assets/images/indigo-logo.png"]
+FLAGS = ["../assets/images/flags/in.svg", "../assets/images/flags/lk.svg", "../assets/images/flags/us.svg", "../assets/images/indigo-logo.png", "../assets/images/seatmap-front.png"]
 import shutil
 (OUT / "models").mkdir(exist_ok=True)
 for src_name, dst in MODEL_FILES.items():
