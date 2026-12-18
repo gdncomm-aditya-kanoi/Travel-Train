@@ -668,3 +668,17 @@ html{scroll-padding-top:calc(var(--tkh) + 64px)}
 .kd-banner-txt>span{max-width:460px;font-size:14px;line-height:1.4;opacity:.92}
 .kd-banner-txt em{font-style:normal;align-self:flex-start;margin-top:6px;background:#ebc574;color:#102e32;font-weight:700;font-size:12px;letter-spacing:1px;padding:9px 14px;border-radius:20px}
 @media(max-width:640px){.kd-banner img{height:300px}.kd-banner-txt{background:linear-gradient(0deg,rgba(16,46,50,.95) 0%,rgba(16,46,50,.6) 60%,rgba(16,46,50,0) 100%)}.kd-banner-txt b{font-size:25px}}
+.plan .kd-banner,.plan .kd-banner:hover,.kd-banner,.kd-banner:hover{color:#fffaf0;text-decoration:none}
+.plan .kd-banner .kd-banner-txt b,.plan .kd-banner .kd-banner-txt>span,.kd-banner:hover .kd-banner-txt b,.kd-banner:hover .kd-banner-txt>span{color:#fffaf0}
+.plan .kd-banner .kd-banner-txt small,.kd-banner:hover .kd-banner-txt small{color:#ebc574}
+.plan .kd-banner .kd-banner-txt em,.kd-banner:hover .kd-banner-txt em{color:#102e32;background:#ebc574}
+.plan .bk-exp tbody tr.grand:hover td,.plan .bk-exp tbody tr.grand td{background:#202354;color:#fff}
+.plan .bk-exp tbody tr.band:hover td,.plan .bk-exp tbody tr.band td{background:#e8e4d6;color:#202354}
+.seat-pick{background:#f7f5ef;border:1.5px solid #2d6b58;border-radius:14px;padding:14px 16px;margin:0 0 14px}
+.seat-pick h4{margin:0 0 6px;font-size:16px}
+.sp-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 0;border-top:1px solid #e4e1da;font-size:14.5px;line-height:1.4}
+.sp-row>div{flex:1 1 220px}.sp-row b{display:block}
+.sp-seat{min-width:44px;text-align:center;padding:6px 8px;border-radius:8px;font-weight:700;font-size:13px;border:1.5px solid #888;background:#fff}
+.sp-row.best .sp-seat{background:#2d6b58;border-color:#2d6b58;color:#fff}
+.sp-row.ok .sp-seat{background:#e3f0ea;border-color:#2d6b58;color:#1d4a3d}
+.sp-row.no .sp-seat{background:#fbe9e6;border-color:#c0341d;color:#9a2615;text-decoration:line-through}
