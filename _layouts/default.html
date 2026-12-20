@@ -34,6 +34,7 @@
     {{ content }}
   </main>
   {% include footer.html %}
+  {% if site.goatcounter != "" and site.goatcounter and page.collection == "trips" or site.goatcounter != "" and site.goatcounter and page.url == "/" %}<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>{% endif %}
   <script src="{{ '/assets/js/main.js' | relative_url }}" defer></script>
   <script src="{{ '/assets/js/poster.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </body>
