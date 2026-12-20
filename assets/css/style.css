@@ -1402,3 +1402,12 @@ article.trip:not(.plan) .shots.wide:has(.shot + .shot) .shot.full img { aspect-r
 
 .about-links { list-style: none; padding: 0; display: grid; gap: 8px; }
 .about-links a { color: var(--ink); text-underline-offset: 3px; }
+
+.about-hero { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 32px; align-items: center; margin-bottom: 28px; }
+.about-photo { margin: 0; }
+.about-photo img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 65% center; border-radius: 14px; display: block; }
+.about-photo figcaption { margin-top: 8px; font-size: 14px; color: var(--muted); }
+@media (max-width: 700px) { .about-hero { grid-template-columns: 1fr; } }
+.about-links.pills { display: flex; flex-wrap: wrap; gap: 10px; }
+.about-links.pills a { display: inline-block; padding: 8px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); text-decoration: none; }
+.about-links.pills a:hover { outline: 2px solid var(--ink); outline-offset: 2px; }

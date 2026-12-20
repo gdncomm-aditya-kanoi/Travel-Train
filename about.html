@@ -6,12 +6,13 @@ permalink: /about/
 ---
 {% assign ig = "https://www.instagram.com/" | append: site.data.instagram.handle | append: "/" %}
 <section class="wrap section">
-  <div class="section-head">
-    <div>
+  <div class="about-hero">
+    <div class="about-text">
       <p class="kicker">About me</p>
       <h1 class="page-title">Hi, I'm Aditya.</h1>
       <p class="lede">I write Travel Train, a journal of trips across India. I keep notes on the road and write them up when I'm back, so you can see what each place really cost, what was worth it and what to skip.</p>
     </div>
+    <figure class="about-photo"><img src="{{ '/assets/images/about/me.jpg' | relative_url }}" alt="Aditya sitting on a wall in a coffee estate, with two dogs"><figcaption>Postcards from the coffee yards</figcaption></figure>
   </div>
 
   <div class="story">
@@ -26,8 +27,8 @@ permalink: /about/
     <p>If you are planning Himachal, read the <a href="{{ '/#start-here' | relative_url }}">Himachal trip in order</a>: Manali, Naggar and Jana, Hampta Pass, Chandratal and Barot. For everything else, the <a href="{{ '/#journeys' | relative_url }}">full list of journeys</a> is on the home page.</p>
 
     <h3>Find me</h3>
-    <ul class="about-links">
-      <li><a href="{{ ig }}" target="_blank" rel="noopener">Instagram</a>: the reels and photos behind each trip</li>
+    <ul class="about-links pills">
+      <li><a href="{{ ig }}" target="_blank" rel="noopener">Instagram</a></li>
       <li><a href="{{ site.data.instagram.youtube }}" target="_blank" rel="noopener">YouTube</a></li>
       <li><a href="{{ site.data.instagram.threads }}" target="_blank" rel="noopener">Threads</a></li>
       <li><a href="{{ site.data.instagram.x }}" target="_blank" rel="noopener">X</a></li>
