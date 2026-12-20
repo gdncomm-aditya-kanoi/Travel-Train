@@ -4,9 +4,9 @@ state: Himachal Pradesh
 date: 2025-10-04            # used to sort trips, newest first (check-in day at Hotel Hidden Heaven)
 summary: "A quiet valley by the Uhl river: a waterfall, a water slide, pine forests, apple and corn fields, chai by the water, and catching your own trout at the trout farm and having it cooked for about ₹600."
 month: "October 2025"
-days_count: 1
+days_count: 2
 best_season: "Mar – Jun and Sep – Nov (trout fishing is a year-round activity, but the road is easiest outside the monsoon)"
-cost_note: "per person, the room and the trout fishing (food and travel not logged)"
+cost_note: "per person: the room, the cab and the trout fishing (food and bus fares not logged)"
 stay_short: "Hotel Hidden Heaven, Barot (1 night)"
 
 cover: /assets/images/barot/cover.jpg
@@ -29,6 +29,9 @@ expenses:                   # rupees per person
   - category: Hotel Hidden Heaven, 1 night
     note: "Standard King Room, ₹2,101 with tax for the room (₹1,876 plus ₹225 GST), split 2 ways, paid in cash at the hotel"
     amount: 1051
+  - category: Cab, Ghatasani to Barot
+    note: "₹800 for the cab for 2 people, split 2 ways"
+    amount: 400
   - category: Trout fishing and cooking
     note: "About ₹600 and a bit for catching the fish and having it cooked (I did not log the exact bill)"
     amount: 600
@@ -49,12 +52,14 @@ things_to_skip:
 eat:
   - name: Trout Fish Farm, Barot
     note: "Pan-fried Himalayan trout with fries and salad, cooked fresh after you catch it"
+  - name: The Bunny Cafe
+    note: "Where we had lunch and a late dinner on day 2; the food was amazing"
   - name: A café by the water
     note: "Two glasses of milk chai under prayer flags, looking over the water"
 
 details:
   - label: Getting there
-    value: "From Manali via Sissu I went on to Barot with a friend"
+    value: "Manali to Mandi by bus, got down at the Ghatasani bus stop, then a private cab to Barot (₹800 for 2). Back: bus Barot to Joginder Nagar, then Joginder Nagar to Delhi"
   - label: Stay
     value: "Hotel Hidden Heaven, Barot Valley by the Uhl river: check-in 4 Oct (1 PM to 11 PM), check-out 5 Oct (6 AM to 11 AM)"
   - label: Payment
@@ -72,6 +77,27 @@ details:
 This is the **Barot Valley page of the [Himachal trip]({{ '/trips/manali/' | relative_url }})**. From Sissu, two of us went on to Barot, a quiet valley in Himachal on the Uhl river. We stayed a night at Hotel Hidden Heaven, walked through the village and the fields, saw a waterfall and a water slide, and caught and ate our own trout. The costs below are per person.
 
 <div class="callout"><strong>The short version.</strong> Barot is slow. Pine forests, a river, sheep on the road, chai by the water and a hotel room with a view. The best day is a trout fishing morning, a waterfall walk and a village loop. If you haven't seen Barot, you've only seen Himachal in photos.</div>
+
+### The 1.5-day plan
+
+Barot fits in a night and a day. This is how I did it, from Manali.
+
+**Day 1: getting there**
+
+- Bus from Manali to Mandi, then on towards Barot. I got down at the **Ghatasani bus stop** and took a **private cab** the rest of the way to Barot. The cab took **₹800 for two of us** from Ghatasani, so ₹400 each.
+- Check in at the stay, then settle in. For the road, Mandi is about 65 to 67 km from Barot and Joginder Nagar about 40 km, so aim to arrive before dark.
+- Overnight in Barot.
+
+**Day 2: the water, the waterfall and the dam**
+
+- Morning: the **water slide**.
+- Then **Lapas waterfall**, and on to **Lapas village**.
+- Evening: the **dam** and the cafés nearby for coffee and tea.
+- Late dinner at **The Bunny Cafe**. We ate there for lunch and dinner, and the food was the best of the trip.
+
+**Getting back:** a bus from Barot to **Joginder Nagar**, then a bus from Joginder Nagar to **Delhi**.
+
+If you have another half day, the Shanan power house and the walk or jeep ride towards Rajgundha are the usual next stops, and Nargu wildlife sanctuary is nearby. I did not do them, so check timings locally.
 
 ### The valley
 
@@ -180,4 +206,4 @@ Whatever you catch goes to the kitchen next door. The cooking is on a wood fire 
 
 Barot is quiet after dark: bonfires, stories and a sky full of stars. For longer walks, the trails to Rajgundha and Billing start from this side of the valley. I did not walk them on this trip, so check the distances and the weather locally.
 
-**Next:** back to [Manali]({{ '/trips/manali/' | relative_url }}) for the bus to Delhi.
+**Back to the main trip:** the [Himachal trip]({{ '/trips/manali/' | relative_url }}). I came back from Barot by bus to Joginder Nagar and then on to Delhi.
