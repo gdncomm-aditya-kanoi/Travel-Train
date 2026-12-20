@@ -1,0 +1,27 @@
+_trips/barot.md
+  s_751a42cb704e0d::t_e65cf0e590affd 98-99
+  s_751a42cb704e0d::t_7c15758ba89a16 81-86,88-97,100-101
+  s_751a42cb704e0d::t_8f3a0de34282bd 9
+  s_751a42cb704e0d::t_7c7d23564e9a8d 55-56
+  s_751a42cb704e0d::t_a77dde27a97569 7
+  s_751a42cb704e0d::t_159f314eb36658 87
+  s_751a42cb704e0d::t_5d7b3c4d60d6c7 209
+  s_751a42cb704e0d::t_93b14cf03ceeb6 62
+  s_751a42cb704e0d::t_aad649140ba98e 32-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "0b57307d4680fc18b14011dd44eba2ee269c63cf",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
