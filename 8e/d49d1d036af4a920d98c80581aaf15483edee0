@@ -1,0 +1,27 @@
+_layouts/trip.html
+  s_751a42cb704e0d::t_64f8648861cf59 23
+_trips/fort-kochi.md
+  s_751a42cb704e0d::t_ff76644cb286e0 6
+_trips/gokarna-murudeshwar.md
+  s_751a42cb704e0d::t_250467770f944a 6
+_trips/mysore.md
+  s_751a42cb704e0d::t_57519e0688e566 6
+_trips/thanjavur.md
+  s_751a42cb704e0d::t_20a5c5f5f1756c 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "8ed49d1d036af4a920d98c80581aaf15483edee0",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
