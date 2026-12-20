@@ -1,13 +1,13 @@
 ---
 title: Barot Valley
 state: Himachal Pradesh
-date: 2025-10-04            # used to sort trips, newest first (approximate: the day after Sissu, before the Delhi bus)
+date: 2025-10-04            # used to sort trips, newest first (check-in day at Hotel Hidden Heaven)
 summary: "A quiet valley by the Uhl river: a waterfall, a water slide, pine forests, apple and corn fields, chai by the water, and catching your own trout at the trout farm and having it cooked for about ₹600."
 month: "October 2025"
 days_count: 1
 best_season: "Mar – Jun and Sep – Nov (trout fishing is a year-round activity, but the road is easiest outside the monsoon)"
-cost_note: "per person, the trout fishing and cooking only (stay and travel not logged)"
-stay_short: "A homestay above the water"
+cost_note: "per person, the room and the trout fishing (food and travel not logged)"
+stay_short: "Hotel Hidden Heaven, Barot (1 night)"
 
 cover: /assets/images/barot/cover.jpg
 cover_alt: "A collage of the Barot trout farm: the sign, the river, the fish tanks, a trout in hand, the cooking and a pan-fried trout with fries"
@@ -26,6 +26,9 @@ instagram:
   - https://www.instagram.com/p/DQQwob1CdEU/?img_index=1
 
 expenses:                   # rupees per person
+  - category: Hotel Hidden Heaven, 1 night
+    note: "Standard King Room, ₹2,101 with tax for the room (₹1,876 plus ₹225 GST), split 2 ways, paid in cash at the hotel"
+    amount: 1051
   - category: Trout fishing and cooking
     note: "About ₹600 and a bit for catching the fish and having it cooked (I did not log the exact bill)"
     amount: 600
@@ -41,7 +44,7 @@ things_to_do:
 
 things_to_skip:
   - "Picking apples or corn without asking: the fields belong to someone, and the fences are barbed wire"
-  - "Going without cash: ask first whether the farm and the cafés take UPI, and carry some notes as a backup"
+  - "Going without cash: Hotel Hidden Heaven takes cash only, and it is worth asking the farm and the cafés about UPI too"
 
 eat:
   - name: Trout Fish Farm, Barot
@@ -52,6 +55,10 @@ eat:
 details:
   - label: Getting there
     value: "From Manali via Sissu I went on to Barot with a friend"
+  - label: Stay
+    value: "Hotel Hidden Heaven, Barot Valley by the Uhl river: check-in 4 Oct (1 PM to 11 PM), check-out 5 Oct (6 AM to 11 AM)"
+  - label: Payment
+    value: "Cash only at the hotel, no prepayment, free cancellation until 2 Oct"
   - label: Fishing and cooking
     value: "About ₹600 and a bit (I did not log the exact bill)"
   - label: Run by
@@ -62,9 +69,9 @@ details:
     value: "Backpacker"
 ---
 
-This is the **Barot Valley page of the [Himachal trip]({{ '/trips/manali/' | relative_url }})**. From Sissu, two of us went on to Barot, a quiet valley in Himachal on the Uhl river. We stayed in a homestay on the hill, walked through the village and the fields, saw a waterfall and a water slide, and caught and ate our own trout. The costs below are per person.
+This is the **Barot Valley page of the [Himachal trip]({{ '/trips/manali/' | relative_url }})**. From Sissu, two of us went on to Barot, a quiet valley in Himachal on the Uhl river. We stayed a night at Hotel Hidden Heaven, walked through the village and the fields, saw a waterfall and a water slide, and caught and ate our own trout. The costs below are per person.
 
-<div class="callout"><strong>The short version.</strong> Barot is slow. Pine forests, a river, sheep on the road, chai by the water and a homestay with a view. The best day is a trout fishing morning, a waterfall walk and a village loop. If you haven't seen Barot, you've only seen Himachal in photos.</div>
+<div class="callout"><strong>The short version.</strong> Barot is slow. Pine forests, a river, sheep on the road, chai by the water and a hotel room with a view. The best day is a trout fishing morning, a waterfall walk and a village loop. If you haven't seen Barot, you've only seen Himachal in photos.</div>
 
 ### The valley
 
@@ -72,9 +79,19 @@ The valley sits among pine and deodar forests, with the river running along the 
 
 <div class="shots stories">
 {% include shot.html file="valley.jpg" class="full" caption="The valley, in the morning mist" %}
-{% include shot.html file="homestay.jpg" class="full" caption="The view from our homestay: the big turquoise water tank below" %}
+{% include shot.html file="homestay.jpg" class="full" caption="The view from where we stayed: the big turquoise water tank below" %}
 {% include shot.html file="sheep.jpg" class="full" caption="Sheep everywhere you go" %}
 </div>
+
+### Where we stayed: Hotel Hidden Heaven
+
+We stayed one night at **Hotel Hidden Heaven**, on the Barot Valley road by the Uhl river ([open in Google Maps](https://maps.app.goo.gl/rVf7SymTYbPooc29A)). I booked a Standard King Room on Booking.com for 4 to 5 October. The room is panelled in pine, with a big window over the village, a balcony and a terrace, and a private bathroom. The room had one big bed; I asked in the booking for two single beds instead, so ask the hotel before you arrive if you want that too.
+
+<div class="shots stories">
+{% include shot.html file="room.jpg" class="full" caption="Our room: pine panelling and a window over the valley" %}
+</div>
+
+The room was ₹1,876 plus ₹225 GST, ₹2,101 in all, with no meals included. There was no prepayment and the hotel takes **cash only**, so bring the money with you. Check-in is from 1 PM to 11 PM and check-out from 6 AM to 11 AM. Parking on site, wifi in the public areas, free cancellation until two days before.
 
 ### The waterfall
 
