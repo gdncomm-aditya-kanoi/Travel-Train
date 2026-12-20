@@ -1,0 +1,19 @@
+_trips/hampta-pass.md
+  s_751a42cb704e0d::t_c4e4ec6168919d 23-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "a92ceb0f87239d6ad2ab33f8ea3ac890a3ef023f",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
