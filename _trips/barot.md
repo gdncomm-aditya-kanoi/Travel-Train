@@ -141,7 +141,7 @@ We stayed two nights at **Hotel Hidden Heaven**, on the Barot Valley road by the
 {% include shot.html file="room.jpg" class="full" caption="Our room: pine panelling and a window over the valley" %}
 </div>
 
-The room was ₹1,876 plus ₹225 GST, ₹2,101 in all for the first night, with no meals included. The extra night of 3 Oct cost about ₹400 more, so ₹2,512 for the stay. There was no prepayment and the hotel takes **cash only**, so bring the money with you. Check-in is from 1 PM to 11 PM and check-out from 6 AM to 11 AM. Parking on site, wifi in the public areas, free cancellation until two days before.
+The room was ₹1,876 plus ₹225 GST, ₹2,101 in all for the booked night (4 Oct), with no meals included. The extra night of 3 Oct cost about ₹400 more, so ₹2,512 for the stay. There was no prepayment and the hotel takes **cash only**, so bring the money with you. Check-in is from 1 PM to 11 PM and check-out from 6 AM to 11 AM. Parking on site, wifi in the public areas, free cancellation until two days before.
 
 {% include shot.html file="booking.jpg" class="map" caption="The Booking.com confirmation for the room (booking number, PIN and my name hidden)" %}
 
