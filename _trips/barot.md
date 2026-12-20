@@ -2,12 +2,12 @@
 title: Barot Valley
 state: Himachal Pradesh
 date: 2025-10-04            # used to sort trips, newest first (approximate: the day after Sissu, before the Delhi bus)
-summary: "A quiet valley in Mandi district, and a day of catching your own trout at a government trout farm and having it cooked on the spot, for about ₹600."
+summary: "A quiet valley by the Uhl river: a waterfall, a water slide, pine forests, apple and corn fields, chai by the water, and catching your own trout at the trout farm and having it cooked for about ₹600."
 month: "October 2025"
 days_count: 1
 best_season: "Mar – Jun and Sep – Nov (trout fishing is a year-round activity, but the road is easiest outside the monsoon)"
-cost_note: "per person, the trout fishing and cooking only (more to come)"
-stay_short: "More to come"
+cost_note: "per person, the trout fishing and cooking only (stay and travel not logged)"
+stay_short: "A homestay above the water"
 
 cover: /assets/images/barot/cover.jpg
 cover_alt: "A collage of the Barot trout farm: the sign, the river, the fish tanks, a trout in hand, the cooking and a pan-fried trout with fries"
@@ -19,7 +19,11 @@ series_order: 4
 series_title: "The Himachal trip"
 series_label: "Barot Valley"
 
-instagram: []
+instagram:
+  - https://www.instagram.com/p/DRJMArXCTu4/?img_index=1
+  - https://www.instagram.com/p/DRqrQndiPc0/
+  - https://www.instagram.com/p/DROS0zYidS_/
+  - https://www.instagram.com/p/DQQwob1CdEU/?img_index=1
 
 expenses:                   # rupees per person
   - category: Trout fishing and cooking
@@ -27,35 +31,101 @@ expenses:                   # rupees per person
     amount: 600
 
 things_to_do:
-  - "Catch your own trout at the trout farm in the valley, then have it cooked on the spot"
-  - "Eat the pan-fried Himalayan trout with fries and a fresh salad"
-  - "Walk along the river that feeds the farm: it comes straight down the valley"
+  - "Catch your own trout at the trout farm, then have it cooked on the spot"
+  - "Walk to the Barot waterfall and stand on the rock in front of it"
+  - "Watch the water slide, the concrete channel that sends the river down in a rush"
+  - "Sit on the bench by the big turquoise water tank, or have a chai at a café on the water"
+  - "Walk the village paths through the hay, the corn and the apple trees (ask before you pluck)"
+  - "Look for the sheep on the hillsides, and on the road"
+  - "Go in autumn for the colours, and take the longer trails to Rajgundha and Billing if you have time"
 
 things_to_skip:
-  - "Going without cash: ask first whether the farm takes UPI, as signal is weak in the valley"
+  - "Picking apples or corn without asking: the fields belong to someone, and the fences are barbed wire"
+  - "Going without cash: ask first whether the farm and the cafés take UPI, and carry some notes as a backup"
 
 eat:
   - name: Trout Fish Farm, Barot
     note: "Pan-fried Himalayan trout with fries and salad, cooked fresh after you catch it"
+  - name: A café by the water
+    note: "Two glasses of milk chai under prayer flags, looking over the water"
 
 details:
   - label: Getting there
-    value: "From Manali via Sissu I went on to Barot with a friend (more to come)"
+    value: "From Manali via Sissu I went on to Barot with a friend"
   - label: Fishing and cooking
     value: "About ₹600 and a bit (I did not log the exact bill)"
   - label: Run by
     value: "The Himachal Pradesh Fisheries Department (Matsya Palan Vibhag), from the sign at the gate"
+  - label: Rivers
+    value: "The Uhl river runs through the valley"
   - label: Budget level
     value: "Backpacker"
 ---
 
-This is the **Barot Valley page of the [Himachal trip]({{ '/trips/manali/' | relative_url }})**. From Sissu, two of us went on to Barot, a quiet valley in Himachal. I will add the rest of the trip here later. For now this is the best thing we did there: catching our own trout at a trout farm and having it cooked.
+This is the **Barot Valley page of the [Himachal trip]({{ '/trips/manali/' | relative_url }})**. From Sissu, two of us went on to Barot, a quiet valley in Himachal on the Uhl river. We stayed in a homestay on the hill, walked through the village and the fields, saw a waterfall and a water slide, and caught and ate our own trout. The costs below are per person.
 
-<div class="callout"><strong>The short version.</strong> The valley has trout farms fed by the river. You catch your own fish, they cook it for you, and the whole thing came to about ₹600 and a bit. It is the ultimate experience of the valley.</div>
+<div class="callout"><strong>The short version.</strong> Barot is slow. Pine forests, a river, sheep on the road, chai by the water and a homestay with a view. The best day is a trout fishing morning, a waterfall walk and a village loop. If you haven't seen Barot, you've only seen Himachal in photos.</div>
+
+### The valley
+
+The valley sits among pine and deodar forests, with the river running along the bottom and terraced fields climbing the hills. Smoke and mist drift over the corn fields in the morning.
+
+<div class="shots stories">
+{% include shot.html file="valley.jpg" class="full" caption="The valley, in the morning mist" %}
+{% include shot.html file="homestay.jpg" class="full" caption="The view from our homestay: the big turquoise water tank below" %}
+{% include shot.html file="sheep.jpg" class="full" caption="Sheep everywhere you go" %}
+</div>
+
+### The waterfall
+
+The Barot waterfall drops into a pool with a big rock in front of it. You can stand on the rock right in front of the water, and there was a faint rainbow in the spray when we went.
+
+<div class="shots stories">
+{% include shot.html file="waterfall.jpg" class="full" caption="Barot waterfall" %}
+{% include shot.html file="meadow.jpg" class="full" caption="Sheep on the high meadow across the valley" %}
+</div>
+
+### The water slide and the water
+
+The valley is built around its water. A big square tank of turquoise water sits below the homestay, with a bench beside it where you can sit and look. Nearby there is the water slide, a concrete channel where the water drops and rushes down in white foam, with a path beside it to walk along and watch.
+
+<div class="shots stories">
+{% include shot.html file="water-slide.jpg" class="full" caption="The water slide" %}
+{% include shot.html file="river-bench.jpg" class="full" caption="River streams, and a picnic bench" %}
+</div>
+
+### Village walks
+
+We walked the small paths between the houses, through hay, grass and terraces. A wooden house with a balcony of vegetable pots, a path of hay laid out to dry, and apple and corn on the way. Ask before you pick anything: the apple trees and the corn belong to the village.
+
+<div class="shots stories">
+{% include shot.html file="village.jpg" class="full" caption="A house in the village, ghar pahado wala" %}
+{% include shot.html file="ghibli.jpg" class="full" caption="A path out of a Ghibli book" %}
+{% include shot.html file="apple.jpg" class="full" caption="Apples on the way" %}
+{% include shot.html file="corn.jpg" class="full" caption="Corn, with the water tank behind" %}
+</div>
+
+### The forest and the autumn colours
+
+Above the village the forest is mostly deodar and pine. Look up under the canopy, and pick up a pine cone: they are the size of your hand. In autumn the grass turns silver and the hillsides change colour.
+
+<div class="shots stories">
+{% include shot.html file="canopy.jpg" class="full" caption="Canopy under the sun" %}
+{% include shot.html file="pinecone.jpg" class="full" caption="Seeds: the pine cone" %}
+{% include shot.html file="autumn.jpg" class="full" caption="Autumn colours and the road up the hill" %}
+</div>
+
+### Chai by the water
+
+The cafés and homestays sit above the water, many with prayer flags and a deck. We had two glasses of milk chai on a wooden table with the water right behind.
+
+<div class="shots stories">
+{% include shot.html file="cafe.jpg" class="full" caption="Café's ghumange: chai under the prayer flags" %}
+</div>
 
 ### Trout fishing at the farm
 
-The farm is run by the state Fisheries Department, and the sign at the gate says so in Hindi: Matsya Palan Vibhag, Himachal Pradesh, Trout Farm. The river runs right beside it, and the farm takes its water from the river, so the tanks are cold and clear. The fish are kept in long concrete channels, and you can watch them swim from the edge.
+The farm is run by the state Fisheries Department, and the sign at the gate says so in Hindi: Matsya Palan Vibhag, Himachal Pradesh, Trout Farm. The river runs right beside it, and the tanks are cold and clear. The fish are kept in long concrete channels, and you can watch them swim from the edge.
 
 <div class="shots stories">
 {% include shot.html file="sign.jpg" class="full" caption="Let's go fishing: the Fisheries Department trout farm" %}
@@ -69,7 +139,7 @@ Then you catch one yourself. The fish are in the water in front of you, so this 
 {% include shot.html file="catch.jpg" class="full" caption="When you catch them" %}
 </div>
 
-### Cooked on the spot
+#### Cooked on the spot
 
 Whatever you catch goes to the kitchen next door. The cooking is on a wood fire in a small shed, with the smoke drifting into the forest. We waited with the valley around us, and it came out as pan-fried Himalayan trout with butter sauce, a pile of fries and a fresh salad of onions, carrot, cucumber and lime.
 
@@ -79,7 +149,7 @@ Whatever you catch goes to the kitchen next door. The cooking is on a wood fire 
 {% include shot.html file="view.jpg" class="full" caption="And a few more views like this" %}
 </div>
 
-### What it cost
+#### What it cost
 
 <div class="table-scroll"><table class="timetable"><thead><tr><th>Item</th><th>Cost per person</th></tr></thead><tbody>
 <tr><td>Catching and cooking the trout</td><td>About ₹600 and a bit</td></tr>
@@ -87,4 +157,8 @@ Whatever you catch goes to the kitchen next door. The cooking is on a wood fire 
 
 <div class="callout"><strong>A note from me.</strong> I am a vegetarian, so I do not eat or harm fish. I came for the experience and took the photos while my friends did the fishing. If you want the same day without the fish, the river and the farm are still worth the visit. Go vegetarian, go compassionate!</div>
 
-**More to come** on Barot: the stay, the road and the rest of the valley.
+### Nights and trails
+
+Barot is quiet after dark: bonfires, stories and a sky full of stars. For longer walks, the trails to Rajgundha and Billing start from this side of the valley. I did not walk them on this trip, so check the distances and the weather locally.
+
+**Next:** back to [Manali]({{ '/trips/manali/' | relative_url }}) for the bus to Delhi.
