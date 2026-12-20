@@ -1392,3 +1392,11 @@ html.rm-open { overflow: hidden; }
 /* Same-size photos: every group of 2+ photos shows them at one size (originals are untouched, only the display is cropped). */
 article.trip:not(.plan) .shots:has(.shot + .shot) .shot.full img { aspect-ratio: 4 / 5 !important; height: auto !important; object-fit: cover !important; object-position: center !important; }
 article.trip:not(.plan) .shots.wide:has(.shot + .shot) .shot.full img { aspect-ratio: 3 / 2 !important; }
+
+/* Jump-to contents on long trip pages (filled in by a small script when a page has 5+ sections) */
+.jump { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin: 0 0 22px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); font-size: 14px; }
+.jump[hidden] { display: none; }
+.jump-label { color: var(--muted); text-transform: uppercase; letter-spacing: .08em; font-size: 12px; }
+.jump-links { display: flex; flex-wrap: wrap; gap: 6px 14px; }
+.jump-links a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+html { scroll-behavior: smooth; }

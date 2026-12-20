@@ -43,6 +43,7 @@ layout: default
     <div class="trip-main">
       <section>
         <h2>The journey</h2>
+        <nav class="jump no-print" id="jump" aria-label="Jump to a section" hidden><span class="jump-label">Jump to</span><span class="jump-links"></span></nav>
         <div class="story">{{ content }}</div>
       </section>
 
@@ -172,4 +173,20 @@ layout: default
     <a href="{{ '/#journeys' | relative_url }}">All journeys</a>
     {% if page.next %}<a href="{{ page.next.url | relative_url }}">Next: {{ page.next.title }}</a>{% elsif page.previous %}<a href="{{ page.previous.url | relative_url }}">Next: {{ page.previous.title }}</a>{% endif %}
   </nav>
+<script>
+(function () {
+  var nav = document.getElementById('jump'); if (!nav) return;
+  var hs = document.querySelectorAll('.story h3');
+  if (hs.length < 5) return;
+  var box = nav.querySelector('.jump-links'), used = {};
+  hs.forEach(function (h, i) {
+    var id = h.id || ('s' + (i + 1));
+    if (used[id]) id = id + '-' + i; used[id] = 1; h.id = id;
+    var a = document.createElement('a'); a.href = '#' + id; a.textContent = h.textContent.replace(/^\s+|\s+$/g, '');
+    box.appendChild(a);
+  });
+  if (document.getElementById('expenses')) { var e = document.createElement('a'); e.href = '#expenses'; e.textContent = 'Expenses'; box.appendChild(e); }
+  nav.hidden = false;
+})();
+</script>
 </article>
