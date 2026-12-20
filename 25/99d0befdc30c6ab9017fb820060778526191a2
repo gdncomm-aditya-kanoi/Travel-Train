@@ -1,0 +1,21 @@
+_trips/mangalore.md
+  s_751a42cb704e0d::t_86e6a0c924bc2f 27,29-30
+_trips/mulki.md
+  s_751a42cb704e0d::t_f474304b511801 30,32-33,118,143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "2599d0befdc30c6ab9017fb820060778526191a2",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
