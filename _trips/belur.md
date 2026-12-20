@@ -62,7 +62,7 @@ details:
   - label: Moving on
     value: "Belur KSRTC stand to Kalasa, 3:15 PM"
   - label: Time
-    value: "A few hours between buses"
+    value: "About 3 to 4 hours between buses. It was a short stop, so this page is short too"
   - label: Budget level
     value: "Backpacker"
 
