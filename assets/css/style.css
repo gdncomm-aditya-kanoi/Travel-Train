@@ -1399,4 +1399,3 @@ article.trip:not(.plan) .shots.wide:has(.shot + .shot) .shot.full img { aspect-r
 .jump-label { color: var(--muted); text-transform: uppercase; letter-spacing: .08em; font-size: 12px; }
 .jump-links { display: flex; flex-wrap: wrap; gap: 6px 14px; }
 .jump-links a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
-html { scroll-behavior: smooth; }
