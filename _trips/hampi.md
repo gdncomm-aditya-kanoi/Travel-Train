@@ -7,6 +7,7 @@ month: "July 2024"
 days_count: 3
 best_season: "Oct – Feb"
 cost_note: "per person"
+stay_short: "Veeru Homestay, Kadirampura (2 nights)"
 
 # Photos live in assets/images/hampi/. Swap any file for your own and keep the name, or add paths under gallery.
 cover: /assets/images/hampi/collage.jpg
@@ -27,8 +28,8 @@ expenses:                   # rupees per person (the trip was for 2, split in ha
     note: "Train both ways: Hampi Express sleeper (about ₹254 with fees) and Badami to Bengaluru (₹357)"
     amount: 611
   - category: Stay
-    note: "Viru Homestay, Kadirampura, 2 nights"
-    amount: 439
+    note: "Veeru Homestay, Kadirampura, 2 nights (11 to 13 Jul): ₹1,756 for the room for the two of us, split 2 ways"
+    amount: 878
   - category: Food
     note: "Chai, dosa, rooftop lunch, café dinner"
     amount: 462
@@ -74,7 +75,7 @@ details:
   - label: Nearest airport
     value: "Hubballi or Toranagallu (JSW)"
   - label: Where I stayed
-    value: "Viru Homestay, Kadirampura (₹400 a night)"
+    value: "Veeru Homestay, Kadirampura: 2 nights, 11 to 13 Jul 2024, ₹1,756 for the room"
   - label: Cycle hire
     value: "₹100 plain · ₹200 basket · ₹300 geared"
   - label: Budget level
@@ -231,7 +232,7 @@ There are no scooter or bike rentals in Hampi, Hospet or Kadirampura (the auto o
 
 ### Where to stay
 
-I stayed in **Kadirampura**, a small village 2–2.5 km from the monuments. Stays are cheap, and cafés and breakfast places are 300 m away. Viru Homestay cost ₹1,750 for two people for two nights (about ₹400 per person per night, booked on Goibibo, which gave extra discounts). The rooms and bathrooms were spotless, with a balcony and a terrace with night lights, and the host was lovely. Hotels in Hospet mean a commute every evening, and homestays inside Hampi are overpriced.
+I stayed in **Kadirampura**, a small village 2–2.5 km from the monuments. Stays are cheap, and cafés and breakfast places are 300 m away. Veeru Homestay cost ₹1,756 for two people for two nights, 11 to 13 July 2024 (₹878 each, about ₹439 per person per night), booked on Goibibo, which gave a discount. It was a standard room, room only, with check-in from 12 PM and check-out by 10:30 AM. Cancellation was free until 8 July. The rooms and bathrooms were spotless, with a balcony and a terrace with night lights, and the host was lovely. Hotels in Hospet mean a commute every evening, and homestays inside Hampi are overpriced.
 
 **Why not Zostel?** I usually stay in Zostels, so I booked Zostel Hampi, then cancelled and lost about ₹800.
 
