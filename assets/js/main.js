@@ -40,6 +40,7 @@
   var cards = document.querySelectorAll("#trip-grid .trip-card");
   var search = document.getElementById("trip-search");
   var empty = document.getElementById("trip-empty");
+  var startHere = document.getElementById("start-here");
   var state = "all";
   function plain(x) { return (x || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
   function applyFilters() {
@@ -52,13 +53,14 @@
       if (!card.hidden) shown++;
     });
     if (empty) empty.hidden = shown !== 0;
+    if (startHere) startHere.hidden = state !== "himachal-pradesh";
   }
   chips.forEach(function (chip) {
     chip.addEventListener("click", function () {
       state = chip.getAttribute("data-filter");
       chips.forEach(function (c) { c.setAttribute("aria-pressed", String(c === chip)); });
       applyFilters();
-      var grid = document.getElementById("journeys");
+      var grid = (state === "himachal-pradesh" && startHere) ? startHere : document.getElementById("journeys");
       if (grid) grid.scrollIntoView({ behavior: "smooth", block: "start" });
     });
   });
