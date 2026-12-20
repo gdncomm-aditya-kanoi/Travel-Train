@@ -4,10 +4,10 @@ state: Himachal Pradesh
 date: 2025-10-04            # used to sort trips, newest first (check-in day at Hotel Hidden Heaven)
 summary: "A quiet valley by the Uhl river: a waterfall, a water slide, pine forests, apple and corn fields, chai by the water, and catching your own trout at the trout farm and having The Bunny Cafe cook it, ₹650 for two for the catch."
 month: "October 2025"
-days_count: 2
+days_count: 3
 best_season: "Mar – Jun and Sep – Nov (trout fishing is a year-round activity, but the road is easiest outside the monsoon)"
 cost_note: "per person, from our shared bill sheet (every cost split 2 ways), plus the trout fishing"
-stay_short: "Hotel Hidden Heaven, Barot (1 night)"
+stay_short: "Hotel Hidden Heaven, Barot (2 nights)"
 
 cover: /assets/images/barot/cover.jpg
 cover_alt: "Standing on a rock in front of Lapas waterfall, Barot Valley"
@@ -25,9 +25,9 @@ instagram:
   - https://www.instagram.com/p/DQQwob1CdEU/?img_index=1
 
 expenses:                   # rupees per person
-  - category: Hotel Hidden Heaven, 1 night
-    note: "Standard King Room, ₹2,101 with tax for the room (₹1,876 plus ₹225 GST), split 2 ways, paid in cash at the hotel"
-    amount: 1051
+  - category: Hotel Hidden Heaven, 2 nights
+    note: "Standard King Room: ₹2,101 booked (₹1,876 plus ₹225 GST), plus about ₹400 extra for the second night, ₹2,512 in all on our bill sheet, split 2 ways, paid in cash at the hotel"
+    amount: 1256
   - category: Bus, Joginder Nagar to Delhi
     note: "HRTC Himdhara 3x2 AC, ₹2,268 for 2 seats, split 2 ways"
     amount: 1134
@@ -75,7 +75,7 @@ details:
   - label: Getting there
     value: "Manali to Mandi by bus, got down at the Ghatasani bus stop, then a private cab to Barot (₹800 for 2). Back: bus Barot to Joginder Nagar, then Joginder Nagar to Delhi"
   - label: Stay
-    value: "Hotel Hidden Heaven, Barot Valley by the Uhl river: check-in 4 Oct (1 PM to 11 PM), check-out 5 Oct (6 AM to 11 AM)"
+    value: "Hotel Hidden Heaven, Barot Valley by the Uhl river: 2 nights; check-in from 1 PM to 11 PM, check-out 6 AM to 11 AM. The second night was about ₹400 extra"
   - label: Payment
     value: "Cash only at the hotel, no prepayment, free cancellation until 2 Oct"
   - label: Fishing and cooking
@@ -88,7 +88,7 @@ details:
     value: "Backpacker"
 ---
 
-This is the **Barot Valley page of the [Himachal trip]({{ '/trips/manali/' | relative_url }})**. From Sissu, two of us went on to Barot, a quiet valley in Himachal on the Uhl river. We stayed a night at Hotel Hidden Heaven, walked through the village and the fields, saw a waterfall and a water slide, and caught and ate our own trout. The costs below are per person.
+This is the **Barot Valley page of the [Himachal trip]({{ '/trips/manali/' | relative_url }})**. From Sissu, two of us went on to Barot, a quiet valley in Himachal on the Uhl river. We stayed two nights at Hotel Hidden Heaven, walked through the village and the fields, saw a waterfall and a water slide, and caught and ate our own trout. The costs below are per person.
 
 <div class="callout"><strong>The short version.</strong> Barot is slow. Pine forests, a river, sheep on the road, chai by the water and a hotel room with a view. The best day is a trout fishing morning, a waterfall walk and a village loop. If you haven't seen Barot, you've only seen Himachal in photos.</div>
 
@@ -135,13 +135,13 @@ The valley sits among pine and deodar forests, with the river running along the 
 
 ### Where we stayed: Hotel Hidden Heaven
 
-We stayed one night at **Hotel Hidden Heaven**, on the Barot Valley road by the Uhl river ([open in Google Maps](https://maps.app.goo.gl/rVf7SymTYbPooc29A)). I booked a Standard King Room on Booking.com for 4 to 5 October. The room is panelled in pine, with a big window over the village, a balcony and a terrace, and a private bathroom. The room had one big bed; I asked in the booking for two single beds instead, so ask the hotel before you arrive if you want that too.
+We stayed two nights at **Hotel Hidden Heaven**, on the Barot Valley road by the Uhl river ([open in Google Maps](https://maps.app.goo.gl/rVf7SymTYbPooc29A)). I booked a Standard King Room on Booking.com for one night, then added a second night at the hotel. The room is panelled in pine, with a big window over the village, a balcony and a terrace, and a private bathroom. The room had one big bed; I asked in the booking for two single beds instead, so ask the hotel before you arrive if you want that too.
 
 <div class="shots stories">
 {% include shot.html file="room.jpg" class="full" caption="Our room: pine panelling and a window over the valley" %}
 </div>
 
-The room was ₹1,876 plus ₹225 GST, ₹2,101 in all, with no meals included. There was no prepayment and the hotel takes **cash only**, so bring the money with you. Check-in is from 1 PM to 11 PM and check-out from 6 AM to 11 AM. Parking on site, wifi in the public areas, free cancellation until two days before.
+The room was ₹1,876 plus ₹225 GST, ₹2,101 in all for the first night, with no meals included. The second night cost about ₹400 more, so ₹2,512 for the stay. There was no prepayment and the hotel takes **cash only**, so bring the money with you. Check-in is from 1 PM to 11 PM and check-out from 6 AM to 11 AM. Parking on site, wifi in the public areas, free cancellation until two days before.
 
 {% include shot.html file="booking.jpg" class="map" caption="The Booking.com confirmation for the room (booking number, PIN and my name hidden)" %}
 
