@@ -1,0 +1,25 @@
+about.html
+  s_751a42cb704e0d::t_296b25bddecf55 27
+assets/css/style.css
+  s_751a42cb704e0d::t_574bb4805c8079 1414-1416
+assets/js/main.js
+  s_751a42cb704e0d::t_f97615f48dc2ce 43,56,63
+index.html
+  s_751a42cb704e0d::t_faba0cf694aab8 37,46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "ab1508c1358824708381dac8af88af0e5b1eb73f",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
