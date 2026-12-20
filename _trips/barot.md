@@ -11,7 +11,6 @@ stay_short: "Hotel Hidden Heaven, Barot (1 night)"
 
 cover: /assets/images/barot/cover.jpg
 cover_alt: "Standing on a rock in front of Lapas waterfall, Barot Valley"
-cover_portrait: true          # tall photo, shown whole
 card: /assets/images/barot/card.jpg
 
 series: himachal-trip
@@ -68,7 +67,7 @@ eat:
   - name: Trout Fish Farm, Barot
     note: "Pan-fried Himalayan trout with fries and salad, cooked fresh after you catch it"
   - name: The Bunny Cafe
-    note: "Where we had lunch and a late dinner on day 2; the food was amazing"
+    note: "Late dinner on day 1, and more meals there; the food was amazing"
   - name: A café by the water
     note: "Two glasses of milk chai under prayer flags, looking over the water"
 
@@ -101,6 +100,7 @@ Barot fits in a night and a day. This is how I did it, from Manali.
 
 - Bus from Manali to Mandi, then on towards Barot. I got down at the **Ghatasani bus stop** and took a **private cab** the rest of the way to Barot. The cab took **₹800 for two of us** from Ghatasani, so ₹400 each.
 - Check in at the stay, then settle in. For the road, Mandi is about 65 to 67 km from Barot and Joginder Nagar about 40 km, so aim to arrive before dark.
+- Late dinner at **The Bunny Cafe**. We ate there more than once, and the food was the best of the trip.
 - Overnight in Barot.
 
 <div class="shots stories">
@@ -111,8 +111,7 @@ Barot fits in a night and a day. This is how I did it, from Manali.
 
 - Morning: the **water slide**.
 - Then **Lapas waterfall**, and on to **Lapas village**.
-- Evening: the **dam** and the cafés nearby for coffee and tea.
-- Late dinner at **The Bunny Cafe**. We ate there for lunch and dinner, and the food was the best of the trip.
+- Evening: the **dam** and the cafés nearby for coffee and tea, then the bus out.
 
 **Getting back:** a bus from Barot to **Joginder Nagar**, then the HRTC **Himdhara 3x2 AC** from Joginder Nagar to Delhi ISBT Kashmiri Gate, leaving at 7:00 PM on 5 October. Two seats cost ₹2,268 in all (₹2,048 fare, ₹58 toll, ₹32 service charge and ₹130 levies), so ₹1,134 each.
 
@@ -125,11 +124,8 @@ If you have another half day, the Shanan power house and the walk or jeep ride t
 The valley sits among pine and deodar forests, with the river running along the bottom and terraced fields climbing the hills. Smoke and mist drift over the corn fields in the morning.
 
 <div class="shots stories">
-{% include shot.html file="valley.jpg" class="full" caption="The valley, in the morning mist" %}
-{% include shot.html file="homestay.jpg" class="full" caption="The view from where we stayed: the big turquoise water tank below" %}
-{% include shot.html file="sheep.jpg" class="full" caption="Sheep everywhere you go" %}
-{% include shot.html file="sheep-gate.jpg" class="full" caption="Sheep at the gate by the power house" %}
-{% include shot.html file="river-smoke.jpg" class="full" caption="The riverbed and a thread of smoke over the corn" %}
+{% include shot.html file="sheep-gate.jpg" class="full" caption="Sheep everywhere you go" %}
+{% include shot.html file="river-smoke.jpg" class="full" caption="The valley, with smoke over the riverbed" %}
 </div>
 
 ### Where we stayed: Hotel Hidden Heaven
@@ -150,7 +146,6 @@ Lapas waterfall drops into a pool with a big rock in front of it. You can stand 
 
 <div class="shots stories">
 {% include shot.html file="lapas-waterfall.jpg" class="full" caption="Standing on the rock at Lapas waterfall" %}
-{% include shot.html file="waterfall.jpg" class="full" caption="Lapas waterfall" %}
 {% include shot.html file="omelette.jpg" class="full" caption="An omelette with the waterfall behind" %}
 {% include shot.html file="meadow.jpg" class="full" caption="Sheep on the high meadow across the valley" %}
 </div>
@@ -161,10 +156,9 @@ The valley is built around its water. A big square tank of turquoise water sits 
 
 <div class="shots stories">
 {% include shot.html file="water-slide.jpg" class="full" caption="The water slide" %}
-{% include shot.html file="river-bench.jpg" class="full" caption="River streams, and a picnic bench" %}
 {% include shot.html file="canal.jpg" class="full" caption="The water channel and the steps beside it" %}
-{% include shot.html file="tank-bench.jpg" class="full" caption="A bench by the water tank" %}
-{% include shot.html file="tank-above.jpg" class="full" caption="The tank from the hillside above" %}
+{% include shot.html file="tank-bench.jpg" class="full" caption="River streams, and a picnic bench by the water tank" %}
+{% include shot.html file="tank-above.jpg" class="full" caption="The view from the homestay side: the big turquoise water tank below" %}
 {% include shot.html file="dam-view.jpg" class="full" caption="The dam and the town beyond, through the corn" %}
 </div>
 
@@ -174,10 +168,9 @@ We walked the small paths between the houses, through hay, grass and terraces. A
 
 <div class="shots stories">
 {% include shot.html file="village.jpg" class="full" caption="A house in the village, ghar pahado wala" %}
-{% include shot.html file="ghibli.jpg" class="full" caption="A path out of a Ghibli book" %}
 {% include shot.html file="apple.jpg" class="full" caption="Apples on the way" %}
 {% include shot.html file="corn.jpg" class="full" caption="Corn, with the water tank behind" %}
-{% include shot.html file="field-path.jpg" class="full" caption="A footpath through the terraces" %}
+{% include shot.html file="field-path.jpg" class="full" caption="A path out of a Ghibli book" %}
 {% include shot.html file="village-house.jpg" class="full" caption="A slate-roofed house, and marigolds being picked" %}
 </div>
 
@@ -186,9 +179,8 @@ We walked the small paths between the houses, through hay, grass and terraces. A
 Above the village the forest is mostly deodar and pine. Look up under the canopy, and pick up a pine cone: they are the size of your hand. In autumn the grass turns silver and the hillsides change colour.
 
 <div class="shots stories">
-{% include shot.html file="canopy.jpg" class="full" caption="Canopy under the sun" %}
 {% include shot.html file="pinecone.jpg" class="full" caption="Seeds: the pine cone" %}
-{% include shot.html file="looking-up.jpg" class="full" caption="Looking up through the deodars" %}
+{% include shot.html file="looking-up.jpg" class="full" caption="Canopy under the sun, looking up through the deodars" %}
 {% include shot.html file="autumn.jpg" class="full" caption="Autumn colours and the road up the hill" %}
 </div>
 
@@ -197,8 +189,7 @@ Above the village the forest is mostly deodar and pine. Look up under the canopy
 The cafés and homestays sit above the water, many with prayer flags and a deck. We had two glasses of milk chai on a wooden table with the water right behind.
 
 <div class="shots stories">
-{% include shot.html file="cafe.jpg" class="full" caption="Café's ghumange: chai under the prayer flags" %}
-{% include shot.html file="chai.jpg" class="full" caption="Two glasses of chai above the water" %}
+{% include shot.html file="chai.jpg" class="full" caption="Café's ghumange: chai under the prayer flags" %}
 {% include shot.html file="cafe-food.jpg" class="full" caption="Parathas and a scramble on a bamboo table under prayer flags" %}
 </div>
 
@@ -225,7 +216,6 @@ Whatever you catch goes to the kitchen next door. The cooking is on a wood fire 
 <div class="shots stories">
 {% include shot.html file="cooking.jpg" class="full" caption="Cooking in progress" %}
 {% include shot.html file="dish.jpg" class="full" caption="Pan fried Himalayan trout" %}
-{% include shot.html file="trout-plate.jpg" class="full" caption="Trout with butter sauce, fries and salad" %}
 {% include shot.html file="view.jpg" class="full" caption="And a few more views like this" %}
 </div>
 
@@ -236,12 +226,6 @@ Whatever you catch goes to the kitchen next door. The cooking is on a wood fire 
 </tbody></table></div>
 
 <div class="callout"><strong>A note from me.</strong> I am a vegetarian, so I do not eat or harm fish. I came for the experience and took the photos while my friends did the fishing. If you want the same day without the fish, the river and the farm are still worth the visit. Go vegetarian, go compassionate!</div>
-
-### What we spent
-
-The two of us kept one bill sheet for the whole of Barot and split every line in half. The costs above are those halves: ₹2,958 (what I paid) and ₹5,478 (what my friend paid) came to ₹8,436 for the two of us, so ₹4,218 each, before the trout fishing. We then settled up by the difference.
-
-{% include shot.html file="bill.jpg" class="map" caption="Our Barot bill sheet: one column for what each of us paid, with the total and half of it at the bottom" %}
 
 ### Nights and trails
 
