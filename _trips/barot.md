@@ -14,7 +14,7 @@ cover_alt: "Standing on a rock in front of Lapas waterfall, Barot Valley"
 card: /assets/images/barot/card.jpg
 
 series: himachal-trip
-series_order: 4
+series_order: 5
 series_title: "The Himachal trip"
 series_label: "Barot Valley"
 

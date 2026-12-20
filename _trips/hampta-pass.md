@@ -45,9 +45,6 @@ expenses:                   # rupees per person, from my own sheet (a group of 4
   - category: Maggi at Jobra
     note: "On the first day, ₹100 for the 4 of us"
     amount: 25
-  - category: Snacks at Chandratal
-    note: "₹600 for the 4 of us, paid by one friend and split 4 ways"
-    amount: 150
 
 things_to_do:
   - "Book with a trek operator that has good recent reviews, and check what the package includes: Chandratal transport, meals, tents, sleeping bags, permits and the guide ratio"
@@ -275,7 +272,7 @@ The hardest day, and the reason for the trek. After an early breakfast we climbe
 
 ### Day 5: Shea Goru to Chatru to Chandratal
 
-The last day on foot is easy: 7 km, 4 to 5 hours, from 12,695 down to 10,785 ft. A river crossing first, then a walk beside the dry Lahaul valley, and you can see the Manali to Leh highway and the Spiti valley at the end. Chatru is the only camp not on a river, and it has a few shops. After lunch a bus or jeep took us to Chandratal, about 2 hours on a rough road with almost nothing on the way. The vehicle collects a ₹150 entry fee a head, so carry small cash. The lake is a sacred spot for Hindus and Buddhists and a stunning place for a view. We came back to Chatru for dinner and a fire. Coffee and egg omelettes are sold at a small stall there.
+The last day on foot is easy: 7 km, 4 to 5 hours, from 12,695 down to 10,785 ft. A river crossing first, then a walk beside the dry Lahaul valley, and you can see the Manali to Leh highway and the Spiti valley at the end. Chatru is the only camp not on a river, and it has a few shops. From Chatru a bus or jeep took us to Chandratal in the morning, about 2 hours on a rough road with almost nothing on the way. We did not stay at the lake: we came back to our camp at Chatru at night. There is a [separate page for Chandratal]({{ '/trips/chandratal/' | relative_url }}). The vehicle collects a ₹150 entry fee a head, so carry small cash. The lake is a sacred spot for Hindus and Buddhists and a stunning place for a view. Dinner and a fire were at the Chatru camp. Coffee and egg omelettes are sold at a small stall there.
 
 <div class="shots stories">
 {% include shot.html file="plan-8.jpg" class="full" caption="Day 5: Shea Goru to Chatru" %}
