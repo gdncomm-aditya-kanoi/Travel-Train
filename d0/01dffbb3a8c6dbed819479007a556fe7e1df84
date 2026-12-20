@@ -1,0 +1,21 @@
+_trips/barot.md
+  s_751a42cb704e0d::t_fd626e784648a4 1-90
+_trips/manali.md
+  s_751a42cb704e0d::t_376d26885f3be2 209
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "d001dffbb3a8c6dbed819479007a556fe7e1df84",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
