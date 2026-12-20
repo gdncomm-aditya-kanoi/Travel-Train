@@ -3,7 +3,7 @@ title: Tanjore, Kumbakonam & Cholapuram
 state: Tamil Nadu
 date: 2026-01-15            # used to sort trips, newest first (approximate: only "winter 2026" is known)
 summary: "Chola temples, a Maratha palace and an ancient dam, in two days around Thanjavur."
-month: "Winter 2026"
+month: ""                   # real dates not known, so none are shown
 days_count: 2
 best_season: "Oct – Mar"
 cost_note: "per person"

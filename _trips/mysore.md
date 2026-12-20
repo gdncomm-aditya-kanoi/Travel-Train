@@ -3,7 +3,7 @@ title: Mysore
 state: Karnataka
 date: 2026-11-05            # placeholder, used to sort trips (newest first). Replace with the real trip date
 summary: "The palace, the zoo, a church and the night show in one day by train from Bengaluru, plus a 3-day plan with Chamundi Hills, Tipu Sultan's palace and the museums, staying at Zostel."
-month: "2026"
+month: ""                   # real dates not known, so none are shown
 days_count: 3
 best_season: "Oct – Mar"
 cost_note: "per person, for the 1 day I did"

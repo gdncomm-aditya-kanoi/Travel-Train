@@ -20,7 +20,7 @@ layout: default
     <h1 class="page-title">{{ page.title }}</h1>
     {% if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
     <dl class="trip-stats">
-      <div><dt>When</dt><dd>{{ page.month }}</dd></div>
+      {% if page.month != "" and page.month %}<div><dt>When</dt><dd>{{ page.month }}</dd></div>{% endif %}
       <div><dt>Days</dt><dd>{{ page.days_count }}</dd></div>
       <div><dt>Total spent{% if page.cost_note %} · {{ page.cost_note }}{% endif %}</dt><dd>{% if total > 0 %}<span data-inr="{{ total }}">₹{{ total }}</span>{% else %}—{% endif %}</dd></div>
       <div><dt>Best season</dt><dd>{{ page.best_season }}</dd></div>

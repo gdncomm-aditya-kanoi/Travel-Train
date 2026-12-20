@@ -3,7 +3,7 @@ title: Gokarna & Murudeshwar
 state: Karnataka
 date: 2024-01-01            # used to sort trips, newest first (approximate: only the year, 2024, is known)
 summary: "Beaches and a cliff trek in Gokarna, a fort, a waterfall and caves by scooty, then the giant Shiva of Murudeshwar."
-month: "2024"
+month: ""                   # real dates not known, so none are shown
 days_count: 3
 best_season: "Oct – May"
 cost_note: "per person"

@@ -3,7 +3,7 @@ title: Fort Kochi
 state: Kerala
 date: 2026-08-02            # used to sort trips, newest first (placeholder: I do not have the real dates yet)
 summary: "Three days of cafés, heritage lanes, Chinese fishing nets and ferries in Fort Kochi, with Mattancherry, Cherai and Ernakulam on the side."
-month: "2026"
+month: ""                   # real dates not known, so none are shown
 days_count: 3
 best_season: "Nov – Feb"
 cost_note: "per person, split between two"
