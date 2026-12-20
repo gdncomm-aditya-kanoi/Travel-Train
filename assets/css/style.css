@@ -241,7 +241,7 @@ caption { text-align: left; padding-bottom: 8px; color: var(--muted); }
   body.print-map .trip > *:not(#day-planner) { display: none !important; }
   body.print-map .planner { margin-top: 0; }
   body.print-map .day-panel { display: flex !important; break-inside: avoid; margin-bottom: 24px; }
-  body.print-map .day-map { flex-basis: 60%; }
+  body.print-map .day-map, body.print-map .day-map-img { flex-basis: 60%; }
   .live-map { display: none; }
 }
 
@@ -1413,3 +1413,28 @@ article.trip:not(.plan) .shots.wide:has(.shot + .shot) .shot.full img { aspect-r
 .about-links.pills a:hover { outline: 2px solid var(--ink); outline-offset: 2px; }
 
 #start-here[hidden] { display: none; }
+
+/* Static day maps (drawn from OpenStreetMap by tools/build_trip_maps.py) */
+.day-map-img { margin: 0; flex: 3 1 520px; min-width: 0; }
+.day-map-img img { width: 100%; height: auto; display: block; aspect-ratio: 16 / 10; object-fit: cover; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); }
+
+/* Back to top button (trip pages) */
+.to-top { position: fixed; right: 18px; bottom: 18px; z-index: 40; padding: 10px 16px; border: 1px solid var(--ink); border-radius: 999px; background: var(--ink); color: #fff; font: inherit; font-size: 14px; cursor: pointer; box-shadow: 0 4px 14px rgba(0,0,0,.18); }
+.to-top[hidden] { display: none; }
+.to-top:hover { opacity: .88; }
+@media print { .to-top { display: none !important; } }
+
+/* Packing checklist */
+.checklist { margin: 20px 0 28px; }
+.checklist-bar { display: flex; align-items: center; gap: 14px; margin: 0 0 12px; font-weight: 600; }
+.cl-reset { font: inherit; font-size: 13px; font-weight: 400; background: none; border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; cursor: pointer; color: var(--ink); }
+.checklist-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+.cl-group { margin: 0; padding: 12px 16px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); min-width: 0; }
+.cl-group legend { padding: 0 6px; font-family: "Newsreader", serif; font-size: 20px; }
+.cl-item { display: flex; align-items: center; gap: 10px; padding: 6px 0; cursor: pointer; }
+.cl-item input { width: 18px; height: 18px; flex: none; accent-color: var(--ink); }
+.cl-item input:checked + span { text-decoration: line-through; color: var(--muted); }
+.cl-tag { margin-left: auto; font-style: normal; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; padding: 2px 8px; border-radius: 999px; }
+.cl-rent { background: #d6efc9; color: #2c5a1a; }
+.cl-buy { background: #fbe3a3; color: #6a4a00; }
+.cl-rent-or-buy { background: #e5e0d3; color: #4a4638; }

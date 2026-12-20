@@ -42,6 +42,59 @@ expenses:                   # rupees per person, from my own sheet (a group of 4
     note: "On the first day, ₹100 for the 4 of us"
     amount: 25
 
+checklist:                  # the operator's mandatory packing list; tag = rent or buy
+  - title: Trek permit documents
+    note: "Upload them to your profile and bring a printed copy"
+    items:
+      - {t: "ID proof (Aadhaar or passport)"}
+      - {t: "Medical certificate"}
+  - title: Gear
+    items:
+      - {t: "Trekking shoes", tag: rent}
+      - {t: "Backpack with rain cover, 55 L", tag: rent}
+      - {t: "Head lamp", tag: rent}
+      - {t: "Trek pole (1 pair)", tag: rent}
+      - {t: "Day pack, 20 L (if required)", tag: rent}
+  - title: Accessories
+    items:
+      - {t: "Sunglasses", tag: rent}
+      - {t: "Sun cap", tag: buy}
+      - {t: "Arm sleeves", tag: buy}
+      - {t: "Neck warmer", tag: buy}
+      - {t: "Woollen gloves"}
+      - {t: "Woollen cap"}
+      - {t: "Rain jacket and pants", tag: rent}
+      - {t: "Waterproof socks", tag: buy}
+      - {t: "Water-resistant gloves", tag: buy}
+      - {t: "Waterproof multipurpose pouch", tag: rent}
+      - {t: "Waterproof dry sacks", tag: rent}
+      - {t: "Sandals", tag: rent}
+      - {t: "Power bank (10,000 mAh)"}
+  - title: Layering
+    items:
+      - {t: "2 dry-fit pants"}
+      - {t: "2 dry-fit T-shirts"}
+      - {t: "1 thermal"}
+      - {t: "1 fleece jacket"}
+      - {t: "1 woollen sweater"}
+      - {t: "1 padded jacket", tag: rent}
+      - {t: "Socks and undergarments"}
+  - title: Cutlery
+    items:
+      - {t: "Tiffin box and spoon", tag: rent}
+      - {t: "Mug", tag: "rent or buy"}
+      - {t: "2 water bottles", tag: rent}
+  - title: Toiletries
+    items:
+      - {t: "Toilet paper"}
+      - {t: "Toothbrush and paste"}
+      - {t: "Sunscreen and moisturiser"}
+      - {t: "Lip balm or Vaseline"}
+      - {t: "Light hand towel"}
+      - {t: "Reusable cover (for used clothes)"}
+      - {t: "Sanitary products"}
+      - {t: "Ziplock pouch and newspaper (for sanitary waste)"}
+
 things_to_do:
   - "Book with a trek operator that has good recent reviews, and check what the package includes: Chandratal transport, meals, tents, sleeping bags, permits and the guide ratio"
   - "Spend a night in Old Manali before the trek and keep a buffer night after it"
@@ -304,6 +357,12 @@ We got back to Manali in the afternoon and I took a cheap hostel bed in Old Mana
 - Waterproof bags for electronics and clothes
 
 The operator's mandatory packing list is below. The green tags are things you can rent at the base camp and the yellow ones are things you buy yourself.
+
+{% include checklist.html %}
+
+Sleeping bags and tents are provided at every campsite, and so are hygiene liners at base camp. Microspikes and gaiters are given on the trail when it needs them. Trek leaders carry a high-altitude medical kit, but you must bring your own personal medicines.
+
+Here is the operator's original sheet:
 
 {% include shot.html file="packing-list.jpg" class="map" caption="The mandatory Hampta Pass packing list (Crosstrek, by Indiahikes)" %}
 

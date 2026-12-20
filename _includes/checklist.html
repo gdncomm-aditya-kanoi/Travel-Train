@@ -1,0 +1,35 @@
+{% if page.checklist.size > 0 %}
+<div class="checklist" id="checklist" data-key="pack-{{ page.slug }}">
+  <p class="checklist-bar no-print"><span id="cl-count"></span> <button type="button" class="cl-reset" id="cl-reset">Clear ticks</button></p>
+  <div class="checklist-grid">
+  {% for g in page.checklist %}
+    <fieldset class="cl-group">
+      <legend>{{ g.title }}</legend>
+      {% if g.note %}<p class="small">{{ g.note }}</p>{% endif %}
+      {% for it in g.items %}
+      <label class="cl-item"><input type="checkbox"><span>{{ it.t }}</span>{% if it.tag %}<em class="cl-tag cl-{{ it.tag | slugify }}">{{ it.tag }}</em>{% endif %}</label>
+      {% endfor %}
+    </fieldset>
+  {% endfor %}
+  </div>
+</div>
+<script>
+(function () {
+  var box = document.getElementById('checklist'); if (!box) return;
+  var key = box.getAttribute('data-key'), inputs = box.querySelectorAll('input[type=checkbox]'), saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch (e) {}
+  function count() {
+    var n = 0; inputs.forEach(function (i) { if (i.checked) n++; });
+    document.getElementById('cl-count').textContent = n + ' of ' + inputs.length + ' packed';
+  }
+  function save() {
+    var o = {}; inputs.forEach(function (i, k) { if (i.checked) o[k] = 1; });
+    try { localStorage.setItem(key, JSON.stringify(o)); } catch (e) {}
+    count();
+  }
+  inputs.forEach(function (i, k) { i.checked = !!saved[k]; i.addEventListener('change', save); });
+  document.getElementById('cl-reset').addEventListener('click', function () { inputs.forEach(function (i) { i.checked = false; }); save(); });
+  count();
+})();
+</script>
+{% endif %}
