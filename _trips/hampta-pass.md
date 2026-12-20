@@ -194,6 +194,7 @@ I booked with Him Trek Tours and Travel, picked for its good recent reviews and 
 <tr><td>When</td><td>End of September to early October 2025</td></tr>
 <tr><td>Group size</td><td>4 of us</td></tr>
 <tr><td>Advance</td><td>₹10,000 for the group, paid online a month before</td></tr>
+<tr><td>Fifth place</td><td>A fifth friend booked a place and did not come. Of his ₹2,000 advance, ₹1,000 was kept as a cancellation fine and ₹1,000 came back. He paid the fine himself, so it is not in our ₹15,600</td></tr>
 <tr><td>Package, whole group</td><td>₹15,600 (₹3,900 each)</td></tr>
 <tr><td>Rentals on my sheet</td><td>Pole ₹500, shoes ₹2,000, poncho ₹250</td></tr>
 </tbody></table></div>
