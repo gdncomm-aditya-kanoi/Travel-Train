@@ -1,0 +1,23 @@
+_trips/hampi.md
+  s_751a42cb704e0d::t_334d5700640e93 261
+_trips/mysore.md
+  s_751a42cb704e0d::t_64e031e75e4394 207,214
+assets/css/style.css
+  s_751a42cb704e0d::t_1a781ad4dfd46d 1391-1394
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "4217c3ad72fa8b1cca63ecb3ab63ae1a5bcd3a34",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
