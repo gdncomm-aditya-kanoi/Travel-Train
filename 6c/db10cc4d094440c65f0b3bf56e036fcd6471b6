@@ -1,0 +1,25 @@
+_trips/barot.md
+  s_751a42cb704e0d::t_848d65a215b6ce 96-97
+_trips/manali.md
+  s_751a42cb704e0d::t_17b52477ad001a 138-146
+  s_751a42cb704e0d::t_780210ff8bcf93 157-158
+_trips/hampta-pass.md
+  s_751a42cb704e0d::t_6fcd25fe3e2c5d 288-291
+  s_751a42cb704e0d::t_bc8c74714e3441 191-198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "6cdb10cc4d094440c65f0b3bf56e036fcd6471b6",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
