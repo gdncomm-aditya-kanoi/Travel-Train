@@ -26,7 +26,7 @@ instagram:
 
 expenses:                   # rupees per person
   - category: Hotel Hidden Heaven, 2 nights
-    note: "Standard King Room: ₹2,101 booked (₹1,876 plus ₹225 GST), plus about ₹400 extra for the second night, ₹2,512 in all on our bill sheet, split 2 ways, paid in cash at the hotel"
+    note: "Standard King Room: ₹2,101 booked (₹1,876 plus ₹225 GST), plus about ₹400 for the extra night of 3 Oct, ₹2,512 in all on our bill sheet, split 2 ways, paid in cash at the hotel"
     amount: 1256
   - category: Bus, Joginder Nagar to Delhi
     note: "HRTC Himdhara 3x2 AC, ₹2,268 for 2 seats, split 2 ways"
@@ -75,7 +75,7 @@ details:
   - label: Getting there
     value: "Manali to Mandi by bus, got down at the Ghatasani bus stop, then a private cab to Barot (₹800 for 2). Back: bus Barot to Joginder Nagar, then Joginder Nagar to Delhi"
   - label: Stay
-    value: "Hotel Hidden Heaven, Barot Valley by the Uhl river: 2 nights, 3 to 5 Oct; check-in from 1 PM to 11 PM, check-out 6 AM to 11 AM. The second night was about ₹400 extra"
+    value: "Hotel Hidden Heaven, Barot Valley by the Uhl river: 2 nights, 3 to 5 Oct; check-in from 1 PM to 11 PM, check-out 6 AM to 11 AM. We arrived the night of 3 Oct, a day before the booking started, and paid about ₹400 for that extra night"
   - label: Payment
     value: "Cash only at the hotel, no prepayment, free cancellation until 2 Oct"
   - label: Fishing and cooking
@@ -135,13 +135,13 @@ The valley sits among pine and deodar forests, with the river running along the 
 
 ### Where we stayed: Hotel Hidden Heaven
 
-We stayed two nights at **Hotel Hidden Heaven**, on the Barot Valley road by the Uhl river ([open in Google Maps](https://maps.app.goo.gl/rVf7SymTYbPooc29A)). I booked a Standard King Room on Booking.com, and paid for a second night at the hotel. The room is panelled in pine, with a big window over the village, a balcony and a terrace, and a private bathroom. The room had one big bed; I asked in the booking for two single beds instead, so ask the hotel before you arrive if you want that too.
+We stayed two nights at **Hotel Hidden Heaven**, on the Barot Valley road by the Uhl river ([open in Google Maps](https://maps.app.goo.gl/rVf7SymTYbPooc29A)). I booked a Standard King Room on Booking.com, for 4 to 5 October. We arrived the evening of 3 October, so we paid the hotel for that extra night. The room is panelled in pine, with a big window over the village, a balcony and a terrace, and a private bathroom. The room had one big bed; I asked in the booking for two single beds instead, so ask the hotel before you arrive if you want that too.
 
 <div class="shots stories">
 {% include shot.html file="room.jpg" class="full" caption="Our room: pine panelling and a window over the valley" %}
 </div>
 
-The room was ₹1,876 plus ₹225 GST, ₹2,101 in all for the first night, with no meals included. The second night cost about ₹400 more, so ₹2,512 for the stay. There was no prepayment and the hotel takes **cash only**, so bring the money with you. Check-in is from 1 PM to 11 PM and check-out from 6 AM to 11 AM. Parking on site, wifi in the public areas, free cancellation until two days before.
+The room was ₹1,876 plus ₹225 GST, ₹2,101 in all for the first night, with no meals included. The extra night of 3 Oct cost about ₹400 more, so ₹2,512 for the stay. There was no prepayment and the hotel takes **cash only**, so bring the money with you. Check-in is from 1 PM to 11 PM and check-out from 6 AM to 11 AM. Parking on site, wifi in the public areas, free cancellation until two days before.
 
 {% include shot.html file="booking.jpg" class="map" caption="The Booking.com confirmation for the room (booking number, PIN and my name hidden)" %}
 
