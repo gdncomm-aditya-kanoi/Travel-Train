@@ -135,6 +135,15 @@ Manali is the base for this whole trip. I came in on the Delhi bus before the [H
 
 I flew from Bengaluru to Delhi, then took an overnight bus from the Delhi ISBT to Manali. The bus was ₹3,597 for four of us, about ₹900 each. The road goes through Mandi and the Beas gorge. It is a long ride, so plan to do very little on the first morning. The map links for the route are in the plan below.
 
+{% include shot.html file="bus-ticket.jpg" class="map" caption="The Delhi to Manali bus: 11:55 PM from Kashmiri Gate, 11:05 AM next morning, 4 seats for ₹3,597 (names and ticket numbers hidden)" %}
+
+The flights, from the tickets: Bengaluru to Delhi on 25 September (IndiGo 6E 6034, 6 PM to 8:55 PM, ₹5,343), and home on 11 October from Hindon with a change at Ahmedabad (6E 2568 and 6E 863, 11:15 AM to 7 PM, ₹6,093).
+
+<div class="shots">
+{% include shot.html file="flight-blr-del.jpg" class="map" caption="Bengaluru to Delhi, 25 Sep (details hidden)" %}
+{% include shot.html file="flight-hdo-blr.jpg" class="map" caption="Hindon to Bengaluru via Ahmedabad, 11 Oct (details hidden)" %}
+</div>
+
 ### Where I stayed
 
 The Social Stays, in Old Manali, near the Manu Temple. We took a standard 6-bed mixed dorm with a balcony and a valley view. It is a room-only stay, and the two nights came to about ₹976 each (the group paid it as one booking and split it five ways). It is a short walk to Hidimba Devi, and the cafés are all around it. After the trek I took a cheaper Zostel bed in Old Manali for the night.
@@ -144,6 +153,8 @@ The Social Stays, in Old Manali, near the Manu Temple. We took a standard 6-bed 
 {% include shot.html file="fit-check.jpg" class="full" caption="Fit check: jackets, even in the afternoon" %}
 {% include shot.html file="night.jpg" class="full" caption="Manali after dark" %}
 </div>
+
+{% include shot.html file="hostel-invoice.jpg" class="map" caption="The Social Stays invoice for 5 beds, 2 nights, 26 to 28 Sep (names and references hidden)" %}
 
 ### Hidimba Devi and the old town
 

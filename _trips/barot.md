@@ -93,6 +93,8 @@ We stayed one night at **Hotel Hidden Heaven**, on the Barot Valley road by the 
 
 The room was ₹1,876 plus ₹225 GST, ₹2,101 in all, with no meals included. There was no prepayment and the hotel takes **cash only**, so bring the money with you. Check-in is from 1 PM to 11 PM and check-out from 6 AM to 11 AM. Parking on site, wifi in the public areas, free cancellation until two days before.
 
+{% include shot.html file="booking.jpg" class="map" caption="The Booking.com confirmation for the room (booking number, PIN and my name hidden)" %}
+
 ### The waterfall
 
 The Barot waterfall drops into a pool with a big rock in front of it. You can stand on the rock right in front of the water, and there was a faint rainbow in the spray when we went.

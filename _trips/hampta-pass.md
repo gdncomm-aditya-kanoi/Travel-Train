@@ -188,6 +188,14 @@ I booked with Him Trek Tours and Travel, picked for its good recent reviews and 
 <tr><td>Rentals on my sheet</td><td>Pole ₹500, shoes ₹2,000, poncho ₹250</td></tr>
 </tbody></table></div>
 
+{% include shot.html file="receipt.jpg" class="map" caption="The Him Trek advance receipt: ₹2,000 for each of 5 places, ₹10,000 paid online on 26 Aug (my details hidden)" %}
+
+### The trek map
+
+The route as Indiahikes draws it, from Manali over the pass to Chatru, with the camp heights: Jobra 8,965 ft, Jwara 11,005 ft, Balu ka Ghera 12,220 ft, Shea Goru 12,695 ft, the pass at 14,065 ft and Chatru 10,785 ft.
+
+{% include shot.html file="trek-map.jpg" class="map" caption="Hampta Pass trek map (Indiahikes), day by day" %}
+
 ### Day 1: Delhi to Manali
 
 I took the overnight bus from Delhi, which is about ₹1,000 to ₹1,500 for a seat (the details and the stay are on the [Manali]({{ '/trips/manali/' | relative_url }}) page). Old Manali is calmer than the town, has hundreds of hostels and homestays from about ₹250 a bed, and its cafés are good. Keep the day easy, because the trek starts the next morning.
@@ -276,6 +284,10 @@ We got back to Manali in the afternoon and I took a cheap hostel bed in Old Mana
 - Energy bars, a tiffin for lunch and snacks you can eat in the cold
 - One power bank, sunscreen, sunglasses and personal medicine
 - Waterproof bags for electronics and clothes
+
+The operator's mandatory packing list is below. The green tags are things you can rent at the base camp and the yellow ones are things you buy yourself.
+
+{% include shot.html file="packing-list.jpg" class="map" caption="The mandatory Hampta Pass packing list (Crosstrek, by Indiahikes)" %}
 
 <div class="shots stories">
 {% include shot.html file="trek-6.jpg" class="full" caption="Gear I wore, from the trek" %}
