@@ -1,0 +1,19 @@
+_trips/barot.md
+  s_751a42cb704e0d::t_f61082e9705c7c 4,78,99,109,116,121,138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "e0f65c9f0815095d9534d2a4c5419cc79bbeaba9",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
