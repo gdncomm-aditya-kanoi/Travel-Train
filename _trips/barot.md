@@ -2,11 +2,11 @@
 title: Barot Valley
 state: Himachal Pradesh
 date: 2025-10-04            # used to sort trips, newest first (check-in day at Hotel Hidden Heaven)
-summary: "A quiet valley by the Uhl river: a waterfall, a water slide, pine forests, apple and corn fields, chai by the water, and catching your own trout at the trout farm and having it cooked for about ₹600."
+summary: "A quiet valley by the Uhl river: a waterfall, a water slide, pine forests, apple and corn fields, chai by the water, and catching your own trout at the trout farm and having the restaurant cook it for ₹650 for two."
 month: "October 2025"
 days_count: 2
 best_season: "Mar – Jun and Sep – Nov (trout fishing is a year-round activity, but the road is easiest outside the monsoon)"
-cost_note: "per person, from our shared bill sheet (every cost split 2 ways), plus the trout fishing, which is not on the sheet"
+cost_note: "per person, from our shared bill sheet (every cost split 2 ways), plus the trout fishing"
 stay_short: "Hotel Hidden Heaven, Barot (1 night)"
 
 cover: /assets/images/barot/cover.jpg
@@ -26,8 +26,8 @@ instagram:
 
 expenses:                   # rupees per person
   - category: Hotel Hidden Heaven, 1 night
-    note: "₹2,512 for the room on our bill sheet, split 2 ways, paid in cash (the Booking.com page showed ₹2,101 before the hotel's own charges)"
-    amount: 1256
+    note: "Standard King Room, ₹2,101 with tax for the room (₹1,876 plus ₹225 GST), split 2 ways, paid in cash at the hotel"
+    amount: 1051
   - category: Bus, Joginder Nagar to Delhi
     note: "HRTC Himdhara 3x2 AC, ₹2,268 for 2 seats, split 2 ways"
     amount: 1134
@@ -47,8 +47,8 @@ expenses:                   # rupees per person
     note: "A ₹46 item on the sheet, split 2 ways"
     amount: 23
   - category: Trout fishing and cooking
-    note: "About ₹600 and a bit for catching the fish and having it cooked (I did not log the exact bill)"
-    amount: 600
+    note: "₹650 for the two of us for catching the fish, which the restaurant then cooked as pan garlic fish, split 2 ways. I paid my share but did not eat it"
+    amount: 325
 
 things_to_do:
   - "Catch your own trout at the trout farm, then have it cooked on the spot"
@@ -79,7 +79,7 @@ details:
   - label: Payment
     value: "Cash only at the hotel, no prepayment, free cancellation until 2 Oct"
   - label: Fishing and cooking
-    value: "About ₹600 and a bit (I did not log the exact bill)"
+    value: "₹650 for the two of us (₹325 each) for catching the fish; the restaurant cooked it as pan garlic fish"
   - label: Run by
     value: "The Himachal Pradesh Fisheries Department (Matsya Palan Vibhag), from the sign at the gate"
   - label: Rivers
@@ -211,7 +211,7 @@ Then you catch one yourself. The fish are in the water in front of you, so this 
 
 #### Cooked on the spot
 
-Whatever you catch goes to the kitchen next door. The cooking is on a wood fire in a small shed, with the smoke drifting into the forest. We waited with the valley around us, and it came out as pan-fried Himalayan trout with butter sauce, a pile of fries and a fresh salad of onions, carrot, cucumber and lime.
+Whatever you catch goes to the restaurant, which cooks it for you. We waited with the valley around us, and it came out as pan garlic fish with butter sauce, a pile of fries and a fresh salad of onions, carrot, cucumber and lime.
 
 <div class="shots stories">
 {% include shot.html file="cooking.jpg" class="full" caption="Cooking in progress" %}
@@ -221,11 +221,11 @@ Whatever you catch goes to the kitchen next door. The cooking is on a wood fire 
 
 #### What it cost
 
-<div class="table-scroll"><table class="timetable"><thead><tr><th>Item</th><th>Cost per person</th></tr></thead><tbody>
-<tr><td>Catching and cooking the trout</td><td>About ₹600 and a bit</td></tr>
+<div class="table-scroll"><table class="timetable"><thead><tr><th>Item</th><th>Cost</th></tr></thead><tbody>
+<tr><td>Catching the fish, cooked by the restaurant as pan garlic fish</td><td>₹650 for two, ₹325 each</td></tr>
 </tbody></table></div>
 
-<div class="callout"><strong>A note from me.</strong> I am a vegetarian, so I do not eat or harm fish. I came for the experience and took the photos while my friends did the fishing. If you want the same day without the fish, the river and the farm are still worth the visit. Go vegetarian, go compassionate!</div>
+<div class="callout"><strong>A note from me.</strong> I am a vegetarian, so I do not eat or harm fish. I paid my share and came for the experience, and I took the photos while my friend did the fishing and ate it. If you want the same day without the fish, the river and the farm are still worth the visit. Go vegetarian, go compassionate!</div>
 
 ### Nights and trails
 
