@@ -1,0 +1,23 @@
+_trips/hampi.md
+  s_751a42cb704e0d::t_a09e06541235c7 14
+_trips/thanjavur.md
+  s_751a42cb704e0d::t_8cb4b46170fd77 14
+_trips/wayanad.md
+  s_751a42cb704e0d::t_ecff08b37548b9 13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "c73bef383e10f1ce78043ea5fca396568d33e9cf",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
