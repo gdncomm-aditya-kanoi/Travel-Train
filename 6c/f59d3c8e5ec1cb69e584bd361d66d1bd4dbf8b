@@ -1,0 +1,31 @@
+tools/build_trip_maps.py
+  s_751a42cb704e0d::t_418b566692795a 1-272
+  s_751a42cb704e0d::t_c62805eb7ad0b7 273-275
+  s_751a42cb704e0d::t_b6274d0f19604f 276-308
+_layouts/trip.html
+  s_751a42cb704e0d::t_1acbc6921d518e 115,192-200
+.gitignore
+  s_751a42cb704e0d::t_dd924a48b0da79 1
+_includes/checklist.html
+  s_751a42cb704e0d::t_74b6aa91cdc661 1-35
+_trips/hampta-pass.md
+  s_751a42cb704e0d::t_e9cc5f99845c34 45-97,361-366
+assets/css/style.css
+  s_751a42cb704e0d::t_b301ae6566a327 244,1416-1440
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "6cf59d3c8e5ec1cb69e584bd361d66d1bd4dbf8b",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
