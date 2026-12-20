@@ -2,7 +2,7 @@
 title: Barot Valley
 state: Himachal Pradesh
 date: 2025-10-04            # used to sort trips, newest first (check-in day at Hotel Hidden Heaven)
-summary: "A quiet valley by the Uhl river: a waterfall, a water slide, pine forests, apple and corn fields, chai by the water, and catching your own trout at the trout farm and having the restaurant cook it for ₹650 for two."
+summary: "A quiet valley by the Uhl river: a waterfall, a water slide, pine forests, apple and corn fields, chai by the water, and catching your own trout at the trout farm and having The Bunny Cafe cook it, ₹650 for two for the catch."
 month: "October 2025"
 days_count: 2
 best_season: "Mar – Jun and Sep – Nov (trout fishing is a year-round activity, but the road is easiest outside the monsoon)"
@@ -47,7 +47,7 @@ expenses:                   # rupees per person
     note: "A ₹46 item on the sheet, split 2 ways"
     amount: 23
   - category: Trout fishing and cooking
-    note: "₹650 for the two of us for catching the fish, which the restaurant then cooked as pan garlic fish, split 2 ways. I paid my share but did not eat it"
+    note: "₹650 for the two of us for catching the fish, which The Bunny Cafe then cooked as pan garlic fish, split 2 ways. I paid my share but did not eat it"
     amount: 325
 
 things_to_do:
@@ -65,9 +65,9 @@ things_to_skip:
 
 eat:
   - name: Trout Fish Farm, Barot
-    note: "Pan-fried Himalayan trout with fries and salad, cooked fresh after you catch it"
+    note: "Pan-fried Himalayan trout with fries and salad, catch it here, then get it cooked"
   - name: The Bunny Cafe
-    note: "Late dinner on day 1, and more meals there; the food was amazing"
+    note: "We ate every meal here, including the pan garlic fish; the food was amazing"
   - name: A café by the water
     note: "Two glasses of milk chai under prayer flags, looking over the water"
 
@@ -79,7 +79,7 @@ details:
   - label: Payment
     value: "Cash only at the hotel, no prepayment, free cancellation until 2 Oct"
   - label: Fishing and cooking
-    value: "₹650 for the two of us (₹325 each) for catching the fish; the restaurant cooked it as pan garlic fish"
+    value: "₹650 for the two of us (₹325 each) for catching the fish; The Bunny Cafe cooked it as pan garlic fish"
   - label: Run by
     value: "The Himachal Pradesh Fisheries Department (Matsya Palan Vibhag), from the sign at the gate"
   - label: Rivers
@@ -92,32 +92,37 @@ This is the **Barot Valley page of the [Himachal trip]({{ '/trips/manali/' | rel
 
 <div class="callout"><strong>The short version.</strong> Barot is slow. Pine forests, a river, sheep on the road, chai by the water and a hotel room with a view. The best day is a trout fishing morning, a waterfall walk and a village loop. If you haven't seen Barot, you've only seen Himachal in photos.</div>
 
-### The 1.5-day plan
+### The plan, day by day
 
-Barot fits in a night and a day. This is how I did it, from Manali.
+This is how I did it, from Manali.
 
-**Day 1: getting there**
+**Day 1: Manali to Barot**
 
-- Bus from Manali to Mandi, then on towards Barot. I got down at the **Ghatasani bus stop** and took a **private cab** the rest of the way to Barot. The cab took **₹800 for two of us** from Ghatasani, so ₹400 each.
-- Check in at the stay, then settle in. For the road, Mandi is about 65 to 67 km from Barot and Joginder Nagar about 40 km, so aim to arrive before dark.
-- Late dinner at **The Bunny Cafe**. We ate there more than once, and the food was the best of the trip.
-- Overnight in Barot.
+- Left Manali in the morning by bus to **Mandi**, then on to **Ghatasani**, where we got down at the bus stop around **6 PM**.
+- From Ghatasani, a **private cab** to Barot, **₹800 for the two of us** (₹400 each). We reached Barot around **8 PM**.
+- Check in, sleep.
 
 <div class="shots stories">
 {% include shot.html file="barot-sign.jpg" class="full" caption="The Barot sign on the road in" %}
 </div>
 
-**Day 2: the water, the waterfall and the dam**
+**Day 2: the hill, the water and Lapas waterfall**
 
-- Morning: the **water slide**.
-- Then **Lapas waterfall**, and on to **Lapas village**.
-- Evening: the **dam** and the cafés nearby for coffee and tea, then the bus out.
+- Morning: a short trek up the hill to **Bettey's Point**, then the **water slide**.
+- Breakfast at **The Bunny Cafe**: omelette, paratha and chai. We ate every meal there, lunch included.
+- A local bus to **Bochang**, **₹15**, then a walk from Bochang to **Lapas waterfall**. At **Rajender Cafe and Camping** by the fall we had omelette, chai and Maggi.
+- Walked back to Bochang, took the bus back to Barot, and went to the **local Himachali fair** in the evening. Dinner after.
 
-**Getting back:** a bus from Barot to **Joginder Nagar**, then the HRTC **Himdhara 3x2 AC** from Joginder Nagar to Delhi ISBT Kashmiri Gate, leaving at 7:00 PM on 5 October. Two seats cost ₹2,268 in all (₹2,048 fare, ₹58 toll, ₹32 service charge and ₹130 levies), so ₹1,134 each.
+**Day 3: trout, coffee and the road home**
+
+- **7 AM**: to the trout farm to catch fish.
+- Coffee at the **dam side**.
+- Checked out, took the fish to **The Bunny Cafe** to be cooked, and had lunch there.
+- Picked up the bags and boarded the bus to **Joginder Nagar**, then the HRTC **Himdhara 3x2 AC** overnight to Delhi ISBT Kashmiri Gate. Two seats cost ₹2,268 in all (₹2,048 fare, ₹58 toll, ₹32 service charge and ₹130 levies), so ₹1,134 each.
 
 {% include shot.html file="bus-ticket.jpg" class="map" caption="The HRTC e-ticket, Joginder Nagar to Delhi, 5 Oct 2025 (ticket numbers and names hidden)" %}
 
-If you have another half day, the Shanan power house and the walk or jeep ride towards Rajgundha are the usual next stops, and Nargu wildlife sanctuary is nearby. I did not do them, so check timings locally.
+If you have more time, the Shanan power house and the walk or jeep ride towards Rajgundha are the usual next stops, and Nargu wildlife sanctuary is nearby. I did not do them, so check timings locally.
 
 ### The valley
 
@@ -142,7 +147,7 @@ The room was ₹1,876 plus ₹225 GST, ₹2,101 in all, with no meals included. 
 
 ### Lapas waterfall
 
-Lapas waterfall drops into a pool with a big rock in front of it. You can stand on the rock right in front of the water, and there was a faint rainbow in the spray when we went. There are small stalls beside it, and I ate an omelette with the fall in front of me.
+Lapas waterfall drops into a pool with a big rock in front of it. You can stand on the rock right in front of the water, and there was a faint rainbow in the spray when we went. You walk in from Bochang, and **Rajender Cafe and Camping** sits by the fall: we had an omelette, chai and Maggi there with the water in front of us.
 
 <div class="shots stories">
 {% include shot.html file="lapas-waterfall.jpg" class="full" caption="Standing on the rock at Lapas waterfall" %}
@@ -211,7 +216,7 @@ Then you catch one yourself. The fish are in the water in front of you, so this 
 
 #### Cooked on the spot
 
-Whatever you catch goes to the restaurant, which cooks it for you. We waited with the valley around us, and it came out as pan garlic fish with butter sauce, a pile of fries and a fresh salad of onions, carrot, cucumber and lime.
+We went at 7 AM, had coffee at the dam side, then took our catch to **The Bunny Cafe** after checkout and had it cooked there. It came out as pan garlic fish with butter sauce, a pile of fries and a fresh salad of onions, carrot, cucumber and lime.
 
 <div class="shots stories">
 {% include shot.html file="cooking.jpg" class="full" caption="Cooking in progress" %}
@@ -222,7 +227,7 @@ Whatever you catch goes to the restaurant, which cooks it for you. We waited wit
 #### What it cost
 
 <div class="table-scroll"><table class="timetable"><thead><tr><th>Item</th><th>Cost</th></tr></thead><tbody>
-<tr><td>Catching the fish, cooked by the restaurant as pan garlic fish</td><td>₹650 for two, ₹325 each</td></tr>
+<tr><td>Catching the fish, cooked by The Bunny Cafe as pan garlic fish</td><td>₹650 for two, ₹325 each</td></tr>
 </tbody></table></div>
 
 <div class="callout"><strong>A note from me.</strong> I am a vegetarian, so I do not eat or harm fish. I paid my share and came for the experience, and I took the photos while my friend did the fishing and ate it. If you want the same day without the fish, the river and the farm are still worth the visit. Go vegetarian, go compassionate!</div>
