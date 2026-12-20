@@ -196,7 +196,7 @@ I booked with Him Trek Tours and Travel, picked for its good recent reviews and 
 <tr><td>Advance</td><td>₹10,000 for the group, paid online a month before</td></tr>
 <tr><td>Fifth place</td><td>A fifth friend booked a place and did not come. Of his ₹2,000 advance, ₹1,000 was kept as a cancellation fine and ₹1,000 came back. He paid the fine himself, so it is not in our ₹15,600</td></tr>
 <tr><td>Package, whole group</td><td>₹15,600 (₹3,900 each)</td></tr>
-<tr><td>Rentals on my sheet</td><td>Pole ₹500, shoes ₹2,000, poncho ₹250</td></tr>
+<tr><td>Rentals on my sheet</td><td>Two of us rented: 2 pairs of shoes ₹2,000 and 2 poles ₹500 (₹1,250 each), plus a poncho ₹250</td></tr>
 </tbody></table></div>
 
 {% include shot.html file="receipt.jpg" class="map" caption="The Him Trek advance receipt: ₹2,000 for each of 5 places, ₹10,000 paid online on 26 Aug (my details hidden)" %}
