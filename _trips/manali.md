@@ -27,7 +27,7 @@ instagram:
 
 expenses:                   # rupees per person (from the group sheet and my own sheet)
   - category: Hostel, first two nights
-    note: "The Social Stays, Old Manali, 6-bed mixed dorm with a balcony and valley view, split 5 ways (₹4,877.92 in all)"
+    note: "The Social Stays, Old Manali, 6-bed mixed dorm with a balcony and valley view, booked as 5 beds and split 5 ways, because a fifth friend paid for his bed but did not come (₹4,877.92 in all)"
     amount: 976
   - category: Bus, Delhi to Manali
     note: "Overnight bus, ₹3,597 split 4 ways"
@@ -146,7 +146,7 @@ The flights, from the tickets: Bengaluru to Delhi on 25 September (IndiGo 6E 603
 
 ### Where I stayed
 
-The Social Stays, in Old Manali, near the Manu Temple. We took a standard 6-bed mixed dorm with a balcony and a valley view. It is a room-only stay, and the two nights came to about ₹976 each (the group paid it as one booking and split it five ways). It is a short walk to Hidimba Devi, and the cafés are all around it. After the trek I took a cheaper Zostel bed in Old Manali for the night.
+The Social Stays, in Old Manali, near the Manu Temple. We took a standard 6-bed mixed dorm with a balcony and a valley view. It is a room-only stay, and the two nights came to about ₹976 each (we were four, but we booked five beds and the fifth friend paid his share without coming, so it was split five ways). It is a short walk to Hidimba Devi, and the cafés are all around it. After the trek I took a cheaper Zostel bed in Old Manali for the night.
 
 <div class="shots stories">
 {% include shot.html file="valley.jpg" class="full" caption="The valley, from the stay" %}
