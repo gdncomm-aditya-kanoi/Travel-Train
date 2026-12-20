@@ -1,0 +1,35 @@
+_trips/hampta-pass.md
+  s_751a42cb704e0d::t_92193c0aebf246 193-206
+_trips/barot.md
+  s_751a42cb704e0d::t_7bb721af059e79 147,149,152-154
+  s_751a42cb704e0d::t_a5c1bf407e0b8a 106-109
+  s_751a42cb704e0d::t_793f74bd1e4a30 131-132
+  s_751a42cb704e0d::t_ea222f3a6781e8 180-181
+  s_751a42cb704e0d::t_be2acd8f0a06f5 191
+  s_751a42cb704e0d::t_51ef7d75ecfc55 242,244
+  s_751a42cb704e0d::t_9b4ffc53f67413 201-202
+  s_751a42cb704e0d::t_9cd19701863bc2 240-241,243,245
+  s_751a42cb704e0d::t_6ec2a7c9796a1c 13-14
+  s_751a42cb704e0d::t_64acdb1644ddeb 228
+  s_751a42cb704e0d::t_22572ff7543305 9
+  s_751a42cb704e0d::t_3b1b53cb68c710 37
+  s_751a42cb704e0d::t_65bb0066a27f4f 30-36,41-49
+  s_751a42cb704e0d::t_28cce7918636a5 117-119
+  s_751a42cb704e0d::t_b744ed09e34ac9 165-168
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "0ee7eb96ad55166c4fd59faa3d3b5d5d1234b97a",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
