@@ -211,7 +211,7 @@ It includes accommodation on a sharing basis, tent stay and homestay, all vegeta
 
 {% include shot.html file="him-inclusions.jpg" class="map" caption="What is and is not included" %}
 
-Rental gear is priced in the brochure: trekking shoes ₹1,000, jacket ₹1,000, rain poncho ₹250 and trekking pole ₹250.
+Rental gear is priced in the brochure: trekking shoes ₹1,000, jacket ₹1,000, rain poncho ₹250 and trekking pole ₹250. These are flat rates for the whole trek, not per day.
 
 {% include shot.html file="him-rentals.jpg" class="map" caption="Rental gear rates, from the brochure" %}
 
