@@ -258,7 +258,7 @@ Unless you have your own vehicle, skip it.
 **Day 2: the royal enclosure.** Lotus Mahal, Elephant Stable, Queen's Bathhouse, the Victory Palace and Hazara Rama Temple, then Matanga Hill for the view.
 
 
-<div class="shots">
+<div class="shots wide">
 {% include shot.html file="04-lotus-mahal.jpg" caption="Lotus Mahal" %}
 {% include shot.html file="05-elephant-stables.jpg" caption="Elephant Stables, eleven domed halls" %}
 </div>

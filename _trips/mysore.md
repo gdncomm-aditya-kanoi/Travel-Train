@@ -204,14 +204,14 @@ For the 3-day version, stay at **Zostel Mysore**. I did not stay there on my one
 
 **Day 2: Chamundi Hills and the Sand Museum (plan).** Go up Chamundi Hills in the morning for the Chamundeshwari Temple and the view over the city, and stop at the huge Nandi bull on the way down. Then see the Mysore Sand Sculpture Museum. I have not done this day, so check the timings and fees before you go.
 
-<div class="shots">
+<div class="shots wide">
 {% include shot.html file="chamundi.jpg" caption="Chamundi Hills, seen from Karanji Lake" %}
 {% include shot.html file="nandi.jpg" caption="The Nandi statue" %}
 </div>
 
 **Day 3: Tipu Sultan's palace, vintage cars and the Rail Museum (plan).** Tipu Sultan's Summer Palace is at Srirangapatna, a short way out of Mysore. The Payana Vintage Museum, a car museum, is also near Srirangapatna on the Bengaluru–Mysore expressway, so the two fit one trip. Come back for the Rail Museum before the train to Bengaluru. This day is a plan too, so check the timings and fees.
 
-<div class="shots">
+<div class="shots wide">
 {% include shot.html file="tipu.jpg" caption="Tipu Sultan's Summer Palace" %}
 {% include shot.html file="car-museum.jpg" caption="A vintage car at the Payana Museum" %}
 </div>
