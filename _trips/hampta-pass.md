@@ -24,13 +24,9 @@ instagram:
   - https://www.instagram.com/p/DQnrHSMCV3S/?img_index=1
   - https://www.instagram.com/p/DeBLtDJiVu8/?img_index=1
   - https://www.instagram.com/p/DQvXwRXCcKX/?img_index=1
-  - https://www.instagram.com/p/DRZCQxBiRMb/
   - https://www.instagram.com/p/DRZib3yiYC5/
-  - https://www.instagram.com/p/DRLvarDCRCh/
   - https://www.instagram.com/p/DRGwA2lCR_p/?img_index=1
-  - https://www.instagram.com/p/DRECYewCddc/
   - https://www.instagram.com/p/DQs5wQaCRU5/?img_index=1
-  - https://www.instagram.com/p/DQ8QdrFiboU/
 
 expenses:                   # rupees per person, from my own sheet (a group of 4 booked with Him Trek, every cost split 4 ways)
   - category: Him Trek package

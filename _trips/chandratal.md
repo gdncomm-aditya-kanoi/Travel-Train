@@ -18,6 +18,12 @@ series_order: 4
 series_title: "The Himachal trip"
 series_label: "Chandratal Lake"
 
+instagram:
+  - https://www.instagram.com/p/DRZCQxBiRMb/
+  - https://www.instagram.com/p/DRLvarDCRCh/
+  - https://www.instagram.com/p/DRECYewCddc/
+  - https://www.instagram.com/p/DQ8QdrFiboU/
+
 expenses:                   # rupees per person
   - category: Snacks at Chandratal
     note: "₹600 for the 4 of us, paid by one friend and split 4 ways"
