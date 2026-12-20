@@ -27,13 +27,13 @@ instagram:
   - https://www.instagram.com/p/DHTgfuappL5/?img_index=1
   - https://www.instagram.com/p/DHPvQX_TKhM/
 
-expenses:                   # rupees per person (the trip was for 4; train is my share from the sheet, the stay and surf is ₹7,500 per person)
+expenses:                   # rupees per person (the trip was for 4; train is my share from the sheet, the surf and stay package is ₹6,100 per person plus GST; the ₹7,500 on the online ticket was only the advance for 5 tickets)
   - category: Getting there
     note: "Train Bengaluru to Mulki: ₹1,661 minus ₹175 plus ₹342, so ₹1,828 for the group"
     amount: 366
   - category: Stay and surf
-    note: "Stay and surfing sessions at Mulki, ₹7,500 per person"
-    amount: 7500
+    note: "3-day beginner surfing lesson with an A/C dorm stay: ₹6,100 per person plus GST. The online ticket (₹7,500 for 5 tickets, ₹1,500 each) was only the advance, and the balance was paid at the school"
+    amount: 6100
 
 things_to_do:
   - "Take the night train on 6 March and reach Mulki by the morning of 7 March"
@@ -150,7 +150,7 @@ We took a night train from Bengaluru on 6 March and reached Mulki by the morning
 
 ### Where to stay and what it costs
 
-We stayed with the surf school. The stay and surfing package cost **₹7,500 per person**. The stay sits by the backwaters, with a riverside deck for slow mornings, tents and hammocks for the evenings, and a couple of cats around. I did not note the exact name or address of the hostel, so check the school's Instagram, @mulki.in, for the latest.
+We stayed with the surf school. The stay and surfing package (3 days of beginner lessons plus an A/C dorm) is **₹6,100 per person plus GST**. Booking online on Ticketshifu only took an advance of ₹1,500 each (₹7,500 for our 5 tickets, with booking fees), and the rest was paid at the school. The stay sits by the backwaters, with a riverside deck for slow mornings, tents and hammocks for the evenings, and a couple of cats around. I did not note the exact name or address of the hostel, so check the school's Instagram, @mulki.in, for the latest.
 
 <div class="shots stories">
 {% include shot.html file="cat.jpg" class="full" caption="Bagad Billa, the resident cat" %}
