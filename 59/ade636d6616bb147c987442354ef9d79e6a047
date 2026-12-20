@@ -1,0 +1,29 @@
+_data/instagram.yml
+  s_751a42cb704e0d::t_a89185ade2f7a2 4-9
+_includes/footer.html
+  s_751a42cb704e0d::t_59f7ed26d00222 13,17-21,23
+_includes/header.html
+  s_751a42cb704e0d::t_6d4825180c11a8 13
+about.html
+  s_751a42cb704e0d::t_39c480f82fcc48 1-39
+assets/css/style.css
+  s_751a42cb704e0d::t_98e0f24b85a43b 1402-1404
+sitemap.xml
+  s_751a42cb704e0d::t_03eec5d73266d8 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "59ade636d6616bb147c987442354ef9d79e6a047",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
