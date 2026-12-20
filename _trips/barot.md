@@ -1,7 +1,7 @@
 ---
 title: Barot Valley
 state: Himachal Pradesh
-date: 2025-10-04            # used to sort trips, newest first (check-in day at Hotel Hidden Heaven)
+date: 2025-10-03            # used to sort trips, newest first (arrival day in Barot)
 summary: "A quiet valley by the Uhl river: a waterfall, a water slide, pine forests, apple and corn fields, chai by the water, and catching your own trout at the trout farm and having The Bunny Cafe cook it, ₹650 for two for the catch."
 month: "October 2025"
 days_count: 3
@@ -75,7 +75,7 @@ details:
   - label: Getting there
     value: "Manali to Mandi by bus, got down at the Ghatasani bus stop, then a private cab to Barot (₹800 for 2). Back: bus Barot to Joginder Nagar, then Joginder Nagar to Delhi"
   - label: Stay
-    value: "Hotel Hidden Heaven, Barot Valley by the Uhl river: 2 nights; check-in from 1 PM to 11 PM, check-out 6 AM to 11 AM. The second night was about ₹400 extra"
+    value: "Hotel Hidden Heaven, Barot Valley by the Uhl river: 2 nights, 3 to 5 Oct; check-in from 1 PM to 11 PM, check-out 6 AM to 11 AM. The second night was about ₹400 extra"
   - label: Payment
     value: "Cash only at the hotel, no prepayment, free cancellation until 2 Oct"
   - label: Fishing and cooking
@@ -96,7 +96,7 @@ This is the **Barot Valley page of the [Himachal trip]({{ '/trips/manali/' | rel
 
 This is how I did it, from Manali.
 
-**Day 1: Manali to Barot**
+**Day 1 (3 Oct): Manali to Barot**
 
 - Left Manali in the morning by bus to **Mandi**, then on to **Ghatasani**, where we got down at the bus stop around **6 PM**.
 - From Ghatasani, a **private cab** to Barot, **₹800 for the two of us** (₹400 each). We reached Barot around **8 PM**.
@@ -106,19 +106,19 @@ This is how I did it, from Manali.
 {% include shot.html file="barot-sign.jpg" class="full" caption="The Barot sign on the road in" %}
 </div>
 
-**Day 2: the hill, the water and Lapas waterfall**
+**Day 2 (4 Oct): the hill, the water and Lapas waterfall**
 
 - Morning: a short trek up the hill to **Bettey's Point**, then the **water slide**.
 - Breakfast at **The Bunny Cafe**: omelette, paratha and chai. We ate every meal there, lunch included.
 - A local bus to **Bochang**, **₹15**, then a walk from Bochang to **Lapas waterfall**. At **Rajender Cafe and Camping** by the fall we had omelette, chai and Maggi.
 - Walked back to Bochang, took the bus back to Barot, and went to the **local Himachali fair** in the evening. Dinner after.
 
-**Day 3: trout, coffee and the road home**
+**Day 3 (5 Oct): trout, coffee and the road home**
 
 - **7 AM**: to the trout farm to catch fish.
 - Coffee at the **dam side**.
 - Checked out, took the fish to **The Bunny Cafe** to be cooked, and had lunch there.
-- Picked up the bags and boarded the bus to **Joginder Nagar**, then the HRTC **Himdhara 3x2 AC** overnight to Delhi ISBT Kashmiri Gate. Two seats cost ₹2,268 in all (₹2,048 fare, ₹58 toll, ₹32 service charge and ₹130 levies), so ₹1,134 each.
+- Picked up the bags and boarded the bus to **Joginder Nagar**, then the HRTC **Himdhara 3x2 AC** overnight to Delhi ISBT Kashmiri Gate (7 PM departure). Two seats cost ₹2,268 in all (₹2,048 fare, ₹58 toll, ₹32 service charge and ₹130 levies), so ₹1,134 each.
 
 {% include shot.html file="bus-ticket.jpg" class="map" caption="The HRTC e-ticket, Joginder Nagar to Delhi, 5 Oct 2025 (ticket numbers and names hidden)" %}
 
@@ -135,7 +135,7 @@ The valley sits among pine and deodar forests, with the river running along the 
 
 ### Where we stayed: Hotel Hidden Heaven
 
-We stayed two nights at **Hotel Hidden Heaven**, on the Barot Valley road by the Uhl river ([open in Google Maps](https://maps.app.goo.gl/rVf7SymTYbPooc29A)). I booked a Standard King Room on Booking.com for one night, then added a second night at the hotel. The room is panelled in pine, with a big window over the village, a balcony and a terrace, and a private bathroom. The room had one big bed; I asked in the booking for two single beds instead, so ask the hotel before you arrive if you want that too.
+We stayed two nights at **Hotel Hidden Heaven**, on the Barot Valley road by the Uhl river ([open in Google Maps](https://maps.app.goo.gl/rVf7SymTYbPooc29A)). I booked a Standard King Room on Booking.com, and paid for a second night at the hotel. The room is panelled in pine, with a big window over the village, a balcony and a terrace, and a private bathroom. The room had one big bed; I asked in the booking for two single beds instead, so ask the hotel before you arrive if you want that too.
 
 <div class="shots stories">
 {% include shot.html file="room.jpg" class="full" caption="Our room: pine panelling and a window over the valley" %}
