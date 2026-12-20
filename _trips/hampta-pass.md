@@ -24,7 +24,7 @@ instagram: []
 
 expenses:                   # rupees per person, from my own sheet (a group of 4 booked with Him Trek, every cost split 4 ways)
   - category: Him Trek package
-    note: "Guided trek with tents, meals, guide and Chandratal. ₹15,600 for the 4 of us, split 4 ways; the advance was paid online a month before"
+    note: "Guided trek with tents, meals, guide and Chandratal. ₹15,600 for the 4 of us, split 4 ways. ₹10,000 of it was paid online as an advance on 26 Aug, a month before"
     amount: 3900
   - category: Cab to the base camp
     note: "Manali to the start of the trek, ₹700 for the 4 of us"
