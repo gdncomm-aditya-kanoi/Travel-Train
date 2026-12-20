@@ -10,7 +10,7 @@ cost_note: "per person"
 stay_short: "Zostel Plus Wayanad"
 
 cover: /assets/images/wayanad/cover.jpg
-cover_alt: "Wayanad, Monsoon 2024: a strip of photos from the trip"
+cover_alt: "A strip of Wayanad photos from the monsoon: misty green hills, tea estates, a view from the hostel, two friends pointing at the clouds, a glass-bridge lookout and a sunset with an elephant"
 card: /assets/images/wayanad/card.jpg
 banner: /assets/images/wayanad/banner.svg
 gallery: []

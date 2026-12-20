@@ -11,7 +11,7 @@ stay_short: "ABM Guest House"
 art: chola                  # which line-art banner tools/build_assets.py draws
 
 cover: /assets/images/thanjavur/cover.jpg
-cover_alt: "A collage of my Tanjore trip"
+cover_alt: "A collage of Thanjavur: the Brihadisvara temple carvings and tower at dusk, a temple elephant, a drummer inside the temple and the long stone corridor"
 card: /assets/images/thanjavur/card.jpg
 banner: /assets/images/thanjavur/banner.svg
 gallery: []

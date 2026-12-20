@@ -11,7 +11,7 @@ stay_short: "Veeru Homestay, Kadirampura (2 nights)"
 
 # Photos live in assets/images/hampi/. Swap any file for your own and keep the name, or add paths under gallery.
 cover: /assets/images/hampi/collage.jpg
-cover_alt: "A collage of my Hampi trip"
+cover_alt: "A collage of Hampi: the Virupaksha temple tower and tank, the stone chariot, the Badami caves and lake, a cycle ride and two of us in front of the temples"
 card: /assets/images/hampi/card-title.jpg
 banner: /assets/images/hampi/banner.svg
 gallery: []
