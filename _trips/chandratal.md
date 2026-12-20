@@ -24,7 +24,7 @@ expenses:                   # rupees per person
     amount: 150
 
 things_to_do:
-  - "Go in the morning, when the light on the lake is clear and the wind is lower"
+  - "Go in the morning from Chatru and be back at camp by night"
   - "Walk to the prayer flags and sit by the water"
   - "Look into the clear water at the edge, where you can see the stones underneath"
   - "Look back at the snow peaks on the way in and out"
@@ -54,7 +54,7 @@ This is the **Chandratal page of the [Himachal trip]({{ '/trips/manali/' | relat
 
 ### The road in
 
-From Chatru a bus or jeep takes about 2 hours on a rough road, and there is almost nothing on the way. The valley opens up as you climb: a braided river with water the colour of turquoise running between pale gravel banks, and the Manali to Leh highway above it. Manali is far behind you by now.
+From Chatru a bus or jeep takes about 2 hours on a rough road, and there is almost nothing on the way. The valley opens up as you climb: a braided river with water the colour of turquoise running between pale gravel banks,. Manali is far behind you by now.
 
 <div class="shots stories">
 {% include shot.html file="river-valley.jpg" class="full" caption="Manali se bohat aage: the river valley on the way" %}
@@ -78,7 +78,7 @@ Near the lake there is a painted holy stone, with a cairn on top and a sign aski
 
 <div class="shots stories">
 {% include shot.html file="holy-stone.jpg" class="full" caption="The holy stone: please keep this place clean" %}
-{% include shot.html file="arms-open.jpg" class="full" caption="Suraj ki sundar roshni: arms open in the evening sun" %}
+{% include shot.html file="arms-open.jpg" class="full" caption="Suraj ki sundar roshni: arms open in the sunlight" %}
 </div>
 
 ### Back to Chatru
