@@ -11,7 +11,7 @@ baseurl: "/Travel-Train"
 url: "https://gdncomm-aditya-kanoi.github.io"
 
 # Visitor analytics (GoatCounter, no cookies). Put your GoatCounter site code here, e.g. goatcounter: "mytravel" for mytravel.goatcounter.com. Empty = no analytics.
-goatcounter: ""
+goatcounter: "travel-train"
 
 collections:
   trips:
