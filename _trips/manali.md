@@ -206,7 +206,7 @@ The cafés in Old Manali are good but expensive, and a simple dhaba is cheaper a
 
 ### After the trek: the monastery and Sissu
 
-After the trek we got back to Manali in the afternoon and I took a cheap Zostel bed in Old Manali to rest. The next day I went to the Himalayan Nyingmapa Buddhist Monastery (6 AM to 7 PM, free), which has Tibetan masks and prayer flags, and then to Sissu Valley, which is on the road to Lahaul. A friend took the bus back to Delhi from here, and two of us went on to Barot, which is a separate page.
+After the trek we got back to Manali in the afternoon and I took a cheap Zostel bed in Old Manali to rest. The next day I went to the Himalayan Nyingmapa Buddhist Monastery (6 AM to 7 PM, free), which has Tibetan masks and prayer flags, and then to Sissu Valley, which is on the road to Lahaul. A friend took the bus back to Delhi from here, and two of us went on to [Barot]({{ '/trips/barot/' | relative_url }}), which is a separate page.
 
 <div class="shots stories">
 {% include shot.html file="masks.jpg" class="full" caption="Tibetan masks and script" %}
