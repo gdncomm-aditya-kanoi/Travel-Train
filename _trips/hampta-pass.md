@@ -190,6 +190,20 @@ I booked with Him Trek Tours and Travel, picked for its good recent reviews and 
 
 {% include shot.html file="receipt.jpg" class="map" caption="The Him Trek advance receipt: ₹2,000 for each of 5 places, ₹10,000 paid online on 26 Aug (my details hidden)" %}
 
+### What Him Trek lists
+
+This is the operator's own brochure for the Hampta Pass with Chandratal. The route is five days: the drive from Manali to Jobra and the trek to Chika, Chika to Balu ka Ghera (9 km, 4 to 5 hours), Balu ka Ghera over the pass to Shea Ghoru (5 km, 7 to 9 hours), Shea Ghoru to Chatru and a drive to Chandratal and back, and an 8 AM drive from Chatru to Manali via the Atal Tunnel (about 5 hours).
+
+{% include shot.html file="him-route.jpg" class="map" caption="The five-day route, from the Him Trek brochure" %}
+
+It includes accommodation on a sharing basis, tent stay and homestay, all vegetarian meals, permits and charges, qualified trek leaders, supporting staff and a cook, a basic medical kit, and transport from Manali to Jobra and from Chandratal to Manali. It does not include anything outside that list, porters or mules for your luggage, personal expenses or personal medication.
+
+{% include shot.html file="him-inclusions.jpg" class="map" caption="What is and is not included" %}
+
+Rental gear is priced in the brochure: trekking shoes ₹1,000, jacket ₹1,000, rain poncho ₹250 and trekking pole ₹250.
+
+{% include shot.html file="him-rentals.jpg" class="map" caption="Rental gear rates, from the brochure" %}
+
 ### The trek map
 
 The route as Indiahikes draws it, from Manali over the pass to Chatru, with the camp heights: Jobra 8,965 ft, Jwara 11,005 ft, Balu ka Ghera 12,220 ft, Shea Goru 12,695 ft, the pass at 14,065 ft and Chatru 10,785 ft.

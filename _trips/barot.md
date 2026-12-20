@@ -6,12 +6,12 @@ summary: "A quiet valley by the Uhl river: a waterfall, a water slide, pine fore
 month: "October 2025"
 days_count: 2
 best_season: "Mar – Jun and Sep – Nov (trout fishing is a year-round activity, but the road is easiest outside the monsoon)"
-cost_note: "per person: the room, the cab and the trout fishing (food and bus fares not logged)"
+cost_note: "per person, from our shared bill sheet (every cost split 2 ways), plus the trout fishing, which is not on the sheet"
 stay_short: "Hotel Hidden Heaven, Barot (1 night)"
 
 cover: /assets/images/barot/cover.jpg
-cover_alt: "A collage of the Barot trout farm: the sign, the river, the fish tanks, a trout in hand, the cooking and a pan-fried trout with fries"
-cover_strip: true             # show the cover whole at full width
+cover_alt: "Standing on a rock in front of Lapas waterfall, Barot Valley"
+cover_portrait: true          # tall photo, shown whole
 card: /assets/images/barot/card.jpg
 
 series: himachal-trip
@@ -27,11 +27,26 @@ instagram:
 
 expenses:                   # rupees per person
   - category: Hotel Hidden Heaven, 1 night
-    note: "Standard King Room, ₹2,101 with tax for the room (₹1,876 plus ₹225 GST), split 2 ways, paid in cash at the hotel"
-    amount: 1051
+    note: "₹2,512 for the room on our bill sheet, split 2 ways, paid in cash (the Booking.com page showed ₹2,101 before the hotel's own charges)"
+    amount: 1256
+  - category: Bus, Joginder Nagar to Delhi
+    note: "HRTC Himdhara 3x2 AC, ₹2,268 for 2 seats, split 2 ways"
+    amount: 1134
+  - category: Meals, tea and coffee
+    note: "Two breakfasts (₹240 and ₹320), tea and dinner ₹1,150, coffee ₹140, another dinner ₹200 and pani puri ₹80, split 2 ways"
+    amount: 1065
   - category: Cab, Ghatasani to Barot
     note: "₹800 for the cab for 2 people, split 2 ways"
     amount: 400
+  - category: Bus to the waterfall
+    note: "₹280 for the 2 of us, split 2 ways"
+    amount: 140
+  - category: Local buses
+    note: "Two bus fares of ₹200 each for the 2 of us, split 2 ways"
+    amount: 200
+  - category: Other
+    note: "A ₹46 item on the sheet, split 2 ways"
+    amount: 23
   - category: Trout fishing and cooking
     note: "About ₹600 and a bit for catching the fish and having it cooked (I did not log the exact bill)"
     amount: 600
@@ -88,6 +103,10 @@ Barot fits in a night and a day. This is how I did it, from Manali.
 - Check in at the stay, then settle in. For the road, Mandi is about 65 to 67 km from Barot and Joginder Nagar about 40 km, so aim to arrive before dark.
 - Overnight in Barot.
 
+<div class="shots stories">
+{% include shot.html file="barot-sign.jpg" class="full" caption="The Barot sign on the road in" %}
+</div>
+
 **Day 2: the water, the waterfall and the dam**
 
 - Morning: the **water slide**.
@@ -95,7 +114,9 @@ Barot fits in a night and a day. This is how I did it, from Manali.
 - Evening: the **dam** and the cafés nearby for coffee and tea.
 - Late dinner at **The Bunny Cafe**. We ate there for lunch and dinner, and the food was the best of the trip.
 
-**Getting back:** a bus from Barot to **Joginder Nagar**, then a bus from Joginder Nagar to **Delhi**.
+**Getting back:** a bus from Barot to **Joginder Nagar**, then the HRTC **Himdhara 3x2 AC** from Joginder Nagar to Delhi ISBT Kashmiri Gate, leaving at 7:00 PM on 5 October. Two seats cost ₹2,268 in all (₹2,048 fare, ₹58 toll, ₹32 service charge and ₹130 levies), so ₹1,134 each.
+
+{% include shot.html file="bus-ticket.jpg" class="map" caption="The HRTC e-ticket, Joginder Nagar to Delhi, 5 Oct 2025 (ticket numbers and names hidden)" %}
 
 If you have another half day, the Shanan power house and the walk or jeep ride towards Rajgundha are the usual next stops, and Nargu wildlife sanctuary is nearby. I did not do them, so check timings locally.
 
@@ -107,6 +128,8 @@ The valley sits among pine and deodar forests, with the river running along the 
 {% include shot.html file="valley.jpg" class="full" caption="The valley, in the morning mist" %}
 {% include shot.html file="homestay.jpg" class="full" caption="The view from where we stayed: the big turquoise water tank below" %}
 {% include shot.html file="sheep.jpg" class="full" caption="Sheep everywhere you go" %}
+{% include shot.html file="sheep-gate.jpg" class="full" caption="Sheep at the gate by the power house" %}
+{% include shot.html file="river-smoke.jpg" class="full" caption="The riverbed and a thread of smoke over the corn" %}
 </div>
 
 ### Where we stayed: Hotel Hidden Heaven
@@ -121,12 +144,14 @@ The room was ₹1,876 plus ₹225 GST, ₹2,101 in all, with no meals included. 
 
 {% include shot.html file="booking.jpg" class="map" caption="The Booking.com confirmation for the room (booking number, PIN and my name hidden)" %}
 
-### The waterfall
+### Lapas waterfall
 
-The Barot waterfall drops into a pool with a big rock in front of it. You can stand on the rock right in front of the water, and there was a faint rainbow in the spray when we went.
+Lapas waterfall drops into a pool with a big rock in front of it. You can stand on the rock right in front of the water, and there was a faint rainbow in the spray when we went. There are small stalls beside it, and I ate an omelette with the fall in front of me.
 
 <div class="shots stories">
-{% include shot.html file="waterfall.jpg" class="full" caption="Barot waterfall" %}
+{% include shot.html file="lapas-waterfall.jpg" class="full" caption="Standing on the rock at Lapas waterfall" %}
+{% include shot.html file="waterfall.jpg" class="full" caption="Lapas waterfall" %}
+{% include shot.html file="omelette.jpg" class="full" caption="An omelette with the waterfall behind" %}
 {% include shot.html file="meadow.jpg" class="full" caption="Sheep on the high meadow across the valley" %}
 </div>
 
@@ -137,6 +162,10 @@ The valley is built around its water. A big square tank of turquoise water sits 
 <div class="shots stories">
 {% include shot.html file="water-slide.jpg" class="full" caption="The water slide" %}
 {% include shot.html file="river-bench.jpg" class="full" caption="River streams, and a picnic bench" %}
+{% include shot.html file="canal.jpg" class="full" caption="The water channel and the steps beside it" %}
+{% include shot.html file="tank-bench.jpg" class="full" caption="A bench by the water tank" %}
+{% include shot.html file="tank-above.jpg" class="full" caption="The tank from the hillside above" %}
+{% include shot.html file="dam-view.jpg" class="full" caption="The dam and the town beyond, through the corn" %}
 </div>
 
 ### Village walks
@@ -148,6 +177,8 @@ We walked the small paths between the houses, through hay, grass and terraces. A
 {% include shot.html file="ghibli.jpg" class="full" caption="A path out of a Ghibli book" %}
 {% include shot.html file="apple.jpg" class="full" caption="Apples on the way" %}
 {% include shot.html file="corn.jpg" class="full" caption="Corn, with the water tank behind" %}
+{% include shot.html file="field-path.jpg" class="full" caption="A footpath through the terraces" %}
+{% include shot.html file="village-house.jpg" class="full" caption="A slate-roofed house, and marigolds being picked" %}
 </div>
 
 ### The forest and the autumn colours
@@ -157,6 +188,7 @@ Above the village the forest is mostly deodar and pine. Look up under the canopy
 <div class="shots stories">
 {% include shot.html file="canopy.jpg" class="full" caption="Canopy under the sun" %}
 {% include shot.html file="pinecone.jpg" class="full" caption="Seeds: the pine cone" %}
+{% include shot.html file="looking-up.jpg" class="full" caption="Looking up through the deodars" %}
 {% include shot.html file="autumn.jpg" class="full" caption="Autumn colours and the road up the hill" %}
 </div>
 
@@ -166,6 +198,8 @@ The cafés and homestays sit above the water, many with prayer flags and a deck.
 
 <div class="shots stories">
 {% include shot.html file="cafe.jpg" class="full" caption="Café's ghumange: chai under the prayer flags" %}
+{% include shot.html file="chai.jpg" class="full" caption="Two glasses of chai above the water" %}
+{% include shot.html file="cafe-food.jpg" class="full" caption="Parathas and a scramble on a bamboo table under prayer flags" %}
 </div>
 
 ### Trout fishing at the farm
@@ -191,6 +225,7 @@ Whatever you catch goes to the kitchen next door. The cooking is on a wood fire 
 <div class="shots stories">
 {% include shot.html file="cooking.jpg" class="full" caption="Cooking in progress" %}
 {% include shot.html file="dish.jpg" class="full" caption="Pan fried Himalayan trout" %}
+{% include shot.html file="trout-plate.jpg" class="full" caption="Trout with butter sauce, fries and salad" %}
 {% include shot.html file="view.jpg" class="full" caption="And a few more views like this" %}
 </div>
 
@@ -201,6 +236,12 @@ Whatever you catch goes to the kitchen next door. The cooking is on a wood fire 
 </tbody></table></div>
 
 <div class="callout"><strong>A note from me.</strong> I am a vegetarian, so I do not eat or harm fish. I came for the experience and took the photos while my friends did the fishing. If you want the same day without the fish, the river and the farm are still worth the visit. Go vegetarian, go compassionate!</div>
+
+### What we spent
+
+The two of us kept one bill sheet for the whole of Barot and split every line in half. The costs above are those halves: ₹2,958 (what I paid) and ₹5,478 (what my friend paid) came to ₹8,436 for the two of us, so ₹4,218 each, before the trout fishing. We then settled up by the difference.
+
+{% include shot.html file="bill.jpg" class="map" caption="Our Barot bill sheet: one column for what each of us paid, with the total and half of it at the bottom" %}
 
 ### Nights and trails
 
