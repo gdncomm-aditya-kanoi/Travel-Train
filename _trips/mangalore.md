@@ -24,10 +24,10 @@ series_label: "Day 1 · Mangalore"
 instagram:
   - https://www.instagram.com/p/DHI3ng0zSJl/?img_index=1
 
-expenses:                   # rupees per person (the trip was for 4, split four ways, from my sheet)
+expenses:                   # rupees per person (the trip was for 5, split five ways, from the e-ticket)
   - category: Train home
-    note: "Mangalore to Bengaluru: ₹1,510 minus ₹205 for the group, plus an extra amount that was not final in my sheet"
-    amount: 0
+    note: "Sleeper train Mangalore to Bengaluru, 9 to 10 March: ₹1,494.95 for the 5 of us, split 5 ways"
+    amount: 299
 
 things_to_do:
   - "Rent a bike in Mangalore and keep your driving licence with you"

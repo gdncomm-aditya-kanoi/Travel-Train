@@ -27,10 +27,10 @@ instagram:
   - https://www.instagram.com/p/DHTgfuappL5/?img_index=1
   - https://www.instagram.com/p/DHPvQX_TKhM/
 
-expenses:                   # rupees per person (the trip was for 4; train is my share from the sheet, the surf and stay package was ₹6,100 per person in all; the ₹7,500 on the online ticket was only the advance for 5 tickets)
+expenses:                   # rupees per person (the trip was for 5; train is from the e-tickets, the surf and stay package was ₹6,100 per person in all; the ₹7,500 on the online ticket was only the advance for 5 tickets)
   - category: Getting there
-    note: "Train Bengaluru to Mulki: ₹1,661 minus ₹175 plus ₹342, so ₹1,828 for the group"
-    amount: 366
+    note: "Sleeper train Bengaluru to Mulki, 6 to 7 March: ₹1,644.95 for the 5 of us, split 5 ways"
+    amount: 329
   - category: Stay and surf
     note: "3-day beginner surfing lesson with an A/C dorm stay: ₹6,100 per person, the final amount. The online ticket (₹7,500 for 5 tickets, ₹1,500 each) was only the advance, and the balance was paid at the school"
     amount: 6100
@@ -115,7 +115,7 @@ days:
         lng: 74.8420
 ---
 
-Mulki is a tiny, laid-back surf village near Mangalore, where mornings start with waves and evenings end with good food and new friends. This page is the parent of a 4-day coast trip with three friends: we based ourselves in Mulki the whole time, surfed there, and made two day trips from it, one south to [Mangalore]({{ '/trips/mangalore/' | relative_url }}) and one north to [Udupi]({{ '/trips/udupi/' | relative_url }}). Read this page first, then open the other two for the details of each day.
+Mulki is a tiny, laid-back surf village near Mangalore, where mornings start with waves and evenings end with good food and new friends. This page is the parent of a 4-day coast trip with four friends: we based ourselves in Mulki the whole time, surfed there, and made two day trips from it, one south to [Mangalore]({{ '/trips/mangalore/' | relative_url }}) and one north to [Udupi]({{ '/trips/udupi/' | relative_url }}). Read this page first, then open the other two for the details of each day.
 
 <div class="callout"><strong>The whole trip in one line.</strong> Night train to Mulki, Mangalore by bike on Day 1, two surf sessions and then Udupi on Day 2, the last session and the journey home on Day 3. Mulki is the base, so you never have to move your bags.</div>
 
@@ -140,7 +140,7 @@ Mulki sits between the two cities: Mangalore is to the south and Udupi to the no
 
 ### Getting there
 
-We took a night train from Bengaluru on 6 March and reached Mulki by the morning of 7 March. The ticket worked out to ₹366 each after cancellations and extras. The station sign is the first thing you see, and the beach is a short way from there.
+We took a night train from Bengaluru on 6 March and reached Mulki by the morning of 7 March. The sleeper ticket was ₹1,644.95 for the five of us, about ₹329 each. The station sign is the first thing you see, and the beach is a short way from there.
 
 <div class="shots stories">
 {% include shot.html file="train.jpg" class="full" caption="The night train" %}
