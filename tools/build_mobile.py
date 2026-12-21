@@ -426,7 +426,7 @@ def build_scams():
     raw = read("sri-lanka-scams.html")
     secs = re.findall(r'<section id="([^"]+)" class="cb-city">\s*<h2>(.*?)</h2>(.*?)</section>', raw, re.S)
     rules = re.search(r'<div class="dr-rules">(.*?)</div>', raw, re.S)
-    body = [hero("Sri Lanka 2027", "Scams to avoid", "Common hustles on our route, fair prices and how to break big notes."),
+    body = [hero("Sri Lanka 2027", "Scams to avoid", "Common hustles on our route, fair prices and how to break big notes.", '<img class="scam-stamp" src="scam-stamp.png" alt="" style="width:170px;height:auto;display:block;margin:8px 0 0 -4px">'),
             ('<div class="callout">%s</div>' % tidy(rules.group(1)).replace("<b>ONE NUMBER TO SAVE</b>", '<b class="cl">ONE NUMBER TO SAVE</b><br>')) if rules else "",
             jump([(c, re.sub(r"\s*\(\d+\)", "", t).title()) for c, t, _ in secs])]
     for cid, title, inner_html in secs:

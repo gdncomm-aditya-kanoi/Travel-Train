@@ -1438,3 +1438,6 @@ article.trip:not(.plan) .shots.wide:has(.shot + .shot) .shot.full img { aspect-r
 .cl-rent { background: #d6efc9; color: #2c5a1a; }
 .cl-buy { background: #fbe3a3; color: #6a4a00; }
 .cl-rent-or-buy { background: #e5e0d3; color: #4a4638; }
+
+.scam-page .rt-art{width:min(30vw,340px);top:0;right:0;display:block}
+@media(max-width:900px){.scam-page .rt-art{display:block;position:static;width:190px;margin:0 0 8px -6px}.scam-page .cb-head{min-height:0}.scam-page .cb-head p{max-width:none}}
