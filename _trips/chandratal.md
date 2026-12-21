@@ -10,7 +10,7 @@ cost_note: "per person, snacks only (the ride was part of our trek package)"
 stay_short: "None: back to our tent camp at Chatru for the night"
 
 cover: /assets/images/chandratal/cover.jpg
-cover_alt: "Chandratal Lake with the brown Lahaul mountains behind"
+cover_alt: "Chandratal Lake in the valley below brown Lahaul mountains and a deep blue sky"
 card: /assets/images/chandratal/card.jpg
 
 series: himachal-trip
