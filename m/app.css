@@ -704,3 +704,11 @@ html{scroll-padding-top:calc(var(--tkh) + 64px)}
 .sm-side{position:absolute;left:46%;bottom:4px;font:700 10px "Helvetica Neue",Arial,sans-serif;letter-spacing:.08em;color:#1d4a3d;background:rgba(255,255,255,.85);padding:2px 6px;border-radius:6px}
 .sm-key{display:flex;flex-wrap:wrap;gap:6px 16px;margin:10px 0 6px;font-size:13px}
 .seat-map .sm-note{margin:6px 0 0;font-size:13px}
+/* scam cards: title never runs under the tag; labels sit at the top of long rows */
+.rc-head{flex-wrap:wrap;align-items:center;row-gap:8px}
+.rc-head h3{flex:1 1 180px;min-width:0;overflow-wrap:anywhere}
+.rc-head .rc-tags{flex:none;margin-left:auto}
+.rc-head .rc-tag{white-space:nowrap}
+.rc-info>div{align-items:start}
+.rc-info dt{align-self:start;padding-top:4px}
+.rc-info dd{align-self:start}
