@@ -1,0 +1,27 @@
+m/precache.json
+  s_751a42cb704e0d::t_d362acff8454dd 2
+m/scams.html
+  s_751a42cb704e0d::t_01e412d7115a20 32-34,50-58,61-62,64-74,80,83-84,86-97,101-102
+m/sw.js
+  s_751a42cb704e0d::t_92989c1a95565f 2
+plans/sri-lanka-scams.html
+  s_751a42cb704e0d::t_82241ff0f569d3 18,20-22,38-46,50-52,54-64,70,74-76,78-89,93-94
+tools/build_mobile.py
+  s_751a42cb704e0d::t_fe1fe57879a8d4 431
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "59c1938b50ec61326934bf2aa02949474c4ec1ca",
+  "prompts": {},
+  "sessions": {
+    "s_751a42cb704e0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43a33cd8-dc29-4110-a042-93c41e8ebb1f",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
