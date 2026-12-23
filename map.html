@@ -1,0 +1,52 @@
+---
+layout: default
+title: Map of all trips
+summary: "Every Travel Train journey on one map of India — tap a pin to open the trip, with its costs, day planner and things to do and skip."
+permalink: /map/
+---
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<section class="wrap section">
+  <p class="kicker">The whole journal, on one map</p>
+  <h1 class="page-title">Every station, pinned.</h1>
+  <p class="lede">{{ site.trips | size }} journeys across India. Tap a pin to open the trip — costs, day planner, what to do and what to skip.</p>
+  <div id="trip-map" role="application" aria-label="Map of all Travel Train trips"></div>
+  <noscript><p>The map needs JavaScript. All journeys are listed on the <a href="{{ '/' | relative_url }}">homepage</a>.</p></noscript>
+  <div class="map-list">
+    {% assign trips_sorted = site.trips | sort: "date" | reverse %}
+    {% for trip in trips_sorted %}
+    <a class="map-chip" href="{{ trip.url | relative_url }}">{{ trip.title }}<span>{{ trip.state }}</span></a>
+    {% endfor %}
+  </div>
+</section>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(function () {
+  var trips = [
+    {% for trip in site.trips %}
+    {% assign first_stop = nil %}
+    {% for d in trip.days %}{% for st in d.stops %}{% if first_stop == nil and st.lat and st.lng %}{% assign first_stop = st %}{% endif %}{% endfor %}{% endfor %}
+    {% if first_stop %}
+    { title: {{ trip.title | jsonify }}, state: {{ trip.state | jsonify }},
+      url: {{ trip.url | relative_url | jsonify }},
+      days: {{ trip.days_count | jsonify }}, month: {{ trip.month | jsonify }},
+      lat: {{ first_stop.lat }}, lng: {{ first_stop.lng }} },
+    {% endif %}
+    {% endfor %}
+  ];
+  var map = L.map('trip-map', { scrollWheelZoom: false });
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 18,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+  }).addTo(map);
+  var bounds = [];
+  trips.forEach(function (t) {
+    var dayLabel = t.days === 1 ? '1 day' : t.days + ' days';
+    var meta = t.state + ' · ' + dayLabel + (t.month ? ' · ' + t.month : '');
+    L.marker([t.lat, t.lng]).addTo(map)
+      .bindPopup('<strong><a href="' + t.url + '">' + t.title + '</a></strong><br>' + meta);
+    bounds.push([t.lat, t.lng]);
+  });
+  if (bounds.length) { map.fitBounds(bounds, { padding: [30, 30] }); }
+  else { map.setView([21.5, 78.5], 5); }
+})();
+</script>
