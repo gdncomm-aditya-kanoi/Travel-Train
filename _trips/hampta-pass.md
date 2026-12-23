@@ -18,7 +18,7 @@ gallery: []
 series: himachal-trip
 series_order: 3
 series_title: "The Himachal trip"
-series_label: "Days 3 to 7 · Hampta Pass"
+series_label: "Hampta Pass trek"
 
 instagram:
   - https://www.instagram.com/p/DQnrHSMCV3S/?img_index=1
@@ -112,7 +112,7 @@ eat:
   - name: Breakfast at the Him Trek office, Manali
     note: "Before the drive to Jobra, ₹95 each"
   - name: Maggi shop at Jobra
-    note: "A snack stop on day 1, ₹25 each"
+    note: "A snack stop on day 2, ₹25 each"
   - name: Tea and pasta at Chika camp
     note: "The evening meal on the first night, then dinner"
   - name: Camp stall at Chatru
@@ -136,6 +136,8 @@ details:
 
 # Coordinates are approximate, picked by eye from the map. Check them in Google Maps before you rely on them.
 # "route" opens in Google Maps with every stop in order.
+day_start: 2                # the planner starts at Day 2, to match the story and the itinerary slides (Day 1 is the bus to Manali)
+planner_note: "Day 1 is the overnight bus from Delhi to Manali. It is on the [Manali page](/Travel-Train/trips/manali/)."
 days:
   - title: Manali to Jobra to Chika
     route: "https://www.google.com/maps/dir/?api=1&origin=32.2432,77.1892&destination=32.2780,77.2680&waypoints=32.2700,77.2400&travelmode=driving"

@@ -101,20 +101,22 @@ layout: default
 
   {% if page.days.size > 0 %}
   <section id="day-planner" class="planner">
+    {% assign day_base = page.day_start | default: 1 | minus: 1 %}
     <h2>{{ page.days.size }}-day planner</h2>
     <p class="section-sub">Pick a day to see its route. Every day opens in Google Maps for turn-by-turn directions.</p>
+    {% if page.planner_note %}<p class="section-sub">{{ page.planner_note | markdownify | remove: "<p>" | remove: "</p>" }}</p>{% endif %}
 
     <div class="day-tabs no-print" role="tablist" aria-label="Days">
-      {% for d in page.days %}
-      <button type="button" role="tab" id="day-tab-{{ forloop.index }}" aria-controls="day-panel-{{ forloop.index }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" {% unless forloop.first %}tabindex="-1"{% endunless %}>Day {{ forloop.index }}</button>
+      {% for d in page.days %}{% assign day_no = forloop.index | plus: day_base %}
+      <button type="button" role="tab" id="day-tab-{{ forloop.index }}" aria-controls="day-panel-{{ forloop.index }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" {% unless forloop.first %}tabindex="-1"{% endunless %}>Day {{ day_no }}</button>
       {% endfor %}
     </div>
 
-    {% for d in page.days %}
+    {% for d in page.days %}{% assign day_no = forloop.index | plus: day_base %}
     <div class="day-panel" role="tabpanel" id="day-panel-{{ forloop.index }}" aria-labelledby="day-tab-{{ forloop.index }}" {% unless forloop.first %}hidden{% endunless %}>
-      {% if d.stops.size > 0 %}<figure class="day-map-img"><a href="{{ '/assets/images/' | append: page.slug | append: '/maps/day-' | append: forloop.index | append: '.webp' | relative_url }}" target="_blank" rel="noopener" title="Open the full-size map"><img src="{{ '/assets/images/' | append: page.slug | append: '/maps/day-' | append: forloop.index | append: '.webp' | relative_url }}" alt="Map of day {{ forloop.index }}: {% for s in d.stops %}{{ s.name }}{% unless forloop.last %}, {% endunless %}{% endfor %}" loading="lazy"></a></figure>{% else %}<div class="day-map" data-day="{{ forloop.index0 }}" data-title="Day {{ forloop.index }}"></div>{% endif %}
+      {% if d.stops.size > 0 %}<figure class="day-map-img"><a href="{{ '/assets/images/' | append: page.slug | append: '/maps/day-' | append: forloop.index | append: '.webp' | relative_url }}" target="_blank" rel="noopener" title="Open the full-size map"><img src="{{ '/assets/images/' | append: page.slug | append: '/maps/day-' | append: forloop.index | append: '.webp' | relative_url }}" alt="Map of day {{ day_no }}: {% for s in d.stops %}{{ s.name }}{% unless forloop.last %}, {% endunless %}{% endfor %}" loading="lazy"></a></figure>{% else %}<div class="day-map" data-day="{{ forloop.index0 }}" data-title="Day {{ day_no }}"></div>{% endif %}
       <div class="day-info">
-        <h3>Day {{ forloop.index }}</h3>
+        <h3>Day {{ day_no }}</h3>
         <p>{{ d.title }}</p>
         {% if d.stops.size > 0 %}
         <ol class="stops">
@@ -127,7 +129,7 @@ layout: default
         <p class="small">Stops for this day are coming soon.</p>
         {% endif %}
         {% if d.route and d.route != "" %}
-        <a class="btn btn-solid no-print" href="{{ d.route }}" target="_blank" rel="noopener">Open Day {{ forloop.index }} in Google Maps</a>
+        <a class="btn btn-solid no-print" href="{{ d.route }}" target="_blank" rel="noopener">Open Day {{ day_no }} in Google Maps</a>
         <p class="print-only small">Route: {{ d.route }}</p>
         {% endif %}
       </div>
@@ -149,8 +151,8 @@ layout: default
       <div class="panel">
         <h3>Routes in Google Maps</h3>
         <ul class="route-links">
-          {% for d in page.days %}
-          <li>{% if d.route and d.route != "" %}<a href="{{ d.route }}" target="_blank" rel="noopener">Day {{ forloop.index }} · {{ d.title }}</a>{% else %}<span>Day {{ forloop.index }} · route coming soon</span>{% endif %}</li>
+          {% for d in page.days %}{% assign day_no = forloop.index | plus: day_base %}
+          <li>{% if d.route and d.route != "" %}<a href="{{ d.route }}" target="_blank" rel="noopener">Day {{ day_no }} · {{ d.title }}</a>{% else %}<span>Day {{ day_no }} · route coming soon</span>{% endif %}</li>
           {% endfor %}
         </ul>
       </div>

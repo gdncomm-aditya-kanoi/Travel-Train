@@ -60,7 +60,7 @@ This is the **Chandratal page of the [Himachal trip]({{ '/trips/manali/' | relat
 
 ### The road in
 
-From Chatru a bus or jeep takes about 2 hours on a rough road, and there is almost nothing on the way. The valley opens up as you climb: a braided river with water the colour of turquoise running between pale gravel banks,. Manali is far behind you by now.
+From Chatru a bus or jeep takes about 2 hours on a rough road, and there is almost nothing on the way. The valley opens up as you climb: a braided river with water the colour of turquoise running between pale gravel banks. Manali is far behind you by now.
 
 <div class="shots stories">
 {% include shot.html file="river-valley.jpg" class="full" caption="Manali se bohat aage: the river valley on the way" %}
