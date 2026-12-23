@@ -31,3 +31,4 @@ exclude:
   - .pages.yml
   - Images
   - tools
+  - "assets/images/Hampta Pass Trek*"   # full-size originals: kept in the repo, not published
