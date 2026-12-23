@@ -224,7 +224,8 @@ def render(slug, di, day, size=None):
     for e in j.get("elements", []):
         t = e.get("tags", {})
         if e["type"] == "node" and t.get("natural") == "peak":
-            peaks.append((t.get("name:en") or t["name"], e["lat"], e["lon"]))
+            if all(ord(c) < 0x250 for c in t.get("name:en") or t["name"]):  # the map font has no Indian scripts
+                peaks.append((t.get("name:en") or t["name"], e["lat"], e["lon"]))
         elif e["type"] == "node" and t.get("name") and all(ord(c) < 0x250 for c in t.get("name:en") or t["name"]):
             places.append((t.get("place"), t.get("name:en") or t["name"], e["lat"], e["lon"]))
         elif e["type"] == "way" and e.get("geometry"):
