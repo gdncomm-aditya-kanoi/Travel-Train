@@ -1,8 +1,10 @@
 # Photos that scroll across the home page. Each is a 4:5 crop in assets/images/reel/.
 # trip is the file name in _trips/ without .md, so the title, state and link come from the trip itself.
 frames:
+  - { file: delhi-qutub.jpg, trip: delhi, line: "Qutub Minar in the evening light" }
   - { file: ooty-train.jpg, trip: ooty, line: "The toy train over the terraces" }
   - { file: gokarna-beach.jpg,      trip: gokarna-murudeshwar, line: "Two of us on the sand" }
+  - { file: delhi-rashtrapati.jpg, trip: delhi, line: "The garden path to Rashtrapati Bhavan" }
   - { file: hampta-tents.jpg, trip: hampta-pass, line: "Orange tents under the peaks" }
   - { file: mysore-palace.jpg, trip: mysore, line: "The palace from the garden" }
   - { file: manali-valley.jpg, trip: manali, line: "The valley, from the stay" }

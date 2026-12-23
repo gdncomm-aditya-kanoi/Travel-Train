@@ -1,10 +1,11 @@
 # "You might also like" cards at the bottom of each trip page: three trips each, nearest or most alike first.
 # A trip that is not listed here shows trips from its own state instead.
-agra: [manali, barot, hampi]
+agra: [delhi, manali, barot]
 barot: [naggar-jana, manali, hampta-pass]
 belur: [kudremukh, chikmagalur, hampi]
 chandratal: [hampta-pass, manali, naggar-jana]
 chikmagalur: [kudremukh, belur, wayanad]
+delhi: [manali, barot, hampi]
 fort-kochi: [wayanad, pondicherry, ooty]
 gokarna-murudeshwar: [udupi, mulki, mangalore]
 hampi: [belur, thanjavur, gokarna-murudeshwar]
