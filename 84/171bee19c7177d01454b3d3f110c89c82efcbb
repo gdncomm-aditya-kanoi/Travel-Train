@@ -1,0 +1,29 @@
+assets/css/style.css
+  s_0ed0e360bbcd8f::t_28e8625245d00b 1483-1504
+_includes/similar-card.html
+  s_0ed0e360bbcd8f::t_28e8625245d00b 1-7
+_data/similar.yml
+  s_0ed0e360bbcd8f::t_28e8625245d00b 1-22
+_layouts/default.html
+  s_0ed0e360bbcd8f::t_a1a4563115677a 37
+_includes/similar-trips.html
+  s_0ed0e360bbcd8f::t_28e8625245d00b 1-9
+_layouts/trip.html
+  s_0ed0e360bbcd8f::t_28e8625245d00b 55,66-68,184-185,203
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "84171bee19c7177d01454b3d3f110c89c82efcbb",
+  "prompts": {},
+  "sessions": {
+    "s_0ed0e360bbcd8f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5b96e5b9-1d57-41c4-94d9-391a383f6440",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
