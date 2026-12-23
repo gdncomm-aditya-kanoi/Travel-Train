@@ -1,0 +1,23 @@
+_layouts/default.html
+  s_0ed0e360bbcd8f::t_7ae58ed431f230 40
+_layouts/trip.html
+  s_0ed0e360bbcd8f::t_9e9bc3f344b65e 4
+assets/css/trip-ui.css
+  s_0ed0e360bbcd8f::t_3ad14b06e25510 1-64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "03fc591bbe29a1dc3fd6325c51435bd1f22dd8c8",
+  "prompts": {},
+  "sessions": {
+    "s_0ed0e360bbcd8f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5b96e5b9-1d57-41c4-94d9-391a383f6440",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
