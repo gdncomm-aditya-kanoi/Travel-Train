@@ -1,0 +1,9 @@
+{% comment %}Three cards of similar trips, from _data/similar.yml, or from the same state when a trip is not listed there.{% endcomment %}
+{% assign picks = site.data.similar[page.slug] %}
+{% capture cards %}{% if picks %}{% for slug in picks %}{% for t in site.trips %}{% if t.slug == slug %}{% include similar-card.html trip=t %}{% endif %}{% endfor %}{% endfor %}{% else %}{% assign same = site.trips | where: "state", page.state %}{% assign shown = 0 %}{% for t in same %}{% if t.url != page.url and shown < 3 %}{% assign shown = shown | plus: 1 %}{% include similar-card.html trip=t %}{% endif %}{% endfor %}{% endif %}{% endcapture %}
+{% if cards contains "trip-card" %}
+<section class="similar no-print" aria-labelledby="similar-title">
+  <h2 id="similar-title">You might also like</h2>
+  <div class="similar-grid">{{ cards }}</div>
+</section>
+{% endif %}

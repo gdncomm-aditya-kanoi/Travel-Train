@@ -1,0 +1,7 @@
+{% assign t = include.trip %}{% assign sum = 0 %}{% for e in t.expenses %}{% assign sum = sum | plus: e.amount %}{% endfor %}{% assign pic = t.card | default: t.cover %}
+<a class="trip-card" href="{{ t.url | relative_url }}">
+  <img class="photo{% if t.cover_portrait %} portrait{% endif %}" src="{{ pic | relative_url }}" alt="" loading="lazy">
+  <span class="similar-text"><span class="kicker">{{ t.state }}</span>
+  <span class="trip-card-title">{{ t.title }}</span>
+  <span class="meta">{{ t.days_count }} {% if t.days_count == 1 %}day{% else %}days{% endif %}{% if sum > 0 %} · <span data-inr="{{ sum }}">₹{{ sum }}</span>{% endif %}</span></span>
+</a>

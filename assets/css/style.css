@@ -1480,6 +1480,28 @@ article.trip:not(.plan) .shots.wide:has(.shot + .shot) .shot.full img { aspect-r
 .viewer-next { right: 14px; top: calc(50% - 24px); }
 .viewer-open { overflow: hidden; }
 
+/* Trip pages: similar trips, expense share bars, foldable "Jump to" */
+.similar { margin-top: 80px; }
+.similar-grid { margin-top: 24px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.similar-text { display: flex; flex-direction: column; gap: 6px; }
+.share { display: flex; align-items: center; gap: 10px; margin-top: 8px; }
+.share-track { flex: 0 1 180px; height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; }
+.share-track > span { display: block; height: 100%; min-width: 3px; border-radius: 0 3px 3px 0; background: var(--ink); }
+.share-num { flex: none; font-size: 13px; color: var(--muted); }
+.jump details { width: 100%; }
+.jump summary { cursor: pointer; }
+.jump details[open] summary { margin-bottom: 8px; }
+@media (max-width: 600px) {
+  .jump summary { min-height: 28px; line-height: 28px; }
+  .jump details[open] .jump-links { gap: 10px 14px; }
+  .similar { margin-top: 56px; }
+  .similar-grid { grid-template-columns: 1fr; gap: 14px; }
+  .similar .trip-card { flex-direction: row; align-items: center; gap: 16px; }
+  .similar .trip-card .photo { flex: none; width: 124px; }
+  .similar .trip-card .kicker { margin: 0; }
+  .similar .trip-card-title { font-size: 21px; }
+}
+
 /* Map of all trips */
 #trip-map { height: 70vh; min-height: 420px; border: 1px solid var(--line); border-radius: 12px; margin: 1.5rem 0; background: var(--paper); z-index: 0; }
 .map-list { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0 2rem; }

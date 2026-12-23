@@ -52,7 +52,7 @@ layout: default
     <div class="trip-main">
       <section id="journey">
         <h2>The journey</h2>
-        <nav class="jump no-print" id="jump" aria-label="Jump to a section" hidden><span class="jump-label">Jump to</span><span class="jump-links"></span></nav>
+        <nav class="jump no-print" id="jump" aria-label="Jump to a section" hidden><details open><summary class="jump-label">Jump to</summary><div class="jump-links"></div></details></nav>
         <div class="story">{{ content }}</div>
       </section>
 
@@ -63,8 +63,9 @@ layout: default
           <table class="expenses">{% if page.cost_note %}<caption class="small">All amounts {{ page.cost_note }}.</caption>{% endif %}
             <thead><tr><th scope="col">Category</th><th scope="col">Notes</th><th scope="col" class="num">Amount</th></tr></thead>
             <tbody>
-              {% for e in page.expenses %}
-              <tr><td>{{ e.category }}</td><td>{{ e.note }}</td><td class="num">{% if e.amount > 0 %}<span data-inr="{{ e.amount }}">₹{{ e.amount }}</span>{% else %}—{% endif %}</td></tr>
+              {% assign paid = 0 %}{% for e in page.expenses %}{% if e.amount > 0 %}{% assign paid = paid | plus: 1 %}{% endif %}{% endfor %}
+              {% for e in page.expenses %}{% assign share = 0 %}{% if total > 0 %}{% assign share = e.amount | times: 100.0 | divided_by: total | round %}{% endif %}
+              <tr><td>{{ e.category }}</td><td>{{ e.note }}{% if paid > 2 and e.amount > 0 %}<span class="share"><span class="share-track" aria-hidden="true"><span style="width: {{ share }}%"></span></span><span class="share-num">{% if share < 1 %}under 1{% else %}{{ share }}{% endif %}% of total</span></span>{% endif %}</td><td class="num">{% if e.amount > 0 %}<span data-inr="{{ e.amount }}">₹{{ e.amount }}</span>{% else %}—{% endif %}</td></tr>
               {% endfor %}
             </tbody>
             <tfoot><tr><th scope="row">Total</th><td></td><td class="num total">{% if total > 0 %}<span data-inr="{{ total }}">₹{{ total }}</span>{% else %}—{% endif %}</td></tr></tfoot>
@@ -180,6 +181,8 @@ layout: default
   </section>
   {% endif %}
 
+  {% include similar-trips.html %}
+
   <nav class="trip-pager no-print" aria-label="More journeys">
     <a href="{{ '/#journeys' | relative_url }}">All journeys</a>
     {% if page.next %}<a href="{{ page.next.url | relative_url }}">Next: {{ page.next.title }}</a>{% elsif page.previous %}<a href="{{ page.previous.url | relative_url }}">Next: {{ page.previous.title }}</a>{% endif %}
@@ -197,6 +200,7 @@ layout: default
     box.appendChild(a);
   });
   if (document.getElementById('expenses')) { var e = document.createElement('a'); e.href = '#expenses'; e.textContent = 'Expenses'; box.appendChild(e); }
+  if (window.matchMedia('(max-width: 600px)').matches) nav.querySelector('details').open = false;
   nav.hidden = false;
 })();
 </script>
