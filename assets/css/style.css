@@ -295,7 +295,7 @@ caption { text-align: left; padding-bottom: 8px; color: var(--muted); }
 .shot.map img { width: 100%; height: auto; aspect-ratio: auto; object-fit: contain; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
 .ref { margin: 20px 0; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); }
 .ref > summary { cursor: pointer; padding: 14px 18px; font-weight: 500; color: var(--navy); }
-.ref > :not(summary) { margin-left: 18px; margin-right: 18px; }
+.ref > :not(summary) { margin-left: 18px; margin-right: 18px; max-width: calc(100% - 36px); }
 .ref > :last-child { margin-bottom: 16px; }
 .monument-key { columns: 2 260px; column-gap: 32px; padding-left: 22px; font-size: 15px; }
 .monument-key li { break-inside: avoid; padding: 2px 0; }
