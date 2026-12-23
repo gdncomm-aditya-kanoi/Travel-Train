@@ -36,13 +36,16 @@ permalink: /stats/
     <section class="st-card"><h2>Visits per day</h2><div id="st-days" aria-live="polite"><p class="st-msg">Loading…</p></div></section>
     <section class="st-card"><h2>Most-read pages</h2><div id="st-pages"><p class="st-msg">Loading…</p></div></section>
 
-    <div id="st-details" class="st-grid" hidden>
-      <section class="st-card"><h2>Countries</h2><div id="st-locations"></div></section>
+    <div id="st-details" hidden>
+      <section class="st-card"><h2>Busiest hours</h2><div id="st-hours"><p class="st-msg">Loading…</p></div></section>
       <section class="st-card"><h2>Where visitors come from</h2><div id="st-toprefs"></div></section>
-      <section class="st-card"><h2>Browsers</h2><div id="st-browsers"></div></section>
-      <section class="st-card"><h2>Phones and computers</h2><div id="st-systems"></div></section>
-      <section class="st-card"><h2>Screen sizes</h2><div id="st-sizes"></div></section>
-      <section class="st-card"><h2>Languages</h2><div id="st-languages"></div></section>
+      <div class="st-grid">
+        <section class="st-card"><h2>Countries</h2><div id="st-locations"></div></section>
+        <section class="st-card"><h2>Phones and computers</h2><div id="st-systems"></div></section>
+        <section class="st-card"><h2>Browsers</h2><div id="st-browsers"></div></section>
+        <section class="st-card"><h2>Screen sizes</h2><div id="st-sizes"></div></section>
+        <section class="st-card"><h2>Languages</h2><div id="st-languages"></div></section>
+      </div>
     </div>
 
     <section id="st-connect" class="st-card st-connect">
@@ -60,7 +63,7 @@ permalink: /stats/
       <p id="st-key-error" class="pin-error" role="alert" hidden></p>
     </section>
 
-    <p class="stats-note">Daily numbers can be up to 4 hours behind. <a href="https://{{ site.goatcounter }}.goatcounter.com/" target="_blank" rel="noopener">Open the full GoatCounter dashboard</a>.
+    <p class="stats-note"><span id="st-lag">Numbers can be up to 4 hours behind. </span><a href="https://{{ site.goatcounter }}.goatcounter.com/" target="_blank" rel="noopener">Open the full GoatCounter dashboard</a>.
       <button type="button" id="st-forget" class="st-link" hidden>Remove the key from this browser</button></p>
   </div>
 </section>
