@@ -103,7 +103,7 @@ This is how I did it, from Manali.
 - Check in, sleep.
 
 <div class="shots stories">
-{% include shot.html file="barot-sign.jpg" class="full" caption="The Barot sign on the road in" %}
+{% include shot.html file="barot-sign.webp" class="full" caption="The Barot sign on the road in" %}
 </div>
 
 **Day 2 (4 Oct): the hill, the water and Lapas waterfall**
@@ -120,7 +120,7 @@ This is how I did it, from Manali.
 - Checked out, took the fish to **The Bunny Cafe** to be cooked, and had lunch there.
 - Picked up the bags and boarded the bus to **Joginder Nagar**, then the HRTC **Himdhara 3x2 AC** overnight to Delhi ISBT Kashmiri Gate (7 PM departure). Two seats cost ₹2,268 in all (₹2,048 fare, ₹58 toll, ₹32 service charge and ₹130 levies), so ₹1,134 each.
 
-{% include shot.html file="bus-ticket.jpg" class="map" caption="The HRTC e-ticket, Joginder Nagar to Delhi, 5 Oct 2025 (ticket numbers and names hidden)" %}
+{% include shot.html file="bus-ticket.webp" class="map" caption="The HRTC e-ticket, Joginder Nagar to Delhi, 5 Oct 2025 (ticket numbers and names hidden)" %}
 
 If you have more time, the Shanan power house and the walk or jeep ride towards Rajgundha are the usual next stops, and Nargu wildlife sanctuary is nearby. I did not do them, so check timings locally.
 
@@ -129,8 +129,8 @@ If you have more time, the Shanan power house and the walk or jeep ride towards 
 The valley sits among pine and deodar forests, with the river running along the bottom and terraced fields climbing the hills. Smoke and mist drift over the corn fields in the morning.
 
 <div class="shots stories">
-{% include shot.html file="sheep-gate.jpg" class="full" caption="Sheep everywhere you go" %}
-{% include shot.html file="river-smoke.jpg" class="full" caption="The valley, with smoke over the riverbed" %}
+{% include shot.html file="sheep-gate.webp" class="full" caption="Sheep everywhere you go" %}
+{% include shot.html file="river-smoke.webp" class="full" caption="The valley, with smoke over the riverbed" %}
 </div>
 
 ### Where we stayed: Hotel Hidden Heaven
@@ -138,21 +138,21 @@ The valley sits among pine and deodar forests, with the river running along the 
 We stayed two nights at **Hotel Hidden Heaven**, on the Barot Valley road by the Uhl river ([open in Google Maps](https://maps.app.goo.gl/rVf7SymTYbPooc29A)). I booked a Standard King Room on Booking.com, for 4 to 5 October. We arrived the evening of 3 October, so we paid the hotel for that extra night. The room is panelled in pine, with a big window over the village, a balcony and a terrace, and a private bathroom. The room had one big bed; I asked in the booking for two single beds instead, so ask the hotel before you arrive if you want that too.
 
 <div class="shots stories">
-{% include shot.html file="room.jpg" class="full" caption="Our room: pine panelling and a window over the valley" %}
+{% include shot.html file="room.webp" class="full" caption="Our room: pine panelling and a window over the valley" %}
 </div>
 
 The room was ₹1,876 plus ₹225 GST, ₹2,101 in all for the booked night (4 Oct), with no meals included. The extra night of 3 Oct cost about ₹400 more, so ₹2,512 for the stay. There was no prepayment and the hotel takes **cash only**, so bring the money with you. Check-in is from 1 PM to 11 PM and check-out from 6 AM to 11 AM. Parking on site, wifi in the public areas, free cancellation until two days before.
 
-{% include shot.html file="booking.jpg" class="map" caption="The Booking.com confirmation for the room (booking number, PIN and my name hidden)" %}
+{% include shot.html file="booking.webp" class="map" caption="The Booking.com confirmation for the room (booking number, PIN and my name hidden)" %}
 
 ### Lapas waterfall
 
 Lapas waterfall drops into a pool with a big rock in front of it. You can stand on the rock right in front of the water, and there was a faint rainbow in the spray when we went. You walk in from Bochang, and **Rajender Cafe and Camping** sits by the fall: we had an omelette, chai and Maggi there with the water in front of us.
 
 <div class="shots stories">
-{% include shot.html file="lapas-waterfall.jpg" class="full" caption="Standing on the rock at Lapas waterfall" %}
-{% include shot.html file="omelette.jpg" class="full" caption="An omelette with the waterfall behind" %}
-{% include shot.html file="meadow.jpg" class="full" caption="Sheep on the high meadow across the valley" %}
+{% include shot.html file="lapas-waterfall.webp" class="full" caption="Standing on the rock at Lapas waterfall" %}
+{% include shot.html file="omelette.webp" class="full" caption="An omelette with the waterfall behind" %}
+{% include shot.html file="meadow.webp" class="full" caption="Sheep on the high meadow across the valley" %}
 </div>
 
 ### The water slide and the water
@@ -160,11 +160,11 @@ Lapas waterfall drops into a pool with a big rock in front of it. You can stand 
 The valley is built around its water. A big square tank of turquoise water sits below the homestay, with a bench beside it where you can sit and look. Nearby there is the water slide, a concrete channel where the water drops and rushes down in white foam, with a path beside it to walk along and watch.
 
 <div class="shots stories">
-{% include shot.html file="water-slide.jpg" class="full" caption="The water slide" %}
-{% include shot.html file="canal.jpg" class="full" caption="The water channel and the steps beside it" %}
-{% include shot.html file="tank-bench.jpg" class="full" caption="River streams, and a picnic bench by the water tank" %}
-{% include shot.html file="tank-above.jpg" class="full" caption="The view from the homestay side: the big turquoise water tank below" %}
-{% include shot.html file="dam-view.jpg" class="full" caption="The dam and the town beyond, through the corn" %}
+{% include shot.html file="water-slide.webp" class="full" caption="The water slide" %}
+{% include shot.html file="canal.webp" class="full" caption="The water channel and the steps beside it" %}
+{% include shot.html file="tank-bench.webp" class="full" caption="River streams, and a picnic bench by the water tank" %}
+{% include shot.html file="tank-above.webp" class="full" caption="The view from the homestay side: the big turquoise water tank below" %}
+{% include shot.html file="dam-view.webp" class="full" caption="The dam and the town beyond, through the corn" %}
 </div>
 
 ### Village walks
@@ -172,11 +172,11 @@ The valley is built around its water. A big square tank of turquoise water sits 
 We walked the small paths between the houses, through hay, grass and terraces. A wooden house with a balcony of vegetable pots, a path of hay laid out to dry, and apple and corn on the way. Ask before you pick anything: the apple trees and the corn belong to the village.
 
 <div class="shots stories">
-{% include shot.html file="village.jpg" class="full" caption="A house in the village, ghar pahado wala" %}
-{% include shot.html file="apple.jpg" class="full" caption="Apples on the way" %}
-{% include shot.html file="corn.jpg" class="full" caption="Corn, with the water tank behind" %}
-{% include shot.html file="field-path.jpg" class="full" caption="A path out of a Ghibli book" %}
-{% include shot.html file="village-house.jpg" class="full" caption="A slate-roofed house, and marigolds being picked" %}
+{% include shot.html file="village.webp" class="full" caption="A house in the village, ghar pahado wala" %}
+{% include shot.html file="apple.webp" class="full" caption="Apples on the way" %}
+{% include shot.html file="corn.webp" class="full" caption="Corn, with the water tank behind" %}
+{% include shot.html file="field-path.webp" class="full" caption="A path out of a Ghibli book" %}
+{% include shot.html file="village-house.webp" class="full" caption="A slate-roofed house, and marigolds being picked" %}
 </div>
 
 ### The forest and the autumn colours
@@ -184,9 +184,9 @@ We walked the small paths between the houses, through hay, grass and terraces. A
 Above the village the forest is mostly deodar and pine. Look up under the canopy, and pick up a pine cone: they are the size of your hand. In autumn the grass turns silver and the hillsides change colour.
 
 <div class="shots stories">
-{% include shot.html file="pinecone.jpg" class="full" caption="Seeds: the pine cone" %}
-{% include shot.html file="looking-up.jpg" class="full" caption="Canopy under the sun, looking up through the deodars" %}
-{% include shot.html file="autumn.jpg" class="full" caption="Autumn colours and the road up the hill" %}
+{% include shot.html file="pinecone.webp" class="full" caption="Seeds: the pine cone" %}
+{% include shot.html file="looking-up.webp" class="full" caption="Canopy under the sun, looking up through the deodars" %}
+{% include shot.html file="autumn.webp" class="full" caption="Autumn colours and the road up the hill" %}
 </div>
 
 ### Chai by the water
@@ -194,8 +194,8 @@ Above the village the forest is mostly deodar and pine. Look up under the canopy
 The cafés and homestays sit above the water, many with prayer flags and a deck. We had two glasses of milk chai on a wooden table with the water right behind.
 
 <div class="shots stories">
-{% include shot.html file="chai.jpg" class="full" caption="Café's ghumange: chai under the prayer flags" %}
-{% include shot.html file="cafe-food.jpg" class="full" caption="Parathas and a scramble on a bamboo table under prayer flags" %}
+{% include shot.html file="chai.webp" class="full" caption="Café's ghumange: chai under the prayer flags" %}
+{% include shot.html file="cafe-food.webp" class="full" caption="Parathas and a scramble on a bamboo table under prayer flags" %}
 </div>
 
 ### Trout fishing at the farm
@@ -203,15 +203,15 @@ The cafés and homestays sit above the water, many with prayer flags and a deck.
 The farm is run by the state Fisheries Department, and the sign at the gate says so in Hindi: Matsya Palan Vibhag, Himachal Pradesh, Trout Farm. The river runs right beside it, and the tanks are cold and clear. The fish are kept in long concrete channels, and you can watch them swim from the edge.
 
 <div class="shots stories">
-{% include shot.html file="sign.jpg" class="full" caption="Let's go fishing: the Fisheries Department trout farm" %}
-{% include shot.html file="river.jpg" class="full" caption="The river carries them" %}
-{% include shot.html file="farm.jpg" class="full" caption="To the trout fish farm" %}
+{% include shot.html file="sign.webp" class="full" caption="Let's go fishing: the Fisheries Department trout farm" %}
+{% include shot.html file="river.webp" class="full" caption="The river carries them" %}
+{% include shot.html file="farm.webp" class="full" caption="To the trout fish farm" %}
 </div>
 
 Then you catch one yourself. The fish are in the water in front of you, so this is not a hard catch, but holding a live trout, with its spots and the yellow belly, in your hands is the part you remember.
 
 <div class="shots stories">
-{% include shot.html file="catch.jpg" class="full" caption="When you catch them" %}
+{% include shot.html file="catch.webp" class="full" caption="When you catch them" %}
 </div>
 
 #### Cooked on the spot
@@ -219,9 +219,9 @@ Then you catch one yourself. The fish are in the water in front of you, so this 
 We went at 7 AM, had coffee at the dam side, then took our catch to **The Bunny Cafe** after checkout and had it cooked there. It came out as pan garlic fish with butter sauce, a pile of fries and a fresh salad of onions, carrot, cucumber and lime.
 
 <div class="shots stories">
-{% include shot.html file="cooking.jpg" class="full" caption="Cooking in progress" %}
-{% include shot.html file="dish.jpg" class="full" caption="Pan fried Himalayan trout" %}
-{% include shot.html file="view.jpg" class="full" caption="And a few more views like this" %}
+{% include shot.html file="cooking.webp" class="full" caption="Cooking in progress" %}
+{% include shot.html file="dish.webp" class="full" caption="Pan fried Himalayan trout" %}
+{% include shot.html file="view.webp" class="full" caption="And a few more views like this" %}
 </div>
 
 #### What it cost
