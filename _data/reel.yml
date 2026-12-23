@@ -2,23 +2,23 @@
 # trip is the file name in _trips/ without .md, so the title, state and link come from the trip itself.
 frames:
   - { file: delhi-qutub.jpg, trip: delhi, line: "Qutub Minar in the evening light" }
-  - { file: mumbai-csmt.jpg, trip: mumbai-nashik, line: "CSMT lit up at night" }
+  - { file: mumbai-csmt.jpg, trip: mumbai, line: "CSMT lit up at night" }
   - { file: ooty-train.jpg, trip: ooty, line: "The toy train over the terraces" }
   - { file: gokarna-beach.jpg,      trip: gokarna-murudeshwar, line: "Two of us on the sand" }
-  - { file: mumbai-sula.jpg, trip: mumbai-nashik, line: "The path at Sula Vineyards" }
+  - { file: mumbai-sula.jpg, trip: nashik, line: "The path at Sula Vineyards" }
   - { file: delhi-rashtrapati.jpg, trip: delhi, line: "The garden path to Rashtrapati Bhavan" }
   - { file: hampta-tents.jpg, trip: hampta-pass, line: "Orange tents under the peaks" }
   - { file: mysore-palace.jpg, trip: mysore, line: "The palace from the garden" }
-  - { file: mumbai-trimbak.jpg, trip: mumbai-nashik, line: "Trimbakeshwar in the rain" }
+  - { file: mumbai-trimbak.jpg, trip: nashik, line: "Trimbakeshwar in the rain" }
   - { file: manali-valley.jpg, trip: manali, line: "The valley, from the stay" }
   - { file: hampi-lotus.jpg,        trip: hampi,               line: "Lotus Mahal" }
   - { file: chandratal-lake.jpg, trip: chandratal, line: "The Moon Lake, under the prayer flags" }
-  - { file: mumbai-marine.jpg, trip: mumbai-nashik, line: "Marine Drive in June" }
+  - { file: mumbai-marine.jpg, trip: mumbai, line: "Marine Drive in June" }
   - { file: mysore-lights.jpg, trip: mysore, line: "The palace lit up at night" }
   - { file: barot-waterfall.jpg, trip: barot, line: "On the rock at Lapas waterfall" }
   - { file: pondicherry-dome.jpg,    trip: pondicherry,         line: "The Matrimandir through the trees" }
   - { file: naggar-corridor.jpg, trip: naggar-jana, line: "The wooden corridor at Naggar" }
-  - { file: mumbai-ghat.jpg, trip: mumbai-nashik, line: "A railway bridge in the ghats" }
+  - { file: mumbai-ghat.jpg, trip: nashik, line: "A railway bridge in the ghats" }
   - { file: wayanad-mist.jpg,       trip: wayanad,             line: "A beer above the misty hills" }
   - { file: ooty-lake.jpg, trip: ooty, line: "Ooty Lake and its pedal boats" }
   - { file: thanjavur-temple.jpg,   trip: thanjavur,           line: "The Big Temple at dusk" }
