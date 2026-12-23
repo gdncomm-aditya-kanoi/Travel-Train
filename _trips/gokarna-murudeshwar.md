@@ -1,5 +1,6 @@
 ---
 title: Gokarna & Murudeshwar
+seo_title: "Gokarna & Murudeshwar 3-Day Itinerary, Cost"   # shown in Google and the browser tab
 state: Karnataka
 date: 2024-01-01            # used to sort trips, newest first (approximate: only the year, 2024, is known)
 summary: "Beaches and a cliff trek in Gokarna, a fort, a waterfall and caves by scooty, then the giant Shiva of Murudeshwar."

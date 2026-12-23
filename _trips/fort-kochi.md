@@ -1,5 +1,6 @@
 ---
 title: Fort Kochi
+seo_title: "Fort Kochi 3-Day Itinerary, Cost and Cafés"   # shown in Google and the browser tab
 state: Kerala
 date: 2026-08-02            # used to sort trips, newest first (placeholder: I do not have the real dates yet)
 summary: "Three days of cafés, heritage lanes, Chinese fishing nets and ferries in Fort Kochi, with Mattancherry, Cherai and Ernakulam on the side."

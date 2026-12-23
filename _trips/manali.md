@@ -1,5 +1,6 @@
 ---
 title: Manali
+seo_title: "Manali 2-Day Itinerary: Old Manali and Cafés"   # shown in Google and the browser tab
 state: Himachal Pradesh
 date: 2025-09-26            # used to sort trips, newest first (arrival day; I came back through Manali on 2 to 3 October)
 summary: "Old Manali on foot and on a rented bike: the Hidimba Devi temple, cafés by the river, Tibetan food and a dorm bed with a valley view, before and after the Hampta Pass trek."

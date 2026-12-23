@@ -1,5 +1,6 @@
 ---
 title: Pondicherry
+seo_title: "Pondicherry 3-Day Itinerary, Cost, Auroville"   # shown in Google and the browser tab
 state: Puducherry
 date: 2024-03-29            # used to sort trips, newest first (the trip ran 29 to 31 March 2024)
 summary: "French streets in White Town, the golden Matrimandir at Auroville, blue-water beaches by boat, and a lot of good bakeries."

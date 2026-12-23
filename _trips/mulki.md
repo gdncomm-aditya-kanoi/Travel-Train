@@ -1,5 +1,6 @@
 ---
 title: Mulki
+seo_title: "Mulki Surfing Trip: 4-Day Itinerary and Cost"   # shown in Google and the browser tab
 state: Karnataka
 date: 2025-03-07            # used to sort trips, newest first (the trip ran 6 to 9 March 2025)
 summary: "A 4-day coast trip with Mulki as the base: surfing in Mulki, a bike day in Mangalore and an afternoon in Udupi. This page is the plan for all three."

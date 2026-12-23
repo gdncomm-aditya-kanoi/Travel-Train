@@ -1,5 +1,6 @@
 ---
 title: Chandratal Lake
+seo_title: "Chandratal Lake Day Visit from Chatru Camp"   # shown in Google and the browser tab
 state: Himachal Pradesh
 date: 2025-09-29            # used to sort trips, newest first (day 5 of the Hampta Pass trek; not shown on the page)
 summary: "The Moon Lake in Lahaul: a day visit from our camp at Chatru, with prayer flags, a clear blue-green lake and snow peaks, and back to camp for the night."

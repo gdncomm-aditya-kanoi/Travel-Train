@@ -1,5 +1,6 @@
 ---
 title: Wayanad
+seo_title: "Wayanad 3-Day Itinerary and Cost in Monsoon"   # shown in Google and the browser tab
 state: Kerala
 date: 2024-06-10            # used to sort trips, newest first (month from the photo dates, June 2024)
 summary: "A monsoon weekend in the Malabar hills: zip line, Banasura Dam, a glass bridge, Edakkal Caves and tea-estate rides on a rented bike."

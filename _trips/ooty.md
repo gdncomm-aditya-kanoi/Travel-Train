@@ -1,5 +1,6 @@
 ---
 title: Ooty and Coonoor
+seo_title: "Ooty and Coonoor 3-Day Itinerary, Toy Train"   # shown in Google and the browser tab
 state: Tamil Nadu
 date: 2026-09-04            # used to sort trips, newest first (the trip ran 2 to 5 September 2026)
 summary: "Three days in the Nilgiris: a Zostel above the tea hills, Ooty Lake, Pykara Waterfall, a campfire at 12 degrees and the Nilgiri toy train from Ooty down to Coonoor."

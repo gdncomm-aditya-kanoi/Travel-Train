@@ -1,5 +1,6 @@
 ---
 title: Mysore
+seo_title: "Mysore 3-Day Itinerary: Palace, Zoo, Cost"   # shown in Google and the browser tab
 state: Karnataka
 date: 2026-11-05            # placeholder, used to sort trips (newest first). Replace with the real trip date
 summary: "The palace, the zoo, a church and the night show in one day by train from Bengaluru, plus a 3-day plan with Chamundi Hills, Tipu Sultan's palace and the museums, staying at Zostel."

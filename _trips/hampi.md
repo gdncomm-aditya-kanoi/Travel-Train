@@ -1,5 +1,6 @@
 ---
 title: Hampi and Badami
+seo_title: "Hampi and Badami 3-Day Itinerary and Cost"   # shown in Google and the browser tab
 state: Karnataka
 date: 2024-07-10            # used to sort trips, newest first
 summary: "Boulders, ruined temples and cycle rides in Hampi, then on to Badami and Pattadakal."

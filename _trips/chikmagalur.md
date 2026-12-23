@@ -1,5 +1,6 @@
 ---
 title: Chikmagalur
+seo_title: "Chikmagalur 3-Day Itinerary, Cost, Waterfalls"   # shown in Google and the browser tab
 state: Karnataka
 date: 2024-08-08            # used to sort trips, newest first (the trip ran 8 to 10 August 2024)
 summary: "Mullayangiri's grassy ridges, Hebbe and Jhari waterfalls, Z Point and a homestay in the monsoon Western Ghats, all by train, bus and bike."

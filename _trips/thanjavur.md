@@ -1,5 +1,6 @@
 ---
 title: Tanjore, Kumbakonam & Cholapuram
+seo_title: "Thanjavur 2-Day Itinerary, Temples and Cost"   # shown in Google and the browser tab
 state: Tamil Nadu
 date: 2026-01-15            # used to sort trips, newest first (approximate: only "winter 2026" is known)
 summary: "Chola temples, a Maratha palace and an ancient dam, in two days around Thanjavur."

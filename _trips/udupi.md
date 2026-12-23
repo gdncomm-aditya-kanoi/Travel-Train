@@ -1,5 +1,6 @@
 ---
 title: Udupi
+seo_title: "Udupi Day Trip: Krishna Matha, Malpe Beach"   # shown in Google and the browser tab
 state: Karnataka
 date: 2025-03-08            # used to sort trips, newest first (the trip ran 6 to 9 March 2025)
 summary: "Day 2 of the Mulki trip: an afternoon in Udupi after two surf sessions, with the Krishna Matha, the temple chariot, Malpe Beach and St Mary's Island."

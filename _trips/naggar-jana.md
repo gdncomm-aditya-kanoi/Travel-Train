@@ -1,5 +1,6 @@
 ---
 title: Naggar and Jana
+seo_title: "Naggar and Jana Day Trip from Manali by Bike"   # shown in Google and the browser tab
 state: Himachal Pradesh
 date: 2025-09-27            # used to sort trips, newest first
 summary: "A day on a rented bike out of Manali: the 15th-century Naggar Castle, a bakery café, a village meal in Jana and its waterfall, back by evening."

@@ -1,5 +1,6 @@
 ---
 title: Hampta Pass
+seo_title: "Hampta Pass Trek: 5-Day Itinerary and Cost"   # shown in Google and the browser tab
 state: Himachal Pradesh
 date: 2025-09-28            # used to sort trips, newest first (not shown on the page)
 summary: "A 5-day guided camping trek from Manali over the 14,065 ft Hampta Pass, from the green Kullu valley to the barren moonscape of Lahaul, ending at Chandratal Lake."

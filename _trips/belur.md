@@ -1,5 +1,6 @@
 ---
 title: Belur
+seo_title: "Belur 1-Day Trip: Hoysala Temple, Cost, Food"   # shown in Google and the browser tab
 state: Karnataka
 date: 2026-08-30            # used to sort trips, newest first (the trip ran 30 to 31 August 2026)
 summary: "Day 1 of the Kudremukh trip: a stopover in Belur on the way from Bengaluru, with the Hoysala temple carvings, before the bus on to Kalasa."

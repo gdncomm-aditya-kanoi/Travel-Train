@@ -1,5 +1,6 @@
 ---
 title: Barot Valley
+seo_title: "Barot Valley Trip: Cost, Trout Fishing, Food"   # shown in Google and the browser tab
 state: Himachal Pradesh
 date: 2025-10-03            # used to sort trips, newest first (arrival day in Barot)
 summary: "A quiet valley by the Uhl river: a waterfall, a water slide, pine forests, apple and corn fields, chai by the water, and catching your own trout at the trout farm and having The Bunny Cafe cook it, ₹650 for two for the catch."

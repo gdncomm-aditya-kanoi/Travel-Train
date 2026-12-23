@@ -1,5 +1,6 @@
 ---
 title: Mangalore
+seo_title: "Mangalore 1-Day Itinerary: Beaches and Food"   # shown in Google and the browser tab
 state: Karnataka
 date: 2025-03-07            # used to sort trips, newest first (the trip ran 6 to 9 March 2025)
 summary: "Day 1 of the Mulki trip: a bike day in Mangalore, 7 March, with beaches, St Aloysius Chapel, a lit-up temple and seafood for dinner."

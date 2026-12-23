@@ -1,5 +1,6 @@
 ---
 title: Agra
+seo_title: "Agra 2-Day Itinerary: Taj Mahal, Fort, Food"   # shown in Google and the browser tab
 state: Uttar Pradesh
 date: 2025-10-08            # used to sort trips, newest first (a one-day trip on 8 October 2025)
 summary: "The Taj Mahal and Agra Fort in one day by train from Delhi, plus a 2-day plan with a hostel, Mehtab Bagh, Itimad-ud-Daulah, Akbar's Tomb and Fatehpur Sikri."

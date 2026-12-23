@@ -1,5 +1,6 @@
 ---
 title: Kudremukh
+seo_title: "Kudremukh Trek: 2-Day Itinerary and Cost"   # shown in Google and the browser tab
 state: Karnataka
 date: 2026-08-31            # used to sort trips, newest first (the trip ran 30 to 31 August 2026)
 summary: "A guided-permit trek to Kudremukh Peak in the Western Ghats: rolling grassland ridges, cloud over the peak and a 20 km round trip, with Belur on the way in."
