@@ -146,8 +146,8 @@ I flew from Bengaluru to Delhi, then took an overnight bus from the Delhi ISBT t
 The flights, from the tickets: Bengaluru to Delhi on 25 September (IndiGo 6E 6034, 6 PM to 8:55 PM, ₹5,343), and home on 11 October from Hindon with a change at Ahmedabad (6E 2568 and 6E 863, 11:15 AM to 7 PM, ₹6,093).
 
 <div class="shots">
-{% include shot.html file="flight-blr-del.webp" class="map" caption="Bengaluru to Delhi, 25 Sep (details hidden)" %}
-{% include shot.html file="flight-hdo-blr.webp" class="map" caption="Hindon to Bengaluru via Ahmedabad, 11 Oct (details hidden)" %}
+{% include shot.html file="ticket-blr-del.webp" class="map" caption="Bengaluru to Delhi, 25 Sep (details hidden)" %}
+{% include shot.html file="ticket-hdo-blr.webp" class="map" caption="Hindon to Bengaluru via Ahmedabad, 11 Oct (details hidden)" %}
 </div>
 
 ### Where I stayed

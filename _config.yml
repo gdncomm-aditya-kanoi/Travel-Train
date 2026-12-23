@@ -32,3 +32,4 @@ exclude:
   - Images
   - tools
   - "assets/images/Hampta Pass Trek*"   # full-size originals: kept in the repo, not published
+  - "assets/images/manali/flight-*"     # older ticket copies: kept in the repo, not published

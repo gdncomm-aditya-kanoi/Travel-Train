@@ -5,36 +5,90 @@ summary: "Aditya Kanoi writes Travel Train: honest trip notes with what each tri
 permalink: /about/
 ---
 {% assign ig = "https://www.instagram.com/" | append: site.data.instagram.handle | append: "/" %}
-<section class="wrap section">
-  <div class="about-hero">
-    <div class="about-text">
+{% assign states = site.trips | map: "state" | uniq %}
+{% assign days_total = 0 %}{% for t in site.trips %}{% assign days_total = days_total | plus: t.days_count %}{% endfor %}
+{% assign himachal = site.trips | where: "series", "himachal-trip" | sort: "series_order" %}
+<div class="ab">
+  <section class="wrap ab-hero">
+    <div class="ab-hero-text">
       <p class="kicker">About me</p>
-      <h1 class="page-title">Hi, I'm Aditya.</h1>
-      <p class="lede">I write Travel Train, a journal of trips across India. I keep notes on the road and write them up when I'm back, so you can see what each place really cost, what was worth it and what to skip.</p>
+      <h1>Hi, I'm Aditya.</h1>
+      <p class="ab-lede">I write Travel Train, a journal of trips across India. I keep notes on the road and write them up when I'm back, so you can see what each place really cost, what was worth it and what to skip.</p>
+      <div class="ab-actions">
+        <a class="btn btn-solid" href="{{ '/#journeys' | relative_url }}">See all journeys</a>
+        <a class="btn btn-outline" href="{{ ig }}" target="_blank" rel="noopener">@{{ site.data.instagram.handle }} on Instagram</a>
+      </div>
     </div>
-    <figure class="about-photo"><img src="{{ '/assets/images/about/me.jpg' | relative_url }}" alt="Aditya sitting on a wall in a coffee estate, with two dogs"><figcaption>Postcards from the coffee yards</figcaption></figure>
-  </div>
+    <figure class="ab-photo">
+      <img src="{{ '/assets/images/about/me.webp' | relative_url }}" width="1080" height="970" alt="Aditya sitting on a wall in a coffee estate, with two dogs">
+      <figcaption>Postcards from the coffee yards</figcaption>
+    </figure>
+  </section>
 
-  <div class="story">
-    <h3>What this site is</h3>
-    <p>Every trip page follows the same four parts: the expenses, rupee by rupee, the things to do, the things to skip and the food. The costs are per person and come from my own sheets and tickets, not from guesswork. Where I am quoting something I only read, the page says so.</p>
+  <section class="wrap" aria-label="Travel Train in numbers">
+    <dl class="ab-stats">
+      <div><dt>trips written up</dt><dd>{{ site.trips | size }}</dd></div>
+      <div><dt>states and territories</dt><dd>{{ states | size }}</dd></div>
+      <div><dt>days on the road</dt><dd>{{ days_total }}</dd></div>
+    </dl>
+  </section>
 
-    <h3>How I travel</h3>
-    <p>Mostly on a backpacker budget: night trains and buses, hostels and homestays, local food and long walks. The trips here include treks and mountains in Himachal, a surf stay on the Karnataka coast, temples and caves in Hampi and Badami, and hill stations and beaches across the south.</p>
-    <p>I am a vegetarian, and I say so on the pages where it matters.</p>
-
-    <h3>Start here</h3>
-    <p>If you are planning Himachal, read the <a href="{{ '/trips/manali/' | relative_url }}">Himachal trip in order</a>: Manali, Naggar and Jana, Hampta Pass, Chandratal and Barot. For everything else, the <a href="{{ '/#journeys' | relative_url }}">full list of journeys</a> is on the home page.</p>
-
-    <h3>Find me</h3>
-    <ul class="about-links pills">
-      <li><a href="{{ ig }}" target="_blank" rel="noopener">Instagram</a></li>
-      <li><a href="{{ site.data.instagram.youtube }}" target="_blank" rel="noopener">YouTube</a></li>
-      <li><a href="{{ site.data.instagram.threads }}" target="_blank" rel="noopener">Threads</a></li>
-      <li><a href="{{ site.data.instagram.x }}" target="_blank" rel="noopener">X</a></li>
-      <li><a href="{{ site.data.instagram.medium }}" target="_blank" rel="noopener">Medium</a></li>
-      <li><a href="{{ site.data.instagram.pinterest }}" target="_blank" rel="noopener">Pinterest</a></li>
-      <li><a href="{{ site.data.instagram.reddit }}" target="_blank" rel="noopener">Reddit</a></li>
+  <section class="wrap ab-block">
+    <div class="ab-head">
+      <h2>What every trip page gives you</h2>
+      <p>The costs are per person and come from my own sheets and tickets, not from guesswork. Where I am quoting something I only read, the page says so.</p>
+    </div>
+    <ul class="ab-parts">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10M7 8.5h10M7 4h3.5a4.5 4.5 0 0 1 0 9H7l7.5 7"/></svg><h3>The expenses</h3><p>Every ticket, bed and auto ride, rupee by rupee.</p></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><h3>What to do</h3><p>The places that were worth the time, with maps.</p></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M6 18 18 6"/></svg><h3>What to skip</h3><p>What I would not do again, and why.</p></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h13v5a5.5 5.5 0 0 1-5.5 5.500h-2A5.5 5.5 0 0 1 4 14zM17 10.500h1.500a2.5 2.5 0 0 1 0 5H17M8 3v2.500M12.5 3v2.5"/></svg><h3>The food</h3><p>Where I ate and what to order. I am a vegetarian, and I say so where it matters.</p></li>
     </ul>
-  </div>
-</section>
+  </section>
+
+  <section class="ab-band">
+    <div class="wrap ab-travel">
+      <div class="ab-collage">
+        <a href="{{ '/trips/ooty/' | relative_url }}"><img src="{{ '/assets/images/reel/ooty-train.webp' | relative_url }}" alt="The hill train at Ooty" loading="lazy"></a>
+        <a href="{{ '/trips/mulki/' | relative_url }}"><img src="{{ '/assets/images/reel/mulki-surf.webp' | relative_url }}" alt="Walking to the sea with surfboards at Mulki" loading="lazy"></a>
+        <a href="{{ '/trips/hampta-pass/' | relative_url }}"><img src="{{ '/assets/images/reel/hampta-tents.webp' | relative_url }}" alt="Orange tents below snowy peaks on the Hampta Pass trek" loading="lazy"></a>
+      </div>
+      <div class="ab-travel-text">
+        <h2>How I travel</h2>
+        <p>Mostly on a backpacker budget: night trains and buses, hostels and homestays, local food and long walks.</p>
+        <p>The trips here include treks and mountains in Himachal, a surf stay on the Karnataka coast, temples and caves in Hampi and Badami, and hill stations and beaches across the south.</p>
+        <p><a href="{{ '/map/' | relative_url }}">See every trip on the map</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap ab-block">
+    <div class="ab-head">
+      <h2>New here? Start with Himachal</h2>
+      <p>One long trip, {{ himachal | size }} stops. Read them in the order I travelled.</p>
+    </div>
+    <ol class="ab-line">
+      {% for t in himachal %}{% assign pic = t.card | default: t.cover %}{% assign webp = pic | replace: ".jpg", ".webp" %}{% assign hit = site.static_files | where: "path", webp | first %}{% if hit %}{% assign pic = webp %}{% endif %}
+      <li><a href="{{ t.url | relative_url }}"><img src="{{ pic | relative_url }}" alt="" loading="lazy"><span class="ab-stop">{{ t.title }}</span><span class="ab-days">{{ t.days_count }} {% if t.days_count == 1 %}day{% else %}days{% endif %}</span></a></li>
+      {% endfor %}
+    </ol>
+  </section>
+
+  <section class="wrap ab-block ab-last">
+    <div class="ab-find">
+      <div>
+        <h2>Find me</h2>
+        <p>Photos, reels and longer writing from the same trips.</p>
+      </div>
+      <ul>
+        <li><a href="{{ ig }}" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="{{ site.data.instagram.youtube }}" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="{{ site.data.instagram.threads }}" target="_blank" rel="noopener">Threads</a></li>
+        <li><a href="{{ site.data.instagram.x }}" target="_blank" rel="noopener">X</a></li>
+        <li><a href="{{ site.data.instagram.medium }}" target="_blank" rel="noopener">Medium</a></li>
+        <li><a href="{{ site.data.instagram.pinterest }}" target="_blank" rel="noopener">Pinterest</a></li>
+        <li><a href="{{ site.data.instagram.reddit }}" target="_blank" rel="noopener">Reddit</a></li>
+      </ul>
+    </div>
+  </section>
+</div>
