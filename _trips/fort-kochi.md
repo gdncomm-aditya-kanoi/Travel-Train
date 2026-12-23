@@ -75,18 +75,25 @@ things_to_skip:
 eat:
   - name: Kashi Art Café
     note: "Coffee in a courtyard, Burger Street"
+    map: "https://www.google.com/maps/search/?api=1&query=Kashi+Art+Cafe+Fort+Kochi"
   - name: Arasta
     note: "Sandwiches, Quiros Street"
+    map: "https://www.google.com/maps/search/?api=1&query=Arasta+Fort+Kochi"
   - name: Chez Teapot Café
     note: "Chai and samosa, Peter Celli Street"
+    map: "https://www.google.com/maps/search/?api=1&query=Chez+Teapot+Cafe+Fort+Kochi"
   - name: Lila Art Café
     note: "Coffee and a slow morning"
+    map: "https://www.google.com/maps/search/?api=1&query=Lila+Art+Cafe+Fort+Kochi"
   - name: Ginger House
     note: "Waterfront lunch in Jew Town"
+    map: "https://www.google.com/maps/search/?api=1&query=Ginger+House+Mattancherry"
   - name: Mocha Art Café
     note: "Synagogue Lane, Mattancherry"
+    map: "https://www.google.com/maps/search/?api=1&query=Mocha+Art+Cafe+Mattancherry"
   - name: Chilli Out Café
     note: "On Cherai beach"
+    map: "https://www.google.com/maps/search/?api=1&query=Chilli+Out+Cafe+Cherai+Beach"
 
 details:
   - label: Getting there

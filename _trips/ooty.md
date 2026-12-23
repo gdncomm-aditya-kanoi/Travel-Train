@@ -67,18 +67,25 @@ things_to_skip:
 eat:
   - name: Zostel Ooty
     note: "Breakfast with paratha, omelette and corn flakes, and dinner, ₹683 for the three of us"
+    map: "https://www.google.com/maps/search/?api=1&query=Zostel+Ooty+Pudumund"
   - name: De Jones Tea Bar
     note: "A tea stop in Ooty"
+    map: "https://www.google.com/maps/search/?api=1&query=De+Jones+Tea+Bar+Ooty"
   - name: Cosmic Cups
     note: "Chai on the Pykara day, ₹120 for the three of us"
+    map: "https://www.google.com/maps/search/?api=1&query=Cosmic+Cups+Ooty"
   - name: MRC Adduppu Ooty Varkey Factory
     note: "Ooty varkey"
+    map: "https://www.google.com/maps/search/?api=1&query=MRC+Adduppu+Ooty+Varkey+Factory"
   - name: Moody's
     note: "Hot chocolate, strawberry chocolate, a croissant and puffs"
+    map: "https://www.google.com/maps/search/?api=1&query=Moody%27s+Ooty"
   - name: La Bella Vie, Coonoor
     note: "The house of the Kapoor and Sons film, now a café and restaurant"
+    map: "https://www.google.com/maps/search/?api=1&query=La+Bella+Vie+Coonoor"
   - name: Valarmathi Mess, Coimbatore
     note: "Dinner near the railway station before the night train"
+    map: "https://www.google.com/maps/search/?api=1&query=Valarmathi+Mess+Coimbatore"
 
 details:
   - label: Getting there

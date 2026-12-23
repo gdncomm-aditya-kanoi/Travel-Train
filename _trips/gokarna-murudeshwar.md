@@ -74,6 +74,7 @@ eat:
     map: https://maps.app.goo.gl/9X5E86XMHTmGAmv67
   - name: Namaste Cafe
     note: "Worth a try in Gokarna"
+    map: "https://www.google.com/maps/search/?api=1&query=Namaste+Cafe+Gokarna"
 
 details:
   - label: Getting to Gokarna

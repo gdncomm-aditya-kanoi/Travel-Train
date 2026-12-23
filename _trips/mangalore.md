@@ -43,12 +43,16 @@ things_to_skip:
 eat:
   - name: Giri Manji
     note: "Breakfast, brunch or lunch, depending on timings"
+    map: "https://www.google.com/maps/search/?api=1&query=Giri+Manja%27s+Mangalore"
   - name: Pabba's Ice Cream
     note: "Dessert"
+    map: "https://www.google.com/maps/search/?api=1&query=Pabba%27s+Ice+Cream+Mangalore"
   - name: Natural Sundae Ice Creams
     note: "In the evening"
+    map: "https://www.google.com/maps/search/?api=1&query=Natural+Ice+Cream+Mangalore"
   - name: Vanas
     note: "Dinner, seafood"
+    map: "https://www.google.com/maps/search/?api=1&query=Vanas+Mangalore"
 
 details:
   - label: Getting there

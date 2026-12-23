@@ -38,6 +38,7 @@ things_to_skip:
 eat:
   - name: Fisherman's Bay
     note: "Lunch"
+    map: "https://www.google.com/maps/search/?api=1&query=Fisherman%27s+Bay+Udupi"
   - name: Pani puri on the street
     note: "Puchka or golgappe, near the temple"
 

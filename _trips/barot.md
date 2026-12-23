@@ -66,8 +66,10 @@ things_to_skip:
 eat:
   - name: Trout Fish Farm, Barot
     note: "Pan-fried Himalayan trout with fries and salad, catch it here, then get it cooked"
+    map: "https://www.google.com/maps/search/?api=1&query=Trout+Fish+Farm+Barot"
   - name: The Bunny Cafe
     note: "We ate every meal here, including the pan garlic fish; the food was amazing"
+    map: "https://www.google.com/maps/search/?api=1&query=The+Bunny+Cafe+Barot"
   - name: A café by the water
     note: "Two glasses of milk chai under prayer flags, looking over the water"
 

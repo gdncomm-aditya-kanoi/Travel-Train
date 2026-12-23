@@ -48,8 +48,10 @@ things_to_skip:
 eat:
   - name: Naggar Delight Café
     note: "Cakes and pastries, the black forest and blueberry cheesecake"
+    map: "https://maps.app.goo.gl/JCQ44hYzKDqsCYs58"
   - name: Sagar Thakur Dhaba, Jana
     note: "A home meal: brown rice, siddu, dal, ghee and gud"
+    map: "https://maps.app.goo.gl/viMoNJYRjdryXzei7"
 
 details:
   - label: Distance

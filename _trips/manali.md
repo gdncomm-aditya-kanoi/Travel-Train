@@ -49,14 +49,19 @@ things_to_skip:
 eat:
   - name: Krishna Dhaba, Old Manali
     note: "Breakfast near the stay"
+    map: "https://maps.app.goo.gl/cGaoS5n6DM7EA569A"
   - name: Rocky Cafe, Old Manali
     note: "Any meal, expensive, with a view, near the stay"
+    map: "https://maps.app.goo.gl/zVxGB5u29XdX4FXo8"
   - name: Backyard Cafe, Old Manali
     note: "Evening snacks by the river, expensive"
+    map: "https://maps.app.goo.gl/mwm4t9NArbhe7ASV6"
   - name: Woodo Cafe
     note: "Momos and soups, Tibetan food, near Social Stays"
+    map: "https://maps.app.goo.gl/f9tqFNW8xfjqjoEd8"
   - name: Sanju Dhaba, Sissu
     note: "Meal and tea on the roadside on the way to Sissu"
+    map: "https://maps.app.goo.gl/TYBB9vRHVguxyWVm9"
 
 details:
   - label: Altitude

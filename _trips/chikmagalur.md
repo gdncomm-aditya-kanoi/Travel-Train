@@ -51,14 +51,19 @@ things_to_skip:
 eat:
   - name: Town Canteen
     note: "Butter masala dosa and jamoon, a Chikmagalur classic"
+    map: "https://www.google.com/maps/search/?api=1&query=Town+Canteen+Chikmagalur"
   - name: H2B
     note: "We had lunch here"
+    map: "https://www.google.com/maps/search/?api=1&query=H2B+Chikmagalur"
   - name: Hanchihull Coffeehut
     note: "Premium filter coffee, near the bypass road"
+    map: "https://www.google.com/maps/search/?api=1&query=Hanchihull+Coffeehut+Chikmagalur"
   - name: Cafe Coffee Barn
     note: "On the road towards Kemmangundi"
+    map: "https://www.google.com/maps/search/?api=1&query=Cafe+Coffee+Barn+Chikmagalur"
   - name: Panduranga Coffee Works
     note: "On M.G. Road, buy coffee, tea, pepper and cardamom"
+    map: "https://www.google.com/maps/search/?api=1&query=Panduranga+Coffee+Works+Chikmagalur"
 
 details:
   - label: Getting there

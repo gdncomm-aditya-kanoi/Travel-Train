@@ -56,16 +56,22 @@ things_to_skip:
 eat:
   - name: Happy Hampi Cafe
     note: "Breakfast · Kadirampura"
+    map: "https://www.google.com/maps/search/?api=1&query=Happy+Hampi+Cafe+Hampi"
   - name: Gopi Roof Restaurant
     note: "Lunch · Hampi"
+    map: "https://www.google.com/maps/search/?api=1&query=Gopi+Roof+Restaurant+Hampi"
   - name: Chillout Bamboo
     note: "Lunch · Hampi · a bit pricey, lovely setting"
+    map: "https://www.google.com/maps/search/?api=1&query=Chillout+Bamboo+Hampi"
   - name: Old Chill Out Ganesh
     note: "Indian food · Hampi"
+    map: "https://www.google.com/maps/search/?api=1&query=Old+Chill+Out+Ganesh+Hampi"
   - name: Shanti Cafe
     note: "Cheap, all meals · Kadirampura"
+    map: "https://www.google.com/maps/search/?api=1&query=Shanti+Cafe+Hampi"
   - name: Hotel Paradise
     note: "Cheap, all meals · Badami"
+    map: "https://www.google.com/maps/search/?api=1&query=Hotel+Paradise+Badami"
 
 details:
   - label: Train I took

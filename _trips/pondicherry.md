@@ -84,6 +84,7 @@ eat:
     map: https://maps.app.goo.gl/xYRw9azaNA7s9rGY8
   - name: Pondy Chat market
     note: "Cheap, after the Marine Drive area. Closes by 11 PM"
+    map: "https://www.google.com/maps/search/?api=1&query=Chat+Market+Pondicherry"
   - name: Auroville Bakery
     note: "Medium to slightly expensive"
     map: https://maps.app.goo.gl/wboqJ4nxVmRntBbH9
@@ -95,6 +96,7 @@ eat:
     map: https://maps.app.goo.gl/gcZfDTg5C14LNC7MA
   - name: Lal Bahadur Street
     note: "The cafe street, good for an evening stroll"
+    map: "https://www.google.com/maps/search/?api=1&query=Lal+Bahadur+Shastri+Street+Pondicherry"
 
 details:
   - label: Getting there

@@ -56,6 +56,7 @@ eat:
     note: "Had them with the chole bhature at lunch"
   - name: Old England Cafe
     note: "A cafe in Agra from my photos. Check the timings and prices before you go"
+    map: "https://www.google.com/maps/search/?api=1&query=Old+England+Cafe+Agra"
 
 details:
   - label: Getting there

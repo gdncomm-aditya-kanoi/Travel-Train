@@ -111,6 +111,7 @@ things_to_skip:
 eat:
   - name: Breakfast at the Him Trek office, Manali
     note: "Before the drive to Jobra, ₹95 each"
+    map: "https://www.google.com/maps/search/?api=1&query=Him+Trek+Tours+and+Travel+Manali"
   - name: Maggi shop at Jobra
     note: "A snack stop on day 2, ₹25 each"
   - name: Tea and pasta at Chika camp
