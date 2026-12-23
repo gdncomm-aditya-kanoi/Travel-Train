@@ -11,8 +11,8 @@ cost_note: "per person, sharing with two friends, with trains both ways from Mum
 stay_short: "Hotel Panchvati Inn, Nashik"
 
 cover: /assets/images/nashik/cover.jpg
-cover_alt: "In a yellow raincoat with folded hands, in front of the black stone Trimbakeshwar temple in the rain"
-cover_portrait: true          # tall photo: shown whole, in the centre
+cover_alt: "A collage: a railway bridge in the green ghats, the path at Sula Vineyards, the Trimbakeshwar temple in the rain, and a diya at Ram Kund"
+cover_strip: true             # show the cover whole at full width
 card: /assets/images/nashik/card.jpg
 gallery: []
 
