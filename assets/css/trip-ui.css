@@ -1,0 +1,64 @@
+/* Styles for the trip pages only (loaded by _layouts/trip.html after style.css) */
+
+/* Trip pages: stats row, section bar, food list, phone layout, photo viewer */
+.trip-stats dd.stat-note { font-family: var(--sans); font-size: 14px; line-height: 1.45; color: var(--muted); margin-top: 4px; }
+.trip-stats dd.stat-note::first-letter { text-transform: uppercase; }
+.section-bar { position: sticky; top: 0; z-index: 30; display: flex; gap: 6px; margin-top: 28px; padding: 10px 0; background: var(--ground); border-bottom: 1px solid var(--rule); overflow-x: auto; scrollbar-width: none; }
+.section-bar::-webkit-scrollbar { display: none; }
+.section-bar a { flex: none; display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; border-radius: 999px; color: var(--navy); font-weight: 500; text-decoration: none; }
+.section-bar a:hover { background: var(--paper); }
+.section-bar a[aria-current] { background: var(--navy); color: var(--paper); }
+.section-bar + .trip-body { margin-top: 40px; }
+.trip:has(.section-bar) :is(#journey, #expenses, #dos, #eat, #day-planner, .story h3) { scroll-margin-top: 76px; }
+.panel ul.eat { margin-top: 16px; padding-left: 0; gap: 0; }
+.panel ul.eat li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; align-items: center; padding: 12px 0; border-top: 1px solid var(--line); }
+.panel ul.eat li > .small { grid-column: 1; font-size: 14px; }
+.panel ul.eat .eat-map { grid-column: 2; grid-row: 1 / span 2; display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; border: 1px solid var(--ink); border-radius: 999px; font-size: 14px; font-weight: 500; text-decoration: none; }
+.panel ul.eat .eat-map:hover { background: var(--ink); color: var(--paper); }
+.story .shot img[role=button] { cursor: zoom-in; }
+@media (max-width: 600px) {
+  article.trip:not(.plan) .trip-stats { grid-template-columns: 1fr 1fr; }
+  article.trip:not(.plan) .shots:has(.shot + .shot):not(:has(.slide)) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  article.trip:not(.plan) .story .timetable { min-width: 0; }
+  article.trip:not(.plan) .expenses { min-width: 0; font-size: 15px; }
+  article.trip:not(.plan) .expenses :is(th, td) { padding: 12px 10px 12px 0; }
+  article.trip:not(.plan) .expenses .num { padding-right: 0; }
+  article.trip:not(.plan) .story .timetable :is(th, td) { padding-right: 10px; }
+}
+.viewer { position: fixed; inset: 0; width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: rgba(12, 18, 44, .95); color: #fff; }
+.viewer[open] { display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.viewer-img { max-width: min(94vw, 1200px); max-height: calc(100dvh - 130px); object-fit: contain; border-radius: 4px; }
+.viewer-cap { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 14px; margin: 14px 20px 0; text-align: center; font-size: 15px; }
+.viewer-count { color: #C9D8FF; }
+.viewer-btn { position: absolute; width: 48px; height: 48px; border: 0; border-radius: 50%; background: rgba(12, 18, 44, .65); color: #fff; font: 30px/1 var(--sans); cursor: pointer; }
+.viewer-btn:hover { background: var(--ink); }
+.viewer-btn:focus-visible { outline-color: #fff; }
+.viewer-close { top: 14px; right: 14px; }
+.viewer-prev { left: 14px; top: calc(50% - 24px); }
+.viewer-next { right: 14px; top: calc(50% - 24px); }
+.viewer-open { overflow: hidden; }
+
+/* Trip pages: similar trips, expense share bars, foldable "Jump to" */
+.similar { margin-top: 80px; }
+.similar-grid { margin-top: 24px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.similar-text { display: flex; flex-direction: column; gap: 6px; }
+.share { display: flex; align-items: center; gap: 10px; margin-top: 8px; }
+.share-track { flex: 0 1 180px; height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; }
+.share-track > span { display: block; height: 100%; min-width: 3px; border-radius: 0 3px 3px 0; background: var(--ink); }
+.share-num { flex: none; font-size: 13px; color: var(--muted); }
+.jump details { width: 100%; }
+.jump summary { cursor: pointer; }
+.jump details[open] summary { margin-bottom: 8px; }
+@media (max-width: 600px) {
+  .jump summary { min-height: 28px; line-height: 28px; }
+  .jump details[open] .jump-links { gap: 10px 14px; }
+  .similar { margin-top: 56px; }
+  .similar-grid { grid-template-columns: 1fr; gap: 14px; }
+  .similar .trip-card { flex-direction: row; align-items: center; gap: 16px; }
+  .similar .trip-card .photo { flex: none; width: 124px; }
+  .similar .trip-card .kicker { margin: 0; }
+  .similar .trip-card-title { font-size: 21px; }
+}
+
+/* Room for the round stats button in the corner */
+.to-top { bottom: 76px; }
