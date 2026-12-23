@@ -22,8 +22,9 @@ layout: default
     <dl class="trip-stats">
       {% if page.month != "" and page.month %}<div><dt>When</dt><dd>{{ page.month }}</dd></div>{% endif %}
       <div><dt>Days</dt><dd>{{ page.days_count }}</dd></div>
-      <div><dt>Total spent{% if page.cost_note %} · {{ page.cost_note }}{% endif %}</dt><dd>{% if total > 0 %}<span data-inr="{{ total }}">₹{{ total }}</span>{% else %}—{% endif %}</dd></div>
-      <div><dt>Best season</dt><dd>{{ page.best_season }}</dd></div>
+      <div><dt>Total spent</dt><dd>{% if total > 0 %}<span data-inr="{{ total }}">₹{{ total }}</span>{% else %}—{% endif %}</dd>{% if page.cost_note %}<dd class="stat-note">{{ page.cost_note }}</dd>{% endif %}</div>
+      {% assign season_end = page.best_season | slice: -1 %}{% assign season = page.best_season | split: " (" %}
+      <div><dt>Best season</dt>{% if season_end == ")" and season.size == 2 %}<dd>{{ season[0] }}</dd><dd class="stat-note">{{ season[1] | remove: ")" }}</dd>{% else %}<dd>{{ page.best_season }}</dd>{% endif %}</div>
     </dl>
   </header>
 
@@ -39,9 +40,17 @@ layout: default
   </div>
   {% endif %}
 
+  <nav class="section-bar no-print" aria-label="Sections of this page">
+    <a href="#journey">Story</a>
+    {% if page.expenses.size > 0 %}<a href="#expenses">Expenses</a>{% endif %}
+    <a href="#dos">Do and skip</a>
+    {% if page.eat.size > 0 %}<a href="#eat">Where to eat</a>{% endif %}
+    {% if page.days.size > 0 %}<a href="#day-planner">Day planner</a>{% endif %}
+  </nav>
+
   <div class="trip-body">
     <div class="trip-main">
-      <section>
+      <section id="journey">
         <h2>The journey</h2>
         <nav class="jump no-print" id="jump" aria-label="Jump to a section" hidden><span class="jump-label">Jump to</span><span class="jump-links"></span></nav>
         <div class="story">{{ content }}</div>
@@ -86,9 +95,9 @@ layout: default
       </section>
       {% endif %}
       {% if page.eat.size > 0 %}
-      <section class="panel">
+      <section class="panel" id="eat">
         <h2 class="h3">Where to eat</h2>
-        <ul class="eat">{% for e in page.eat %}<li><strong>{{ e.name }}</strong><span class="small">{{ e.note }}{% if e.map %} · <a href="{{ e.map }}" target="_blank" rel="noopener">Map</a>{% endif %}</span></li>{% endfor %}</ul>
+        <ul class="eat">{% for e in page.eat %}<li><strong>{{ e.name }}</strong><span class="small">{{ e.note }}</span>{% if e.map %}<a class="eat-map" href="{{ e.map }}" target="_blank" rel="noopener" aria-label="{{ e.name | escape }} on Google Maps">Map</a>{% endif %}</li>{% endfor %}</ul>
       </section>
       {% endif %}
       {% for url in page.instagram %}{% assign more = false %}{% if forloop.index > 4 %}{% assign more = true %}{% endif %}{% include instagram-embed.html url=url extra=more %}{% endfor %}
@@ -200,4 +209,5 @@ layout: default
   b.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
 })();
 </script>
+<script src="{{ '/assets/js/trip-ui.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </article>

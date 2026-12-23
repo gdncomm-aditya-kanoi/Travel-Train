@@ -267,9 +267,7 @@ Every day starts and ends at the Zostel in Pudumund. These routes are in the ord
 
 Day 1 on the map: Zostel, Ooty Lake, the Tea Factory and Tea Museum, the Botanical Garden, Moody's and back to the Zostel.
 
-<iframe class="live-map no-print" title="Google map of Day 2, the Pykara route" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?output=embed&saddr=Zostel+Ooty+Pudumund&daddr=Pine+Forest+Ooty+to:8th+Mile+Ooty+to:9th+Mile+Ooty+to:6th+Mile+Shooting+Point+Ooty+to:Pykara+Waterfall+to:Pykara+Lake+to:Zostel+Ooty+Pudumund"></iframe>
-
-Day 2 on the map: Zostel, Pine Forest, 8th Mile, 9th Mile, the Shooting Point, Pykara Waterfall, Pykara Lake and back. The pins come from place names, so check them in Google Maps.
+Day 2 goes from the Zostel to the Pine Forest, 8th Mile, 9th Mile, the Shooting Point, Pykara Waterfall, Pykara Lake and back. Its map is in the [day planner](#day-planner) below.
 
 ### Getting to Ooty
 
