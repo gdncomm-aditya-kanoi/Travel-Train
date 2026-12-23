@@ -1,0 +1,55 @@
+_trips/naggar-jana.md
+  s_0ed0e360bbcd8f::t_dbe9099c679c5a 129-134,142-144,152-154,162-164,170-172,180-182
+_trips/mysore.md
+  s_0ed0e360bbcd8f::t_dbe9099c679c5a 199-202,208-209,215-216,224-225
+_trips/wayanad.md
+  s_0ed0e360bbcd8f::t_dbe9099c679c5a 185-186,200-201,217-218,226-228
+_trips/belur.md
+  s_0ed0e360bbcd8f::t_dbe9099c679c5a 110-112,118-120
+_trips/agra.md
+  s_0ed0e360bbcd8f::t_dbe9099c679c5a 151-154,158-160,170
+_trips/ooty.md
+  s_0ed0e360bbcd8f::t_dbe9099c679c5a 247,276-284,308-313,321-326,334-336,356,377-382,392-397,403-405
+_trips/manali.md
+  s_0ed0e360bbcd8f::t_dbe9099c679c5a 138,143-144,152-154,157,164-166,172-174,188-190,210-215,223-225
+_trips/chandratal.md
+  s_0ed0e360bbcd8f::t_dbe9099c679c5a 66-68,76-78,86-87
+_trips/mulki.md
+  s_0ed0e360bbcd8f::t_dbe9099c679c5a 146-148,156-158,166-168,193-194
+_trips/udupi.md
+  s_0ed0e360bbcd8f::t_dbe9099c679c5a 117-118,126-128,136-137,145,153
+_trips/chikmagalur.md
+  s_0ed0e360bbcd8f::t_dbe9099c679c5a 159-160,168,176-178,190-193,201-204,212-216
+_trips/gokarna-murudeshwar.md
+  s_0ed0e360bbcd8f::t_dbe9099c679c5a 186-187,214-215,226-227,239-240,255
+_trips/kudremukh.md
+  s_0ed0e360bbcd8f::t_dbe9099c679c5a 160,176
+_trips/hampi.md
+  s_0ed0e360bbcd8f::t_dbe9099c679c5a 229-230,252-255,262-263,271-272
+_trips/mangalore.md
+  s_0ed0e360bbcd8f::t_dbe9099c679c5a 118,126-127,133,139,143,151
+_trips/pondicherry.md
+  s_0ed0e360bbcd8f::t_dbe9099c679c5a 209,251
+_trips/fort-kochi.md
+  s_0ed0e360bbcd8f::t_dbe9099c679c5a 214-216,232-234,242-244,257-258,262-263,267-268,293-301
+_trips/hampta-pass.md
+  s_0ed0e360bbcd8f::t_dbe9099c679c5a 218,250,256,264,270,282-283,292-293,297-299,309,313-315,319-321,331,335-337,369
+_trips/thanjavur.md
+  s_0ed0e360bbcd8f::t_dbe9099c679c5a 152-153,187-188,196-197,201,214-215,219
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "2a22b3ec6e4c7d69f36bbd0014734f083a39ef4b",
+  "prompts": {},
+  "sessions": {
+    "s_0ed0e360bbcd8f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5b96e5b9-1d57-41c4-94d9-391a383f6440",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
