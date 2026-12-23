@@ -1,6 +1,6 @@
 ---
-title: Delhi
-seo_title: "Delhi Travel Guide: Places, Food, Cost, Tickets"   # shown in Google and the browser tab
+title: Delhi and New Delhi
+seo_title: "Delhi and New Delhi Travel Guide: Places, Food, Cost"   # shown in Google and the browser tab
 state: Delhi
 date: 2025-10-06            # used to sort trips, newest first (6 to 11 October 2025)
 summary: "A guide to Delhi from my five days there: what to see area by area, what the tickets cost, where to eat, which cafe to skip, and how to go inside Rashtrapati Bhavan."
@@ -69,6 +69,9 @@ eat:
   - name: Jain Chole Wale, Connaught Place
     note: "Chole chawal. ₹25 by auto from Paharganj"
     map: "https://www.google.com/maps/search/?api=1&query=Jain+Chawal+Wale+Connaught+Place+New+Delhi"
+  - name: DePaul's, Janpath
+    note: "Famous for its bottled cold coffee. I had the hazelnut one"
+    map: "https://www.google.com/maps/search/?api=1&query=Depaul%27s+Janpath+New+Delhi"
   - name: Carnatic Cafe, Sunder Nursery
     note: "Podi masala dosa and filter coffee, in the garden"
     map: "https://www.google.com/maps/search/?api=1&query=Carnatic+Cafe+Sunder+Nursery+New+Delhi"
@@ -111,7 +114,7 @@ planner_note: "A plan you can follow, one part of the city a day. Swap the days 
 # Coordinates are from OpenStreetMap or picked by eye. "route" opens in Google Maps with every stop in order.
 days:
   - title: "Connaught Place, Jantar Mantar and Bangla Sahib"
-    route: "https://www.google.com/maps/dir/?api=1&origin=28.6272,77.2166&destination=28.6252,77.2094&waypoints=28.6266,77.2135%7C28.6260,77.2250%7C28.6303,77.2224&travelmode=walking"
+    route: "https://www.google.com/maps/dir/?api=1&origin=28.6272,77.2166&destination=28.6252,77.2094&waypoints=28.6266,77.2135%7C28.6287,77.2186%7C28.6260,77.2250%7C28.6303,77.2224&travelmode=walking"
     stops:
       - name: "Jantar Mantar"
         type: palace
@@ -123,6 +126,11 @@ days:
         note: "Brutalist towers on Sansad Marg. Seen from the street, free"
         lat: 28.6266
         lng: 77.2135
+      - name: "DePaul's and Janpath market"
+        type: town
+        note: "Bottled cold coffee, then books and clothes on the street"
+        lat: 28.6287
+        lng: 77.2186
       - name: "Agrasen ki Baoli"
         type: palace
         note: "A stepwell between the towers. Free"
@@ -198,7 +206,7 @@ days:
         lat: 28.5733
         lng: 77.2072
   - title: "Museums and Rashtrapati Bhavan"
-    route: "https://www.google.com/maps/dir/?api=1&origin=28.6096,77.2342&destination=28.6143,77.1996&waypoints=28.6119,77.2196&travelmode=driving"
+    route: "https://www.google.com/maps/dir/?api=1&origin=28.6096,77.2342&destination=28.6175,77.2015&waypoints=28.6119,77.2196%7C28.6143,77.1996&travelmode=driving"
     stops:
       - name: "National Gallery of Modern Art"
         type: palace
@@ -215,6 +223,11 @@ days:
         note: "Guided tour, ₹50. Book online. Mitti Cafe is on the campus"
         lat: 28.6143
         lng: 77.1996
+      - name: "Cathedral Church of the Redemption"
+        type: temple
+        note: "The big church close to Rashtrapati Bhavan. Free"
+        lat: 28.6175
+        lng: 77.2015
   - title: "Extra day: Lodhi Garden, Lotus Temple and Akshardham (suggested)"
     route: "https://www.google.com/maps/dir/?api=1&origin=28.5931,77.2197&destination=28.6127,77.2773&waypoints=28.5535,77.2588&travelmode=driving"
     stops:
@@ -235,6 +248,31 @@ days:
         lng: 77.2773
 credits_note: "Most photos on this page are mine. The ones listed here are from Wikimedia Commons, cropped and resized; tap a name for the original."
 credits:
+  - title: "Select Citywalk, Saket"
+    author: "KuwarOnline"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    source: "https://commons.wikimedia.org/wiki/File:Select_Citywalk,_Saket,_New_Delhi..jpg"
+  - title: "Sarojini Nagar Market"
+    author: "Kishy-edits"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Sarojini_Nagar_Market.jpg"
+  - title: "Palika Bazaar"
+    author: "শরদিন্দু ভট্টাচার্য্য"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:পালিকা_বাজার,_দিল্লি.jpg"
+  - title: "Tibetan monastery, Majnu ka Tilla"
+    author: "Ashudas563"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Majnu_ka_tilla_monastery.jpg"
+  - title: "Majnu ka Tilla market"
+    author: "Himesh23"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Evening_street_scene_in_Majnu_Ka_Tilla,_New_Delhi,_India.jpg"
   - title: "Lotus Temple"
     author: "Vandelizer"
     license: "CC BY 2.0"
@@ -246,10 +284,10 @@ credits:
     license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
     source: "https://commons.wikimedia.org/wiki/File:DelhiMetroVioletLine.JPG"
   - title: "Akshardham Temple"
-    author: "BAPS Swaminarayan Sanstha"
+    author: "Swaminarayan Sanstha"
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0"
-    source: "https://commons.wikimedia.org/wiki/File:BAPS_Akshardham_New_Delhi_(cropped).jpg"
+    source: "https://commons.wikimedia.org/wiki/File:New_Delhi_Temple.jpg"
   - title: "Jama Masjid"
     author: "Jakub Hałun"
     license: "CC BY-SA 4.0"
@@ -292,8 +330,8 @@ These are [1991 to 2020 averages](https://climatestotravel.com/climate/india/new
 
 I flew from Bengaluru to Delhi on IndiGo for ₹5,343, went on to Himachal, and saw Delhi properly on the way back. The flight home was ₹6,093, from **Hindon airport** in Ghaziabad with a change at Ahmedabad. Check which airport is on your ticket, because Hindon is not the main Delhi airport. The car there from Paharganj was ₹124.
 
-{% include shot.html file="flight-blr-del.webp" class="map" caption="Bengaluru to Delhi, 25 September (details hidden)" %}
-{% include shot.html file="flight-hdo-blr.webp" class="map" caption="Hindon to Bengaluru via Ahmedabad, 11 October (details hidden)" %}
+{% include shot.html file="ticket-blr-del.webp" class="map" caption="Bengaluru to Delhi, 25 September (details hidden)" %}
+{% include shot.html file="ticket-hdo-blr.webp" class="map" caption="Hindon to Bengaluru via Ahmedabad, 11 October (details hidden)" %}
 
 ### Buses to and from Himachal
 
@@ -364,15 +402,16 @@ This part of the city is easy to do on foot, and it still works on a rainy day, 
 <div class="shots stories">
 {% include shot.html file="agrasen.webp" class="full" caption="On the steps of Agrasen ki Baoli" %}
 {% include shot.html file="cp-night.webp" class="full" caption="Connaught Place after the rain" %}
-{% include shot.html file="janpath-books.webp" class="full" caption="Books for sale on the street at Janpath" %}
 {% include shot.html file="bangla-sahib.webp" class="full" caption="Gurudwara Bangla Sahib at night" %}
 {% include shot.html file="bangla-arches.webp" class="full" caption="Bangla Sahib through the arches" %}
 {% include shot.html file="bangla-gate.webp" class="full" caption="The gate of Bangla Sahib" %}
 </div>
 
-For a break, have chai in a clay cup near Janpath. We also went to **Chili&#39;s** in CP, to try the cheese pull.
+For a break, have chai in a clay cup near Janpath, or the bottled cold coffee at **DePaul's** on Janpath, which has been [a Delhi favourite since 1952](https://theprint.in/feature/depauls-cold-coffee-has-been-delhis-favourite-since-1952-srk-used-to-hang-out-here/1803563). Janpath is also good for street shopping: books, clothes and bags. We also went to **Chili&#39;s** in CP, to try the cheese pull.
 
 <div class="shots stories">
+{% include shot.html file="depauls.webp" class="full" caption="Hazelnut cold coffee from DePaul&#39;s" %}
+{% include shot.html file="janpath-books.webp" class="full" caption="Books for sale on the street at Janpath" %}
 {% include shot.html file="chai-kulhad.webp" class="full" caption="Chai in a clay cup, near Janpath" %}
 {% include shot.html file="chilis-room.webp" class="full" caption="Inside Chili&#39;s, Connaught Place" %}
 {% include shot.html file="chilis-cheese.webp" class="full" caption="The cheese pull" %}
@@ -488,6 +527,8 @@ You can go inside the President's house on a **guided tour**, and you should. Bo
 
 After the tour, stop at **Mitti Cafe** on the campus. It is run by people with disabilities. We had samosa and chai, and it was one of the nicest stops of the trip.
 
+Close by is the **Cathedral Church of the Redemption**, a big old church with a red dome. It is free to visit. The hours are different on Sundays because of the services, so check before you go in.
+
 <div class="shots stories">
 {% include shot.html file="rashtrapati-garden.webp" class="full" caption="The garden path to Rashtrapati Bhavan" %}
 {% include shot.html file="rashtrapati.webp" class="full" caption="Rashtrapati Bhavan" %}
@@ -502,13 +543,40 @@ After the tour, stop at **Mitti Cafe** on the campus. It is run by people with d
 
 {% include shot.html file="rashtrapati-ticket.webp" class="map" caption="My ticket: ₹100 for two people (name, booking number and QR code hidden)" %}
 
+### Markets, and Majnu ka Tilla
+
+Delhi is very good for shopping. **Dilli Haat** and **Chandni Chowk** are covered above, and these are the others to know.
+
+<div class="shots stories">
+{% include shot.html file="sarojini-market.webp" class="full" caption="Sarojini Nagar Market" %}
+{% include shot.html file="palika-bazaar.webp" class="full" caption="Palika Bazaar, Connaught Place" %}
+{% include shot.html file="saket-citywalk.webp" class="full" caption="Select Citywalk, Saket" %}
+</div>
+
+<div class="table-scroll"><table class="timetable"><thead><tr><th>Market</th><th>Go for</th><th>Good to know</th></tr></thead><tbody>
+<tr><td>Sarojini Nagar</td><td>Cheap clothes. Bargain</td><td>Sarojini Nagar Metro, Pink Line. Mostly closed on Mondays</td></tr>
+<tr><td>Palika Bazaar, CP</td><td>The underground market: clothes, phone covers and gadgets</td><td>Rajiv Chowk Metro. Bargain hard. Some guides say it is closed on Sundays</td></tr>
+<tr><td>Janpath</td><td>Books, clothes, bags and jewellery on the street</td><td>Janpath Metro. DePaul's cold coffee is here</td></tr>
+<tr><td>Saket</td><td>Big malls such as Select Citywalk, with brands and food</td><td>Malviya Nagar Metro, Yellow Line</td></tr>
+<tr><td>Majnu ka Tilla</td><td>Tibetan food, warm clothes, jewellery and cafes</td><td>Vidhan Sabha Metro, then an e-rickshaw for about ₹40</td></tr>
+</tbody></table></div>
+
+**Majnu ka Tilla** is the Tibetan colony in north Delhi. The monastery is in the middle of it, with prayer wheels at the front, and the market lanes are all around it. Eat laphing (cold spicy noodles), momos or thukpa. Most shops open by 11 AM. Some guides say the market is closed on Mondays, so go on another day.
+
+<div class="shots">
+{% include shot.html file="majnu-monastery.webp" class="full" caption="The Tibetan monastery, Majnu ka Tilla" %}
+{% include shot.html file="majnu-street.webp" class="full" caption="The market lanes in the evening" %}
+</div>
+
+The photos in this part are from Wikimedia Commons.
+
 ### More places to see
 
 I did not get to these, so this is a list to choose from and not my own review. Check the timings before you go. These photos are from Wikimedia Commons.
 
 <div class="shots stories">
 {% include shot.html file="lotus-night.webp" class="full" caption="Lotus Temple" %}
-{% include shot.html file="akshardham.webp" class="full" caption="Akshardham Temple" %}
+{% include shot.html file="akshardham-temple.webp" class="full" caption="Akshardham Temple" %}
 {% include shot.html file="jama-masjid.webp" class="full" caption="Jama Masjid" %}
 {% include shot.html file="hauz-khas.webp" class="full" caption="Hauz Khas" %}
 {% include shot.html file="purana-qila.webp" class="full" caption="Purana Qila" %}
