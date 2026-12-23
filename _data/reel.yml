@@ -1,43 +1,44 @@
 # Photos that scroll across the home page. Each is a 4:5 crop in assets/images/reel/.
 # trip is the file name in _trips/ without .md, so the title, state and link come from the trip itself.
 frames:
+  - { file: ooty-train.jpg, trip: ooty, line: "The toy train over the terraces" }
   - { file: gokarna-beach.jpg,      trip: gokarna-murudeshwar, line: "Two of us on the sand" }
+  - { file: hampta-tents.jpg, trip: hampta-pass, line: "Orange tents under the peaks" }
   - { file: mysore-palace.jpg, trip: mysore, line: "The palace from the garden" }
+  - { file: manali-valley.jpg, trip: manali, line: "The valley, from the stay" }
   - { file: hampi-lotus.jpg,        trip: hampi,               line: "Lotus Mahal" }
+  - { file: chandratal-lake.jpg, trip: chandratal, line: "The Moon Lake, under the prayer flags" }
   - { file: mysore-lights.jpg, trip: mysore, line: "The palace lit up at night" }
+  - { file: barot-waterfall.jpg, trip: barot, line: "On the rock at Lapas waterfall" }
   - { file: pondicherry-dome.jpg,    trip: pondicherry,         line: "The Matrimandir through the trees" }
-  - { file: mysore-hall.jpg, trip: mysore, line: "Inside the palace hall" }
+  - { file: naggar-corridor.jpg, trip: naggar-jana, line: "The wooden corridor at Naggar" }
   - { file: wayanad-mist.jpg,       trip: wayanad,             line: "A beer above the misty hills" }
-  - { file: mulki-surf.jpg, trip: mulki, line: "Boards on the beach at Mulki" }
+  - { file: ooty-lake.jpg, trip: ooty, line: "Ooty Lake and its pedal boats" }
   - { file: thanjavur-temple.jpg,   trip: thanjavur,           line: "The Big Temple at dusk" }
+  - { file: hampta-river.jpg, trip: hampta-pass, line: "Happy, the hike is nearly over" }
   - { file: mulki-sunset.jpg, trip: mulki, line: "Sunsets by the tents" }
+  - { file: manali-hidimba.jpg, trip: manali, line: "Hidimba Devi, in the cedars" }
   - { file: gokarna-gopuram.jpg,    trip: gokarna-murudeshwar, line: "Murudeshwar gopuram at night" }
+  - { file: chandratal-peak.jpg, trip: chandratal, line: "A snow peak near Chandratal" }
   - { file: mulki-ice.jpg, trip: mulki, line: "The ice bath after the surf" }
+  - { file: barot-chai.jpg, trip: barot, line: "Chai under the prayer flags" }
   - { file: pondicherry-arches.jpg,  trip: pondicherry,         line: "Arches in White Town" }
+  - { file: jana-sheep.jpg, trip: naggar-jana, line: "A little traffic on the way to Jana" }
   - { file: mangalore-lighthouse.jpg, trip: mangalore, line: "The lighthouse at night" }
+  - { file: ooty-bench.jpg, trip: ooty, line: "A 10 out of 10 bench" }
   - { file: hampi-coracles.jpg,     trip: hampi,               line: "Coracles on the water" }
+  - { file: barot-sheep.jpg, trip: barot, line: "Sheep everywhere you go" }
   - { file: udupi-chariot.jpg, trip: udupi, line: "The temple chariot" }
   - { file: chikmagalur-hill.jpg,    trip: chikmagalur,         line: "A green ridge in the monsoon" }
-  - { file: udupi-tulunadu.jpg, trip: udupi, line: "Tulunadu architecture" }
-  - { file: wayanad-rail.jpg,       trip: wayanad,             line: "Cloud views from the rail" }
   - { file: kudremukh-ridge.jpg, trip: kudremukh, line: "Grass ridges under cloud" }
-  - { file: pondicherry-bougainvillea.jpg, trip: pondicherry, line: "A bougainvillea doorway" }
   - { file: belur-hoysala.jpg, trip: belur, line: "Hoysala architecture" }
-  - { file: thanjavur-flowers.jpg,  trip: thanjavur,           line: "Flowers over water" }
   - { file: belur-carving.jpg, trip: belur, line: "Gajasurasamhara" }
-  - { file: hampi-badami.jpg,       trip: hampi,               line: "Badami lake" }
-  - { file: belur-maiden.jpg, trip: belur, line: "A celestial maiden" }
   - { file: wayanad-road.jpg,       trip: wayanad,             line: "On the road through the tea" }
   - { file: fort-kochi-dogs.jpg, trip: fort-kochi, line: "Two friends at the beach café" }
   - { file: thanjavur-kallanai.jpg, trip: thanjavur,           line: "Kallanai Dam" }
-  - { file: fort-kochi-cycle.jpg, trip: fort-kochi, line: "Lost cycle?" }
-  - { file: hampi-ganesha.jpg,      trip: hampi,               line: "Kadalekalu Ganesha" }
   - { file: fort-kochi-church.jpg, trip: fort-kochi, line: "After Sunday prayers" }
-  - { file: wayanad-huts.jpg,       trip: wayanad,             line: "Thatched huts on the hills" }
   - { file: fort-kochi-nets.jpg, trip: fort-kochi, line: "Chinese fishing nets" }
   - { file: chikmagalur-road.jpg,    trip: chikmagalur,         line: "A wet road through the hills" }
-  - { file: thanjavur-palace.jpg,   trip: thanjavur,           line: "The Maratha Palace" }
-  - { file: chikmagalur-falls.jpg,   trip: chikmagalur,         line: "At the falls" }
   - { file: hampi-tank.jpg,         trip: hampi,               line: "Virupaksha Temple tank" }
   - { file: wayanad-campfire.jpg,   trip: wayanad,             line: "Around the campfire" }
   - { file: agra-taj.jpg, trip: agra, line: "The Taj through the arch" }

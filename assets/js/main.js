@@ -329,6 +329,22 @@
     window.addEventListener("load", measure);
     window.addEventListener("resize", measure);
   })();
+  /* Sliding photo strips: load each photo a little before it slides in, so no empty frame shows */
+  (function () {
+    if (!("IntersectionObserver" in window)) return;
+    document.querySelectorAll(".reel").forEach(function (reel) {
+      if (!reel.querySelector(".reel-track")) return;
+      var near = new IntersectionObserver(function (seen) {
+        if (!seen.some(function (s) { return s.isIntersecting; })) return;
+        near.disconnect();
+        var ahead = new IntersectionObserver(function (list) {
+          list.forEach(function (s) { if (s.isIntersecting) { ahead.unobserve(s.target); s.target.querySelector("img").loading = "eager"; } });
+        }, { root: reel, rootMargin: "0px 900px" });
+        reel.querySelectorAll(".reel-frame").forEach(function (f) { if (f.querySelector("img")) ahead.observe(f); });
+      }, { rootMargin: "600px 0px" });
+      near.observe(reel);
+    });
+  })();
   /* Sri Lanka plan: tap a day on the zigzag route to open its stops (hover does the same on a mouse) */
   (function () {
     var items = document.querySelectorAll(".snake-item");
