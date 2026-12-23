@@ -126,12 +126,12 @@ This is **Day 2 of the [Himachal trip]({{ '/trips/manali/' | relative_url }})**,
 Naggar sits on the other side of the Beas from Manali. Its old castle is a 15th-century building of wood and stone, and from the carved balcony you look down the whole valley. The castle is open from 9 AM to 6 PM and the ticket is ₹50. Inside, the stairs and passages are dark and narrow, and the walls are carved.
 
 <div class="shots stories">
-{% include shot.html file="castle.jpg" class="full" caption="A day at Naggar Castle" %}
-{% include shot.html file="castle-text.jpg" class="full" caption="The courtyard of the castle" %}
-{% include shot.html file="year-1460.jpg" class="full" caption="The old stairs, 1460 A.D." %}
-{% include shot.html file="interior.jpg" class="full" caption="Himachali patterns inside" %}
-{% include shot.html file="corridor.jpg" class="full" caption="The wooden corridor" %}
-{% include shot.html file="views.jpg" class="full" caption="The views are stunning" %}
+{% include shot.html file="castle.webp" class="full" caption="A day at Naggar Castle" %}
+{% include shot.html file="castle-text.webp" class="full" caption="The courtyard of the castle" %}
+{% include shot.html file="year-1460.webp" class="full" caption="The old stairs, 1460 A.D." %}
+{% include shot.html file="interior.webp" class="full" caption="Himachali patterns inside" %}
+{% include shot.html file="corridor.webp" class="full" caption="The wooden corridor" %}
+{% include shot.html file="views.webp" class="full" caption="The views are stunning" %}
 </div>
 
 {% include shot.html file="naggar-strip.jpg" class="map" caption="Naggar: the café, the cake, the castle and Jana Waterfall" %}
@@ -139,9 +139,9 @@ Naggar sits on the other side of the Beas from Manali. Its old castle is a 15th-
 Nearby are the Nicholas Roerich Art Gallery (10 AM to 5 PM, ₹50), a Krishna Temple and the Tripura Sundari Temple (both free, 9 AM to 8 PM). The Tripura Sundari temple is a wooden pagoda in a cedar wood.
 
 <div class="shots stories">
-{% include shot.html file="temple-1.jpg" class="full" caption="A wooden temple" %}
-{% include shot.html file="temple-2.jpg" class="full" caption="Think inside the box" %}
-{% include shot.html file="temple-pagoda.jpg" class="full" caption="At the pagoda temple, with a guide" %}
+{% include shot.html file="temple-1.webp" class="full" caption="A wooden temple" %}
+{% include shot.html file="temple-2.webp" class="full" caption="Think inside the box" %}
+{% include shot.html file="temple-pagoda.webp" class="full" caption="At the pagoda temple, with a guide" %}
 </div>
 
 ### Cake at Naggar Delight Café
@@ -149,9 +149,9 @@ Nearby are the Nicholas Roerich Art Gallery (10 AM to 5 PM, ₹50), a Krishna Te
 The Naggar Delight Café is a red-fronted bakery in the village with a coffee shop and homemade cakes. I had the black forest cake and a blueberry cheesecake, which were both good, and a cinnamon roll.
 
 <div class="shots stories">
-{% include shot.html file="bakehouse.jpg" class="full" caption="The bakehouse" %}
-{% include shot.html file="cakes.jpg" class="full" caption="Black forest and blueberry cheesecake" %}
-{% include shot.html file="cafe-collage.jpg" class="full" caption="Naggar Delight Café" %}
+{% include shot.html file="bakehouse.webp" class="full" caption="The bakehouse" %}
+{% include shot.html file="cakes.webp" class="full" caption="Black forest and blueberry cheesecake" %}
+{% include shot.html file="cafe-collage.webp" class="full" caption="Naggar Delight Café" %}
 </div>
 
 ### Jana
@@ -159,17 +159,17 @@ The Naggar Delight Café is a red-fronted bakery in the village with a coffee sh
 Jana is a small hamlet above the Beas, reached by a narrow road through a deodar forest. It is quiet, with a few houses, apple orchards and a waterfall nearby. The road itself is half the trip: sheep, pine shade and almost no traffic.
 
 <div class="shots stories">
-{% include shot.html file="road.jpg" class="full" caption="Our road home" %}
-{% include shot.html file="sheep-road.jpg" class="full" caption="A little traffic on the way" %}
-{% include shot.html file="jana-village.jpg" class="full" caption="Jana village" %}
+{% include shot.html file="road.webp" class="full" caption="Our road home" %}
+{% include shot.html file="sheep-road.webp" class="full" caption="A little traffic on the way" %}
+{% include shot.html file="jana-village.webp" class="full" caption="Jana village" %}
 </div>
 
 We ate at Sagar Thakur Dhaba, which is a home kitchen: a woman cooks on a wood fire and serves a steel plate of brown rice, siddu (a steamed bread), dal, ghee and gud (jaggery). It was the best meal of the day.
 
 <div class="shots stories">
-{% include shot.html file="kitchen.jpg" class="full" caption="The kitchen: the food is almost ready" %}
-{% include shot.html file="thali.jpg" class="full" caption="What else is missing?" %}
-{% include shot.html file="sweet-lime.jpg" class="full" caption="Sweet lime from the garden" %}
+{% include shot.html file="kitchen.webp" class="full" caption="The kitchen: the food is almost ready" %}
+{% include shot.html file="thali.webp" class="full" caption="What else is missing?" %}
+{% include shot.html file="sweet-lime.webp" class="full" caption="Sweet lime from the garden" %}
 </div>
 
 ### The waterfall and the apples
@@ -177,9 +177,9 @@ We ate at Sagar Thakur Dhaba, which is a home kitchen: a woman cooks on a wood f
 The Jana waterfall is a short walk from the village, with a small bridge over the stream. Apples were everywhere in late September, in the orchards and by the road.
 
 <div class="shots stories">
-{% include shot.html file="waterfall.jpg" class="full" caption="Jana Waterfall" %}
-{% include shot.html file="stream.jpg" class="full" caption="Sukoon sounds like this" %}
-{% include shot.html file="apple-strip.jpg" class="full" caption="Apples everywhere: pluck, share, wash" %}
+{% include shot.html file="waterfall.webp" class="full" caption="Jana Waterfall" %}
+{% include shot.html file="stream.webp" class="full" caption="Sukoon sounds like this" %}
+{% include shot.html file="apple-strip.webp" class="full" caption="Apples everywhere: pluck, share, wash" %}
 </div>
 
 ### Places to visit

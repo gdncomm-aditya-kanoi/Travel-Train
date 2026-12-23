@@ -196,24 +196,24 @@ For the 3-day version, stay at **Zostel Mysore**. I did not stay there on my one
 **Day 1: zoo, palace, church and the night show.** This is the day I actually did. Breakfast was dosa and coffee (₹180 for two), then an auto from the bus stop to the zoo (₹50). The zoo is open 8:30 AM to 5:30 PM and costs ₹100 per person, plus ₹30 for a bag ticket. After an ice cream and lunch (₹260 for two) we went to the palace (10 AM to 5:30 PM, ₹120 per person, ₹10 for shoe keeping). An auto took us to St. Philomena's Church (free, ₹30 to keep bags and shoes), where we had coffee and masala puri. Then back to the palace for the Light and Sound show, 7 to 8 PM.
 
 <div class="shots">
-{% include shot.html file="palace.jpg" class="tall" caption="Mysore Palace, from the garden" %}
-{% include shot.html file="palace-hall.jpg" class="tall" caption="The palace durbar hall" %}
-{% include shot.html file="church.jpg" class="tall" caption="St. Philomena's Church" %}
-{% include shot.html file="palace-lights.jpg" class="tall" caption="The palace lit up for the night show" %}
+{% include shot.html file="palace.webp" class="tall" caption="Mysore Palace, from the garden" %}
+{% include shot.html file="palace-hall.webp" class="tall" caption="The palace durbar hall" %}
+{% include shot.html file="church.webp" class="tall" caption="St. Philomena's Church" %}
+{% include shot.html file="palace-lights.webp" class="tall" caption="The palace lit up for the night show" %}
 </div>
 
 **Day 2: Chamundi Hills and the Sand Museum (plan).** Go up Chamundi Hills in the morning for the Chamundeshwari Temple and the view over the city, and stop at the huge Nandi bull on the way down. Then see the Mysore Sand Sculpture Museum. I have not done this day, so check the timings and fees before you go.
 
 <div class="shots wide">
-{% include shot.html file="chamundi.jpg" caption="Chamundi Hills, seen from Karanji Lake" %}
-{% include shot.html file="nandi.jpg" caption="The Nandi statue" %}
+{% include shot.html file="chamundi.webp" caption="Chamundi Hills, seen from Karanji Lake" %}
+{% include shot.html file="nandi.webp" caption="The Nandi statue" %}
 </div>
 
 **Day 3: Tipu Sultan's palace, vintage cars and the Rail Museum (plan).** Tipu Sultan's Summer Palace is at Srirangapatna, a short way out of Mysore. The Payana Vintage Museum, a car museum, is also near Srirangapatna on the Bengaluru–Mysore expressway, so the two fit one trip. Come back for the Rail Museum before the train to Bengaluru. This day is a plan too, so check the timings and fees.
 
 <div class="shots wide">
-{% include shot.html file="tipu.jpg" caption="Tipu Sultan's Summer Palace" %}
-{% include shot.html file="car-museum.jpg" caption="A vintage car at the Payana Museum" %}
+{% include shot.html file="tipu.webp" caption="Tipu Sultan's Summer Palace" %}
+{% include shot.html file="car-museum.webp" caption="A vintage car at the Payana Museum" %}
 </div>
 
 ### Food
@@ -221,8 +221,8 @@ For the 3-day version, stay at **Zostel Mysore**. I did not stay there on my one
 Dosa and coffee for breakfast, a simple lunch near the palace, masala puri at the church and dinner at the railway station: nothing fancy, and about ₹430 a head for the whole day. Street stalls outside the palace sell cut fruit and snacks, and the souvenir stalls are where I bought the ₹100 magnet.
 
 <div class="shots">
-{% include shot.html file="street-food.jpg" class="tall" caption="Street food outside the palace" %}
-{% include shot.html file="market.jpg" class="tall" caption="Souvenir stalls near the palace" %}
+{% include shot.html file="street-food.webp" class="tall" caption="Street food outside the palace" %}
+{% include shot.html file="market.webp" class="tall" caption="Souvenir stalls near the palace" %}
 </div>
 
 ### Prices and timings

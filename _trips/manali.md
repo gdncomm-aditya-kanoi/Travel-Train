@@ -135,13 +135,13 @@ Manali is the base for this whole trip. I came in on the Delhi bus before the [H
 
 I flew from Bengaluru to Delhi, then took an overnight bus from the Delhi ISBT to Manali. The bus was ₹3,597 for four of us, about ₹900 each. The road goes through Mandi and the Beas gorge. It is a long ride, so plan to do very little on the first morning. The map links for the route are in the plan below.
 
-{% include shot.html file="bus-ticket.jpg" class="map" caption="The Delhi to Manali bus: 11:55 PM from Kashmiri Gate, 11:05 AM next morning, 4 seats for ₹3,597 (names and ticket numbers hidden)" %}
+{% include shot.html file="bus-ticket.webp" class="map" caption="The Delhi to Manali bus: 11:55 PM from Kashmiri Gate, 11:05 AM next morning, 4 seats for ₹3,597 (names and ticket numbers hidden)" %}
 
 The flights, from the tickets: Bengaluru to Delhi on 25 September (IndiGo 6E 6034, 6 PM to 8:55 PM, ₹5,343), and home on 11 October from Hindon with a change at Ahmedabad (6E 2568 and 6E 863, 11:15 AM to 7 PM, ₹6,093).
 
 <div class="shots">
-{% include shot.html file="flight-blr-del.jpg" class="map" caption="Bengaluru to Delhi, 25 Sep (details hidden)" %}
-{% include shot.html file="flight-hdo-blr.jpg" class="map" caption="Hindon to Bengaluru via Ahmedabad, 11 Oct (details hidden)" %}
+{% include shot.html file="flight-blr-del.webp" class="map" caption="Bengaluru to Delhi, 25 Sep (details hidden)" %}
+{% include shot.html file="flight-hdo-blr.webp" class="map" caption="Hindon to Bengaluru via Ahmedabad, 11 Oct (details hidden)" %}
 </div>
 
 ### Where I stayed
@@ -149,29 +149,29 @@ The flights, from the tickets: Bengaluru to Delhi on 25 September (IndiGo 6E 603
 The Social Stays, in Old Manali, near the Manu Temple. We took a standard 6-bed mixed dorm with a balcony and a valley view. It is a room-only stay, and the two nights came to about ₹953 each (we were four, but we booked five beds and the fifth friend paid his share without coming, so it was split five ways). It is a short walk to Hidimba Devi, and the cafés are all around it. After the trek I took a cheaper Zostel bed in Old Manali for the night.
 
 <div class="shots stories">
-{% include shot.html file="valley.jpg" class="full" caption="The valley, from the stay" %}
-{% include shot.html file="fit-check.jpg" class="full" caption="Fit check: jackets, even in the afternoon" %}
-{% include shot.html file="night.jpg" class="full" caption="Manali after dark" %}
+{% include shot.html file="valley.webp" class="full" caption="The valley, from the stay" %}
+{% include shot.html file="fit-check.webp" class="full" caption="Fit check: jackets, even in the afternoon" %}
+{% include shot.html file="night.webp" class="full" caption="Manali after dark" %}
 </div>
 
-{% include shot.html file="hostel-invoice.jpg" class="map" caption="The Social Stays invoice for 5 beds, 2 nights, 26 to 28 Sep (names and references hidden)" %}
+{% include shot.html file="hostel-invoice.webp" class="map" caption="The Social Stays invoice for 5 beds, 2 nights, 26 to 28 Sep (names and references hidden)" %}
 
 ### Hidimba Devi and the old town
 
 Hidimba Devi is a wooden temple of stacked roofs in the middle of a cedar forest, open from 8 AM to 6 PM with no ticket. I went in the morning, when the cedars were still in shade and few people were around. The ceiling and doors are carved with animals.
 
 <div class="shots stories">
-{% include shot.html file="hidimba.jpg" class="full" caption="Hidimba Devi, the wooden temple in the cedars" %}
-{% include shot.html file="hidimba-forest.jpg" class="full" caption="The forest around it" %}
-{% include shot.html file="carving.jpg" class="full" caption="Carved wood under the eaves" %}
+{% include shot.html file="hidimba.webp" class="full" caption="Hidimba Devi, the wooden temple in the cedars" %}
+{% include shot.html file="hidimba-forest.webp" class="full" caption="The forest around it" %}
+{% include shot.html file="carving.webp" class="full" caption="Carved wood under the eaves" %}
 </div>
 
 The streets of Old Manali are just as much a part of the trip: painted walls, cats and dogs on every step, and a lot of small cafés.
 
 <div class="shots stories">
-{% include shot.html file="mural.jpg" class="full" caption="A mural in Old Manali" %}
-{% include shot.html file="cat.jpg" class="full" caption="A cat on the walk" %}
-{% include shot.html file="dog.jpg" class="full" caption="A sleeping dog at the temple" %}
+{% include shot.html file="mural.webp" class="full" caption="A mural in Old Manali" %}
+{% include shot.html file="cat.webp" class="full" caption="A cat on the walk" %}
+{% include shot.html file="dog.webp" class="full" caption="A sleeping dog at the temple" %}
 </div>
 
 ### The bike
@@ -185,9 +185,9 @@ I rented a bike for the next day to ride to [Naggar and Jana]({{ '/trips/naggar-
 </tbody></table></div>
 
 <div class="shots stories">
-{% include shot.html file="offroads.jpg" class="full" caption="Real offroads" %}
-{% include shot.html file="sheep.jpg" class="full" caption="Traffic of another kind" %}
-{% include shot.html file="apples-stolen.jpg" class="full" caption="Stopping for apples, until they caught us" %}
+{% include shot.html file="offroads.webp" class="full" caption="Real offroads" %}
+{% include shot.html file="sheep.webp" class="full" caption="Traffic of another kind" %}
+{% include shot.html file="apples-stolen.webp" class="full" caption="Stopping for apples, until they caught us" %}
 </div>
 
 ### Food in Manali
@@ -207,12 +207,12 @@ The cafés in Old Manali are good but expensive, and a simple dhaba is cheaper a
 </tbody></table></div>
 
 <div class="shots stories">
-{% include shot.html file="breakfast.jpg" class="full" caption="Breakfast: poha, a paratha and tea" %}
-{% include shot.html file="tibetan-food.jpg" class="full" caption="The Tibetan masterpiece" %}
-{% include shot.html file="momos.jpg" class="full" caption="Momos and thukpa" %}
-{% include shot.html file="cafe-dog.jpg" class="full" caption="After sunset, the free guide of Himachal" %}
-{% include shot.html file="corn.jpg" class="full" caption="Winter essentials: roasted corn" %}
-{% include shot.html file="cups.jpg" class="full" caption="The hardest decision: painted cups on the Mall Road" %}
+{% include shot.html file="breakfast.webp" class="full" caption="Breakfast: poha, a paratha and tea" %}
+{% include shot.html file="tibetan-food.webp" class="full" caption="The Tibetan masterpiece" %}
+{% include shot.html file="momos.webp" class="full" caption="Momos and thukpa" %}
+{% include shot.html file="cafe-dog.webp" class="full" caption="After sunset, the free guide of Himachal" %}
+{% include shot.html file="corn.webp" class="full" caption="Winter essentials: roasted corn" %}
+{% include shot.html file="cups.webp" class="full" caption="The hardest decision: painted cups on the Mall Road" %}
 </div>
 
 ### After the trek: the monastery and Sissu
@@ -220,9 +220,9 @@ The cafés in Old Manali are good but expensive, and a simple dhaba is cheaper a
 After the trek we got back to Manali in the afternoon and I took a cheap Zostel bed in Old Manali to rest. The next day I went to the Himalayan Nyingmapa Buddhist Monastery (6 AM to 7 PM, free), which has Tibetan masks and prayer flags, and then to Sissu Valley, which is on the road to Lahaul. A friend took the bus back to Delhi from here, and two of us went on to [Barot]({{ '/trips/barot/' | relative_url }}), which is a separate page.
 
 <div class="shots stories">
-{% include shot.html file="masks.jpg" class="full" caption="Tibetan masks and script" %}
-{% include shot.html file="husky.jpg" class="full" caption="Meet our husky" %}
-{% include shot.html file="see-you.jpg" class="full" caption="See you tomorrow" %}
+{% include shot.html file="masks.webp" class="full" caption="Tibetan masks and script" %}
+{% include shot.html file="husky.webp" class="full" caption="Meet our husky" %}
+{% include shot.html file="see-you.webp" class="full" caption="See you tomorrow" %}
 </div>
 
 ### Places to visit

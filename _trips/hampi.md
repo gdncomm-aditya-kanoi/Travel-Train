@@ -226,8 +226,8 @@ There are no scooter or bike rentals in Hampi, Hospet or Kadirampura (the auto o
 - Ask the shop to explain the map. Ours did, and it saved us hours.
 
 <div class="shots">
-{% include shot.html file="u-cycle.jpg" caption="My ₹100 cycle, heading for Vittala Bazaar" %}
-{% include shot.html file="06-coracles.jpg" caption="Coracles on the Tungabhadra" %}
+{% include shot.html file="u-cycle.webp" caption="My ₹100 cycle, heading for Vittala Bazaar" %}
+{% include shot.html file="06-coracles.webp" caption="Coracles on the Tungabhadra" %}
 </div>
 
 ### Where to stay
@@ -249,18 +249,18 @@ Unless you have your own vehicle, skip it.
 
 
 <div class="shots">
-{% include shot.html file="u-ganesha-shrine.jpg" caption="Sasivekalu Ganesha shrine" %}
-{% include shot.html file="u-kadalekalu.jpg" caption="Inside the giant Ganesha shrine" %}
-{% include shot.html file="u-virupaksha-tank.jpg" caption="Virupaksha Temple tower over the tank" %}
-{% include shot.html file="u-vittala-sunset.jpg" caption="Vittala Temple complex at golden hour" %}
+{% include shot.html file="u-ganesha-shrine.webp" caption="Sasivekalu Ganesha shrine" %}
+{% include shot.html file="u-kadalekalu.webp" caption="Inside the giant Ganesha shrine" %}
+{% include shot.html file="u-virupaksha-tank.webp" caption="Virupaksha Temple tower over the tank" %}
+{% include shot.html file="u-vittala-sunset.webp" caption="Vittala Temple complex at golden hour" %}
 </div>
 
 **Day 2: the royal enclosure.** Lotus Mahal, Elephant Stable, Queen's Bathhouse, the Victory Palace and Hazara Rama Temple, then Matanga Hill for the view.
 
 
 <div class="shots wide">
-{% include shot.html file="04-lotus-mahal.jpg" caption="Lotus Mahal" %}
-{% include shot.html file="05-elephant-stables.jpg" caption="Elephant Stables, eleven domed halls" %}
+{% include shot.html file="04-lotus-mahal.webp" caption="Lotus Mahal" %}
+{% include shot.html file="05-elephant-stables.webp" caption="Elephant Stables, eleven domed halls" %}
 </div>
 
 **Day 3: Badami and Pattadakal.** Badami Caves, Bhoothnath Temple, the fort and falls, the lakeside, then the Group of Monuments at Pattadakal.
@@ -268,8 +268,8 @@ Unless you have your own vehicle, skip it.
 
 
 <div class="shots">
-{% include shot.html file="u-badami-vishnu.jpg" caption="Vishnu seated on the serpent Sesha, Badami caves" %}
-{% include shot.html file="u-badami-lake.jpg" caption="Agastya Lake, Badami, with the Bhoothnath temples" %}
+{% include shot.html file="u-badami-vishnu.webp" caption="Vishnu seated on the serpent Sesha, Badami caves" %}
+{% include shot.html file="u-badami-lake.webp" caption="Agastya Lake, Badami, with the Bhoothnath temples" %}
 </div>
 
 ### Food

@@ -244,7 +244,7 @@ Ooty sits at about 2,240 m in the Nilgiris, and this was a short trip with two f
 
 ### Postcards from Ooty
 
-{% include postcards.html label="Postcards from Ooty" items="ow-14.jpg|My hostel in Ooty;;ow-29.jpg|The toy train over the terraces;;ow-40.jpg|Ooty Lake;;ow-30.jpg|A day at Pykara Waterfall;;ow-20.jpg|Let the good things grow;;ow-38.jpg|A station on the line;;ow-35.jpg|Out of the window's wallpaper;;ow-25.jpg|Campfire nights;;ow-42.jpg|A 10 out of 10 bench;;ow-17.jpg|Oxygen, part one;;ow-27.jpg|Udhagamandalam to Coonoor;;ow-10.jpg|Kapoor and Sons, in real life" %}
+{% include postcards.html label="Postcards from Ooty" items="ow-14.webp|My hostel in Ooty;;ow-29.webp|The toy train over the terraces;;ow-40.webp|Ooty Lake;;ow-30.webp|A day at Pykara Waterfall;;ow-20.webp|Let the good things grow;;ow-38.webp|A station on the line;;ow-35.webp|Out of the window's wallpaper;;ow-25.webp|Campfire nights;;ow-42.webp|A 10 out of 10 bench;;ow-17.webp|Oxygen, part one;;ow-27.webp|Udhagamandalam to Coonoor;;ow-10.webp|Kapoor and Sons, in real life" %}
 
 ### The plan, day by day
 
@@ -273,15 +273,15 @@ From HSR I took a cab to KSR Majestic for the overnight train to Coimbatore. At 
 We stayed two nights at Zostel Ooty in Pudumund, in a dorm. The common room has an arched window, books, board games and a balcony over the hills, and in the evening there is a campfire. The window next to my bed looked at the tea hills. The stay itself is not in my sheet, so I do not have the price, and it changes with the date and the bed. Check the Zostel app.
 
 <div class="shots stories">
-{% include shot.html file="ow-14.jpg" class="full" caption="My hostel in Ooty" %}
-{% include shot.html file="ow-16.jpg" class="full" caption="Views from my window, the snooze station" %}
-{% include shot.html file="ow-17.jpg" class="full" caption="The couch by the arched window" %}
-{% include shot.html file="ow-20.jpg" class="full" caption="They have a little Santorini too" %}
-{% include shot.html file="ow-22.jpg" class="full" caption="Cool corners, and a friendly cat" %}
-{% include shot.html file="ow-21.jpg" class="full" caption="Books and games in the common room" %}
-{% include shot.html file="ow-13.jpg" class="full" caption="Ferns on the terrace" %}
-{% include shot.html file="ow-23.jpg" class="full" caption="The night sky from the hostel" %}
-{% include shot.html file="ow-25.jpg" class="full" caption="Campfire at 12 degrees" %}
+{% include shot.html file="ow-14.webp" class="full" caption="My hostel in Ooty" %}
+{% include shot.html file="ow-16.webp" class="full" caption="Views from my window, the snooze station" %}
+{% include shot.html file="ow-17.webp" class="full" caption="The couch by the arched window" %}
+{% include shot.html file="ow-20.webp" class="full" caption="They have a little Santorini too" %}
+{% include shot.html file="ow-22.webp" class="full" caption="Cool corners, and a friendly cat" %}
+{% include shot.html file="ow-21.webp" class="full" caption="Books and games in the common room" %}
+{% include shot.html file="ow-13.webp" class="full" caption="Ferns on the terrace" %}
+{% include shot.html file="ow-23.webp" class="full" caption="The night sky from the hostel" %}
+{% include shot.html file="ow-25.webp" class="full" caption="Campfire at 12 degrees" %}
 </div>
 
 **Where it is.** The hostel is in Pudumund. The map below searches Google Maps for it, so open it for the exact address, photos and directions from the bus stand.
@@ -305,12 +305,12 @@ We stayed two nights at Zostel Ooty in Pudumund, in a dorm. The common room has 
 We started from the Zostel in Pudumund after breakfast. An auto took us into town to **Ooty Lake**, where a pedal boat was ₹550 for the three of us, with a samosa at the lake. Then an auto (₹500) for the **Tea Factory and Tea Museum** (₹60 entry), a tea garden (₹60 entry) and the **Government Botanical Garden** (₹200 for three), with groundnuts at the garden. In the evening: tea at **De Jones Tea Bar**, hot chocolate, a croissant and puffs at **Moody's**, Ooty varkey from the Adduppu Varkey factory, and an auto back to the hostel (₹250).
 
 <div class="shots stories">
-{% include shot.html file="ow-40.jpg" class="full" caption="Ooty Lake and its pedal boats" %}
-{% include shot.html file="ow-46.jpg" class="full" caption="By the water" %}
-{% include shot.html file="ow-47.jpg" class="full" caption="A fruit stall: carrots first" %}
-{% include shot.html file="ow-48.jpg" class="full" caption="Evening light over the hills" %}
-{% include shot.html file="ow-37.jpg" class="full" caption="On the grass hills" %}
-{% include shot.html file="ow-35.jpg" class="full" caption="And these are views" %}
+{% include shot.html file="ow-40.webp" class="full" caption="Ooty Lake and its pedal boats" %}
+{% include shot.html file="ow-46.webp" class="full" caption="By the water" %}
+{% include shot.html file="ow-47.webp" class="full" caption="A fruit stall: carrots first" %}
+{% include shot.html file="ow-48.webp" class="full" caption="Evening light over the hills" %}
+{% include shot.html file="ow-37.webp" class="full" caption="On the grass hills" %}
+{% include shot.html file="ow-35.webp" class="full" caption="And these are views" %}
 </div>
 
 ### Day 2: pine forests, the miles and Pykara
@@ -318,12 +318,12 @@ We started from the Zostel in Pudumund after breakfast. An auto took us into tow
 This was the cab day, from the Zostel (₹2,000 for the car, about ₹667 each). The order was the **Pine Forest** (₹120 for three), then the roadside stops at **8th Mile** and **9th Mile**, and the **6th Mile Shooting Point** (₹120). After that came lunch near **Pykara Waterfall** (₹420), the falls (₹120 entry), **Pykara Lake** (₹100 for the car), a second pine forest (₹120) and chai at **Cosmic Cups** (₹120). We were back at the Zostel for dinner (₹486) and the campfire. Carry change for the entries, they add up.
 
 <div class="shots stories">
-{% include shot.html file="ow-30.jpg" class="full" caption="A day at Pykara Waterfall" %}
-{% include shot.html file="ow-33.jpg" class="full" caption="The falls, and sometimes we just pause" %}
-{% include shot.html file="ow-39.jpg" class="full" caption="Fit check at Pykara" %}
-{% include shot.html file="ow-42.jpg" class="full" caption="A 10 out of 10 bench" %}
-{% include shot.html file="ow-31.jpg" class="full" caption="Looking up in the pine forest, and the window back at the Zostel" %}
-{% include shot.html file="ow-49.jpg" class="full" caption="A boat on the water" %}
+{% include shot.html file="ow-30.webp" class="full" caption="A day at Pykara Waterfall" %}
+{% include shot.html file="ow-33.webp" class="full" caption="The falls, and sometimes we just pause" %}
+{% include shot.html file="ow-39.webp" class="full" caption="Fit check at Pykara" %}
+{% include shot.html file="ow-42.webp" class="full" caption="A 10 out of 10 bench" %}
+{% include shot.html file="ow-31.webp" class="full" caption="Looking up in the pine forest, and the window back at the Zostel" %}
+{% include shot.html file="ow-49.webp" class="full" caption="A boat on the water" %}
 </div>
 
 ### Food
@@ -331,9 +331,9 @@ This was the cab day, from the Zostel (₹2,000 for the car, about ₹667 each).
 Breakfast at the Zostel was the best of it: parathas, an omelette, fries and corn flakes with tea, and a book on the table. The rest was cafés in town, a thali near the waterfall and chai wherever we stopped.
 
 <div class="shots stories">
-{% include shot.html file="ow-19.jpg" class="full" caption="A hotel could never: breakfast with a view and tea" %}
-{% include shot.html file="ow-34.jpg" class="full" caption="Parathas, omelette and corn flakes" %}
-{% include shot.html file="ow-36.jpg" class="full" caption="Good food: a south Indian thali" %}
+{% include shot.html file="ow-19.webp" class="full" caption="A hotel could never: breakfast with a view and tea" %}
+{% include shot.html file="ow-34.webp" class="full" caption="Parathas, omelette and corn flakes" %}
+{% include shot.html file="ow-36.webp" class="full" caption="Good food: a south Indian thali" %}
 </div>
 
 <div class="table-scroll"><table class="timetable"><thead><tr><th>Place</th><th>Where</th><th>What we had</th><th>Map</th></tr></thead><tbody>
@@ -353,7 +353,7 @@ The Nilgiri Mountain Railway is the toy train that climbs between Mettupalayam, 
 <div class="callout"><strong>What the ticket says.</strong> Train 56139, UAM ONR Pass, from Udagamandalam (Ooty) to Coonoor on 4 September 2026. Departs 9:15, arrives 10:20. Second sitting (2S), General quota, 19 km. The total was ₹499.05 for the three of us: ₹480 fare, ₹17.70 IRCTC convenience fee and ₹1.35 insurance.</div>
 
 <div class="shots one">
-{% include shot.html file="ers-ticket.jpg" class="full" caption="My IRCTC e-ticket (PNR, names, transaction ID and QR code hidden)" %}
+{% include shot.html file="ers-ticket.webp" class="full" caption="My IRCTC e-ticket (PNR, names, transaction ID and QR code hidden)" %}
 </div>
 
 I booked on 29 July for 4 September, so about five weeks ahead, and all three of us got confirmed seats in the same coach, one of them by the window. The IRCTC fee is charged once per e-ticket, not per passenger, so one person booking for the group saves a little.
@@ -374,12 +374,12 @@ If the train is full or you cannot plan ahead, ask at the Ooty railway station. 
 It is slow, and that is the point. The train rolls through eucalyptus woods and tea estates and past small stations, with the coaches rocking a little, so grab a window seat. The fare on my ticket was far less than a taxi, and the ride is the sight, not the way to get anywhere fast.
 
 <div class="shots stories">
-{% include shot.html file="ow-27.jpg" class="full" caption="Udhagamandalam to Coonoor, in the window" %}
-{% include shot.html file="ow-38.jpg" class="full" caption="A little station on the line" %}
-{% include shot.html file="ow-43.jpg" class="full" caption="The platform and the train" %}
-{% include shot.html file="ow-32.jpg" class="full" caption="Out of the window, trees and track" %}
-{% include shot.html file="ow-44.jpg" class="full" caption="See you again" %}
-{% include shot.html file="ow-41.jpg" class="full" caption="The old engine, and a tin cup of tea" %}
+{% include shot.html file="ow-27.webp" class="full" caption="Udhagamandalam to Coonoor, in the window" %}
+{% include shot.html file="ow-38.webp" class="full" caption="A little station on the line" %}
+{% include shot.html file="ow-43.webp" class="full" caption="The platform and the train" %}
+{% include shot.html file="ow-32.webp" class="full" caption="Out of the window, trees and track" %}
+{% include shot.html file="ow-44.webp" class="full" caption="See you again" %}
+{% include shot.html file="ow-41.webp" class="full" caption="The old engine, and a tin cup of tea" %}
 </div>
 
 ### Coonoor and back
@@ -389,20 +389,20 @@ From Coonoor we took an auto for the rest of the day (₹1,200 for the three of 
 La Bella Vie is the colonial house that stood in for the Kapoor and Sons family home in the film. We took photos of the film frames next to the real house.
 
 <div class="shots stories">
-{% include shot.html file="ow-2.jpg" class="full" caption="The Kapoor and Sons home, since 1921" %}
-{% include shot.html file="ow-4.jpg" class="full" caption="The house: in real life, and in the film" %}
-{% include shot.html file="ow-5.jpg" class="full" caption="The tea-garden view" %}
-{% include shot.html file="ow-7.jpg" class="full" caption="Rains kept us in, as in the film" %}
-{% include shot.html file="ow-8.jpg" class="full" caption="There were much prettier flowers in real life" %}
-{% include shot.html file="ow-11.jpg" class="full" caption="The veranda, and the pasta" %}
+{% include shot.html file="ow-2.webp" class="full" caption="The Kapoor and Sons home, since 1921" %}
+{% include shot.html file="ow-4.webp" class="full" caption="The house: in real life, and in the film" %}
+{% include shot.html file="ow-5.webp" class="full" caption="The tea-garden view" %}
+{% include shot.html file="ow-7.webp" class="full" caption="Rains kept us in, as in the film" %}
+{% include shot.html file="ow-8.webp" class="full" caption="There were much prettier flowers in real life" %}
+{% include shot.html file="ow-11.webp" class="full" caption="The veranda, and the pasta" %}
 </div>
 
 From Coimbatore we waited in the AC waiting hall (₹150 for three), had dinner at Valarmathi Mess and took the night train home. On the morning of 5 September a bus took us from the Bengaluru railway station to HSR.
 
 <div class="shots stories">
-{% include shot.html file="ow-45.jpg" class="full" caption="Adrak khayega?" %}
-{% include shot.html file="ow-26.jpg" class="full" caption="See you again" %}
-{% include shot.html file="ow-28.jpg" class="full" caption="Somedays I miss Ooty like it was a person" %}
+{% include shot.html file="ow-45.webp" class="full" caption="Adrak khayega?" %}
+{% include shot.html file="ow-26.webp" class="full" caption="See you again" %}
+{% include shot.html file="ow-28.webp" class="full" caption="Somedays I miss Ooty like it was a person" %}
 </div>
 
 ### My saved list for Ooty

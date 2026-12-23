@@ -206,7 +206,7 @@ Pondicherry is a French colony on the Tamil coast, with yellow houses, quiet bea
 Pondicherry is about 6 hours from Bengaluru. The best way is by road through Vellore, which is a little longer but scenic, and you can also take the overnight train. I took the overnight bus both ways: ₹1,890 up and ₹1,646 back for two of us.
 
 <div class="shots">
-{% include shot.html file="route.jpg" class="full" caption="Bengaluru to Vellore to Pondicherry" %}
+{% include shot.html file="route.webp" class="full" caption="Bengaluru to Vellore to Pondicherry" %}
 </div>
 
 ### Where to stay
@@ -248,7 +248,7 @@ Go to the Chunnambar Boat House (parking and entry ₹84). The boat to Paradise 
 Start with a coffee, then see the churches. Our Lady of Angels (Notre Dame des Anges) sits in White Town and is built in Greco-Roman style. It looks its best at Easter, and you should avoid Christmas, when it is too crowded. Add the Sacred Heart Basilica and the Manakula Vinayagar Temple, and Immaculate Conception Church if you have time. I had a bakery stop at Auroville Bakery and Hot Breads and a KSRTC lunch before heading home. The auto from SB to my place cost ₹142 for two.
 
 <div class="shots">
-{% include shot.html file="church.jpg" class="full" caption="Église Notre-Dame des Anges" %}
+{% include shot.html file="church.webp" class="full" caption="Église Notre-Dame des Anges" %}
 </div>
 
 ### Churches and temples

@@ -157,7 +157,7 @@ Kudremukh is a peak in the Western Ghats, in Kudremukh National Park, Chikkamaga
 The trek only runs through the Aranya Vihaara portal (aranyavihaara.karnataka.gov.in). Daily numbers are capped, weekend slots go fast, every trekker needs a government ID on the booking, and it is non-refundable. My slot was 6 AM to 11 AM on 31 August, so I had to be at the checkpost early. Do not rely on any blog for the exact fee, because it changes every year. Check the portal.
 
 <div class="shots one">
-{% include shot.html file="permit-ticket.jpg" class="full" caption="My Aranya Vihaara trekking ticket (ticket number, order ID, names, ID numbers and QR code hidden)" %}
+{% include shot.html file="permit-ticket.webp" class="full" caption="My Aranya Vihaara trekking ticket (ticket number, order ID, names, ID numbers and QR code hidden)" %}
 </div>
 
 <div class="table-scroll"><table class="timetable"><thead><tr><th>On the ticket</th><th>Mine</th></tr></thead><tbody>
@@ -173,7 +173,7 @@ The trek only runs through the Aranya Vihaara portal (aranyavihaara.karnataka.go
 <div class="callout"><strong>Carry the ticket and the same ID.</strong> The ticket lists each trekker with a government ID, and it says it is not transferable. Take a printout (or a saved PDF) and the original ID you booked with.</div>
 
 <div class="shots stories">
-{% include shot.html file="itinerary.jpg" class="full" caption="The route: Samse, base camp, stream, peak" %}
+{% include shot.html file="itinerary.webp" class="full" caption="The route: Samse, base camp, stream, peak" %}
 {% include shot.html file="permit.jpg" class="full" caption="Permit and guide" %}
 {% include shot.html file="travel-plan.jpg" class="full" caption="Bengaluru, Kalasa, Samse" %}
 </div>

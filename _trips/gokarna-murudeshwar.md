@@ -183,8 +183,8 @@ Gokarna is a pilgrim town with some of Karnataka's best beaches a short walk (or
 <div class="callout"><strong>The short version.</strong> Overnight train from Bengaluru, two nights at Zostel Gokarna, the beach trek on Day 1, a scooty for the fort, falls and caves on Day 2, and a bus to Murudeshwar on Day 3 before the night train home.</div>
 
 <div class="shots">
-{% include shot.html file="slide-guide.jpg" class="slide" caption="The Gokarna guide" %}
-{% include shot.html file="slide-plan.jpg" class="slide" caption="The overall plan" %}
+{% include shot.html file="slide-guide.webp" class="slide" caption="The Gokarna guide" %}
+{% include shot.html file="slide-plan.webp" class="slide" caption="The overall plan" %}
 </div>
 
 ### Getting there
@@ -211,8 +211,8 @@ Rent a scooty. I paid about ₹350 a day, and it made Day 2 possible because the
 </details>
 
 <div class="shots">
-{% include shot.html file="slide-travel.jpg" class="slide" caption="How I got around" %}
-{% include shot.html file="slide-stay.jpg" class="slide" caption="Zostel Gokarna" %}
+{% include shot.html file="slide-travel.webp" class="slide" caption="How I got around" %}
+{% include shot.html file="slide-stay.webp" class="slide" caption="Zostel Gokarna" %}
 </div>
 
 ### Day 1: the beach trek
@@ -223,8 +223,8 @@ Start in the morning, after breakfast, from Belekan Beach. The walk to Paradise 
 - **Distance:** 8 to 11 km, about 6 hours
 
 <div class="shots">
-{% include shot.html file="slide-trek.jpg" class="slide" caption="Day 1: the beach trek" %}
-{% include shot.html file="slide-places.jpg" class="slide" caption="Day 2: fort, falls and caves" %}
+{% include shot.html file="slide-trek.webp" class="slide" caption="Day 1: the beach trek" %}
+{% include shot.html file="slide-places.webp" class="slide" caption="Day 2: fort, falls and caves" %}
 </div>
 
 ### Day 2: fort, waterfall and caves
@@ -236,8 +236,8 @@ This is where the scooty pays off. Go to Mirjan Fort, then Vibhuti Falls, then Y
 I took a local bus from Gokarna to Honnavar (₹74) and another to Murudeshwar (₹30). You can keep your luggage in the temple clock room or the baggage counter (₹40), which is very handy if you are heading back the same day. Murudeshwar is a temple town, famous for the giant Shiva statue, the gopuram and the beach. A lift takes you up the gopuram for ₹20, and there is a cave (₹20) and a shoe-keeping counter at the temple. I took an auto to the railway station (₹25) for the night train.
 
 <div class="shots">
-{% include shot.html file="slide-murudeshwar.jpg" class="slide" caption="Day 3 at Murudeshwar" %}
-{% include shot.html file="gopuram-night.jpg" class="slide" caption="The Murudeshwar gopuram at night" %}
+{% include shot.html file="slide-murudeshwar.webp" class="slide" caption="Day 3 at Murudeshwar" %}
+{% include shot.html file="gopuram-night.webp" class="slide" caption="The Murudeshwar gopuram at night" %}
 </div>
 
 ### The beaches in a line each
@@ -252,7 +252,7 @@ I took a local bus from Gokarna to Honnavar (₹74) and another to Murudeshwar (
 For breakfast I mostly ate at random local South Indian shops. Cheap, tasty and fun to explore. For the cafés worth trying, see the list on the right. Dolphin Bay is a good cheap breakfast, Shankar Cafe is cheap on the beach, and Mantra is the one for ambience, at a price.
 
 <div class="shots">
-{% include shot.html file="slide-cafes.jpg" class="slide" caption="Cafés to try" %}
+{% include shot.html file="slide-cafes.webp" class="slide" caption="Cafés to try" %}
 </div>
 
 ### What I'd add to this plan

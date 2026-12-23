@@ -63,9 +63,9 @@ This is the **Chandratal page of the [Himachal trip]({{ '/trips/manali/' | relat
 From Chatru a bus or jeep takes about 2 hours on a rough road, and there is almost nothing on the way. The valley opens up as you climb: a braided river with water the colour of turquoise running between pale gravel banks. Manali is far behind you by now.
 
 <div class="shots stories">
-{% include shot.html file="river-valley.jpg" class="full" caption="Manali se bohat aage: the river valley on the way" %}
-{% include shot.html file="snow-peak.jpg" class="full" caption="Himalayon ke beech mein" %}
-{% include shot.html file="daytime-moon.jpg" class="full" caption="And plenty more up here: the half moon in the daytime sky" %}
+{% include shot.html file="river-valley.webp" class="full" caption="Manali se bohat aage: the river valley on the way" %}
+{% include shot.html file="snow-peak.webp" class="full" caption="Himalayon ke beech mein" %}
+{% include shot.html file="daytime-moon.webp" class="full" caption="And plenty more up here: the half moon in the daytime sky" %}
 </div>
 
 ### At the lake
@@ -73,9 +73,9 @@ From Chatru a bus or jeep takes about 2 hours on a rough road, and there is almo
 The lake sits in a high bowl of bare brown mountains. Prayer flags run along the shore, and the water is a flat blue-green, so clear at the edge that you can count the stones. The place is sacred to Hindus and Buddhists, and it feels like it: very little noise, and the wind carrying the flags.
 
 <div class="shots stories">
-{% include shot.html file="lake-flags.jpg" class="full" caption="Chandratal, the Moon Lake, under the prayer flags" %}
-{% include shot.html file="clear-water.jpg" class="full" caption="Neela hara pani: blue and green water over the stones" %}
-{% include shot.html file="prayer-flags.jpg" class="full" caption="Aur pahado se behti hawa: the wind off the mountains" %}
+{% include shot.html file="lake-flags.webp" class="full" caption="Chandratal, the Moon Lake, under the prayer flags" %}
+{% include shot.html file="clear-water.webp" class="full" caption="Neela hara pani: blue and green water over the stones" %}
+{% include shot.html file="prayer-flags.webp" class="full" caption="Aur pahado se behti hawa: the wind off the mountains" %}
 </div>
 
 ### The holy stone and the walk
@@ -83,8 +83,8 @@ The lake sits in a high bowl of bare brown mountains. Prayer flags run along the
 Near the lake there is a painted holy stone, with a cairn on top and a sign asking visitors to keep the place clean and not to sit on it. Please do as it says. We spent the rest of the time just walking around, with the snow peaks standing behind the brown ridges.
 
 <div class="shots stories">
-{% include shot.html file="holy-stone.jpg" class="full" caption="The holy stone: please keep this place clean" %}
-{% include shot.html file="arms-open.jpg" class="full" caption="Suraj ki sundar roshni: arms open in the sunlight" %}
+{% include shot.html file="holy-stone.webp" class="full" caption="The holy stone: please keep this place clean" %}
+{% include shot.html file="arms-open.webp" class="full" caption="Suraj ki sundar roshni: arms open in the sunlight" %}
 </div>
 
 ### Back to Chatru

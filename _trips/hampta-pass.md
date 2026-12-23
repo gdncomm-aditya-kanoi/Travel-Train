@@ -215,7 +215,7 @@ Hampta Pass is a guided camping trek from Manali that crosses a 14,065 ft pass b
 
 ### Postcards from the Hampta Pass trek
 
-{% include postcards.html label="Postcards from the Hampta Pass trek" items="camp-5.jpg|Orange tents under the peaks;;trek-5.jpg|Summit, with incredible views;;trek-7.jpg|Majestic dogs on the way down;;camp-4.jpg|Rough terrain at about 12,000 ft;;trek-8.jpg|Happy, the hike is nearly over;;camp-6.jpg|The view from the tent door;;trek-3.jpg|The start, us and the top;;camp-13.jpg|Homeland" %}
+{% include postcards.html label="Postcards from the Hampta Pass trek" items="camp-5.webp|Orange tents under the peaks;;trek-5.webp|Summit, with incredible views;;trek-7.webp|Majestic dogs on the way down;;camp-4.webp|Rough terrain at about 12,000 ft;;trek-8.webp|Happy, the hike is nearly over;;camp-6.webp|The view from the tent door;;trek-3.webp|The start, us and the top;;camp-13.webp|Homeland" %}
 
 ### How the three pages fit together
 
@@ -247,13 +247,13 @@ I booked with Him Trek Tours and Travel, picked for its good recent reviews and 
 <tr><td>Rentals on my sheet</td><td>Two of us rented: 2 pairs of shoes ₹2,000 and 2 poles ₹500 (₹1,250 each), plus a poncho ₹250</td></tr>
 </tbody></table></div>
 
-{% include shot.html file="receipt.jpg" class="map" caption="The Him Trek advance receipt: ₹2,000 for each of 5 places, ₹10,000 paid online on 26 Aug (my details hidden)" %}
+{% include shot.html file="receipt.webp" class="map" caption="The Him Trek advance receipt: ₹2,000 for each of 5 places, ₹10,000 paid online on 26 Aug (my details hidden)" %}
 
 ### What Him Trek lists
 
 This is the operator's own brochure for the Hampta Pass with Chandratal. The route is five days: the drive from Manali to Jobra and the trek to Chika, Chika to Balu ka Ghera (9 km, 4 to 5 hours), Balu ka Ghera over the pass to Shea Ghoru (5 km, 7 to 9 hours), Shea Ghoru to Chatru and a drive to Chandratal and back, and an 8 AM drive from Chatru to Manali via the Atal Tunnel (about 5 hours).
 
-{% include shot.html file="him-route.jpg" class="map" caption="The five-day route, from the Him Trek brochure" %}
+{% include shot.html file="him-route.webp" class="map" caption="The five-day route, from the Him Trek brochure" %}
 
 It includes accommodation on a sharing basis, tent stay and homestay, all vegetarian meals, permits and charges, qualified trek leaders, supporting staff and a cook, a basic medical kit, and transport from Manali to Jobra and from Chandratal to Manali. It does not include anything outside that list, porters or mules for your luggage, personal expenses or personal medication.
 
@@ -261,13 +261,13 @@ It includes accommodation on a sharing basis, tent stay and homestay, all vegeta
 
 Rental gear is priced in the brochure: trekking shoes ₹1,000, jacket ₹1,000, rain poncho ₹250 and trekking pole ₹250. These are flat rates for the whole trek, not per day.
 
-{% include shot.html file="him-rentals.jpg" class="map" caption="Rental gear rates, from the brochure" %}
+{% include shot.html file="him-rentals.webp" class="map" caption="Rental gear rates, from the brochure" %}
 
 ### The trek map
 
 The route as Indiahikes draws it, from Manali over the pass to Chatru, with the camp heights: Jobra 8,965 ft, Jwara 11,005 ft, Balu ka Ghera 12,220 ft, Shea Goru 12,695 ft, the pass at 14,065 ft and Chatru 10,785 ft.
 
-{% include shot.html file="trek-map.jpg" class="map" caption="Hampta Pass trek map (Indiahikes), day by day" %}
+{% include shot.html file="trek-map.webp" class="map" caption="Hampta Pass trek map (Indiahikes), day by day" %}
 
 ### Day 1: Delhi to Manali
 
@@ -279,8 +279,8 @@ We had breakfast at the Him Trek office, dropped our extra luggage there and ren
 
 <div class="shots stories">
 {% include shot.html file="plan-4.jpg" class="full" caption="Day 2: Jobra to Chika" %}
-{% include shot.html file="camp-1.jpg" class="full" caption="My first camping experience" %}
-{% include shot.html file="camp-3.jpg" class="full" caption="Cold stream, white sneakers" %}
+{% include shot.html file="camp-1.webp" class="full" caption="My first camping experience" %}
+{% include shot.html file="camp-3.webp" class="full" caption="Cold stream, white sneakers" %}
 </div>
 
 ### Day 3: Chika to Balu ka Ghera
@@ -289,14 +289,14 @@ This is the first real walking day: 9 km, 4 to 5 hours, from 11,005 to 12,220 ft
 
 <div class="shots stories">
 {% include shot.html file="plan-5.jpg" class="full" caption="Day 3: Chika to Balu ka Ghera" %}
-{% include shot.html file="camp-4.jpg" class="full" caption="Rough terrain at about 12,000 ft" %}
-{% include shot.html file="camp-5.jpg" class="full" caption="Orange tents under the peaks" %}
+{% include shot.html file="camp-4.webp" class="full" caption="Rough terrain at about 12,000 ft" %}
+{% include shot.html file="camp-5.webp" class="full" caption="Orange tents under the peaks" %}
 </div>
 
 <div class="shots stories">
-{% include shot.html file="trek-3.jpg" class="full" caption="The start, us and the top" %}
-{% include shot.html file="trek-4.jpg" class="full" caption="Fuel for the journey" %}
-{% include shot.html file="camp-6.jpg" class="full" caption="The view from the tent door" %}
+{% include shot.html file="trek-3.webp" class="full" caption="The start, us and the top" %}
+{% include shot.html file="trek-4.webp" class="full" caption="Fuel for the journey" %}
+{% include shot.html file="camp-6.webp" class="full" caption="The view from the tent door" %}
 </div>
 
 ### Day 4: Balu ka Ghera over the pass to Shea Goru
@@ -306,19 +306,19 @@ The hardest day, and the reason for the trek. After an early breakfast we climbe
 <div class="shots stories">
 {% include shot.html file="plan-6.jpg" class="full" caption="Day 4: Balu ka Ghera to Shea Goru" %}
 {% include shot.html file="plan-7.jpg" class="full" caption="Day 4: Hampta Pass, 14,065 ft" %}
-{% include shot.html file="trek-5.jpg" class="full" caption="Summit, with incredible views" %}
+{% include shot.html file="trek-5.webp" class="full" caption="Summit, with incredible views" %}
 </div>
 
 <div class="shots stories">
-{% include shot.html file="camp-7.jpg" class="full" caption="Dragonflies and a breeze on the way up" %}
-{% include shot.html file="camp-8.jpg" class="full" caption="Brunch food from the trek group" %}
-{% include shot.html file="camp-9.jpg" class="full" caption="Mapping with no network: paper maps" %}
+{% include shot.html file="camp-7.webp" class="full" caption="Dragonflies and a breeze on the way up" %}
+{% include shot.html file="camp-8.webp" class="full" caption="Brunch food from the trek group" %}
+{% include shot.html file="camp-9.webp" class="full" caption="Mapping with no network: paper maps" %}
 </div>
 
 <div class="shots stories">
-{% include shot.html file="camp-10.jpg" class="full" caption="Campsite, with a patch of snow by the tent" %}
-{% include shot.html file="camp-12.jpg" class="full" caption="Nature is a better painter than Van Gogh" %}
-{% include shot.html file="trek-2.jpg" class="full" caption="Stars at 11 PM, fisheye" %}
+{% include shot.html file="camp-10.webp" class="full" caption="Campsite, with a patch of snow by the tent" %}
+{% include shot.html file="camp-12.webp" class="full" caption="Nature is a better painter than Van Gogh" %}
+{% include shot.html file="trek-2.webp" class="full" caption="Stars at 11 PM, fisheye" %}
 </div>
 
 ### Day 5: Shea Goru to Chatru to Chandratal
@@ -328,13 +328,13 @@ The last day on foot is easy: 7 km, 4 to 5 hours, from 12,695 down to 10,785 ft.
 <div class="shots stories">
 {% include shot.html file="plan-8.jpg" class="full" caption="Day 5: Shea Goru to Chatru" %}
 {% include shot.html file="plan-9.jpg" class="full" caption="Day 5: Chatru to Chandratal" %}
-{% include shot.html file="trek-7.jpg" class="full" caption="Majestic dogs on the way down" %}
+{% include shot.html file="trek-7.webp" class="full" caption="Majestic dogs on the way down" %}
 </div>
 
 <div class="shots stories">
-{% include shot.html file="trek-8.jpg" class="full" caption="Happy, the hike is nearly over" %}
-{% include shot.html file="camp-13.jpg" class="full" caption="Homeland" %}
-{% include shot.html file="camp-11.jpg" class="full" caption="Random stuff I found on the pass" %}
+{% include shot.html file="trek-8.webp" class="full" caption="Happy, the hike is nearly over" %}
+{% include shot.html file="camp-13.webp" class="full" caption="Homeland" %}
+{% include shot.html file="camp-11.webp" class="full" caption="Random stuff I found on the pass" %}
 </div>
 
 ### After the trek
@@ -366,7 +366,7 @@ Sleeping bags and tents are provided at every campsite, and so are hygiene liner
 
 Here is the operator's original sheet:
 
-{% include shot.html file="packing-list.jpg" class="map" caption="The mandatory Hampta Pass packing list (Crosstrek, by Indiahikes)" %}
+{% include shot.html file="packing-list.webp" class="map" caption="The mandatory Hampta Pass packing list (Crosstrek, by Indiahikes)" %}
 
 <div class="shots stories">
 {% include shot.html file="trek-6.jpg" class="full" caption="Gear I wore, from the trek" %}

@@ -107,17 +107,17 @@ I went from HSR Layout to the Majestic bus stand, and took the bus to Belur. At 
 Belur is the Hoysala town, and the Chennakeshava temple is the reason to stop. The whole building is carved: the walls are layered with bands of elephants, riders and scenes, and every pillar and ceiling has something on it. The UNESCO mark on my cover photo is because the Hoysala temples are on the World Heritage list (from reading around, so check the details locally).
 
 <div class="shots stories">
-{% include shot.html file="hoysala.jpg" class="full" caption="Hoysala architecture" %}
-{% include shot.html file="gajasurasamhara.jpg" class="full" caption="Gajasurasamhara" %}
-{% include shot.html file="mohini.jpg" class="full" caption="Mohini, the female avatar of Vishnu" %}
+{% include shot.html file="hoysala.webp" class="full" caption="Hoysala architecture" %}
+{% include shot.html file="gajasurasamhara.webp" class="full" caption="Gajasurasamhara" %}
+{% include shot.html file="mohini.webp" class="full" caption="Mohini, the female avatar of Vishnu" %}
 </div>
 
 The carvings that I liked most were the ones up close: the shilabalika, a celestial maiden carved on a bracket under the ceiling, and a long wall of small figures in rows.
 
 <div class="shots stories">
-{% include shot.html file="shilabalika.jpg" class="full" caption="Shilabalika, a celestial maiden" %}
-{% include shot.html file="wall.jpg" class="full" caption="Rows of figures along the wall" %}
-{% include shot.html file="hanuman.jpg" class="full" caption="Hanuman" %}
+{% include shot.html file="shilabalika.webp" class="full" caption="Shilabalika, a celestial maiden" %}
+{% include shot.html file="wall.webp" class="full" caption="Rows of figures along the wall" %}
+{% include shot.html file="hanuman.webp" class="full" caption="Hanuman" %}
 </div>
 
 ### Food

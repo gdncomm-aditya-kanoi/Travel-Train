@@ -156,8 +156,8 @@ Chikmagalur is Karnataka's coffee country: hills the colour of freshly cut grass
 <div class="callout"><strong>The short version.</strong> Train from Bengaluru to Kadur, two nights at Manu Homestay, Mullayangiri and Hirekolale Lake on Day 1, Z Point and Hebbe Falls on Day 2, and Jhari Falls and Baba Budan Giri on Day 3 before the train home.</div>
 
 <div class="shots">
-{% include shot.html file="photo-01.jpg" class="full" caption="Western Ghats, monsoon" %}
-{% include shot.html file="photo-14.jpg" class="full" caption="Green ridges after the rain" %}
+{% include shot.html file="photo-01.webp" class="full" caption="Western Ghats, monsoon" %}
+{% include shot.html file="photo-14.webp" class="full" caption="Green ridges after the rain" %}
 </div>
 
 ### Getting there
@@ -165,7 +165,7 @@ Chikmagalur is Karnataka's coffee country: hills the colour of freshly cut grass
 I took the train from Bengaluru to Kadur and a bus on to Chikmagalur (₹45 each). Each train ticket was about ₹330 for two of us, and I had to cancel and rebook twice, so the tickets are not as clean as they look. The BMTC bus, a coffee at the station and the AC waiting room added a little more. From Kadur the bus took us the rest of the way. The tourist guide below shows how the roads and towns connect.
 
 <div class="shots">
-{% include shot.html file="tourist-guide.jpg" class="map" caption="Chikmagalur tourist guide, from Panduranga Coffee Works" %}
+{% include shot.html file="tourist-guide.webp" class="map" caption="Chikmagalur tourist guide, from Panduranga Coffee Works" %}
 </div>
 
 ### Where to stay
@@ -173,9 +173,9 @@ I took the train from Bengaluru to Kadur and a bus on to Chikmagalur (₹45 each
 Manu Homestay, ₹3,600 for two of us for 2 nights. The street dog Chimpu kept us company.
 
 <div class="shots">
-{% include shot.html file="photo-02.jpg" class="full" caption="Life lately, at the homestay" %}
-{% include shot.html file="photo-05.jpg" class="full" caption="Tea and snacks in the courtyard" %}
-{% include shot.html file="photo-06.jpg" class="full" caption="Chimpu the dog" %}
+{% include shot.html file="photo-02.webp" class="full" caption="Life lately, at the homestay" %}
+{% include shot.html file="photo-05.webp" class="full" caption="Tea and snacks in the courtyard" %}
+{% include shot.html file="photo-06.webp" class="full" caption="Chimpu the dog" %}
 </div>
 
 ### Getting around
@@ -187,10 +187,10 @@ Rent a bike. Royal Brothers cost about ₹1,390 for the trip (we also lost a sma
 Mullayangiri is the tallest peak in Karnataka and the main reason to come. There is a temple and a hill-top cave at the top. Maggi and coffee at the top cost ₹130 for two. After that go to Hirekolale Lake, about 9 km out, with hills and coffee estates around it, then a coffee stop and Mahatma Gandhi Park (₹80 for two), which has a hill view, a toy train and a musical fountain.
 
 <div class="shots">
-{% include shot.html file="photo-03.jpg" class="full" caption="The green ridge" %}
-{% include shot.html file="photo-04.jpg" class="full" caption="Pahado ke piche wali duniya" %}
-{% include shot.html file="photo-10.jpg" class="full" caption="Corn, with a view" %}
-{% include shot.html file="photo-16.jpg" class="full" caption="Ducks by the pond" %}
+{% include shot.html file="photo-03.webp" class="full" caption="The green ridge" %}
+{% include shot.html file="photo-04.webp" class="full" caption="Pahado ke piche wali duniya" %}
+{% include shot.html file="photo-10.webp" class="full" caption="Corn, with a view" %}
+{% include shot.html file="photo-16.webp" class="full" caption="Ducks by the pond" %}
 </div>
 
 ### Day 2: Z Point, Botanical Park and Hebbe Falls
@@ -198,10 +198,10 @@ Mullayangiri is the tallest peak in Karnataka and the main reason to come. There
 Go up to Kemmangundi for Z Point (entry ₹50 and ₹160 security for the group) and the Sri Krishna Rajendra Botanical Park, which has a rose garden. Then take the jeep to Hebbe Falls (₹1,000 for two, security ₹20) and walk the rest of the way. We stopped for bhajji, coffee and a bathroom on the way, and ended the day with dinner.
 
 <div class="shots">
-{% include shot.html file="photo-08.jpg" class="full" caption="A waterfall in the monsoon" %}
-{% include shot.html file="photo-09.jpg" class="full" caption="At the falls" %}
-{% include shot.html file="photo-13.jpg" class="full" caption="A waterfall selfie" %}
-{% include shot.html file="photo-12.jpg" class="full" caption="A monkey on the car roof" %}
+{% include shot.html file="photo-08.webp" class="full" caption="A waterfall in the monsoon" %}
+{% include shot.html file="photo-09.webp" class="full" caption="At the falls" %}
+{% include shot.html file="photo-13.webp" class="full" caption="A waterfall selfie" %}
+{% include shot.html file="photo-12.webp" class="full" caption="A monkey on the car roof" %}
 </div>
 
 ### Day 3: Jhari Falls, Baba Budan Giri and the temple
@@ -209,11 +209,11 @@ Go up to Kemmangundi for Z Point (entry ₹50 and ₹160 security for the group)
 Take the jeep to Jhari Falls (₹330 for two). Baba Budan Giri and the Shri Deviramma Bettada Temple are on the same stretch of hills. We had a bread omelette for breakfast and Maggi and coffee, corn, Boost and bhel on the way, and then a bus to Kadur, dinner and chai at the station before the train home to Bengaluru. The auto from the station to my place cost ₹50.
 
 <div class="shots">
-{% include shot.html file="photo-11.jpg" class="full" caption="Peace and quiet, at the temple" %}
-{% include shot.html file="photo-15.jpg" class="full" caption="September so far" %}
-{% include shot.html file="photo-17.jpg" class="full" caption="Sunset over the water" %}
-{% include shot.html file="photo-18.jpg" class="full" caption="Shadows on a night road" %}
-{% include shot.html file="photo-19.jpg" class="full" caption="A campfire to end the night" %}
+{% include shot.html file="photo-11.webp" class="full" caption="Peace and quiet, at the temple" %}
+{% include shot.html file="photo-15.webp" class="full" caption="September so far" %}
+{% include shot.html file="photo-17.webp" class="full" caption="Sunset over the water" %}
+{% include shot.html file="photo-18.webp" class="full" caption="Shadows on a night road" %}
+{% include shot.html file="photo-19.webp" class="full" caption="A campfire to end the night" %}
 </div>
 
 ### Prices I paid

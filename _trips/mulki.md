@@ -143,9 +143,9 @@ Mulki sits between the two cities: Mangalore is to the south and Udupi to the no
 We took a night train from Bengaluru on 6 March and reached Mulki by the morning of 7 March. The sleeper ticket was ₹1,644.95 for the five of us, about ₹329 each. The station sign is the first thing you see, and the beach is a short way from there.
 
 <div class="shots stories">
-{% include shot.html file="train.jpg" class="full" caption="The night train" %}
-{% include shot.html file="mulki-station.jpg" class="full" caption="Mulki, the place where surfing started in India" %}
-{% include shot.html file="slow-morning.jpg" class="full" caption="Slow morning on the deck" %}
+{% include shot.html file="train.webp" class="full" caption="The night train" %}
+{% include shot.html file="mulki-station.webp" class="full" caption="Mulki, the place where surfing started in India" %}
+{% include shot.html file="slow-morning.webp" class="full" caption="Slow morning on the deck" %}
 </div>
 
 ### Where to stay and what it costs
@@ -153,9 +153,9 @@ We took a night train from Bengaluru on 6 March and reached Mulki by the morning
 We stayed with the surf school. The stay and surfing package (3 days of beginner lessons plus an A/C dorm) is **₹6,100 per person**, the final amount we paid. Booking online on Ticketshifu only took an advance of ₹1,500 each (₹7,500 for our 5 tickets, with booking fees), and the rest was paid at the school. The stay sits by the backwaters, with a riverside deck for slow mornings, tents and hammocks for the evenings, and a couple of cats around. I did not note the exact name or address of the hostel, so check the school's Instagram, @mulki.in, for the latest.
 
 <div class="shots stories">
-{% include shot.html file="cat.jpg" class="full" caption="Bagad Billa, the resident cat" %}
-{% include shot.html file="sunset-camp.jpg" class="full" caption="Sunsets here, by the tents" %}
-{% include shot.html file="sunrise-kayak.jpg" class="full" caption="Sunrise kayaking and a starry sky" %}
+{% include shot.html file="cat.webp" class="full" caption="Bagad Billa, the resident cat" %}
+{% include shot.html file="sunset-camp.webp" class="full" caption="Sunsets here, by the tents" %}
+{% include shot.html file="sunrise-kayak.webp" class="full" caption="Sunrise kayaking and a starry sky" %}
 </div>
 
 ### The surfing
@@ -163,9 +163,9 @@ We stayed with the surf school. The stay and surfing package (3 days of beginner
 Three sessions over the trip. We arrive on the morning of Day 1 and go to Mangalore, so we miss the first session; that is why Day 2 has two sessions back to back. The last session is on Day 3 before checkout. The board is provided by the surf school.
 
 <div class="shots stories">
-{% include shot.html file="first-wave.jpg" class="full" caption="Two of us with boards on the beach" %}
-{% include shot.html file="paddle-pop.jpg" class="full" caption="Paddle, pop up, small waves" %}
-{% include shot.html file="ice-bath.jpg" class="full" caption="The ice bath after the session" %}
+{% include shot.html file="first-wave.webp" class="full" caption="Two of us with boards on the beach" %}
+{% include shot.html file="paddle-pop.webp" class="full" caption="Paddle, pop up, small waves" %}
+{% include shot.html file="ice-bath.webp" class="full" caption="The ice bath after the session" %}
 </div>
 
 After the session, breakfast was a bread omelette and filter coffee, and then an ice bath in a big tub (they forced me to jump in first).
@@ -190,8 +190,8 @@ The surf school provides the board. You bring the rest. This is my list, and wha
 - A cap, toothbrush and toothpaste, skincare, and some emergency tablets
 
 <div class="shots stories">
-{% include shot.html file="essentials.jpg" class="full" caption="Surfing essentials" %}
-{% include shot.html file="life-is-better.jpg" class="full" caption="Life is better when you surf" %}
+{% include shot.html file="essentials.webp" class="full" caption="Surfing essentials" %}
+{% include shot.html file="life-is-better.webp" class="full" caption="Life is better when you surf" %}
 </div>
 
 ### Surf school links

@@ -148,16 +148,16 @@ For the 2-day version, stay at **Zostel Agra** ([open it in Google Maps](https:/
 **Day 1: Taj Mahal and Agra Fort.** This is the day I actually did. We reached Agra at 09:10 and had aloo paratha (₹70 each) with tea. Then the Taj Mahal: ₹50 for the outer ticket and ₹200 more to go inside the main mausoleum, plus ₹10 for a footwear bag. Baggage keeping was free. After the Taj we went to Agra Fort (₹50). Lunch was chole bhature and noodles, and in the evening we took the train back to Delhi.
 
 <div class="shots">
-{% include shot.html file="taj-arches.jpg" class="full" caption="The Taj Mahal, from the foot of the white marble" %}
-{% include shot.html file="taj-gate.jpg" class="full" caption="The Great Gate, the red entrance to the Taj" %}
-{% include shot.html file="taj-tree.jpg" class="full" caption="The Taj Mahal and a minaret behind the trees" %}
-{% include shot.html file="taj-minarets.jpg" class="full" caption="Minarets and the dome" %}
+{% include shot.html file="taj-arches.webp" class="full" caption="The Taj Mahal, from the foot of the white marble" %}
+{% include shot.html file="taj-gate.webp" class="full" caption="The Great Gate, the red entrance to the Taj" %}
+{% include shot.html file="taj-tree.webp" class="full" caption="The Taj Mahal and a minaret behind the trees" %}
+{% include shot.html file="taj-minarets.webp" class="full" caption="Minarets and the dome" %}
 </div>
 
 <div class="shots">
-{% include shot.html file="fort-wall.jpg" class="full" caption="The red sandstone walls of Agra Fort" %}
-{% include shot.html file="diwan-e-aam.jpg" class="full" caption="Diwan-e-Aam, the hall of public audience in the Fort" %}
-{% include shot.html file="fort-view.jpg" class="full" caption="The Taj in the distance from the Fort, on the bank of the Yamuna" %}
+{% include shot.html file="fort-wall.webp" class="full" caption="The red sandstone walls of Agra Fort" %}
+{% include shot.html file="diwan-e-aam.webp" class="full" caption="Diwan-e-Aam, the hall of public audience in the Fort" %}
+{% include shot.html file="fort-view.webp" class="full" caption="The Taj in the distance from the Fort, on the bank of the Yamuna" %}
 </div>
 
 **Day 2: Mehtab Bagh, the tombs and Fatehpur Sikri (plan).** I have not done this day, but it is what I would do next time. Start at Itimad-ud-Daulah and Akbar's Tomb in the morning. Go to Fatehpur Sikri, about 40 km away, in the afternoon. End at Mehtab Bagh, the garden across the river, to see the Taj at sunset. Check the timings before you go.
@@ -167,7 +167,7 @@ For the 2-day version, stay at **Zostel Agra** ([open it in Google Maps](https:/
 Aloo paratha with tea for breakfast, then chole bhature and noodles for lunch: simple, cheap, and enough to keep you walking. A paratha was ₹70.
 
 <div class="shots">
-{% include shot.html file="cafe.jpg" class="full" caption="Old England Cafe, Agra" %}
+{% include shot.html file="cafe.webp" class="full" caption="Old England Cafe, Agra" %}
 </div>
 
 ### Timings and what to know

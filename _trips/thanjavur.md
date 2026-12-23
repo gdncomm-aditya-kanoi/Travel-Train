@@ -149,8 +149,8 @@ Thanjavur (Tanjore to most of us) is where the Cholas put their best stone work,
 <div class="callout"><strong>The short version.</strong> Overnight train in, a guest house, the Big Temple, the palace and the Kallanai dam on Day 1, a rented bike on Day 2 for Kumbakonam and Gangaikonda Cholapuram, then a night bus home.</div>
 
 <div class="shots">
-{% include shot.html file="slide-intro.jpg" class="slide" caption="Postcards from Tanjore" %}
-{% include shot.html file="slide-peruvudaiyar.jpg" class="slide" caption="Peruvudaiyar Kovil at night" %}
+{% include shot.html file="slide-intro.webp" class="slide" caption="Postcards from Tanjore" %}
+{% include shot.html file="slide-peruvudaiyar.webp" class="slide" caption="Peruvudaiyar Kovil at night" %}
 </div>
 
 ### Getting there
@@ -184,8 +184,8 @@ Then go out to **Kallanai (the Grand Anicut)**, about 48 km by road from the cit
 Save the night for the Big Temple again. Lit up, it is a different place.
 
 <div class="shots">
-{% include shot.html file="slide-shiva.jpg" class="slide" caption="The sitting Shiva" %}
-{% include shot.html file="slide-flowers.jpg" class="slide" caption="Flowers over water" %}
+{% include shot.html file="slide-shiva.webp" class="slide" caption="The sitting Shiva" %}
+{% include shot.html file="slide-flowers.webp" class="slide" caption="Flowers over water" %}
 </div>
 
 ### The dancing dolls
@@ -193,12 +193,12 @@ Save the night for the Big Temple again. Lit up, it is a different place.
 Thanjavur is famous for its dancing dolls, clay figures that nod and sway on a round base, and for its gold-leaf paintings. I bought a doll and a fridge magnet (₹650 for both) at one of the shops near the palace. Look around before you buy, since the prices and the quality swing a lot.
 
 <div class="shots">
-{% include shot.html file="slide-palace.jpg" class="slide" caption="The Maratha palace" %}
-{% include shot.html file="slide-dolls.jpg" class="slide" caption="Tanjore dancing dolls" %}
+{% include shot.html file="slide-palace.webp" class="slide" caption="The Maratha palace" %}
+{% include shot.html file="slide-dolls.webp" class="slide" caption="Tanjore dancing dolls" %}
 </div>
 
 <div class="shots">
-{% include shot.html file="slide-kallanai.jpg" class="slide" caption="Kallanai dam, the Grand Anicut" %}
+{% include shot.html file="slide-kallanai.webp" class="slide" caption="Kallanai dam, the Grand Anicut" %}
 </div>
 
 ### Day 2: Kumbakonam and Gangaikonda Cholapuram
@@ -211,12 +211,12 @@ Pick up the bike early, since this is a long ride. I did Kumbakonam first and Ch
 Bring water and snacks, keep the petrol in mind (I filled up twice), and give yourself time for the ride back.
 
 <div class="shots">
-{% include shot.html file="slide-kumbakonam.jpg" class="slide" caption="The alone god, Kumbakonam" %}
-{% include shot.html file="slide-cholapuram.jpg" class="slide" caption="Gangaikonda Cholapuram" %}
+{% include shot.html file="slide-kumbakonam.webp" class="slide" caption="The alone god, Kumbakonam" %}
+{% include shot.html file="slide-cholapuram.webp" class="slide" caption="Gangaikonda Cholapuram" %}
 </div>
 
 <div class="shots">
-{% include shot.html file="slide-mural.jpg" class="slide" caption="Carved wall at Gangaikonda Cholapuram" %}
+{% include shot.html file="slide-mural.webp" class="slide" caption="Carved wall at Gangaikonda Cholapuram" %}
 </div>
 
 ### Food

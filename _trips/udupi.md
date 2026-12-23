@@ -114,8 +114,8 @@ This is **Day 2 of the [Mulki trip]({{ '/trips/mulki/' | relative_url }})**. We 
 Udupi is called the Mathura of South India. It is a drive up the coast from Mulki, and we went after the two morning surf sessions, once we had got ready and eaten. Plan for the afternoon and evening, not the whole day.
 
 <div class="shots stories">
-{% include shot.html file="gate.jpg" class="full" caption="The Udupi entry gate" %}
-{% include shot.html file="tired.jpg" class="full" caption="Me, tired and dehydrated" %}
+{% include shot.html file="gate.webp" class="full" caption="The Udupi entry gate" %}
+{% include shot.html file="tired.webp" class="full" caption="Me, tired and dehydrated" %}
 </div>
 
 ### The Krishna Matha and the old streets
@@ -123,9 +123,9 @@ Udupi is called the Mathura of South India. It is a drive up the coast from Mulk
 The Udupi Shri Krishna Temple is the centre of the town. The lanes around it have Tulunadu-style wooden architecture, pottery shops and flower vendors, and a temple chariot parked in the street.
 
 <div class="shots stories">
-{% include shot.html file="krishna-matha.jpg" class="full" caption="Sri Krishna Matha" %}
-{% include shot.html file="chariot.jpg" class="full" caption="The temple chariot" %}
-{% include shot.html file="tulunadu.jpg" class="full" caption="Tulunadu architecture" %}
+{% include shot.html file="krishna-matha.webp" class="full" caption="Sri Krishna Matha" %}
+{% include shot.html file="chariot.webp" class="full" caption="The temple chariot" %}
+{% include shot.html file="tulunadu.webp" class="full" caption="Tulunadu architecture" %}
 </div>
 
 ### Food
@@ -133,8 +133,8 @@ The Udupi Shri Krishna Temple is the centre of the town. The lanes around it hav
 Fisherman's Bay for lunch. Between the sights we stopped for pani puri on the street.
 
 <div class="shots stories">
-{% include shot.html file="pani-puri.jpg" class="full" caption="Pani puri" %}
-{% include shot.html file="flowers.jpg" class="full" caption="A local flower vendor" %}
+{% include shot.html file="pani-puri.webp" class="full" caption="Pani puri" %}
+{% include shot.html file="flowers.webp" class="full" caption="A local flower vendor" %}
 </div>
 
 ### Malpe Beach and the sea walk
@@ -142,7 +142,7 @@ Fisherman's Bay for lunch. Between the sights we stopped for pani puri on the st
 Malpe is the evening stop: the beach, the sea walk and the sunset.
 
 <div class="shots">
-{% include shot.html file="malpe.jpg" class="full" caption="Malpe Beach" %}
+{% include shot.html file="malpe.webp" class="full" caption="Malpe Beach" %}
 </div>
 
 ### St Mary's Island
@@ -150,7 +150,7 @@ Malpe is the evening stop: the beach, the sea walk and the sunset.
 St Mary's Island is reached by ferry from Malpe. It is known for its columns of dark volcanic rock along the shore (from reading around, so check it locally). In my notes it is a morning trip, which does not fit Day 2 when the mornings are for surfing, so I treat it as the extra: if you want it, take the first surf slot, reach Malpe by lunch and ask at the jetty for the last ferry. Otherwise keep it for another visit.
 
 <div class="shots">
-{% include shot.html file="st-marys.jpg" class="full" caption="St Mary's Island" %}
+{% include shot.html file="st-marys.webp" class="full" caption="St Mary's Island" %}
 </div>
 
 ### The rest of the shortlist

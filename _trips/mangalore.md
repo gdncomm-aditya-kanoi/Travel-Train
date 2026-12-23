@@ -115,7 +115,7 @@ This is **Day 1 of the [Mulki trip]({{ '/trips/mulki/' | relative_url }})**. We 
 We reached Mulki by the morning of 7 March, freshened up and had brunch at the stay. From there we took the bus to Mangalore and rented a bike in the city, so we could cover several places in one day. We kept it until the last evening of the trip, when we returned it before the train home (Day 3). You need a driving licence for it, so keep it in your bag.
 
 <div class="shots stories">
-{% include shot.html file="route.jpg" class="full" caption="The route: Suratkal, Mangalore, Mulki, Udupi" %}
+{% include shot.html file="route.webp" class="full" caption="The route: Suratkal, Mangalore, Mulki, Udupi" %}
 </div>
 
 ### The day
@@ -123,24 +123,24 @@ We reached Mulki by the morning of 7 March, freshened up and had brunch at the s
 **Morning: Suratkal Beach.** It is on the way into the city, so we stopped here first. The lighthouse nearby is worth a look, especially in the evening light.
 
 <div class="shots stories">
-{% include shot.html file="lighthouse.jpg" class="full" caption="The lighthouse" %}
-{% include shot.html file="lighthouse-night.jpg" class="full" caption="The lighthouse at night" %}
+{% include shot.html file="lighthouse.webp" class="full" caption="The lighthouse" %}
+{% include shot.html file="lighthouse-night.webp" class="full" caption="The lighthouse at night" %}
 </div>
 
 **Afternoon: St Aloysius Chapel.** The inside of the chapel is covered in paintings from the floor to the ceiling, so go inside.
 
 <div class="shots stories">
-{% include shot.html file="aloysius.jpg" class="full" caption="St Aloysius Chapel" %}
+{% include shot.html file="aloysius.webp" class="full" caption="St Aloysius Chapel" %}
 </div>
 
 **Evening: Tannirbhavi Beach and the Kudroli Gokarnath Temple.** Tannirbhavi is the evening beach, and then Natural ice cream. The Kudroli Gokarnath Temple is the one to see lit up, for its golden view.
 
 <div class="shots">
-{% include shot.html file="tannirbhavi.jpg" class="full" caption="Near the entrance of Tannirbhavi Beach" %}
+{% include shot.html file="tannirbhavi.webp" class="full" caption="Near the entrance of Tannirbhavi Beach" %}
 </div>
 
 <div class="shots stories">
-{% include shot.html file="kudroli.jpg" class="full" caption="Kudroli Gokarnath Temple, lit up at night" %}
+{% include shot.html file="kudroli.webp" class="full" caption="Kudroli Gokarnath Temple, lit up at night" %}
 </div>
 
 ### Food
@@ -148,7 +148,7 @@ We reached Mulki by the morning of 7 March, freshened up and had brunch at the s
 Giri Manji for breakfast or lunch, depending on timings, then Pabba's ice cream and Natural Sundae in the evening. For dinner we went to Vanas for seafood, then took the bus back to Mulki.
 
 <div class="shots stories">
-{% include shot.html file="vanas.jpg" class="full" caption="Seafood at Vanas" %}
+{% include shot.html file="vanas.webp" class="full" caption="Seafood at Vanas" %}
 </div>
 
 ### The map
