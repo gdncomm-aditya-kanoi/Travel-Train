@@ -7,7 +7,7 @@ summary: "A guide to Delhi from my five days there: what to see area by area, wh
 month: "October 2025"
 days_count: 5
 best_season: "Oct – Mar"
-cost_note: "per person, with flights both ways from Bengaluru (food, Metro and shopping not noted)"
+cost_note: "per person, with flights both ways from Bengaluru (food and Metro not noted)"
 stay_short: "Zostel Delhi, Paharganj"
 
 cover: /assets/images/delhi/cover.jpg
@@ -41,9 +41,12 @@ expenses:                   # rupees, per person
     note: "Bus stand to the hostel ₹177, CP to the hostel ₹98, hostel to Red Fort ₹49, hostel to CP ₹25, car to Hindon airport ₹124"
     amount: 473
   - category: Entry tickets
-    note: "About, at the online prices for Indians: Jantar Mantar ₹20, Red Fort ₹35, Humayun's Tomb ₹35, Sunder Nursery ₹50, Qutub Minar ₹35, the park at Qutub Cafe ₹50, National Gallery of Modern Art ₹20, National Museum ₹20, Rashtrapati Bhavan ₹50"
-    amount: 315
-  - category: Food, Metro and shopping
+    note: "About, at the online prices for Indians: Jantar Mantar ₹20, Red Fort ₹35, Humayun's Tomb ₹35, Sunder Nursery ₹50, Qutub Minar ₹35, the park at Qutub Cafe ₹50, National Gallery of Modern Art ₹20, National Museum ₹20, Rashtrapati Bhavan ₹50, Dilli Haat ₹30"
+    amount: 345
+  - category: Shopping
+    note: "A tea pot set from Dilli Haat"
+    amount: 300
+  - category: Food and Metro
     note: "I did not note these, so this is left blank"
     amount: 0
 
@@ -55,6 +58,7 @@ things_to_do:
   - "Sit by the water at Bangla Sahib after dark"
   - "Eat chole bhature in the National Museum canteen"
   - "See the Red Fort inside by day, and its lit walls from outside at night"
+  - "Shop at Dilli Haat after Qutub Minar"
 things_to_skip:
   - "The food at Qutub Cafe: poor quality and a high price. Go only for the view"
   - "Mondays for Red Fort and the museums: they are closed"
@@ -175,8 +179,8 @@ days:
         note: "Go late at night, when the road is empty"
         lat: 28.6129
         lng: 77.2295
-  - title: "Qutub Minar and Mehrauli"
-    route: "https://www.google.com/maps/dir/?api=1&origin=28.5244,77.1855&destination=28.5205,77.1870&travelmode=driving"
+  - title: "Qutub Minar, Mehrauli and Dilli Haat"
+    route: "https://www.google.com/maps/dir/?api=1&origin=28.5244,77.1855&destination=28.5733,77.2072&waypoints=28.5205,77.1870&travelmode=driving"
     stops:
       - name: "Qutub Minar"
         type: palace
@@ -188,6 +192,11 @@ days:
         note: "Qutub Cafe is here. We paid ₹50 each to enter"
         lat: 28.5205
         lng: 77.1870
+      - name: "Dilli Haat, INA"
+        type: town
+        note: "Craft market, ₹30 to enter. Good for shopping after Qutub Minar"
+        lat: 28.5733
+        lng: 77.2072
   - title: "Museums and Rashtrapati Bhavan"
     route: "https://www.google.com/maps/dir/?api=1&origin=28.6096,77.2342&destination=28.6143,77.1996&waypoints=28.6119,77.2196&travelmode=driving"
     stops:
@@ -227,10 +236,15 @@ days:
 credits_note: "Most photos on this page are mine. The ones listed here are from Wikimedia Commons, cropped and resized; tap a name for the original."
 credits:
   - title: "Lotus Temple"
-    author: "V N GUPTA"
-    license: "CC BY-SA 4.0"
-    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-    source: "https://commons.wikimedia.org/wiki/File:Bahai_Lotus_Temple.jpg"
+    author: "Vandelizer"
+    license: "CC BY 2.0"
+    license_url: "https://creativecommons.org/licenses/by/2.0"
+    source: "https://commons.wikimedia.org/wiki/File:LotusDelhi.jpg"
+  - title: "Delhi Metro"
+    author: "WillaMissionary"
+    license: "CC0"
+    license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    source: "https://commons.wikimedia.org/wiki/File:DelhiMetroVioletLine.JPG"
   - title: "Akshardham Temple"
     author: "BAPS Swaminarayan Sanstha"
     license: "CC BY-SA 3.0"
@@ -251,31 +265,6 @@ credits:
     license: "CC BY-SA 3.0"
     license_url: "https://creativecommons.org/licenses/by-sa/3.0"
     source: "https://commons.wikimedia.org/wiki/File:Purana_Qila,_Delhi_-_Entrance_gate.jpg"
-  - title: "Dilli Haat"
-    author: "Pallav.journo"
-    license: "CC BY-SA 4.0"
-    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-    source: "https://commons.wikimedia.org/wiki/File:Dilli_Haat_Bangles_Shop.jpg"
-  - title: "Chandni Chowk"
-    author: "Juan Antonio Segal from Madrid, Spain"
-    license: "CC BY 2.0"
-    license_url: "https://creativecommons.org/licenses/by/2.0"
-    source: "https://commons.wikimedia.org/wiki/File:Chandni_Chowk._Delhi,_India_(23129638199).jpg"
-  - title: "Momos"
-    author: "Tulsi Bhagat"
-    license: "CC BY-SA 4.0"
-    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-    source: "https://commons.wikimedia.org/wiki/File:A_plate_of_Momos_with_pickle_in_Kathmandu_20220223.jpg"
-  - title: "Lassi"
-    author: "ウィ貴公子"
-    license: "CC BY-SA 4.0"
-    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-    source: "https://commons.wikimedia.org/wiki/File:202404151531_IMG_1791.jpg"
-  - title: "Delhi Metro"
-    author: "Celestinesucess"
-    license: "CC BY-SA 4.0"
-    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
-    source: "https://commons.wikimedia.org/wiki/File:Delhi_Metro_Station_(P1140768).jpg"
 ---
 
 Delhi has a lot in it: forts, tombs, museums, markets and very good food, spread over a big city. The easy way to see it is one area at a time. This page is how I travelled it, on a backpacker budget from a hostel in Paharganj, with prices, food and the things I would skip. The [day-wise plan with maps](#day-planner) is further down.
@@ -321,6 +310,10 @@ Delhi is the easy starting point for the mountains. The overnight buses use **IS
 
 I stayed at **Zostel Delhi**, 5 Arakashan Road, Paharganj, near New Delhi railway station. A bed in a 6-bed dorm for 5 nights was ₹5,034.40 with GST, about ₹1,007 a night. You pay at the hostel. Check-in is from 1 PM, so if you arrive on a morning bus or train, ask them about your bags. Paharganj works well as a base: CP and the Red Fort are both a short auto ride away.
 
+<div class="shots one">
+{% include shot.html file="zostel-wall.webp" class="full" caption="The wall at Zostel Delhi" %}
+</div>
+
 ### Getting around, and what to pay
 
 **Autos** should cost ₹30 for the first 1.5 km and ₹11 for each km after that, with 25% more from 11 PM to 5 AM ([fare chart](https://www.technospot.in/new-auto-rickshaw-fare-chart-details-in-delhi/)). Many drivers will not use the meter, so check the price on Uber, Ola or Rapido first and agree on the fare before you sit.
@@ -340,7 +333,10 @@ The last column is my own estimate from the meter rate and the rough distance. A
 - **Metro:** ₹11 to ₹64, by distance, and the quickest way across the city ([fares](https://metrodelhi.org/metro-fares/)). A smart card saves you 10%.
 - **City buses:** ₹5 to ₹15 without AC and ₹10 to ₹25 with AC ([bus guide](https://justdelhi.in/new-delhi-dtc-bus-routes/)).
 
-{% include shot.html file="metro.webp" class="full" caption="The Delhi Metro (photo: Wikimedia Commons)" %}
+<div class="shots">
+{% include shot.html file="metro-train.webp" class="full" caption="A Violet Line train (photo: Wikimedia Commons)" %}
+{% include shot.html file="metro-platform.webp" class="full" caption="A Delhi Metro platform, late evening" %}
+</div>
 
 ### Connaught Place, Jantar Mantar and Bangla Sahib
 
@@ -368,7 +364,18 @@ This part of the city is easy to do on foot, and it still works on a rainy day, 
 <div class="shots stories">
 {% include shot.html file="agrasen.webp" class="full" caption="On the steps of Agrasen ki Baoli" %}
 {% include shot.html file="cp-night.webp" class="full" caption="Connaught Place after the rain" %}
+{% include shot.html file="janpath-books.webp" class="full" caption="Books for sale on the street at Janpath" %}
 {% include shot.html file="bangla-sahib.webp" class="full" caption="Gurudwara Bangla Sahib at night" %}
+{% include shot.html file="bangla-arches.webp" class="full" caption="Bangla Sahib through the arches" %}
+{% include shot.html file="bangla-gate.webp" class="full" caption="The gate of Bangla Sahib" %}
+</div>
+
+For a break, have chai in a clay cup near Janpath. We also went to **Chili&#39;s** in CP, to try the cheese pull.
+
+<div class="shots stories">
+{% include shot.html file="chai-kulhad.webp" class="full" caption="Chai in a clay cup, near Janpath" %}
+{% include shot.html file="chilis-room.webp" class="full" caption="Inside Chili&#39;s, Connaught Place" %}
+{% include shot.html file="chilis-cheese.webp" class="full" caption="The cheese pull" %}
 </div>
 
 ### Red Fort and Chandni Chowk
@@ -382,12 +389,15 @@ You walk into the **Red Fort** through Chatta Chowk, a covered bazaar, and the p
 {% include shot.html file="diwan-i-khas.webp" class="full" caption="Diwan-i-Khas and the pigeons" %}
 {% include shot.html file="rang-mahal.webp" class="full" caption="The gardens inside" %}
 {% include shot.html file="red-fort-night.webp" class="full" caption="The Red Fort at night" %}
+{% include shot.html file="red-fort-hall.webp" class="full" caption="Carved marble in the palaces" %}
+{% include shot.html file="red-fort-arches.webp" class="full" caption="The garden through the arches" %}
+{% include shot.html file="red-fort-postcard.webp" class="full" caption="The postcard and the real one" %}
 </div>
 
 <div class="shots stories">
-{% include shot.html file="chandni-chowk.webp" class="full" caption="Chandni Chowk (photo: Wikimedia Commons)" %}
-{% include shot.html file="momos.webp" class="full" caption="Momos, for the idea (photo: Wikimedia Commons)" %}
-{% include shot.html file="lassi.webp" class="full" caption="Lassi, for the idea (photo: Wikimedia Commons)" %}
+{% include shot.html file="chandni-lights.webp" class="full" caption="A shop full of lights, Chandni Chowk" %}
+{% include shot.html file="chandni-earrings.webp" class="full" caption="Earrings for ₹30, Chandni Chowk" %}
+{% include shot.html file="red-fort-cafe.webp" class="full" caption="Coffee and cake at a cafe in the Red Fort" %}
 </div>
 
 ### Humayun's Tomb, Sunder Nursery and Sabz Burj
@@ -397,7 +407,13 @@ These three are next to each other, so do them together. **Humayun's Tomb** has 
 <div class="shots stories">
 {% include shot.html file="humayun.webp" class="full" caption="Humayun&#39;s Tomb" %}
 {% include shot.html file="humayun-arch.webp" class="full" caption="Staring into art, under the arch" %}
+{% include shot.html file="humayun-iwan.webp" class="full" caption="The big arch, after the rain" %}
+{% include shot.html file="humayun-jali.webp" class="full" caption="Light through the stone screen" %}
+{% include shot.html file="humayun-postcard.webp" class="full" caption="The postcard and the real one" %}
 {% include shot.html file="humayun-museum.webp" class="full" caption="In the museum" %}
+{% include shot.html file="humayun-mandala.webp" class="full" caption="The tile pattern in the museum" %}
+{% include shot.html file="humayun-lattice.webp" class="full" caption="A carved stone screen" %}
+{% include shot.html file="humayun-screen.webp" class="full" caption="The film on the big curved screen" %}
 </div>
 
 **Sunder Nursery** is the garden next door. Go before sunset for the flowers and stay on, because the small tombs are lit up at night and it gets very quiet. Carnatic Cafe is inside, with podi masala dosa and filter coffee. On the way out, look for **Sabz Burj** opposite Humayun's Tomb, one small tomb with a blue dome in the middle of the traffic.
@@ -415,8 +431,9 @@ These three are next to each other, so do them together. **Humayun's Tomb** has 
 
 Go late. The road was completely empty when we were there, with India Gate lit up at the end of it.
 
-<div class="shots stories">
+<div class="shots">
 {% include shot.html file="india-gate.webp" class="full" caption="India Gate, with the road empty" %}
+{% include shot.html file="kartavya-path.webp" class="full" caption="The water along Kartavya Path" %}
 </div>
 
 ### Qutub Minar and Mehrauli
@@ -430,21 +447,39 @@ Go in the late afternoon. You get the minar in the evening light, and then the l
 {% include shot.html file="qutub-arch.webp" class="full" caption="The big stone arch" %}
 {% include shot.html file="qutub-lit.webp" class="full" caption="When the lights come on" %}
 {% include shot.html file="alai-minar.webp" class="full" caption="Alai Minar, never finished" %}
+{% include shot.html file="qutub-up.webp" class="full" caption="Looking up at the minar" %}
+{% include shot.html file="qutub-gold.webp" class="full" caption="The first lights" %}
+{% include shot.html file="qutub-night.webp" class="full" caption="Qutub Minar after dark" %}
 </div>
 
 **Qutub Cafe** is in a small archaeological park in Mehrauli, and you pay ₹50 each to enter the park first. You get a direct view of Qutub Minar from there, and the view is really nice. The food is not. The momos were poor quality and the price was high, so go for the view and eat somewhere else.
+
+<div class="shots">
+{% include shot.html file="qutub-cafe.webp" class="full" caption="Qutub Cafe at night" %}
+{% include shot.html file="qutub-cafe-momos.webp" class="full" caption="The fried momos at Qutub Cafe" %}
+</div>
+
+**Dilli Haat** at INA is on the way back into the city, and we went there after Qutub Minar to shop. It has crafts and food from different states in one market. Entry was ₹30 per person, and I bought a tea pot set for ₹300.
+
+<div class="shots">
+{% include shot.html file="dilli-haat-stalls.webp" class="full" caption="The stalls at Dilli Haat, INA" %}
+{% include shot.html file="dilli-haat-craft.webp" class="full" caption="Carved stone and small paintings at Dilli Haat" %}
+</div>
 
 ### The two museums
 
 The **National Gallery of Modern Art** is in Jaipur House, near India Gate. The **National Museum** is a short ride away, with the Nataraja, the Buddha gallery and much more. Both are normally ₹20 and both close on Mondays. Eat at the National Museum canteen: the chole bhature is very good.
 
 <div class="shots stories">
+{% include shot.html file="jaipur-house.webp" class="full" caption="Jaipur House, the National Gallery of Modern Art" %}
 {% include shot.html file="ngma-walkway.webp" class="full" caption="A corridor at the National Gallery of Modern Art" %}
 {% include shot.html file="ngma-room.webp" class="full" caption="The screen room" %}
+{% include shot.html file="ngma-gallery.webp" class="full" caption="One of the galleries" %}
 {% include shot.html file="ngma-tree.webp" class="full" caption="The metal banyan on the lawn" %}
 {% include shot.html file="nataraja.webp" class="full" caption="Nataraja at the National Museum" %}
 {% include shot.html file="museum-court.webp" class="full" caption="The round courtyard of the National Museum" %}
 {% include shot.html file="chole-bhature.webp" class="full" caption="Chole bhature in the canteen" %}
+{% include shot.html file="canteen-drink.webp" class="full" caption="A cold drink in the canteen garden" %}
 </div>
 
 ### Inside Rashtrapati Bhavan
@@ -460,6 +495,9 @@ After the tour, stop at **Mitti Cafe** on the campus. It is run by people with d
 {% include shot.html file="jaipur-column.webp" class="full" caption="Looking at the Jaipur Column" %}
 {% include shot.html file="rashtrapati-cannon.webp" class="full" caption="A cannon by the steps" %}
 {% include shot.html file="mitti-cafe.webp" class="full" caption="Mitti Cafe, on the campus" %}
+{% include shot.html file="mitti-samosa.webp" class="full" caption="Samosa and chai at Mitti Cafe" %}
+{% include shot.html file="mitti-cat.webp" class="full" caption="The cat at Mitti Cafe" %}
+{% include shot.html file="cathedral.webp" class="full" caption="The Cathedral Church of the Redemption, close by" %}
 </div>
 
 {% include shot.html file="rashtrapati-ticket.webp" class="map" caption="My ticket: ₹100 for two people (name, booking number and QR code hidden)" %}
@@ -469,12 +507,11 @@ After the tour, stop at **Mitti Cafe** on the campus. It is run by people with d
 I did not get to these, so this is a list to choose from and not my own review. Check the timings before you go. These photos are from Wikimedia Commons.
 
 <div class="shots stories">
-{% include shot.html file="lotus-temple.webp" class="full" caption="Lotus Temple" %}
+{% include shot.html file="lotus-night.webp" class="full" caption="Lotus Temple" %}
 {% include shot.html file="akshardham.webp" class="full" caption="Akshardham Temple" %}
 {% include shot.html file="jama-masjid.webp" class="full" caption="Jama Masjid" %}
 {% include shot.html file="hauz-khas.webp" class="full" caption="Hauz Khas" %}
 {% include shot.html file="purana-qila.webp" class="full" caption="Purana Qila" %}
-{% include shot.html file="dilli-haat.webp" class="full" caption="Bangles at Dilli Haat" %}
 </div>
 
 <div class="table-scroll"><table class="timetable"><thead><tr><th>Place</th><th>Why go</th><th>Good to know</th></tr></thead><tbody>
@@ -484,7 +521,6 @@ I did not get to these, so this is a list to choose from and not my own review. 
 <tr><td>Lodhi Garden</td><td>Old tombs in a green park, good for a morning walk</td><td>Close to Humayun's Tomb and Sunder Nursery</td></tr>
 <tr><td>Hauz Khas</td><td>Ruins by a lake, with cafes around them</td><td>On the way to Qutub Minar</td></tr>
 <tr><td>Purana Qila</td><td>The old fort, with much smaller crowds</td><td>Near India Gate</td></tr>
-<tr><td>Dilli Haat, INA</td><td>Crafts and food from different states in one market</td><td>There is a small entry fee</td></tr>
 </tbody></table></div>
 
 ### Tickets for Indian visitors
@@ -496,6 +532,7 @@ I did not get to these, so this is a list to choose from and not my own review. 
 <tr><td>Humayun's Tomb</td><td>₹35</td><td>₹40</td><td></td></tr>
 <tr><td>Sunder Nursery</td><td>₹50</td><td>₹50</td><td>₹25 for ages 5 to 12</td></tr>
 <tr><td>Qutub Minar</td><td>₹35</td><td>₹50</td><td></td></tr>
+<tr><td>Dilli Haat, INA</td><td></td><td>₹30</td><td>What I paid. Craft market</td></tr>
 <tr><td>National Gallery of Modern Art</td><td>₹20</td><td>₹20</td><td>Closed on Mondays</td></tr>
 <tr><td>National Museum</td><td>₹20</td><td>₹20</td><td>Closed on Mondays</td></tr>
 <tr><td>Rashtrapati Bhavan</td><td>₹50</td><td>Online only</td><td>Book before you go. Under 8 years free</td></tr>
