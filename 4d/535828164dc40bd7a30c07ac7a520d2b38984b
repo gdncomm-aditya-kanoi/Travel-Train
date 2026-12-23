@@ -1,0 +1,21 @@
+_trips/delhi.md
+  s_0ed0e360bbcd8f::t_89b3be389140dc 10,44-49,61,182-183,195-199,313-315,338-339,367,369-378,392-394,398-400,410-412,414-416,434,436,450-452,457-468,474,477,482,498-500,535
+  s_0ed0e360bbcd8f::t_5c9bf29449bd60 239-247,336-337,510
+  s_0ed0e360bbcd8f::t_605985f34b4cbd 316
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "4d535828164dc40bd7a30c07ac7a520d2b38984b",
+  "prompts": {},
+  "sessions": {
+    "s_0ed0e360bbcd8f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5b96e5b9-1d57-41c4-94d9-391a383f6440",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
