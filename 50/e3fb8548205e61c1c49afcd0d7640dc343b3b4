@@ -1,0 +1,29 @@
+mumbai-nashik.html
+  s_0ed0e360bbcd8f::t_4caf91a505092c 1-11
+_data/reel.yml
+  s_0ed0e360bbcd8f::t_4caf91a505092c 5,8,12,16,21
+_data/map_sizes.json
+  s_0ed0e360bbcd8f::t_4caf91a505092c 11-12
+_trips/nashik.md
+  s_0ed0e360bbcd8f::t_ddc438d0d8ed76 1-316
+_trips/mumbai.md
+  s_0ed0e360bbcd8f::t_ddc438d0d8ed76 1-319
+_data/similar.yml
+  s_0ed0e360bbcd8f::t_4caf91a505092c 8,11,17,20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "50e3fb8548205e61c1c49afcd0d7640dc343b3b4",
+  "prompts": {},
+  "sessions": {
+    "s_0ed0e360bbcd8f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5b96e5b9-1d57-41c4-94d9-391a383f6440",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
