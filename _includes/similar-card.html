@@ -1,4 +1,4 @@
-{% assign t = include.trip %}{% assign sum = 0 %}{% for e in t.expenses %}{% assign sum = sum | plus: e.amount %}{% endfor %}{% assign pic = t.card | default: t.cover %}
+{% assign t = include.trip %}{% assign sum = 0 %}{% for e in t.expenses %}{% assign sum = sum | plus: e.amount %}{% endfor %}{% assign pic = t.card | default: t.cover %}{% assign webp = pic | replace: ".jpg", ".webp" %}{% assign hit = site.static_files | where: "path", webp | first %}{% if hit %}{% assign pic = webp %}{% endif %}
 <a class="trip-card" href="{{ t.url | relative_url }}">
   <img class="photo{% if t.cover_portrait %} portrait{% endif %}" src="{{ pic | relative_url }}" alt="" loading="lazy">
   <span class="similar-text"><span class="kicker">{{ t.state }}</span>

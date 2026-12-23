@@ -3,6 +3,7 @@
 {% capture hay %}{{ trip.title }} {{ trip.state }} {{ trip.month }} {{ trip.summary }}{% for d in trip.days %}{% for st in d.stops %} {{ st.name }}{% endfor %}{% endfor %}{% endcapture %}
 <a class="trip-card" href="{{ trip.url | relative_url }}" data-state="{{ trip.state | slugify }}" data-search="{{ hay | strip_newlines | downcase | escape }}">
   {% assign card_img = trip.card | default: trip.cover | default: trip.banner %}
+  {% comment %}The lighter .webp copy beside the photo, when there is one{% endcomment %}{% assign webp = card_img | replace: ".jpg", ".webp" %}{% assign hit = site.static_files | where: "path", webp | first %}{% if hit %}{% assign card_img = webp %}{% endif %}
   {% if card_img and card_img != "" %}
     <img class="photo{% if trip.cover_portrait %} portrait{% endif %}" src="{{ card_img | relative_url }}" alt="" loading="lazy">
   {% else %}
@@ -10,5 +11,5 @@
   {% endif %}
   <span class="kicker">{{ trip.state }}</span>
   <span class="trip-card-title">{{ trip.title }}</span>
-  <span class="meta">{{ trip.days_count }} {% if trip.days_count == 1 %}day{% else %}days{% endif %}{% if total > 0 %} · <span data-inr="{{ total }}">₹{{ total }}</span>{% if trip.cost_note %} {{ trip.cost_note }}{% endif %}{% endif %}{% if trip.month %} · {{ trip.month }}{% endif %}</span>
+  <span class="meta">{{ trip.days_count }} {% if trip.days_count == 1 %}day{% else %}days{% endif %}{% if total > 0 %} · <span data-inr="{{ total }}">₹{{ total }}</span>{% if trip.cost_note %} {{ trip.cost_note }}{% endif %}{% endif %}{% if trip.month and trip.month != "" %} · {{ trip.month }}{% endif %}</span>
 </a>

@@ -112,7 +112,7 @@ layout: default
   <div class="reel-track">
     {% for pass in (1..2) %}{% for f in site.data.reel.frames %}{% assign t = site.trips | where: "slug", f.trip | first %}{% if t %}
     <a class="reel-frame" href="{{ t.url | relative_url }}"{% if pass == 2 %} aria-hidden="true" tabindex="-1"{% endif %}>
-      <img src="{{ '/assets/images/reel/' | append: f.file | relative_url }}" alt="{% if pass == 1 %}{{ f.line }}, {{ t.title }}{% endif %}" width="640" height="800" loading="lazy">
+      {% assign pic = "/assets/images/reel/" | append: f.file %}{% assign webp = pic | replace: ".jpg", ".webp" %}{% assign hit = site.static_files | where: "path", webp | first %}{% if hit %}{% assign pic = webp %}{% endif %}<img src="{{ pic | relative_url }}" alt="{% if pass == 1 %}{{ f.line }}, {{ t.title }}{% endif %}" width="640" height="800" loading="lazy">
       <span class="reel-cap"><span class="reel-trip">{{ t.title }} · {{ t.state }}</span><span class="reel-line">{{ f.line }}</span></span>
     </a>{% endif %}{% endfor %}{% endfor %}
   </div>
