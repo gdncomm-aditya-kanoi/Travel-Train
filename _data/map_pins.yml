@@ -1,0 +1,13 @@
+# Where each trip's pin sits on the /map/ page: latitude, longitude.
+# A trip that is not listed here is pinned at the first stop of its day planner.
+agra: [27.175, 78.042]
+barot: [32.036, 76.846]
+belur: [13.163, 75.860]
+chandratal: [32.478, 77.616]
+chikmagalur: [13.325, 75.774]
+hampta-pass: [32.300, 77.360]
+kudremukh: [13.120, 75.250]
+naggar-jana: [32.115, 77.168]
+nashik: [19.932, 73.531]
+ooty: [11.405, 76.695]
+udupi: [13.341, 74.752]

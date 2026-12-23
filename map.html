@@ -1,52 +1,146 @@
 ---
 layout: default
 title: Map of all trips
-summary: "Every Travel Train journey on one map of India — tap a pin to open the trip, with its costs, day planner and things to do and skip."
+summary: "Every Travel Train journey on one map of India. Tap a pin to open the trip, with its costs, day planner and things to do and skip."
 permalink: /map/
 ---
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<section class="wrap section">
+{% assign trips_sorted = site.trips | sort: "date" | reverse %}
+{% assign states = site.trips | map: "state" | uniq | sort %}
+<section class="wrap section tm">
   <p class="kicker">The whole journal, on one map</p>
   <h1 class="page-title">Every station, pinned.</h1>
-  <p class="lede">{{ site.trips | size }} journeys across India. Tap a pin to open the trip — costs, day planner, what to do and what to skip.</p>
-  <div id="trip-map" role="application" aria-label="Map of all Travel Train trips"></div>
-  <noscript><p>The map needs JavaScript. All journeys are listed on the <a href="{{ '/' | relative_url }}">homepage</a>.</p></noscript>
-  <div class="map-list">
-    {% assign trips_sorted = site.trips | sort: "date" | reverse %}
-    {% for trip in trips_sorted %}
-    <a class="map-chip" href="{{ trip.url | relative_url }}">{{ trip.title }}<span>{{ trip.state }}</span></a>
-    {% endfor %}
+  <p class="lede">{{ site.trips | size }} journeys across {{ states | size }} states and union territories. Tap a pin or a trip to see it, then open the page for costs, day plans and what to skip.</p>
+
+  <div class="tm-views" role="group" aria-label="Zoom to a part of India" hidden>
+    <button type="button" data-view="all" aria-pressed="true">All India</button>
+    <button type="button" data-view="32.24,77.2,0.7" aria-pressed="false">Himachal</button>
+    <button type="button" data-view="27.9,77.6,1.5" aria-pressed="false">Delhi and Agra</button>
+    <button type="button" data-view="19.45,73.2,1.1" aria-pressed="false">Maharashtra</button>
+    <button type="button" data-view="13.9,75.6,2.1" aria-pressed="false">Karnataka</button>
+    <button type="button" data-view="11.1,77.9,2.5" aria-pressed="false">Kerala and Tamil Nadu</button>
   </div>
+
+  <div class="tm-grid">
+    <div class="tm-map">
+      <div id="trip-map" role="region" aria-label="Map of India with a pin for every trip"></div>
+      <p class="tm-key"><span class="tm-sw on"></span>States I have been to <span class="tm-sw"></span>Still to go</p>
+    </div>
+    <div class="tm-list" aria-label="All trips, by state" tabindex="0">
+      {% for s in states %}
+      {% assign in_state = trips_sorted | where: "state", s %}
+      <section>
+        <h2 class="tm-state">{{ s }} <span>{{ in_state | size }}</span></h2>
+        {% for t in in_state %}
+        {% assign sum = 0 %}{% for e in t.expenses %}{% assign sum = sum | plus: e.amount %}{% endfor %}
+        {% assign pic = t.card | default: t.cover %}{% assign webp = pic | replace: ".jpg", ".webp" %}{% assign hit = site.static_files | where: "path", webp | first %}{% if hit %}{% assign pic = webp %}{% endif %}
+        <a class="tm-trip" href="{{ t.url | relative_url }}" data-trip="{{ t.slug }}">
+          <img src="{{ pic | relative_url }}" alt="" width="72" height="54" loading="lazy">
+          <span><strong>{{ t.title }}</strong><small>{{ t.days_count }} {% if t.days_count == 1 %}day{% else %}days{% endif %}{% if sum > 0 %} · <span data-inr="{{ sum }}">₹{{ sum }}</span>{% endif %}{% if t.month and t.month != "" %} · {{ t.month }}{% endif %}</small></span>
+        </a>
+        {% endfor %}
+      </section>
+      {% endfor %}
+    </div>
+  </div>
+  <p class="tm-credit">State boundaries: <a href="https://github.com/datameet/maps/tree/master/States" target="_blank" rel="noopener">DataMeet India community</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, simplified.</p>
 </section>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
 (function () {
+  if (!window.L) return;   // the list still works without the map
   var trips = [
-    {% for trip in site.trips %}
-    {% assign first_stop = nil %}
-    {% for d in trip.days %}{% for st in d.stops %}{% if first_stop == nil and st.lat and st.lng %}{% assign first_stop = st %}{% endif %}{% endfor %}{% endfor %}
-    {% if first_stop %}
-    { title: {{ trip.title | jsonify }}, state: {{ trip.state | jsonify }},
-      url: {{ trip.url | relative_url | jsonify }},
-      days: {{ trip.days_count | jsonify }}, month: {{ trip.month | jsonify }},
-      lat: {{ first_stop.lat }}, lng: {{ first_stop.lng }} },
-    {% endif %}
+    {% for t in trips_sorted %}
+    {% assign pin = site.data.map_pins[t.slug] %}{% assign lat = pin[0] %}{% assign lng = pin[1] %}
+    {% unless pin %}{% for d in t.days %}{% for st in d.stops %}{% if lat == nil and st.lat and st.lng %}{% assign lat = st.lat %}{% assign lng = st.lng %}{% endif %}{% endfor %}{% endfor %}{% endunless %}
+    {% if lat and lng %}{ id: {{ t.slug | jsonify }}, title: {{ t.title | jsonify }}, state: {{ t.state | jsonify }}, lat: {{ lat }}, lng: {{ lng }} },{% endif %}
     {% endfor %}
   ];
-  var map = L.map('trip-map', { scrollWheelZoom: false });
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    maxZoom: 18,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-  }).addTo(map);
-  var bounds = [];
-  trips.forEach(function (t) {
-    var dayLabel = t.days === 1 ? '1 day' : t.days + ' days';
-    var meta = t.state + ' · ' + dayLabel + (t.month ? ' · ' + t.month : '');
-    L.marker([t.lat, t.lng]).addTo(map)
-      .bindPopup('<strong><a href="' + t.url + '">' + t.title + '</a></strong><br>' + meta);
-    bounds.push([t.lat, t.lng]);
+  var been = {};
+  trips.forEach(function (t) { been[t.state] = (been[t.state] || 0) + 1; });
+
+  var css = getComputedStyle(document.documentElement);
+  function c(n) { return css.getPropertyValue(n).trim(); }
+  var INDIA = L.latLngBounds([6.4, 67.6], [37.4, 97.8]);
+  var touch = window.matchMedia("(pointer: coarse)").matches;
+  var map = L.map("trip-map", { scrollWheelZoom: false, zoomSnap: 0.1, zoomDelta: 1, minZoom: 3, maxZoom: 11,
+    maxBounds: INDIA.pad(0.35), dragging: !touch, attributionControl: false });
+  map.fitBounds(INDIA, { padding: [6, 6] });
+  var home = map.getZoom();
+  map.getPane("tooltipPane").style.zIndex = 590;   // trip names sit under the pins
+  // On a phone one finger scrolls the page until you zoom in; then it moves the map.
+  if (touch) map.on("zoomend", function () { map.dragging[map.getZoom() > home + 0.3 ? "enable" : "disable"](); });
+
+  // State names, shown once there is room for them
+  var NAMES = { "Jammu & Kashmir": [33.6, 71.0], "Ladakh": [35.2, 77.2], "Himachal Pradesh": [32.0, 81.6], "Uttar Pradesh": [26.8, 80.9],
+    "Maharashtra": [19.3, 76.3], "Karnataka": [14.9, 71.3], "Kerala": [9.6, 74.6], "Tamil Nadu": [9.9, 81.3], "Rajasthan": [26.6, 73.6],
+    "Gujarat": [22.7, 71.6], "Madhya Pradesh": [23.6, 78.4], "Odisha": [20.4, 84.4], "Andhra Pradesh": [15.0, 82.4], "Telangana": [17.8, 79.0],
+    "West Bengal": [20.9, 89.6], "Assam": [26.4, 92.9], "Arunachal Pradesh": [28.1, 94.6], "Bihar": [25.7, 85.6], "Punjab": [30.9, 75.3], "Uttarakhand": [30.1, 79.2],
+    "Chhattisgarh": [21.4, 82.0], "Jharkhand": [23.5, 85.3] };
+  fetch({{ '/assets/maps/india-states.json' | relative_url | jsonify }}).then(function (r) { return r.json(); }).then(function (geo) {
+    L.geoJSON(geo, {
+      interactive: false,
+      style: function (f) {
+        var on = been[f.properties.name];
+        return { color: on ? c("--paper") : c("--rule"), weight: 1, fillColor: on ? c("--ink") : c("--paper"), fillOpacity: on ? 0.3 : 1 };
+      }
+    }).addTo(map).bringToBack();
+  }).catch(function () {});
+  Object.keys(NAMES).forEach(function (n) {
+    L.marker(NAMES[n], { interactive: false, keyboard: false, icon: L.divIcon({ className: "tm-name" + (been[n] ? " on" : ""), html: "<span>" + n.replace("&", "&amp;") + "</span>", iconSize: [0, 0] }) }).addTo(map);
   });
-  if (bounds.length) { map.fitBounds(bounds, { padding: [30, 30] }); }
-  else { map.setView([21.5, 78.5], 5); }
+
+  function rowFor(id) { return document.querySelector('[data-trip="' + id + '"]'); }
+  function card(t) {
+    var row = rowFor(t.id), el = document.createElement("a");
+    el.className = "tm-pop"; el.href = row.href;
+    el.innerHTML = row.innerHTML;
+    el.querySelector("img").loading = "eager";
+    var go = document.createElement("em"); go.textContent = "Open the trip"; el.appendChild(go);
+    return el;
+  }
+  // Pins that would overlap are drawn as one round badge with a number; tapping it zooms in.
+  var layer = L.layerGroup().addTo(map), shown = {}, drawnAt = null;
+  function draw() {
+    var z = map.getZoom(); if (drawnAt === z) return; drawnAt = z;
+    map.getContainer().classList.toggle("near", z > home + 1.2);   // state names are for the whole-India view
+    layer.clearLayers(); shown = {};
+    var groups = [];
+    trips.forEach(function (t) {
+      var p = map.project([t.lat, t.lng], z);
+      var g = groups.filter(function (g) { return g.p.distanceTo(p) < 27; })[0];
+      if (g) g.list.push(t); else groups.push({ p: p, list: [t] });
+    });
+    groups.forEach(function (g) {
+      var many = g.list.length > 1, names = g.list.map(function (t) { return t.title; }).join(", ");
+      var b = L.latLngBounds(g.list.map(function (t) { return [t.lat, t.lng]; }));
+      var m = L.marker(many ? b.getCenter() : [g.list[0].lat, g.list[0].lng], { title: names, alt: names, riseOnHover: true,
+        icon: many ? L.divIcon({ className: "tm-many", html: "<b>" + g.list.length + "</b>", iconSize: [32, 32] })
+                   : L.divIcon({ className: "tm-pin", html: '<svg viewBox="0 0 24 32" aria-hidden="true"><path d="M12 31C12 31 23 19 23 11.5A11 11 0 0 0 1 11.5C1 19 12 31 12 31Z"/><circle cx="12" cy="11.5" r="4.2"/></svg>', iconSize: [24, 32], iconAnchor: [12, 31], popupAnchor: [0, -28] }) });
+      if (many) m.on("click", function () { map.flyToBounds(b.pad(0.4), { maxZoom: 11, duration: 0.6 }); });
+      else if (z > home + 1.2) m.bindTooltip(g.list[0].title, { permanent: true, direction: "right", offset: [10, -16], className: "tm-tip" });
+      if (!many) m.bindPopup(function () { return card(g.list[0]); }, { minWidth: 210, maxWidth: 210 });
+      g.list.forEach(function (t) { shown[t.id] = m; });
+      m.addTo(layer);
+    });
+  }
+  map.on("zoomend", draw); draw();
+
+  // Pointing at a trip in the list lights up its pin
+  document.querySelectorAll("[data-trip]").forEach(function (row) {
+    function lit(on) { var m = shown[row.dataset.trip], el = m && m.getElement(); if (el) { el.classList.toggle("lit", on); m.setZIndexOffset(on ? 1000 : 0); } }
+    ["mouseenter", "focus"].forEach(function (e) { row.addEventListener(e, function () { lit(true); }); });
+    ["mouseleave", "blur"].forEach(function (e) { row.addEventListener(e, function () { lit(false); }); });
+  });
+
+  var views = document.querySelector(".tm-views"); views.hidden = false;
+  views.addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b) return;
+    views.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
+    map.closePopup();
+    if (b.dataset.view === "all") return map.flyToBounds(INDIA, { padding: [6, 6], duration: 0.6 });
+    var v = b.dataset.view.split(",").map(Number);
+    map.flyToBounds([[v[0] - v[2], v[1] - v[2]], [v[0] + v[2], v[1] + v[2]]], { duration: 0.6 });
+  });
 })();
 </script>
