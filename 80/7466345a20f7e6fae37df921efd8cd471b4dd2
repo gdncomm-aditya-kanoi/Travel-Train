@@ -1,0 +1,58 @@
+_trips/hampta-pass.md
+  s_0ed0e360bbcd8f::t_2d599312a5a4a6 114
+_trips/udupi.md
+  s_0ed0e360bbcd8f::t_2d599312a5a4a6 41
+_trips/ooty.md
+  s_0ed0e360bbcd8f::t_2d599312a5a4a6 70,73,76,79,82,85,88
+_trips/mangalore.md
+  s_0ed0e360bbcd8f::t_2d599312a5a4a6 46,49,52,55
+_layouts/trip.html
+  s_0ed0e360bbcd8f::t_7744447c409c07 117
+_data/map_sizes.json
+  s_0ed0e360bbcd8f::t_7744447c409c07 1-17
+tools/build_trip_maps.py
+  s_0ed0e360bbcd8f::t_3d72ba63aa3408 207,212-214
+  s_0ed0e360bbcd8f::t_e5138d4be9f891 148-156,184,317
+  s_0ed0e360bbcd8f::t_7744447c409c07 9-12,126-147,169-170,205-206,293,302,338-342,370,381-382,384
+  s_0ed0e360bbcd8f::t_64de60df5f8ab6 179-183,185,228
+  s_0ed0e360bbcd8f::t_3764f13f727a53 157-168,208-211
+  s_0ed0e360bbcd8f::t_456fc85f19fff3 248,261,263,266,268-270
+  s_0ed0e360bbcd8f::t_8de9236722a664 15,238-239,241-247,252-257,259-260,262,264-265,267,271,374
+  s_0ed0e360bbcd8f::t_07f2d0ca70916a 251
+  s_0ed0e360bbcd8f::t_55ac75528d6f41 17
+  s_0ed0e360bbcd8f::t_07673a19191d61 250,258
+_trips/hampi.md
+  s_0ed0e360bbcd8f::t_2d599312a5a4a6 59,62,65,68,71,74
+_trips/fort-kochi.md
+  s_0ed0e360bbcd8f::t_2d599312a5a4a6 78,81,84,87,90,93,96
+_trips/gokarna-murudeshwar.md
+  s_0ed0e360bbcd8f::t_2d599312a5a4a6 77
+_trips/pondicherry.md
+  s_0ed0e360bbcd8f::t_2d599312a5a4a6 87,99
+_trips/naggar-jana.md
+  s_0ed0e360bbcd8f::t_2d599312a5a4a6 51,54
+_trips/manali.md
+  s_0ed0e360bbcd8f::t_2d599312a5a4a6 52,55,58,61,64
+_trips/barot.md
+  s_0ed0e360bbcd8f::t_2d599312a5a4a6 69,72
+_trips/agra.md
+  s_0ed0e360bbcd8f::t_2d599312a5a4a6 59
+_trips/chikmagalur.md
+  s_0ed0e360bbcd8f::t_2d599312a5a4a6 54,57,60,63,66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "807466345a20f7e6fae37df921efd8cd471b4dd2",
+  "prompts": {},
+  "sessions": {
+    "s_0ed0e360bbcd8f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5b96e5b9-1d57-41c4-94d9-391a383f6440",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
