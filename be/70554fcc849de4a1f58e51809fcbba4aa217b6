@@ -1,0 +1,27 @@
+_data/guides/wayanad.yml
+  s_0ed0e360bbcd8f::t_45ec0f1c2aa2d5 1-8,10-141,143-153,159-182,184-186
+  s_0ed0e360bbcd8f::t_6855548e7e362c 183
+  s_0ed0e360bbcd8f::t_ed463dd4b54562 9,142,154-158
+_data/guide_info/wayanad.json
+  s_0ed0e360bbcd8f::t_9ad43b3709e24f 2-3
+  s_0ed0e360bbcd8f::t_6b4c21ae5685c9 1,4-14
+_trips/wayanad.md
+  s_0ed0e360bbcd8f::t_54a448b99e8f45 178-179,186-200
+  s_0ed0e360bbcd8f::t_08f07f8adb692a 18-19,176-177,180-185,259-270
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "be70554fcc849de4a1f58e51809fcbba4aa217b6",
+  "prompts": {},
+  "sessions": {
+    "s_0ed0e360bbcd8f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5b96e5b9-1d57-41c4-94d9-391a383f6440",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
