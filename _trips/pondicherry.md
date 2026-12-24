@@ -15,6 +15,8 @@ cover_alt: "A row of cycle rickshaws on a French street in Pondicherry, March 20
 card: /assets/images/pondicherry/card.jpg
 banner: /assets/images/pondicherry/banner.svg
 gallery: []
+# Printable guide, made by tools/build_trip_guide.py from _data/guides/pondicherry.yml
+guide_pdf: /assets/maps/pondicherry-travel-guide.pdf
 
 instagram:
   - https://www.instagram.com/p/DAdc9rquNi_/?img_index=1
@@ -114,81 +116,106 @@ details:
 # Coordinates are approximate, picked by eye from the map. Check them in Google Maps before you rely on them.
 days:
   - title: Auroville and the cafés
-    route: "https://www.google.com/maps/dir/?api=1&origin=11.9340,79.8340&destination=11.9340,79.8340&waypoints=12.0071,79.8105&travelmode=two-wheeler"
+    route: "https://www.google.com/maps/dir/?api=1&origin=11.9899,79.8323&destination=11.9899,79.8323&waypoints=12.0070,79.8106&travelmode=two-wheeler"
     stops:
       - name: Zostel Pondicherry
         type: home
         note: "Start. Pick up the bike from MMK Bike Rentals"
-        lat: 11.9340
-        lng: 79.8340
+        lat: 11.98992
+        lng: 79.83225
       - name: Auroville and the Matrimandir
         type: temple
         note: "Parking ₹50, best in the morning. Watch it from a distance"
-        lat: 12.0071
-        lng: 79.8105
+        lat: 12.00703
+        lng: 79.81063
       - name: Zostel Pondicherry
         type: home
         note: "Back for the night, with dinner at The Tadka Cafe on the way"
-        lat: 11.9340
-        lng: 79.8340
+        lat: 11.98992
+        lng: 79.83225
         return: true
   - title: Boat to Paradise and Eden beaches
-    route: "https://www.google.com/maps/dir/?api=1&origin=11.9340,79.8340&destination=11.8905,79.8113&waypoints=11.8957,79.8044&travelmode=driving"
+    route: "https://www.google.com/maps/dir/?api=1&origin=11.9899,79.8323&destination=11.8698,79.8199&waypoints=11.8854,79.7998&travelmode=driving"
     stops:
       - name: Zostel Pondicherry
         type: home
         note: "Start"
-        lat: 11.9340
-        lng: 79.8340
+        lat: 11.98992
+        lng: 79.83225
       - name: Chunnambar Boat House
         type: beach
         note: "Parking and entry ₹84. The boat to both beaches is ₹354 up and down"
-        lat: 11.8957
-        lng: 79.8044
+        lat: 11.88543
+        lng: 79.79983
       - name: Paradise Beach
         type: beach
         note: "The best beach, in the afternoon. No changing room, good for lunch"
-        lat: 11.8905
-        lng: 79.8113
+        lat: 11.86983
+        lng: 79.81989
       - name: Eden Beach
         type: beach
         note: "Changing room and bathing area, and very well kept"
-        lat: 11.8221
-        lng: 79.8143
+        lat: 11.88145
+        lng: 79.82438
       - name: Rock Beach
         type: beach
         note: "The Promenade at night, and the Pondy chat market after it"
-        lat: 11.9338
-        lng: 79.8369
+        lat: 11.93217
+        lng: 79.83606
   - title: Churches, White Town and the way home
-    route: "https://www.google.com/maps/dir/?api=1&origin=11.9340,79.8340&destination=11.9340,79.8340&waypoints=11.9340,79.8339%7C11.9296,79.8247%7C11.9346,79.8280&travelmode=walking"
+    route: "https://www.google.com/maps/dir/?api=1&origin=11.9336,79.8347&destination=11.9336,79.8347&waypoints=11.9301,79.8343%7C11.9262,79.8270%7C11.9358,79.8336&travelmode=walking"
     stops:
       - name: Serenity Beach
         type: beach
         note: "Sunrise, if you wake up early"
-        lat: 11.9918
-        lng: 79.8279
+        lat: 11.97058
+        lng: 79.84462
       - name: Our Lady of Angels Church
         type: temple
         note: "Priority 1. In White Town, Greco-Roman style"
-        lat: 11.9340
-        lng: 79.8339
+        lat: 11.93009
+        lng: 79.83434
       - name: Sacred Heart Basilica
         type: temple
         note: "Priority 1"
-        lat: 11.9296
-        lng: 79.8247
+        lat: 11.92618
+        lng: 79.82702
       - name: Manakula Vinayagar Temple
         type: temple
         note: "Priority 1"
-        lat: 11.9346
-        lng: 79.8280
+        lat: 11.93584
+        lng: 79.8336
       - name: White Town
         type: town
         note: "The French colony: coloured houses, a museum, a park and the craft bazaar"
-        lat: 11.9340
-        lng: 79.8340
+        lat: 11.9336
+        lng: 79.83472
 credits:
+  - title: "Puducherry Immaculate Conception Cathedral 2"
+    author: "BishkekRocks"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    source: "https://commons.wikimedia.org/wiki/File:Puducherry_Immaculate_Conception_Cathedral_2.jpg"
+  - title: "Inside Pichavaram Mangrove Forest"
+    author: "Satdeep Gill"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Inside_Pichavaram_Mangrove_Forest.jpg"
+  - title: "Arikamedu, Early Historic Site 03"
+    author: "Jayaseerlourdhuraj"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    source: "https://commons.wikimedia.org/wiki/File:Arikamedu,_Early_Historic_Site_03.jpg"
+  - title: "Gingee Fort hill"
+    author: "Priasai"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    source: "https://commons.wikimedia.org/wiki/File:Gingee_Fort_hill.JPG"
+  - title: "Statue at Pondicherry Museum 10"
+    author: "Satdeep Gill"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Statue_at_Pondicherry_Museum_10.jpg"
   - title: "Matrimandir, Auroville (home page card)"
     author: "Mohan Babu V"
     license: "CC BY-SA 4.0"
@@ -252,6 +279,18 @@ Start with a coffee, then see the churches. Our Lady of Angels (Notre Dame des A
 
 <div class="shots">
 {% include shot.html file="church.webp" class="full" caption="Église Notre-Dame des Anges" %}
+</div>
+
+### More places to see
+
+These were not part of my three days, but they are worth a stop if you have more time. Timings and tickets are in the printable guide.
+
+<div class="shots wide">
+{% include shot.html file="extra-cathedral.webp" caption="Immaculate Conception Cathedral: a big white and gold church on Mission Street" %}
+{% include shot.html file="extra-museum.webp" caption="Puducherry Museum: statues, coins and French furniture. Shut on Monday" %}
+{% include shot.html file="extra-arikamedu.webp" caption="Arikamedu: brick ruins at an old port that traded with Rome" %}
+{% include shot.html file="extra-gingee.webp" caption="Gingee Fort: walls over three rocky hills, a full extra day" %}
+{% include shot.html file="extra-pichavaram.webp" caption="Pichavaram: a row boat through the mangroves, a full extra day" %}
 </div>
 
 ### Churches and temples

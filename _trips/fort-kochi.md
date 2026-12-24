@@ -114,19 +114,19 @@ details:
 # "route" opens in Google Maps with every stop in order.
 days:
   - title: Arrive, bike, cafés and the fishing nets
-    route: "https://www.google.com/maps/dir/?api=1&origin=9.9685,76.3219&destination=9.8527,76.2908&waypoints=9.9615,76.2915%7C9.8527,76.2908%7C9.9666,76.2430%7C9.9650,76.2428%7C9.9654,76.2419%7C9.9680,76.2418&travelmode=driving"
+    route: "https://www.google.com/maps/dir/?api=1&origin=9.9685,76.3219&destination=9.8527,76.2908&waypoints=9.9617,76.2924%7C9.8527,76.2908%7C9.9666,76.2430%7C9.9650,76.2428%7C9.9654,76.2419%7C9.9682,76.2422&travelmode=driving"
     stops:
       - name: Vytila Junction
         type: bus
         note: "The night bus is due at 8:05 AM"
-        lat: 9.9685
-        lng: 76.3219
+        lat: 9.96847
+        lng: 76.32194
         far: true
       - name: Royal Brothers bike rental
         type: town
         note: "Ernakulam South, pickup from 9 AM, then the first petrol fill"
-        lat: 9.9615
-        lng: 76.2915
+        lat: 9.96173
+        lng: 76.29237
         far: true
       - name: Zostel Kochi, Kumbalangi
         type: home
@@ -137,8 +137,8 @@ days:
       - name: Kashi Art Café
         type: town
         note: "Coffee, Burger Street"
-        lat: 9.9666
-        lng: 76.2430
+        lat: 9.96664
+        lng: 76.24303
       - name: Arasta
         type: town
         note: "Sandwich"
@@ -147,34 +147,34 @@ days:
       - name: Chez Teapot Café
         type: town
         note: "Chai and samosa"
-        lat: 9.9654
-        lng: 76.2419
+        lat: 9.96539
+        lng: 76.24192
       - name: Chinese fishing nets
         type: beach
         note: "Evening, on the waterfront"
-        lat: 9.9680
-        lng: 76.2418
+        lat: 9.96819
+        lng: 76.24217
       - name: Bhat's Restaurant
         type: town
         note: "Dinner"
   - title: Mattancherry, Vypin and Cherai
-    route: "https://www.google.com/maps/dir/?api=1&origin=9.9628,76.2414&destination=9.8527,76.2908&waypoints=9.9585,76.2598%7C9.9656,76.2437%7C10.1420,76.1780&travelmode=driving"
+    route: "https://www.google.com/maps/dir/?api=1&origin=9.9654,76.2413&destination=9.8527,76.2908&waypoints=9.9583,76.2593%7C9.9687,76.2450%7C10.1420,76.1780&travelmode=driving"
     stops:
       - name: Lila Art Café
         type: town
         note: "Coffee and breakfast"
-        lat: 9.9628
-        lng: 76.2414
+        lat: 9.96544
+        lng: 76.24127
       - name: Mattancherry Palace
         type: palace
         note: "A short entry fee"
-        lat: 9.9585
-        lng: 76.2598
+        lat: 9.95835
+        lng: 76.25933
       - name: Fort Kochi ferry jetty
         type: bus
         note: "Ferry to Vypin"
-        lat: 9.9656
-        lng: 76.2437
+        lat: 9.96871
+        lng: 76.24501
       - name: Cherai Beach
         type: beach
         note: "Lunch at Chilli Out Café, then back by the ferry"
@@ -186,7 +186,7 @@ days:
         lat: 9.8527
         lng: 76.2908
   - title: Jew Town, Ernakulam and home
-    route: "https://www.google.com/maps/dir/?api=1&origin=9.8527,76.2908&destination=9.9685,76.3219&waypoints=9.9568,76.2605%7C9.9573,76.2593%7C9.9582,76.2389%7C9.9615,76.2915&travelmode=driving"
+    route: "https://www.google.com/maps/dir/?api=1&origin=9.8527,76.2908&destination=9.9685,76.3219&waypoints=9.9567,76.2609%7C9.9572,76.2597%7C9.9583,76.2389%7C9.9617,76.2924&travelmode=driving"
     stops:
       - name: Zostel Kochi
         type: home
@@ -196,31 +196,31 @@ days:
       - name: Ginger House
         type: town
         note: "Lunch by the water, Jew Town"
-        lat: 9.9568
-        lng: 76.2605
+        lat: 9.95674
+        lng: 76.26091
       - name: Mocha Art Café
         type: town
         note: "Coffee on Synagogue Lane"
-        lat: 9.9573
-        lng: 76.2593
+        lat: 9.95716
+        lng: 76.25966
       - name: Cochin Bakery
         type: town
         note: "Snacks for the bus"
       - name: Navy museum
         type: palace
         note: "The maritime museum, in Fort Kochi"
-        lat: 9.9582
-        lng: 76.2389
+        lat: 9.95828
+        lng: 76.23886
       - name: Royal Brothers bike rental
         type: town
         note: "Return the bike by 6:30 PM"
-        lat: 9.9615
-        lng: 76.2915
+        lat: 9.96173
+        lng: 76.29237
       - name: Vytila Junction
         type: bus
         note: "Auto from Ernakulam, then the night bus to Bengaluru"
-        lat: 9.9685
-        lng: 76.3219
+        lat: 9.96847
+        lng: 76.32194
 
 credits:
   - title: "Kathakali performance statue in Kochi Airport. 05"

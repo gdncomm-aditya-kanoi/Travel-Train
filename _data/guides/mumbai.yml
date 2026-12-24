@@ -1,0 +1,173 @@
+# Content of the printable guide, assets/maps/mumbai-travel-guide.pdf. Build it with: python3 tools/build_trip_guide.py mumbai
+# Positions are from OpenStreetMap. Prices and timings were checked in December 2026.
+title: Mumbai
+kicker: "2 days by local train · Maharashtra"
+cover_word: MUMBAI
+cover_local: मुंबई
+cover_photo: csmt-night.jpg
+cover_strip: "BANDRA · MARINE DRIVE · GATEWAY · CSMT"
+colors: {main: "#12356B", accent: "#FFD23F", dark: "#1B1B1B"}
+city: "Mumbai"
+intro: "Both days are ones I did, in June 2025, in the first rains. Clock times are suggestions. The order on Day 2 is changed a little, so that the museum gets enough time."
+
+inside:
+  - "2-day plan with timings"
+  - "A road map for each day"
+  - "Codes that open each place in Google Maps"
+  - "Where to eat and what to order"
+  - "Markets and shops, by name"
+  - "What we paid for trains, taxis and autos"
+  - "5 extra places, with photos"
+  - "Booking and packing checklists"
+
+# every place once; the number on the overview map is its place in this list
+places:
+  subko:     {name: "Subko, Bandra", short: Subko, type: Food, area: "Chapel Road, Ranwar, Bandra West", lat: 19.05317, lng: 72.83008, q: "Subko Mary Lodge Chapel Road Bandra West"}
+  bandra:    {name: "Bandra station", short: Bandra, type: Train, area: "Western Line", lat: 19.05498, lng: 72.84022, q: "Bandra railway station"}
+  siddhi:    {name: "Siddhivinayak Temple", short: Siddhivinayak, type: Temple, area: "Prabhadevi, near Dadar", lat: 19.01688, lng: 72.83040, q: "Shree Siddhivinayak Temple Prabhadevi"}
+  wankhede:  {name: "Wankhede Stadium", short: Wankhede, type: Sight, area: "Behind Marine Drive", lat: 18.93855, lng: 72.82573, q: "Wankhede Stadium"}
+  marine:    {name: "Marine Drive", short: Marine Drive, type: Sea, area: "By Churchgate", lat: 18.9395, lng: 72.8239, q: "Marine Drive"}
+  churchgate: {name: "Churchgate station", short: Churchgate, type: Train, area: "Last stop on the Western Line", lat: 18.93548, lng: 72.82717, q: "Churchgate railway station"}
+  oval:      {name: "Oval Maidan", short: Oval, type: Sight, area: "With the clock tower and the High Court", lat: 18.92958, lng: 72.82896, q: "Oval Maidan"}
+  court:     {name: "Bombay High Court", short: High Court, type: Sight, area: "East side of Oval Maidan", lat: 18.93110, lng: 72.83032, q: "Bombay High Court"}
+  museum:    {name: "CSMVS museum", short: CSMVS, type: Museum, area: "Kala Ghoda. The old Prince of Wales Museum", lat: 18.92688, lng: 72.83266, q: "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya"}
+  gateway:   {name: "Gateway of India", short: Gateway, type: Sight, area: "Apollo Bunder, Colaba", lat: 18.92196, lng: 72.83456, q: "Gateway of India"}
+  taj:       {name: "The Taj Mahal Palace", short: Taj, type: Sight, area: "Opposite the Gateway", lat: 18.92190, lng: 72.83305, q: "The Taj Mahal Palace hotel Colaba"}
+  csmt:      {name: "CSMT", short: CSMT, type: Train, area: "The big station, opposite the BMC building", lat: 18.93986, lng: 72.83540, q: "Chhatrapati Shivaji Maharaj Terminus"}
+
+route_table:
+  - ["Day 1", "Zostel Mumbai", "Coffee in Bandra, Siddhivinayak, Marine Drive, street food in Andheri"]
+  - ["Day 2", "Home, or Zostel", "Churchgate, Oval Maidan, CSMVS, the Gateway by boat, CSMT lit up"]
+
+pick_days:
+  title: "Pick your days first"
+  text: "Tuesday is the busiest day at Siddhivinayak, so keep Day 1 off it. The museum is open every day. On both days, stay off the local trains in the rush hours, about 8 to 11 AM going south and 5 to 9 PM coming back. In very heavy rain the trains can stop, so keep extra time before a flight."
+
+before:
+  - ["Flights", "I paid ₹3,210 to come and ₹2,741 to go home, from and to Bengaluru. Both were in the middle of the night", "Early, and check the terminal"]
+  - ["Zostel Mumbai", "I paid ₹1,455 and ₹1,343 for two separate nights. Check-in 1 PM, check-out 10 AM", "Weekends fill up"]
+  - ["Local train tickets", "Andheri to Churchgate is ₹10 each way", "At the counter or on the app"]
+  - ["Harbour boat", "₹130 when I went. It may not run in rough sea", "At the Gateway, on the day"]
+  - ["Museum ticket", "₹200 when I went", "At the counter, before 5:45 PM"]
+  - ["Offline map", "Download Mumbai in Google Maps", "Before you leave"]
+carry:
+  - "Government photo ID, for the flight and the hostel"
+  - "June to September: a raincoat, and shoes that can get wet"
+  - "Cash in small notes for autos, taxis and stalls"
+  - "Water, and a phone with a power bank"
+stay:
+  name: "Zostel Mumbai"
+  q: "Zostel Mumbai Marol Andheri East"
+  text: "Off Military Road, Marol, Andheri East, near the airport. I stayed here at the start and again on the last day. Good for late and early flights. It is far from South Mumbai, but the local train from Andheri takes you there."
+weather_title: "Typical weather in Mumbai"
+weather:       # month, high, low, share of days with 1 mm of rain or more. Open-Meteo, 2016 to 2025
+  - [Jan, 29, 19, 2]
+  - [Feb, 30, 20, 0]
+  - [Mar, 32, 23, 1]
+  - [Apr, 32, 25, 0]
+  - [May, 32, 27, 18]
+  - [Jun, 30, 27, 86]
+  - [Jul, 28, 26, 100]
+  - [Aug, 28, 25, 97]
+  - [Sep, 28, 25, 93]
+  - [Oct, 31, 25, 40]
+  - [Nov, 32, 23, 5]
+  - [Dec, 30, 21, 4]
+weather_note: "October to February is dry and more comfortable. June to September is for rain by the sea. Averages of 2016 to 2025 from Open-Meteo."
+
+days:
+  - title: "Bandra, Siddhivinayak and Marine Drive"
+    tag: "The day I did"
+    map: [subko, bandra, siddhi, wankhede, marine]
+    route: [subko, bandra, siddhi, wankhede, marine]
+    photos: [[subko-house.jpg, "The Subko house, Bandra"], [siddhivinayak.jpg, "Siddhivinayak Temple"], [marine-drive.jpg, "Marine Drive in June"], [cutting-chai.jpg, "Cutting chai for three"]]
+    map_note: "The line shows the road. We took the local train from Bandra station, which is quicker. Dadar is the nearest big station for Siddhivinayak; Churchgate is the one for Marine Drive."
+    facts: [["Not on", "Tuesday: Siddhivinayak is packed"], ["Tickets", "None needed on this day"], ["Local train", "Keep out of the 5 to 9 PM rush"], ["Dress", "No shorts at the temple"]]
+    carry: ["Raincoat in the monsoon", "Cash for autos and snacks", "Clothes for the temple", "A light bag for the train"]
+    blanks: ["Auto price", "Dinner"]
+    rows:
+      - ["09:30", "45 min", "Auto from Zostel to Bandra", "About ₹300 for three of us. Drop your bags at the hostel first", []]
+      - ["10:15", "1 h 15", "Coffee at Subko", "In an old house painted red and white, on a quiet lane. Up a flight of stairs", [subko]]
+      - ["11:30", "1 h", "Walk the lanes of Bandra", "Art & Charlie, a small art gallery, is close by. Good for a slow walk after a night flight", []]
+      - ["12:45", "45 min", "Bandra station and the local", "An old station with carved wood and stone. Take the train towards Dadar", [bandra]]
+      - ["13:45", "1 h 30", "Siddhivinayak Temple", "The Ganesha temple all of Mumbai comes to. We were there 1:45 to 3:15 PM. The lane outside sells garlands and sweets", [siddhi]]
+      - ["16:15", "30 min", "Wankhede Stadium, from the gate", "On the way to the sea", [wankhede]]
+      - ["17:00", "2 h", "Marine Drive", "Sit on the wall by the sea. Hot roasted corn, then cutting chai and a vada pav", [marine]]
+      - ["20:30", "1 h", "Street food near Andheri station", "Vada pav, bhel and pav bhaji. Dinner was ₹300 for three. Go back after the rush", []]
+  - title: "South Mumbai, from Churchgate to CSMT"
+    tag: "The day I did"
+    map: [churchgate, court, oval, museum, taj, gateway, csmt]
+    route: [churchgate, court, oval, museum, taj, gateway, csmt]
+    mode: walking
+    photos: [[oval-maidan.jpg, "Oval Maidan"], [museum-dome.jpg, "Under the dome, CSMVS"], [boat-view.jpg, "The Gateway from the boat"], [csmt-night.jpg, "CSMT at night"]]
+    map_note: "From Churchgate to the Gateway it is all walkable, about 3 km. Take the double-decker bus or a taxi for the last part to CSMT."
+    facts: [["Museum", "Counter closes at 5:45 PM"], ["Tickets", "₹330: museum ₹200, boat ₹130"], ["No autos", "Only taxis and buses in the south"], ["Best light", "CSMT after dark"]]
+    carry: ["Raincoat in the monsoon", "Good walking shoes", "Cash for the boat", "Boarding pass, if you fly tonight"]
+    blanks: ["Taxi to CSMT", "Flight time", "Terminal"]
+    rows:
+      - ["10:45", "45 min", "Local from Andheri to Churchgate", "₹20 return. Leave after the morning rush", [churchgate]]
+      - ["11:30", "1 h", "Oval Maidan and the High Court", "A big green field with the clock tower and the old court beside it. See the Western Railway building outside the station first", [oval]]
+      - ["12:30", "1 h", "Lunch", "Pick a place from the food page", []]
+      - ["13:30", "2 h", "CSMVS museum", "₹200. 10:15 AM to 6 PM. We had only an hour and a bit, so give it two", [museum]]
+      - ["15:45", "30 min", "The Taj and the Gateway of India", "No ticket. The Gateway had scaffolding on it when I went", [taj]]
+      - ["16:15", "45 min", "Harbour boat", "₹130 each. You see the Gateway and the Taj together from the water. May not run in rough sea", [gateway]]
+      - ["17:15", "1 h 30", "Colaba Causeway, and the Taj at dusk", "Street stalls behind the Taj. A suggestion of mine", []]
+      - ["19:15", "1 h", "CSMT and the BMC building, lit up", "The best sight of the city at night, seen from the road", [csmt]]
+      - ["20:30", "1 h 30", "Back to Andheri", "CSMT to Churchgate was ₹70 by taxi, then the local. Zostel to the airport was ₹275 by auto", []]
+
+food_title: "Where to eat"
+food_note: "I had coffee at Subko and ate on the street in Andheri and at Marine Drive. The other places are popular ones from food guides that I have not tried yet."
+dishes: [[pav-bhaji.jpg, "Pav bhaji, Andheri"], [bhel.jpg, "Bhel"], [vada-pav.jpg, "Vada pav"]]
+food:      # name, area, what to order, Google Maps search
+  - ["Subko", "Chapel Road, Bandra", "Coffee. I had one here", "Subko Mary Lodge Chapel Road Bandra West"]
+  - ["Street stalls, Andheri station", "Andheri", "Vada pav, bhel, pav bhaji. I ate here", "Andheri railway station"]
+  - ["Marine Drive sellers", "Marine Drive", "Roasted corn, cutting chai. I ate here", "Marine Drive"]
+  - ["Kyani & Co.", "Marine Lines", "Bun maska, Irani chai, kheema pav", "Kyani & Co Marine Lines"]
+  - ["Britannia & Co.", "Ballard Estate", "Berry pulao. Lunch only, about noon to 4 PM", "Britannia & Co Ballard Estate"]
+  - ["Leopold Cafe", "Colaba Causeway", "Old cafe. Breakfast or a cold drink", "Leopold Cafe Colaba"]
+  - ["Bademiya", "Behind the Taj, Colaba", "Seekh kebab and baida roti. Evening", "Bademiya Tulloch Road Colaba"]
+  - ["K Rustom", "Veer Nariman Road, Churchgate", "Ice cream between two wafers", "K Rustom Ice Cream Churchgate"]
+shops_title: "Shops and what to buy"
+shop_photos: [[book-stall.jpg, "A book stall in Andheri"], [bandra-flowers.jpg, "Flowers in Bandra"], [garlands.jpg, "Garlands outside Siddhivinayak"]]
+shops:
+  - ["Colaba Causeway", "Behind the Taj", "Bags, jewellery, clothes, small gifts. Bargain. Open daily on most sites", "Colaba Causeway Market"]
+  - ["Hill Road", "Bandra West", "Cheap clothes and shoes. Some shops shut on Sunday or Monday", "Hill Road Bandra West"]
+  - ["Linking Road", "Bandra West", "Shoes, bags and clothes. About 11 AM to 9 PM", "Linking Road Market Bandra"]
+  - ["Crawford Market", "Near CSMT", "Fruit, spices and sweets in an old hall. Shut on Sunday", "Crawford Market"]
+  - ["Chor Bazaar", "Mutton Street, Bhendi Bazaar", "Old lamps, clocks, film posters. Shut on Friday", "Chor Bazaar Mutton Street"]
+  - ["Book stalls", "Around Flora Fountain and Churchgate", "Second-hand books on the street", "Flora Fountain book stalls"]
+
+extras_title: "More places to see"
+extras_note: "Not in the 2-day plan, and I have not been yet. Add one if you have more time. Prices were found online in December 2026 and differ between sites."
+extras:    # photo, name, where, why go, hours and price, when it fits, Google Maps search
+  - [extra-elephanta.jpg, "Elephanta Caves", "An island, 1 hour by ferry", "Rock-cut temples with a huge three-faced Shiva.", "Shut on Monday. Ferries from about 9 AM. ₹200 to ₹300 return is listed. The caves have their own small ticket", "A half day, starting at the Gateway", "Elephanta Caves"]
+  - [extra-kanheri.jpg, "Kanheri Caves", "Sanjay Gandhi National Park, Borivali", "More than a hundred Buddhist caves cut into a hill, inside a forest.", "Shut on Monday. About 7:30 AM to 5 PM. The park and the caves have separate tickets; carry cash", "A morning, by local train to Borivali", "Kanheri Caves"]
+  - [extra-haji-ali.jpg, "Haji Ali Dargah", "Off the coast at Worli", "A white shrine in the sea, at the end of a long path.", "About 5:30 AM to 10 PM. No ticket. The path goes under water at high tide, so check the tide", "Day 1, between Siddhivinayak and Marine Drive", "Haji Ali Dargah"]
+  - [extra-banganga.jpg, "Banganga Tank", "Walkeshwar, Malabar Hill", "A very old water tank with steps and temples around it, quiet in the middle of the city.", "Open lanes, no ticket. Go by day", "Day 1, before Marine Drive", "Banganga Tank Walkeshwar"]
+  - [extra-dhobi.jpg, "Mahalaxmi Dhobi Ghat", "By Mahalaxmi station", "The huge open-air laundry. Look from the bridge, and ask before you take photos of people.", "Best in the morning. No ticket from the bridge", "Day 1, on the way south by local train", "Dhobi Ghat Mahalaxmi"]
+
+prices:    # place, hours, closed, price per person
+  - ["Siddhivinayak Temple", "About 5:30 AM to 9:50 PM", "Very busy on Tuesday", "No ticket"]
+  - ["Marine Drive, Oval Maidan", "All day", "Open daily", "No ticket"]
+  - ["CSMVS museum", "10:15 AM to 6 PM, counter to 5:45 PM", "Open daily", "₹200 paid"]
+  - ["Gateway of India", "Daytime and evening", "Open daily", "No ticket"]
+  - ["Harbour boat", "By day", "Rough sea, monsoon days", "₹130 paid, ₹50 to ₹150 listed"]
+  - ["Local train, Andheri to Churchgate", "Early morning to late night", "Runs daily", "₹10 one way"]
+  - ["Metro Line 3 (Aqua)", "Last train about 10:30 PM", "Runs daily", "₹10 to ₹70 listed"]
+  - ["Double-decker bus", "By day", "Runs daily", "₹36 for three, paid"]
+  - ["Taxi, CSMT to Churchgate", "Any time", "", "₹70 for the taxi, paid"]
+prices_note: "Prices marked paid are from my own trip in June 2025. The rest come from official and travel sites in December 2026 and can change, so check first."
+
+backup:
+  - ["Very heavy rain", "Local trains can stop. Stay close to the hostel, and leave for the airport early"]
+  - ["No boat that day", "See the Gateway and the Taj from the road, and give the museum more time"]
+  - ["You land on a Tuesday", "Do Day 2 first, and Siddhivinayak the next day"]
+  - ["The train is too full", "Wait for the next one. Metro Line 3 also goes from Marol and the airport to the south"]
+  - ["Only one day", "Do Day 2, and end at CSMT after dark"]
+  - ["More days", "Take the day train to Nashik, as I did between these two days"]
+contacts:
+  - ["Emergency, all services", "112"]
+  - ["Ambulance", "108"]
+  - ["Railway enquiry", "139"]
+  - ["Zostel Mumbai", ""]
+  - ["Cab driver", ""]

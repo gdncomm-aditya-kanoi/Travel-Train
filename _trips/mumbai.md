@@ -14,7 +14,10 @@ cover: /assets/images/mumbai/cover.jpg
 cover_alt: "A collage of Mumbai: the CSMT station lit up at night, the red wall of Subko in Bandra, Marine Drive under a grey sky, and the Taj at dusk"
 cover_strip: true             # show the cover whole at full width
 card: /assets/images/mumbai/card.jpg
+banner: /assets/images/mumbai/banner.svg
 gallery: []
+# Printable guide, made by tools/build_trip_guide.py from _data/guides/mumbai.yml
+guide_pdf: /assets/maps/mumbai-travel-guide.pdf
 
 # The two pages of this trip link to each other at the top of the page.
 series: maharashtra-trip
@@ -100,13 +103,13 @@ planner_note: "My two days in Mumbai. You can swap them."
 # Coordinates come from my photos, or are picked by eye. "route" opens in Google Maps with every stop in order.
 days:
   - title: "Bandra, Siddhivinayak and Marine Drive"
-    route: "https://www.google.com/maps/dir/?api=1&origin=19.0633,72.8300&destination=18.9395,72.8239&waypoints=19.0551,72.8401%7C19.0170,72.8304%7C18.9371,72.8250&travelmode=driving"
+    route: "https://www.google.com/maps/dir/?api=1&origin=19.0532,72.8301&destination=18.9395,72.8239&waypoints=19.0551,72.8401%7C19.0170,72.8304%7C18.9371,72.8250&travelmode=driving"
     stops:
       - name: "Subko, Bandra"
         type: town
         note: "Coffee in an old red and white house. About ₹300 by auto from the hostel, for three"
-        lat: 19.0633
-        lng: 72.83
+        lat: 19.0532
+        lng: 72.8301
       - name: "Bandra station"
         type: train
         note: "An old station with carved wood and stone. Take the local from here"
@@ -155,6 +158,32 @@ days:
         note: "Come after dark, when it is lit up"
         lat: 18.94
         lng: 72.8364
+credits:
+  - title: "Dhobi Ghat, Mumbai"
+    author: "Bernard Gagnon"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Dhobi_Ghat,_Mumbai.jpg"
+  - title: "Banganga talav"
+    author: "Nahushraj"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Banganga_talav.jpg"
+  - title: "Haji ali dargah mumbai - irfani"
+    author: "Irfan indo"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Haji_ali_dargah_mumbai_-_irfani.jpg"
+  - title: "Kanheri Caves 3"
+    author: "Swapneeiil"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    source: "https://commons.wikimedia.org/wiki/File:Kanheri_Caves_3.jpg"
+  - title: "Elephanta - Mahesh Murti"
+    author: "Ingo Mehling"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Elephanta_-_Mahesh_Murti.jpg"
 ---
 
 Two days in Mumbai in the first rains, with two friends, one at each end of a trip to Nashik. We did the city by local train: coffee in Bandra, Siddhivinayak, Marine Drive, then the old buildings of South Mumbai, a boat ride and the museum. The [day-wise plan with maps](#day-planner) is further down, and the other half of the trip is on the [Nashik and Trimbakeshwar page]({{ '/trips/nashik/' | relative_url }}).
@@ -296,6 +325,18 @@ Stay until dark. **CSMT** and the **BMC building** opposite are lit up, and it i
 {% include shot.html file="mumbai-vada-pav.webp" class="full" caption="Vada pav" %}
 {% include shot.html file="bhel.webp" class="full" caption="Bhel" %}
 {% include shot.html file="pav-bhaji.webp" class="full" caption="Pav bhaji" %}
+</div>
+
+### More places to see
+
+I have not been to these yet, but they are the popular ones to add if you have time. Prices are what I found online in December 2026, so check before you go. These photos are from Wikimedia Commons.
+
+<div class="shots wide">
+{% include shot.html file="extra-elephanta.webp" caption="Elephanta Caves, an hour by ferry from the Gateway. Shut on Mondays" %}
+{% include shot.html file="extra-kanheri.webp" caption="Kanheri Caves, inside the national park at Borivali. Shut on Mondays" %}
+{% include shot.html file="extra-haji-ali.webp" caption="Haji Ali Dargah, in the sea at Worli. Check the tide first" %}
+{% include shot.html file="extra-banganga.webp" caption="Banganga Tank, an old temple tank on Malabar Hill" %}
+{% include shot.html file="extra-dhobi.webp" caption="The Dhobi Ghat, seen from the bridge at Mahalaxmi station" %}
 </div>
 
 ### Tickets

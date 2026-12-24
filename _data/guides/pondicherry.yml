@@ -1,0 +1,193 @@
+# Content of the printable guide, assets/maps/pondicherry-travel-guide.pdf. Build it with: python3 tools/build_trip_guide.py pondicherry
+# Positions are from OpenStreetMap. Zostel is not on it, so its pin is Kuilapalayam village, on the road in its address.
+# Prices and timings were checked in December 2026.
+title: Pondicherry
+kicker: "3 days · 2 nights · Puducherry"
+cover_word: PONDY
+cover_local: புதுச்சேரி
+cover_photo: intro.jpg
+cover_crop: [130, 420, 880, 1290]
+cover_strip: "WHITE TOWN · AUROVILLE · BEACHES · BAKERIES"
+colors: {main: "#B0431E", accent: "#F8E2A0", dark: "#173F4A"}
+city: "Puducherry"
+intro: "This is the trip I did with friends from 29 to 31 March 2024, on a rented bike. Prices marked paid are from then. Clock times are suggestions."
+
+inside:
+  - "3-day plan with timings"
+  - "A road map for every day"
+  - "Codes that open each place in Google Maps"
+  - "Bakeries, cafés and cheap meals, by name"
+  - "The boat to Paradise Beach"
+  - "Prices, timings and closing days"
+  - "5 extra places, with photos"
+  - "Booking and packing checklists"
+
+places:
+  bus:       {name: "Puducherry bus stand", short: Bus, type: Bus, area: "Maraimalai Adigal Salai", lat: 11.93188, lng: 79.81647, q: "Puducherry Bus Stand"}
+  zostel:    {name: "Zostel Pondicherry", short: Zostel, type: Stay, area: "Auroville Main Road, Kuilapalayam", lat: 11.98992, lng: 79.83225, q: "=Zostel Pondicherry Auroville Road"}
+  kbs:       {name: "KBS Coffee Bar", short: Coffee, type: Café, area: "Off M G Road. It has several branches", lat: 11.93787, lng: 79.82955, q: "KBS Coffee Bar"}
+  hot:       {name: "Hot Breads", short: Bakery, type: Café, area: "Ambour Salai, by White Town", lat: 11.93515, lng: 79.83248, q: "Hot Breads Ambour Salai"}
+  auro:      {name: "Auroville Visitors Centre", short: Auroville, type: Sight, area: "Auroville, about 13 km from town", lat: 12.00381, lng: 79.80083, q: "=Auroville Visitors Centre"}
+  matri:     {name: "Matrimandir", short: Matrimandir, type: Sight, area: "1 km walk from the Visitors Centre", lat: 12.00703, lng: 79.81063, q: "=Matrimandir Viewing Point, Auroville"}
+  boat:      {name: "Chunnambar Boat House", short: Boat, type: Boat, area: "Cuddalore Road, south of town", lat: 11.88543, lng: 79.79983, q: "Chunnambar Boat House"}
+  paradise:  {name: "Paradise Beach", short: Paradise, type: Beach, area: "Reached by the boat", lat: 11.86983, lng: 79.81989, q: "Paradise Beach"}
+  eden:      {name: "Eden Beach", short: Eden, type: Beach, area: "Chinna Veerampattinam", lat: 11.88145, lng: 79.82438, q: "Eden Beach"}
+  rock:      {name: "Rock Beach and Promenade", short: Rock, type: Beach, area: "Goubert Avenue, White Town", lat: 11.93217, lng: 79.83606, q: "Rock Beach Promenade"}
+  serenity:  {name: "Serenity Beach", short: Serenity, type: Beach, area: "North of town", lat: 11.97058, lng: 79.84462, q: "Serenity Beach"}
+  angels:    {name: "Our Lady of Angels Church", short: Angels, type: Church, area: "Rue Dumas, White Town", lat: 11.93009, lng: 79.83434, q: "Our Lady of Angels Church"}
+  sacred:    {name: "Sacred Heart Basilica", short: Basilica, type: Church, area: "South Boulevard, by the station", lat: 11.92618, lng: 79.82702, q: "Basilica of the Sacred Heart of Jesus"}
+  manakula:  {name: "Manakula Vinayagar Temple", short: Temple, type: Temple, area: "White Town", lat: 11.93584, lng: 79.83360, q: "Manakula Vinayagar Temple"}
+  park:      {name: "White Town and Bharathi Park", short: White Town, type: Sight, area: "The French streets", lat: 11.93360, lng: 79.83472, q: "Bharathi Park White Town"}
+  bakery:    {name: "Auroville Bakery", short: Bakery, type: Café, area: "Kuilapalayam, near Zostel", lat: 11.98992, lng: 79.83494, q: "=Auroville Bakery, Kuilapalayam"}
+
+route_table:
+  - ["Day 1", "Zostel Pondicherry", "Bus in, pick up the bike, coffee and croissants, Auroville"]
+  - ["Day 2", "Zostel Pondicherry", "Boat to Paradise Beach, Eden Beach, Rock Beach at night"]
+  - ["Day 3", "Night bus home", "Sunrise at Serenity Beach, churches, the temple and White Town"]
+
+pick_days:
+  title: "Pick your days first"
+  text: "At Auroville the Matrimandir passes are listed until 4 PM, but only until 1 PM on Sunday, so keep Auroville for another day. The museum is shut on Mondays. The Manakula temple closes from about 12:30 to 4 PM. I went Friday to Sunday, over Easter, when the churches look their best."
+
+before:
+  - ["Night bus, both ways", "₹1,890 up and ₹1,646 back for two of us", "Book early for long weekends"]
+  - ["Zostel Pondicherry, 2 nights", "₹3,580 for two. Do the web check-in first. Check-in 1 PM, check-out 10 AM", "Book early for Easter and New Year"]
+  - ["Bike", "M.M.K Bike Rent, ₹1,000 for the trip, plus ₹420 of petrol", "The day you arrive"]
+  - ["Inside the Matrimandir", "Only if you want to sit in the inner chamber. The viewing point needs only a pass", "Auroville's own booking page, days before. Shut Sunday and Tuesday"]
+  - ["Offline map", "Download Puducherry and Auroville in Google Maps", "Before you leave"]
+carry:
+  - "Government photo ID and your driving licence"
+  - "Swimwear, a towel and dry clothes for Day 2"
+  - "Hat, sunscreen and water: it gets hot and sticky"
+  - "Clothes that cover shoulders and knees, for the temple and churches"
+stay:
+  text: "This is where we stayed. The address is 99/1 Auroville Main Road, Kuilapalayam, about 8 km north of White Town, near Auroville and Serenity Beach. You will want a bike. Places outside White Town are cheaper, and some have better views."
+weather_title: "Typical weather in Pondicherry"
+weather:       # month, high, low, share of days with 1 mm of rain or more. Open-Meteo, 2016 to 2025
+  - [Jan, 28, 22, 23]
+  - [Feb, 29, 23, 10]
+  - [Mar, 31, 24, 13]
+  - [Apr, 33, 27, 18]
+  - [May, 34, 27, 25]
+  - [Jun, 35, 27, 33]
+  - [Jul, 34, 27, 45]
+  - [Aug, 33, 26, 49]
+  - [Sep, 32, 26, 56]
+  - [Oct, 30, 25, 66]
+  - [Nov, 28, 24, 70]
+  - [Dec, 28, 23, 46]
+weather_note: "February and March are the driest months. October and November bring the big rains and sometimes a cyclone. Averages of 2016 to 2025 from Open-Meteo."
+
+days:
+  - title: "Auroville and the cafés"
+    tag: "The day I did"
+    map: [bus, kbs, hot, auro, matri, zostel]
+    route: [bus, kbs, hot, auro, zostel]
+    photos: [[own-matrimandir.jpg, "The Matrimandir"], [own-arch.jpg, "An arch at night"], [own-arcade.jpg, "A cool corridor in town"]]
+    map_note: "About 20 km of riding. The Matrimandir (5) is a 1 km walk from the Visitors Centre (4), and a shuttle runs back for people who cannot walk it."
+    facts: [["Passes", "Mon to Sat until 4 PM, Sunday 1 PM"], ["Parking", "₹50 paid"], ["Riding", "About 20 km"], ["Check-in", "1 PM"]]
+    carry: ["Bus ticket, ID and licence", "Hat and water", "Small notes for parking", "Clean socks, if you go inside"]
+    blanks: ["Bus time and seat", "Bike number", "Km at the start"]
+    rows:
+      - ["06:30", "1 h", "Bus reaches Pondicherry", "Overnight from Bengaluru", [bus]]
+      - ["07:30", "1 h", "Bike, then coffee", "We rented from M.M.K, its code is on the shops page. Coffee at KBS", [kbs]]
+      - ["08:30", "45 min", "Croissants at Hot Breads", "A cheap French breakfast. Listed 7 AM to 9:30 PM", [hot]]
+      - ["09:45", "45 min", "Ride to Auroville", "About 13 km. Leave the big bags at Zostel on the way", []]
+      - ["10:30", "30 min", "Visitors Centre", "Get the pass here. There are shops and a café", [auro]]
+      - ["11:00", "1 h 30", "Matrimandir viewing point", "A golden ball in a big garden. You see it from a distance. Go once", [matri]]
+      - ["12:45", "1 h 30", "Lunch at La Boutique", "I also had a cold coffee and a gelato here", []]
+      - ["14:30", "3 h", "Check in and rest", "The afternoon is hot", [zostel]]
+      - ["19:00", "1 h 30", "Dinner at The Tadka Cafe", "Its code is on the food page", []]
+  - title: "Boat to Paradise and Eden beaches"
+    tag: "The day I did"
+    map: [zostel, boat, paradise, eden, rock]
+    route: [zostel, boat, eden, rock, zostel]
+    photos: [[own-sea.jpg, "By the sea"], [own-boats.jpg, "Boats at dusk"], [own-sunset.jpg, "The sun over the water"]]
+    map_note: "About 37 km of riding in all. Paradise Beach (3) is by boat from the boat house (2). The line there only shows the way: you do not ride it."
+    facts: [["Boat", "₹354 up and down, paid"], ["Last boat out", "About 4 PM, so go early"], ["Changing room", "At Eden, not at Paradise"], ["Riding", "About 37 km"]]
+    carry: ["Swimwear and a towel", "Dry clothes for the ride", "Sunscreen, hat and water", "Cash for the boat and lunch"]
+    blanks: ["Boat time", "Last boat back"]
+    rows:
+      - ["08:30", "45 min", "Leave Zostel", "About 15 km through town", [zostel]]
+      - ["09:15", "45 min", "Chunnambar Boat House", "About 9 AM to 5 PM. Parking and entry were ₹84, and the boat ₹354. Prices online run from ₹200 to ₹350", [boat]]
+      - ["10:00", "3 h 30", "Paradise Beach", "The best beach: white sand and blue water. Lunch and drinks here. Currents can be strong, so do not swim far", [paradise]]
+      - ["13:30", "45 min", "Boat back", "Ask for the last boat when you land", [boat]]
+      - ["14:30", "2 h 30", "Eden Beach", "A clean Blue Flag beach with a changing room and a bathing area. Go before 6 PM, when the staff leave", [eden]]
+      - ["18:00", "2 h", "Rock Beach and the Promenade", "The sea road is closed to traffic in the evening. Sit on the rocks or walk", [rock]]
+      - ["20:00", "1 h 30", "Dinner and snacks", "We had a waffle and biryani. The chat market is nearby and shuts by 11 PM", []]
+  - title: "Churches, White Town and home"
+    tag: "The day I did"
+    map: [zostel, serenity, bakery, angels, sacred, manakula, park, bus]
+    route: [zostel, serenity, bakery, angels, sacred, manakula, park, bus]
+    photos: [[own-angels.jpg, "Our Lady of Angels"], [own-white-town.jpg, "Old houses"], [own-door.jpg, "A door in the French streets"]]
+    map_note: "About 22 km in all. The churches, the temple and the park are close together, so park once and walk."
+    facts: [["Temple closed", "About 12:30 to 4 PM"], ["Sunday", "Mass in the churches, so be quiet"], ["Museum", "Shut on Monday"], ["Check-out", "By 10 AM"]]
+    carry: ["All your bags", "Bus ticket and ID", "Clothes for the temple", "Room for bakery boxes"]
+    blanks: ["Bus time and seat", "Pickup point", "Km at the end"]
+    rows:
+      - ["05:45", "1 h 15", "Sunrise at Serenity Beach", "If you wake up early. About 3 km from Zostel", [serenity]]
+      - ["08:00", "1 h 15", "Coffee, bakery and check-out", "Auroville Bakery is on the same road. One listing says it is shut on Sunday", [bakery]]
+      - ["10:00", "45 min", "Our Lady of Angels Church", "Pale blue and gold inside, with a painted dome. Closed about noon to 4 PM. Best at Easter, too crowded at Christmas", [angels]]
+      - ["11:00", "30 min", "Sacred Heart Basilica", "Red and white, with coloured glass. Listed 6 AM to 6 PM", [sacred]]
+      - ["11:45", "30 min", "Manakula Vinayagar Temple", "Be there before 12:30 PM. No ticket. Shoes come off", [manakula]]
+      - ["12:30", "1 h 15", "Lunch", "We had a simple lunch before the bus. Hotel Kamatchi and Surguru are good for South Indian food", []]
+      - ["14:00", "3 h", "White Town on foot", "Yellow walls, flowers, the park and the craft stalls. Snacks in the shade", [park]]
+      - ["17:30", "1 h 30", "Hot Breads, and give the bike back", "Take something home from the bakery", []]
+      - ["20:00", "1 h", "Bus home", "Overnight to Bengaluru", [bus]]
+
+food_title: "Where to eat"
+food_note: "These are from my own list, with the prices I noted. I had dinner at The Tadka Cafe. More cafés are on Lal Bahadur Shastri Street, good for an evening walk."
+dishes: []
+food:
+  - ["Baker's Street", "Bussy Street", "French breakfast, a bit expensive", "Baker Street Bussy Street"]
+  - ["Dilwala6", "Puducherry", "Breakfast and evening snacks", "Dilwala6"]
+  - ["Vandanam", "Puducherry", "South Indian, cheap", "Vandanam Restaurant"]
+  - ["Hotel Kamatchi", "Villianur Road", "South Indian meals", "Hotel Kamatchi"]
+  - ["The Tadka Cafe", "Puducherry", "North Indian. Normal prices", "The Tadka Cafe"]
+  - ["Rolex Hotel", "Puducherry", "Cheap street-style food", "Rolex Hotel"]
+  - ["Coromandel Cafe", "Romain Rolland Street", "A pretty garden house. Expensive", "Coromandel Cafe"]
+  - ["Surguru", "Mission Street", "Vegetarian dosa. Popular, I have not eaten here", "Surguru Mission Street"]
+shops_title: "Bike rental and shops"
+shop_photos: []
+shops:
+  - ["M.M.K Bike Rent", "Puducherry", "My first choice. ₹1,000 for the trip", "MMK Bike Rentals"]
+  - ["Sri Vishnu Bike Rentals", "Puducherry", "My second choice", "Sri Vishnu Bike Rentals"]
+  - ["Goubert Market", "M G Road", "Fish, flowers, spices. Go in the morning", "Goubert Market"]
+  - ["Kalki", "134 Mission Street", "Incense, candles, clothes made in Auroville", "Kalki Mission Street"]
+  - ["La Boutique d'Auroville", "Jawaharlal Nehru Street", "Pottery, soap, paper and incense", "La Boutique d'Auroville Nehru Street"]
+  - ["Hot Breads", "Ambour Salai", "Something for the bus home", "Hot Breads Ambour Salai"]
+
+extras_title: "More places to see"
+extras_note: "Not on my three days, as far as my notes go. Prices were found online in December 2026 and differ between sites, so check first."
+extras:
+  - [extra-cathedral.jpg, "Immaculate Conception Cathedral", "Mission Street, in the town", "A big white and gold church from the French days.", "About 7 AM to noon and 3 to 6 PM or later, sites differ. No ticket", "Day 3, near the temple", "Immaculate Conception Cathedral"]
+  - [extra-museum.jpg, "Puducherry Museum", "Rue Saint-Louis, White Town", "Stone statues, old coins and French furniture in one small house.", "About 9 or 10 AM to 5 PM. Shut on Monday. ₹10 reported", "Day 3, before White Town on foot", "Puducherry Museum"]
+  - [extra-arikamedu.jpg, "Arikamedu", "Kakkayanthope, about 7 km south of town", "Brick ruins under palm trees, at a port that traded with Rome.", "About 9 AM to 4:30 PM, sites differ. No ticket", "Day 2, between the boat house and town", "Arikamedu"]
+  - [extra-gingee.jpg, "Gingee Fort", "About 72 km north-west, in Tamil Nadu", "Walls and temples over three rocky hills. A hard climb, so start early.", "About 9 AM to 5 PM, last ticket 4:30 PM. ₹5 to ₹25 reported", "A full extra day", "=Gingee Fort, Tamil Nadu"]
+  - [extra-pichavaram.jpg, "Pichavaram mangroves", "About 76 km south, near Chidambaram", "A row boat through tunnels of mangrove trees.", "About 9 AM to 4 PM. Row boat about ₹300 reported", "A full extra day", "=Pichavaram Boat House, Tamil Nadu"]
+
+prices:
+  - ["Matrimandir viewing point", "Mon to Sat 9 AM to 4 PM, Sun to 1 PM", "Check first", "No ticket, pass needed"]
+  - ["Auroville parking", "Daytime", "Ask", "₹50 paid"]
+  - ["Chunnambar boat", "About 9 AM to 4 PM", "Rough sea", "₹354 paid"]
+  - ["Boat house parking, entry", "9 AM to 5 PM", "Ask", "₹84 paid"]
+  - ["Eden Beach", "About 6 AM to 6 PM", "Open daily", "No ticket, parking extra"]
+  - ["Our Lady of Angels", "5:30 AM to noon, 4 to 8 PM", "Midday", "No ticket"]
+  - ["Sacred Heart Basilica", "About 6 AM to 6 PM", "Open daily", "No ticket"]
+  - ["Manakula Vinayagar Temple", "5:45 AM to 12:30 PM, 4 to 9:30 PM", "Midday", "No ticket"]
+  - ["Puducherry Museum", "About 9 or 10 AM to 5 PM", "Monday, holidays", "₹10 reported"]
+  - ["Bike, M.M.K", "Daytime", "Ask", "₹1,000 paid for the trip"]
+prices_note: "Prices marked paid are from my own trip in March 2024. The rest come from official and travel sites in December 2026 and can change, so check at the gate."
+
+backup:
+  - ["Day 1 is a Sunday", "Be at the Auroville Visitors Centre by 11 AM, or swap Day 1 and Day 3"]
+  - ["The boat is not running", "Ride to Eden Beach and stay there. The road goes all the way"]
+  - ["It rains", "Churches, the museum, the bakeries and the Auroville shops"]
+  - ["You do not ride", "Stay near White Town and take autos. Agree the price for Auroville both ways"]
+  - ["Only one day", "White Town and the churches in the morning, Auroville after lunch, Rock Beach at night"]
+contacts:
+  - ["Emergency, all services", "112"]
+  - ["Ambulance", "108"]
+  - ["Zostel Pondicherry", ""]
+  - ["Bike rental", ""]
+  - ["Bus operator", ""]

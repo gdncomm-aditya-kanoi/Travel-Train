@@ -172,6 +172,8 @@ def render(slug, di, day, size=None):
     pts = [(float(s["lat"]), float(s["lng"]), s) for s in stops if s.get("lat") is not None and s.get("lng") is not None]
     if not pts:
         return None
+    # the page numbers every stop, also those with no position, so the pins use the same numbers
+    nums = [k + 1 for k, s in enumerate(stops) if s.get("lat") is not None and s.get("lng") is not None]
     near = [p for p in pts if not p[2].get("far")] or pts
     lats = [p[0] for p in near]; lons = [p[1] for p in near]
     lat0, lat1, lon0, lon1 = min(lats), max(lats), min(lons), max(lons)
@@ -343,7 +345,7 @@ def render(slug, di, day, size=None):
     for i, (x, y) in enumerate(pin_at):
         dr.ellipse((x - r - 3, y - r - 3, x + r + 3, y + r + 3), fill=(255, 255, 255))
         dr.ellipse((x - r, y - r, x + r, y + r), fill=PIN)
-        dr.text((x, y), str(i + 1), font=f_pin, fill=(255, 255, 255), anchor="mm")
+        dr.text((x, y), str(nums[i]), font=f_pin, fill=(255, 255, 255), anchor="mm")
 
     # scale bar and attribution
     mpp = 156543.03392 * math.cos(math.radians((la_n + la_s) / 2)) / (2 ** z) / sc

@@ -97,28 +97,26 @@ days:
       - name: Zostel Plus Wayanad
         type: home
         note: "Start"
-        lat: 11.5790
-        lng: 76.0990
+        lat: 11.55191
+        lng: 76.10457
       - name: Muddy Boots Zip Line
         type: hill
         note: "Priority 1. ₹350"
-        lat: 11.5446
-        lng: 76.0840
       - name: Banasura Sagar Dam
         type: hill
         note: "Priority 1. Parking ₹10, entry ₹40, van ₹25"
-        lat: 11.6667
-        lng: 75.9547
+        lat: 11.67122
+        lng: 75.95647
       - name: Meenmutty Waterfalls
         type: waterfall
         note: "Priority 1. If closed, go back to Pookode Lake"
-        lat: 11.4780
-        lng: 76.1380
+        lat: 11.6755
+        lng: 75.93883
       - name: Zostel Plus Wayanad
         type: home
         note: "Back for the night. With time left, go to En Ooru Village"
-        lat: 11.5790
-        lng: 76.0990
+        lat: 11.55191
+        lng: 76.10457
         return: true
   - title: Glass bridge, wildlife or falls, and Edakkal Caves
     route: "https://maps.app.goo.gl/89nyRUktwwwhUG588"
@@ -126,28 +124,28 @@ days:
       - name: Zostel Plus Wayanad
         type: home
         note: "Start"
-        lat: 11.5790
-        lng: 76.0990
+        lat: 11.55191
+        lng: 76.10457
       - name: 900 Kandi Glass Bridge
         type: hill
         note: "Priority 1. Entry ₹250, jeep ₹200"
-        lat: 11.5235
-        lng: 76.1330
+        lat: 11.52215
+        lng: 76.13351
       - name: Soochipara Waterfalls
         type: waterfall
         note: "Or the Wildlife Sanctuary. If both are closed, use Plan B below"
-        lat: 11.5115
-        lng: 76.1767
+        lat: 11.51122
+        lng: 76.16343
       - name: Edakkal Caves
         type: cave
         note: "Entry ₹50, parking ₹10"
-        lat: 11.6256
-        lng: 76.2345
+        lat: 11.62668
+        lng: 76.23548
       - name: Zostel Plus Wayanad
         type: home
         note: "Back for the night"
-        lat: 11.5790
-        lng: 76.0990
+        lat: 11.55191
+        lng: 76.10457
         return: true
   - title: Chembra, Kalpetta and the bus to Calicut
     route: "https://maps.app.goo.gl/YpUmskkn3C7Kqh53A"
@@ -155,23 +153,23 @@ days:
       - name: Chembra Peak
         type: hill
         note: "The trek was closed. Grape tea at the base instead"
-        lat: 11.5167
-        lng: 76.0833
+        lat: 11.55381
+        lng: 76.10195
       - name: En Ooru Village
         type: town
         note: "Plan B: Likkidi View Point, Pookode Lake and En Ooru if left from Day 1"
-        lat: 11.5535
-        lng: 76.0356
+        lat: 11.53566
+        lng: 76.02884
       - name: Kalpetta bus stand
         type: bus
         note: "KSRTC bus to Calicut"
-        lat: 11.6085
-        lng: 76.0830
+        lat: 11.60568
+        lng: 76.08471
       - name: Calicut railway station
         type: train
         note: "Night train to Bengaluru"
-        lat: 11.2480
-        lng: 75.7830
+        lat: 11.24591
+        lng: 75.78039
 credits:
   - title: "Lakkidi view point - vinnila2k24 (1)"
     author: "Vinayaraj"
@@ -248,7 +246,7 @@ The glass bridge at 900 Kandi has a ₹250 entry, ₹10 parking and a ₹200 jee
 
 ### Day 3: Chembra and the way back
 
-The Chembra Peak trek (₹75) was closed when I went, so I had grape tea at the base and shopped for vegetables in Kalpetta. Then I took the KSRTC bus from Kalpetta to Calicut (₹87 each), an auto to the station, dinner and the night train home. Back in Bengaluru, the metro and a local bus got me home.
+The Chembra Peak trek was closed when I went (it was ₹75 then; the district site now lists ₹4,000 for a group of five), so I had grape tea at the base and shopped for vegetables in Kalpetta. Then I took the KSRTC bus from Kalpetta to Calicut (₹87 each), an auto to the station, dinner and the night train home. Back in Bengaluru, the metro and a local bus got me home.
 
 <div class="shots">
 {% include shot.html file="photo-2-3.webp" class="full" caption="On the road through the tea" %}

@@ -99,31 +99,31 @@ details:
 # "route" opens in Google Maps with every stop in order.
 days:
   - title: The beach trek, Belekan to Kudle
-    route: "https://www.google.com/maps/dir/?api=1&origin=14.5165,74.3445&destination=14.5284,74.3158&waypoints=14.5181,74.3376%7C14.5180,74.3309%7C14.5191,74.3254&travelmode=walking"
+    route: "https://www.google.com/maps/dir/?api=1&origin=14.5207,74.3461&destination=14.5283,74.3153&waypoints=14.5182,74.3374%7C14.5180,74.3311%7C14.5191,74.3223&travelmode=walking"
     stops:
       - name: Belekan Beach
         type: beach
         note: "Start after breakfast"
-        lat: 14.5165
-        lng: 74.3445
+        lat: 14.5207
+        lng: 74.3461
       - name: Paradise Beach
         type: beach
         note: "Shops here: stock up on water"
-        lat: 14.5181
-        lng: 74.3376
+        lat: 14.51815
+        lng: 74.33742
       - name: Half Moon Beach
         type: beach
-        lat: 14.518
-        lng: 74.3309
+        lat: 14.51797
+        lng: 74.33115
       - name: Om Beach
         type: beach
-        lat: 14.5191
-        lng: 74.3254
+        lat: 14.51908
+        lng: 74.32227
       - name: Kudle Beach
         type: beach
         note: "Finish by evening"
-        lat: 14.5284
-        lng: 74.3158
+        lat: 14.52832
+        lng: 74.31529
       - name: Zostel Gokarna
         type: home
         note: "Auto back to your stay"
@@ -158,13 +158,13 @@ days:
         lng: 74.3156
         return: true
   - title: Bus to Murudeshwar and the night train home
-    route: "https://www.google.com/maps/dir/?api=1&origin=14.5440,74.3184&destination=14.1008,74.5054&waypoints=14.2795,74.4438%7C14.0942,74.4855&travelmode=driving"
+    route: "https://www.google.com/maps/dir/?api=1&origin=14.5462,74.3192&destination=14.1008,74.5054&waypoints=14.2795,74.4438%7C14.0942,74.4855&travelmode=driving"
     stops:
       - name: Gokarna bus stand
         type: bus
         note: "Bus to Honnavar, ₹74"
-        lat: 14.544
-        lng: 74.3184
+        lat: 14.54615
+        lng: 74.31917
       - name: Honnavar bus stand
         type: bus
         note: "Bus to Murudeshwar, ₹30"
@@ -208,7 +208,7 @@ credits:
     source: "https://commons.wikimedia.org/wiki/File:Main_entry_to_the_Mahabaleshwar_Temple_at_Gokaran.jpg"
 ---
 
-Gokarna is a pilgrim town with some of Karnataka's best beaches a short walk (or scooty ride) away, and Murudeshwar is a day trip up the coast to one of the tallest Shiva statues in the world. I did both in 3 days with a friend, using two nights in Gokarna and one long day in Murudeshwar. I found the information scattered all over the place, so I put it here.
+Gokarna is a pilgrim town with some of Karnataka's best beaches a short walk (or scooty ride) away, and Murudeshwar is a day trip down the coast to one of the tallest Shiva statues in the world. I did both in 3 days with a friend, using two nights in Gokarna and one long day in Murudeshwar. I found the information scattered all over the place, so I put it here.
 
 <div class="callout"><strong>The short version.</strong> Overnight train from Bengaluru, two nights at Zostel Gokarna, the beach trek on Day 1, a scooty for the fort, falls and caves on Day 2, and a bus to Murudeshwar on Day 3 before the night train home.</div>
 
