@@ -1,0 +1,142 @@
+# Content of the printable guide, assets/maps/naggar-jana-travel-guide.pdf. Build it with: python3 tools/build_trip_guide.py naggar-jana
+# Positions are from OpenStreetMap, except the Naggar Delight Café and the dhaba (placed by their description). Prices and timings were checked in December 2026.
+title: Naggar and Jana
+kicker: "1 day · by bike from Manali · Himachal Pradesh"
+cover_word: [NAGGAR, JANA]
+cover_local: नग्गर और जाना
+cover_photo: terrace.jpg
+cover_crop: [0, 440, 900, 1520]      # left, top, right, bottom in the photo; leaves out the sticker
+cover_strip: "CASTLE · TEMPLES · CAKE · JANA WATERFALL"
+colors: {main: "#8A2B18", accent: "#BFE0F4", dark: "#33160E"}
+city: "Naggar, Himachal Pradesh"
+intro: "This is one day I actually did, on 27 September 2025, on a bike rented in Manali. I did not log the clock times, so the times here are suggestions."
+
+inside:
+  - "1-day bike plan with timings"
+  - "A road map of the whole ride"
+  - "Codes that open each place in Google Maps"
+  - "Where to eat, from cake to siddu"
+  - "What to buy in the village"
+  - "Prices, timings and closing days"
+  - "4 extra places, with photos"
+  - "Bike checks and packing checklists"
+
+places:
+  manali:  {name: "Old Manali, start and end", short: Manali, type: Start, area: "Bike pick-up and return", lat: 32.25500, lng: 77.17700, q: "=Old Manali, Himachal Pradesh"}
+  castle:  {name: "Naggar Castle", short: Castle, type: Sight, area: "Naggar village", lat: 32.11199, lng: 77.16464, q: "Naggar Castle"}
+  cafe:    {name: "Naggar Delight Café", short: Café, type: Food, area: "A few steps from the castle (pin is approximate)", lat: 32.11260, lng: 77.16490, q: "Naggar Delight Cafe"}
+  roerich: {name: "Nicholas Roerich Art Gallery", short: Roerich, type: Museum, area: "Roerich Estate, above the castle", lat: 32.11674, lng: 77.16767, q: "Nicholas Roerich Art Gallery"}
+  tripura: {name: "Tripura Sundari Temple", short: Tripura, type: Temple, area: "Between the castle and the gallery", lat: 32.11186, lng: 77.16743, q: "Tripura Sundari Temple"}
+  krishna: {name: "Krishna Temple, Thawa", short: Krishna, type: Temple, area: "On the ridge above Naggar", lat: 32.10883, lng: 77.16709, q: "Murlidhar Krishna Temple Thawa"}
+  jana:    {name: "Jana village, Sagar Thakur Dhaba", short: Jana, type: Food, area: "About 10 km past Naggar", lat: 32.05842, lng: 77.15670, q: "=Sagar Thakur Dhaba, Jana, Himachal Pradesh"}
+  falls:   {name: "Jana Waterfall", short: Falls, type: Nature, area: "About 2 km past the village", lat: 32.05438, lng: 77.17285, q: "=Jana Waterfall, Himachal Pradesh"}
+
+route_table:
+  - ["Day 1", "Back in Old Manali", "Naggar Castle, cake, the Roerich gallery, two temples, a home meal in Jana and its waterfall"]
+
+pick_days:
+  title: "Pick any day but Monday"
+  text: "The Roerich gallery is reported shut on Mondays and national holidays. The castle, the temples and Jana are open every day. Go in late September for the apples, and start early: the road back is narrow and unlit in places."
+
+before:
+  - ["Rented bike", "₹500 to ₹800 a day reported for a scooter, ₹1,500 to ₹2,500 for a Himalayan. I did not log mine", "In Old Manali, the evening before"]
+  - ["Brakes, lights and fuel", "Ride it round the block before you pay. Take photos of old scratches", "Before you leave"]
+  - ["Papers", "Driving licence, plus the bike's papers and insurance from the shop", "With you all day"]
+  - ["Lunch in Jana", "A home kitchen cooks to order, so tell them when you will get there", "Call or ask in Naggar"]
+  - ["Offline map", "Download Manali to Jana in Google Maps", "Before you leave"]
+carry:
+  - "Driving licence and ID"
+  - "Cash for tickets, lunch and fuel"
+  - "Helmet, gloves and a wind layer"
+  - "Shoes with grip for the wet steps at the waterfall"
+stay:
+  title: "If you stay a night"
+  name: "Hotel Castle, Naggar"
+  q: "Naggar Castle"
+  text: "I went back to Manali the same evening. The state tourism office runs part of Naggar Castle as a heritage hotel, and Naggar has small guest houses and hostels too. I have not stayed here, so check prices and reviews first."
+weather_title: "Typical weather in Naggar"
+weather:       # month, high, low, share of days with 1 mm of rain or more. Open-Meteo, 2016 to 2025
+  - [Jan, 10, -1, 40]
+  - [Feb, 11, -1, 41]
+  - [Mar, 16, 3, 38]
+  - [Apr, 21, 6, 33]
+  - [May, 24, 11, 36]
+  - [Jun, 26, 16, 41]
+  - [Jul, 25, 19, 81]
+  - [Aug, 25, 19, 80]
+  - [Sep, 24, 16, 52]
+  - [Oct, 21, 10, 18]
+  - [Nov, 18, 4, 20]
+  - [Dec, 14, 0, 21]
+weather_note: "October and November are the driest months, with cold mornings. July and August rain can bring slides on the road. Averages of 2016 to 2025 from Open-Meteo."
+
+days:
+  - title: "Manali to Naggar and Jana, and back"
+    tag: "The day I did"
+    map: [manali, castle, cafe, roerich, tripura, krishna, jana, falls]
+    route: [manali, castle, cafe, roerich, tripura, krishna, jana, falls, manali]
+    photos: [[castle.jpg, "On the castle balcony"], [temple-pagoda.jpg, "At the pagoda temple"], [road.jpg, "The road to Jana"], [waterfall.jpg, "Jana Waterfall"]]
+    map_note: "About 24 km from Old Manali to Naggar, then about 12 km more to Jana. Around 75 km in all with the way back. The line takes the main highway and crosses the river at Patlikuhal; the left bank road through Jagatsukh also goes there."
+    facts: [["Not on", "Monday: Roerich gallery shut"], ["Distance", "About 75 km by bike"], ["Be back by", "Dark. Leave Jana by 4 PM"], ["Tickets", "₹100 per person"]]
+    carry: ["Licence and bike papers", "Cash", "Water and a wind layer", "Shoes with grip"]
+    blanks: ["Bike shop", "Price and deposit", "Fuel"]
+    rows:
+      - ["08:00", "1 h", "Leave Old Manali", "The left bank road goes through Jagatsukh, the main highway is wider. There are fuel pumps on the way and just below Naggar", [manali]]
+      - ["09:00", "1 h 15", "Naggar Castle", "Stone and wood, about 1460. Go up to the balcony for the valley. 9 AM to 6 PM, I paid ₹50", [castle]]
+      - ["10:15", "45 min", "Cake at Naggar Delight Café", "I had black forest, blueberry cheesecake and a cinnamon roll. The cakes were good", [cafe]]
+      - ["11:00", "1 h", "Nicholas Roerich Art Gallery", "Small and quiet, with mountain paintings. 10 AM to 5 PM, I paid ₹50. A lunch break about 1 PM is reported", [roerich]]
+      - ["12:00", "30 min", "Tripura Sundari Temple", "A wooden pagoda. 9 AM to 8 PM, no ticket", [tripura]]
+      - ["12:30", "30 min", "Krishna Temple", "On the ridge, with a wide view. 9 AM to 8 PM, no ticket. Then 45 minutes to Jana, on a narrow road through deodar forest", [krishna]]
+      - ["13:45", "1 h", "Home meal at Sagar Thakur Dhaba", "Brown rice, siddu, dal, ghee and gud, cooked on a wood fire. The best meal of my day", [jana]]
+      - ["14:45", "1 h", "Jana Waterfall", "A small bridge over the stream. The steps are wet", [falls]]
+      - ["15:45", "1 h 45", "Ride back and return the bike", "Stop for apples in season, but ask before you pick", [manali]]
+
+food_title: "Where to eat"
+food_note: "I ate at the first two. The others are places in Naggar that show up on maps and in café guides, and I have not tried them."
+dishes: [[cakes.jpg, "Black forest and blueberry cheesecake"], [thali.jpg, "The plate in Jana"], [kitchen.jpg, "The kitchen in Jana"]]
+food:
+  - ["Naggar Delight Café", "By the castle, Naggar", "Cakes, cinnamon rolls, coffee", "Naggar Delight Cafe"]
+  - ["Sagar Thakur Dhaba", "Jana village", "Brown rice, siddu, dal, ghee, gud", "=Sagar Thakur Dhaba, Jana, Himachal Pradesh"]
+  - ["German Bakery", "Naggar", "Carrot cake, cookies, coffee", "German Bakery"]
+  - ["Nightingale", "Castle Road, Naggar", "Restaurant near the castle. Ask what is fresh", "Nightingale Restaurant"]
+  - ["Naggar Castle restaurant", "Inside the castle", "Meals and tea with a view", "Naggar Castle"]
+  - ["The Chai Trail", "On the way to the gallery", "Tea and snacks", "The Chai Trail"]
+shops_title: "Shops and what to buy"
+shop_photos: [[sweet-lime.jpg, "Sweet lime from the garden"], [apple-strip.jpg, "Apples everywhere in September"], [bakehouse.jpg, "The bakehouse in Naggar"]]
+shops:
+  - ["Kullvi Whims", "Naggar", "Knitted and woven wool by local women. I found no shop address, so ask in the village", "Kullvi Whims"]
+  - ["Hotel Naggar Delight shop", "By the castle", "Wool dolls and local crafts", "Naggar Delight Cafe"]
+  - ["Himalayan Dry Fruits Store", "Naggar, on the gallery road", "Dry fruit, walnuts", "Himalayan Dry Fruits Store"]
+  - ["Apple stalls", "Along the left bank road", "Apples, late August to October", "=Jagatsukh, Himachal Pradesh"]
+
+extras_title: "More places to see"
+extras_note: "Not in my day, and I have not been yet. Add one if you start early or stay a night. Details were found online in December 2026, so ask in the village."
+extras:
+  - [extra-gauri-shankar.jpg, "Gauri Shankar Temple", "Below Naggar Castle", "An old stone temple to Shiva, carved from top to bottom.", "Daylight, no ticket", "Right after the castle, 20 minutes", "Gauri Shankar Temple Naggar"]
+  - [extra-jagatsukh.jpg, "Shiva Temple, Jagatsukh", "On the left bank road, about 6 km from Manali", "A tiny stone temple, said to be from the 8th or 9th century, in the old capital of Kullu.", "Daylight, no ticket", "On the way out, 20 minutes", "=Shiva Temple, Jagatsukh, Himachal Pradesh"]
+  - [extra-chaturbhuj.jpg, "Chaturbhuj Temple", "Naggar village", "A stone Vishnu temple under a round wooden roof, between the houses.", "Daylight, no ticket", "Between the castle and the café", "Chaturbhuj Temple Naggar"]
+  - [extra-urusvati.jpg, "Urusvati institute and folk art museum", "Roerich Estate, about 100 m above the gallery", "The Roerich family's research house and a small museum of local crafts.", "About 9 or 10 AM to 5 PM, shut on Monday. Ask if the gallery ticket covers it", "Right after the gallery, 45 minutes", "Urusvati Himalayan Folk Art Museum"]
+
+prices:
+  - ["Naggar Castle", "9 AM to 6 PM", "Open daily", "₹50 paid"]
+  - ["Nicholas Roerich Art Gallery", "10 AM to 5 PM, lunch break about 1 PM reported", "Monday, national holidays", "₹50 paid"]
+  - ["Tripura Sundari Temple", "9 AM to 8 PM", "Open daily", "No ticket"]
+  - ["Krishna Temple", "9 AM to 8 PM", "Open daily", "No ticket"]
+  - ["Naggar Delight Café", "About 8:30 AM to 10 PM reported", "Ask in winter", "Not logged"]
+  - ["Jana Waterfall", "Daylight", "Open daily", "No ticket, small parking fee possible"]
+  - ["Rented scooter", "Day rental", "", "₹500 to ₹800 a day reported"]
+  - ["Rented Himalayan bike", "Day rental", "", "₹1,500 to ₹2,500 a day reported"]
+  - ["Bus, Naggar to Jana", "2 or 3 a day reported, first about 8:30 AM", "Ask in Naggar", "Ask on the bus"]
+prices_note: "Prices marked paid are from my own trip. The rest come from travel sites in December 2026 and can change, so check at the gate."
+
+backup:
+  - ["It is a Monday", "Skip the gallery and spend longer at the castle and the Gauri Shankar temple"]
+  - ["You do not ride", "Hire a cab from Manali for the day, or take a bus to Naggar and ask for the Jana bus"]
+  - ["Rain", "Stay in Naggar: castle, gallery and cake. Leave the narrow Jana road for a dry day"]
+  - ["You are running late", "Leave Jana by 4 PM whatever is left. The road is dark and narrow"]
+  - ["The bike breaks down", "Call the shop first. Keep its number and yours on paper"]
+contacts:
+  - ["Emergency, all services", "112"]
+  - ["Ambulance", "108"]
+  - ["Bike rental shop", ""]
+  - ["Your stay in Manali", ""]

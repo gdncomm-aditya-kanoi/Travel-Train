@@ -17,6 +17,8 @@ card: /assets/images/naggar-jana/card-home.jpg
 banner: /assets/images/naggar-jana/banner.svg
 gallery: []
 
+# Printable guide, made by tools/build_trip_guide.py from _data/guides/naggar-jana.yml
+guide_pdf: /assets/maps/naggar-jana-travel-guide.pdf
 series: himachal-trip
 series_order: 2
 series_title: "The Himachal trip"
@@ -118,6 +120,27 @@ days:
         lat: 32.2480
         lng: 77.1760
         return: true
+credits:
+  - title: "Svestoslav Roreich's study in Urusvati Institute of HImalayan study Manali Himachal Pradesh"
+    author: "Madhrakangri"
+    license: "CC BY 4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Svestoslav_Roreich%27s_study_in_Urusvati_Institute_of_HImalayan_study_Manali_Himachal_Pradesh.jpg"
+  - title: "004232023 Chaturbhuja temple, Naggar Himachal Pradesh 007"
+    author: "Ms Sarah Welch"
+    license: "CC0"
+    license_url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    source: "https://commons.wikimedia.org/wiki/File:004232023_Chaturbhuja_temple,_Naggar_Himachal_Pradesh_007.jpg"
+  - title: "Shiva Temple, circa 8th-9th century CE, Gurjara Pratihara, Jagatsukh, Manali, Himachal Pradesh"
+    author: "SpeakingArch"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Shiva_Temple,_circa_8th-9th_century_CE,_Gurjara_Pratihara,_Jagatsukh,_Manali,_Himachal_Pradesh.jpg"
+  - title: "Gauri Shankar Temple Naggar"
+    author: "Amohan41"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Gauri_Shankar_Temple_Naggar.jpg"
 ---
 
 This is **Day 2 of the [Himachal trip]({{ '/trips/manali/' | relative_url }})**, a day away from Manali, on a bike, to two places down the valley: the village of Naggar, with its castle and temples, and the small village of Jana, with its waterfall. I was back in Manali by the evening and returned the bike. The costs below are per person.
@@ -201,6 +224,17 @@ The Jana waterfall is a short walk from the village, with a small bridge over th
 <tr><td>Naggar Delight Café</td><td>Naggar</td><td>Cakes and pastries</td><td><a href="https://maps.app.goo.gl/JCQ44hYzKDqsCYs58" target="_blank" rel="noopener">Maps</a></td></tr>
 <tr><td>Sagar Thakur Dhaba</td><td>Jana village</td><td>A home meal</td><td><a href="https://maps.app.goo.gl/viMoNJYRjdryXzei7" target="_blank" rel="noopener">Maps</a></td></tr>
 </tbody></table></div>
+
+### More places to see
+
+I have not been to these yet, but they are close to the same road, so they are easy to add. Details are what I found online in December 2026, so check before you go.
+
+<div class="shots wide">
+{% include shot.html file="extra-gauri-shankar.webp" caption="Gauri Shankar Temple, old carved stone, just below the castle" %}
+{% include shot.html file="extra-chaturbhuj.webp" caption="Chaturbhuj Temple in Naggar village, stone under a round wooden roof" %}
+{% include shot.html file="extra-urusvati.webp" caption="The Urusvati institute, above the Roerich gallery. Shut on Monday" %}
+{% include shot.html file="extra-jagatsukh.webp" caption="The small Shiva temple at Jagatsukh, on the way from Manali" %}
+</div>
 
 ### More places worth adding
 
