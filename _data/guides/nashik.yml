@@ -1,0 +1,183 @@
+# Content of the printable guide, assets/maps/nashik-travel-guide.pdf. Build it with: python3 tools/build_trip_guide.py nashik
+# Positions are from OpenStreetMap, or from my own photos where the map has no entry. Prices and timings were checked in December 2026.
+title: Nashik and Trimbakeshwar
+kicker: "3 days · by train from Mumbai · Maharashtra"
+cover_word: NASHIK
+cover_local: नाशिक
+cover_photo: trimbak-me.jpg
+cover_strip: "THE GHATS · SULA · TRIMBAKESHWAR · RAM KUND"
+colors: {main: "#5A1846", accent: "#D9E4A8", dark: "#22321C"}
+city: "Nashik, Maharashtra"
+intro: "All three days are ones I did, in June 2025, in the first rains. The train times are real; the other clock times are close to ours, or suggestions."
+
+inside:
+  - "3-day plan with timings"
+  - "A map for every day"
+  - "Codes that open each place in Google Maps"
+  - "Where to eat and what to order"
+  - "Markets and shops, by name"
+  - "Temple closing dates and the Kumbh days"
+  - "5 extra places, with photos"
+  - "Booking and packing checklists"
+
+# every place once; the number on the overview map is its place in this list
+places:
+  ltt:       {name: "Lokmanya Tilak Terminus (LTT)", short: LTT, type: Train, area: "Kurla, Mumbai", lat: 19.06947, lng: 72.89198, q: "=Lokmanya Tilak Terminus, Mumbai"}
+  kasara:    {name: "Kasara ghat", short: Ghat, type: Views, area: "Between Kasara and Igatpuri, seen from the train", lat: 19.67329, lng: 73.51892, q: "=Kasara Ghat, Maharashtra"}
+  nroad:     {name: "Nashik Road station", short: Station, type: Train, area: "About 10 km from the city", lat: 19.94806, lng: 73.84208, q: "Nashik Road railway station"}
+  hotel:     {name: "Hotel Panchvati Inn", short: Hotel, type: Stay, area: "In the city, on the Trimbak Road side", lat: 19.9947, lng: 73.7632, q: "Hotel Panchavati Inn"}
+  h712:      {name: "Hotel 7/12", short: "7/12", type: Food, area: "On the road to the vineyards", lat: 20.0319, lng: 73.6982, q: "Hotel 7/12"}
+  sula:      {name: "Sula Vineyards", short: Sula, type: Sight, area: "Gangapur-Savargaon Road", lat: 20.00660, lng: 73.68778, q: "Sula Vineyards"}
+  trimbak:   {name: "Trimbakeshwar Temple", short: Temple, type: Temple, area: "Trimbak, about 28 km from Nashik", lat: 19.93213, lng: 73.53075, q: "=Trimbakeshwar Temple, Trimbak"}
+  lake:      {name: "The lake at Trimbak", short: Lake, type: Nature, area: "Gautam Talav, a short walk from the temple", lat: 19.93096, lng: 73.53019, q: "=Gautam Talav, Trimbak"}
+  ramkund:   {name: "Ram Kund", short: Ram Kund, type: Temple, area: "Panchavati, on the Godavari", lat: 20.00787, lng: 73.79120, q: "Ramkund Panchavati"}
+  shalimar:  {name: "Shalimar", short: Shalimar, type: Food, area: "The old city, for street food", lat: 20.00125, lng: 73.78681, q: "Shalimar Chowk"}
+
+overview_far: [ltt, kasara]
+
+route_table:
+  - ["Day 1", "Nashik", "Day train from Mumbai through the ghats, late lunch at Hotel 7/12"]
+  - ["Day 2", "Nashik", "Sula Vineyards in the afternoon and evening"]
+  - ["Day 3", "Nashik, or the early train", "Trimbakeshwar, the lake, Ram Kund, street food at Shalimar"]
+
+pick_days:
+  title: "Is the temple open? Check this first"
+  text: "Trimbakeshwar temple and Kushavarta kund are closed to visitors from 5 December 2026 to 31 January 2027, for works before the Kumbh Mela. The main bathing days of the Kumbh are 2 August, 31 August and 11 September 2027, so expect very big crowds and full hotels around them. For Sula, a weekday is cheaper and quieter."
+
+before:
+  - ["Train from Mumbai", "I took the 11061 Jaynagar Express, 11:30 AM to 2:50 PM, ₹151 in sleeper", "IRCTC. Pick a day train"]
+  - ["Train back", "I took the 17611 Rajyarani Express, 6:15 AM to 10:07 AM at CSMT, about the same price", "IRCTC, at the same time"]
+  - ["Hotel in Nashik", "₹3,500 a night for three of us at Hotel Panchvati Inn", "Much earlier for the Kumbh months"]
+  - ["Trimbakeshwar darshan", "Check that it is open. The paid line was ₹200 each", "The temple trust's website, the day before"]
+  - ["Sula tour and tasting", "₹600 on weekdays, ₹700 on weekends. Take an ID", "On sulavineyards.com, or at the gate"]
+  - ["Offline map", "Download Nashik and Trimbak in Google Maps", "Before you leave"]
+carry:
+  - "A raincoat in the monsoon, not an umbrella"
+  - "Shoes that can get wet, and dry socks"
+  - "Cash for vans, stalls and the temples"
+  - "Government photo ID, for the train and the wine tasting"
+stay:
+  name: "Hotel Panchvati Inn"
+  q: "Hotel Panchavati Inn"
+  text: "We had one night here, ₹3,500 for three. Staying in the city works well, because Sula, Trimbakeshwar and Ram Kund are in different directions. More than one hotel has Panchavati in its name, so check the address when you book."
+weather_title: "Typical weather in Nashik"
+weather:       # month, high, low, share of days with 1 mm of rain or more. Open-Meteo, 2016 to 2025
+  - [Jan, 28, 14, 3]
+  - [Feb, 31, 16, 0]
+  - [Mar, 34, 19, 2]
+  - [Apr, 37, 22, 2]
+  - [May, 36, 23, 12]
+  - [Jun, 30, 23, 74]
+  - [Jul, 26, 22, 95]
+  - [Aug, 26, 22, 93]
+  - [Sep, 27, 21, 78]
+  - [Oct, 29, 20, 34]
+  - [Nov, 29, 17, 4]
+  - [Dec, 28, 15, 2]
+weather_note: "June to September is for green hills and waterfalls. October to February is dry and pleasant. Averages of 2016 to 2025 from Open-Meteo."
+
+days:
+  - title: "The train through the ghats to Nashik"
+    tag: "The day I did"
+    map: [ltt, kasara, nroad, hotel, h712]
+    route: [nroad, hotel, h712]
+    lines: false
+    photos: [[ghat-viaduct.jpg, "A railway bridge in the ghats"], [ghat-waterfall.jpg, "A waterfall by the track"], [train-vada-pav.jpg, "Vada pav on the train"], [hotel-712.jpg, "Hotel 7/12"]]
+    map_note: "Pins only: this day is mostly by train. The big code opens the road part, from Nashik Road station to the hotel and Hotel 7/12."
+    facts: [["Best in", "June to September, by day"], ["Coach", "Sleeper: the windows open"], ["Ticket", "₹151 per person"], ["Station", "Nashik Road is not in the city"]]
+    carry: ["Train ticket and ID", "Small notes for the sellers", "A raincoat in the monsoon", "A phone with space for photos"]
+    blanks: ["Train", "Coach and seat", "Auto price"]
+    rows:
+      - ["10:45", "45 min", "Reach Lokmanya Tilak Terminus", "Our cab from Zostel Mumbai was ₹450 for three", [ltt]]
+      - ["11:30", "3 h 20", "11061 Jaynagar Express", "Samosa and vada pav from the sellers, ₹30 each time", []]
+      - ["13:30", "1 h", "Through Kasara ghat", "Bridges, tunnels, green valleys and waterfalls right beside the track. The time is a guess, so watch from Kasara", [kasara]]
+      - ["14:50", "1 h", "Nashik Road station", "The auto to the hotel was ₹350 for three", [nroad]]
+      - ["15:45", "30 min", "Drop the bags", "We had one night at Hotel Panchvati Inn", [hotel]]
+      - ["16:30", "1 h 15", "Late lunch at Hotel 7/12", "Maharashtrian food in a place with a tiled roof and a village look. ₹500 for two", [h712]]
+      - ["18:30", "2 h", "An easy evening", "Rest, or walk in the market near the hotel", []]
+  - title: "Sula Vineyards"
+    tag: "The day I did"
+    map: [hotel, sula]
+    route: [hotel, sula, hotel]
+    photos: [[sula-path.jpg, "The path with the giant bottles"], [sula-barrels.jpg, "The barrel room"], [sula-red.jpg, "Tasting a red"], [sula-pinwheel.jpg, "A yellow windmill in the vines"]]
+    map_note: "About 11 km from the city. Plan the cab back before you start, and do not drive after the tasting."
+    facts: [["Best on", "A weekday: cheaper and quieter"], ["Tour and tasting", "₹600, or ₹700 on weekends"], ["Open", "About 11:30 AM to 6:30 PM"], ["Cab", "Our share was ₹66 each"]]
+    carry: ["Photo ID", "Money for the shop", "Water", "A bag for the bottles"]
+    blanks: ["Cab price", "Tour time", "Wines I liked"]
+    rows:
+      - ["10:00", "2 h", "Start late", "Sula is best in the afternoon. In the morning you could see Kalaram Temple; it is on the extra places page", [hotel]]
+      - ["13:00", "1 h", "Lunch in Nashik", "Eat before the wine. Names are on the food page", []]
+      - ["15:30", "30 min", "Cab to Sula", "Ask the driver if he can also bring you back", []]
+      - ["16:00", "30 min", "The path and the vines", "Giant bottles, yellow windmills and a photo frame. We were there from about 4 to 6:15 PM", [sula]]
+      - ["16:30", "1 h 15", "Winery tour and tasting", "Steel tanks, the barrel room, then six wines. Some guides list a separate entry fee you can spend inside", [sula]]
+      - ["17:45", "45 min", "The shop and the evening light", "We bought wine, a gift box and keychains", [sula]]
+      - ["18:45", "1 h", "Cab back to the city", "Then dinner", []]
+  - title: "Trimbakeshwar, Ram Kund and Shalimar"
+    tag: "The day I did"
+    map: [hotel, trimbak, lake, ramkund, shalimar]
+    route: [hotel, trimbak, lake, ramkund, shalimar]
+    photos: [[trimbak-temple.jpg, "Trimbakeshwar in the rain"], [trimbak-lake.jpg, "The lake at Trimbak"], [ramkund-diya.jpg, "A diya at Ram Kund"], [chaat.jpg, "Chaat at Shalimar"]]
+    map_note: "Trimbak is about 28 km west of Nashik. The temple (2) and the lake (3) are next to each other. Then you come back to the river in the city."
+    facts: [["Check first", "Temple closed to 31 January 2027"], ["Paid line", "₹200; the normal line has no ticket"], ["Van", "₹40 each way, shared"], ["Photos", "Not allowed inside the temple"]]
+    carry: ["A raincoat, in the monsoon", "Modest clothes for the temple", "₹20 for the shoe stand", "Cash for vans, tea and a diya"]
+    blanks: ["Van price", "Darshan time", "Train tomorrow"]
+    rows:
+      - ["10:30", "45 min", "Breakfast in Nashik", "I had a dosa before we left", [hotel]]
+      - ["11:30", "1 h", "Shared van to Trimbak", "₹40 each. Green hills all the way in the rains", []]
+      - ["12:30", "2 h 30", "Trimbakeshwar Temple", "One of the twelve Jyotirlingas, black stone carved all over. We paid ₹200 for the paid line. We were in Trimbak until 5:30 PM", [trimbak]]
+      - ["15:00", "45 min", "The market", "Hot tea and roasted corn, ₹30 each time. Shells, beads and flowers for the puja. Raincoats were ₹80", []]
+      - ["15:45", "1 h", "The lake", "A short walk. The hills are right behind it", [lake]]
+      - ["17:30", "1 h", "Van back to Nashik", "₹40 each", []]
+      - ["19:00", "45 min", "Ram Kund", "People pray and float small lamps on the Godavari. Buy a diya with flowers and float one. Auto from the hotel ₹70", [ramkund]]
+      - ["20:00", "1 h", "Street food at Shalimar", "Chaat, bhaji pav and kulfi. ₹510 for three. The auto from Ram Kund was ₹90", [shalimar]]
+
+food_title: "Where to eat"
+food_note: "I ate at the first three. The others are popular places from food guides that I have not tried yet."
+dishes: [[bhaji-pav.jpg, "Bhaji pav, Shalimar"], [kulfi.jpg, "Kulfi"], [trimbak-tea.jpg, "Tea in the rain, Trimbak"]]
+food:      # name, area, what to order, Google Maps search
+  - ["Hotel 7/12", "On the road to the vineyards", "Maharashtrian meals. ₹500 for two. I ate here", "Hotel 7/12"]
+  - ["Shalimar stalls", "Shalimar, old city", "Chaat, bhaji pav, kulfi. I ate here", "Shalimar Chowk"]
+  - ["Trimbak market", "By the temple", "Tea and roasted corn. I ate here", "=Trimbakeshwar Market, Trimbak"]
+  - ["Sadhana Chulivarchi Misal", "Gangapur Road side", "Misal pav cooked on a wood fire. By day, to about 3 PM", "Sadhana Restaurant Chulivarchi Misal"]
+  - ["Budha Halwai", "Old city, near the river", "Jalebi", "Budha Halwai Jilebiwale"]
+  - ["Sayantara", "Ask for directions", "Sabudana vada, about ₹50 for two", "Sayantara Sabudana Vada"]
+  - ["Krishna Vada Pav", "Near Ashok Stambh", "Vada pav", "Krishna Vada Pav Ashok Stambh"]
+shops_title: "Shops and what to buy"
+shop_photos: [[sula-shelves.jpg, "The shop at Sula"], [sula-box.jpg, "The gift box"], [shells.jpg, "Shells and beads, Trimbak"]]
+shops:
+  - ["The shop at Sula", "Inside Sula Vineyards", "Wine, gift boxes, keychains. I spent ₹708 here", "Sula Vineyards"]
+  - ["Trimbak market", "By the temple", "Beads, shells, puja things. Ask the price first", "=Trimbakeshwar Market, Trimbak"]
+  - ["Saraf Bazaar", "Old city", "Silver and jewellery. Take a bill", "Saraf Bazar"]
+  - ["Main Road market", "Old city, near Shalimar", "Almost everything, and Nashik chivda", "Main Road Market"]
+  - ["Soni Paithani", "Check the address first", "Paithani silk sarees. One review calls it a little expensive", "Soni Paithani"]
+
+extras_title: "More places to see"
+extras_note: "Not in the 3-day plan, and I have not been yet. Add one if you have more time. Timings were found online in December 2026 and differ between sites."
+extras:    # photo, name, where, why go, hours and price, when it fits, Google Maps search
+  - [extra-pandavleni.jpg, "Pandavleni Caves", "About 8 km south of the city", "Old Buddhist caves cut into a hill, with carved doors and a view of the city.", "About 7 AM to 6 PM. About 200 steps up. Ask at the gate for the ticket", "The morning of Day 2, before Sula", "Pandav Leni Caves"]
+  - [extra-kalaram.jpg, "Kalaram Temple", "Panchavati, near Ram Kund", "A black stone temple of Ram, a few minutes' walk from the river.", "About 5:30 AM to 10 PM. No ticket", "Day 3, just before Ram Kund", "Kalaram Temple Panchavati"]
+  - [extra-someshwar.jpg, "Someshwar waterfall", "Off Gangapur Road, about 9 km", "A wide, low waterfall on the Godavari, also called Dudhsagar. It is full only in the rains.", "By day. No ticket; parking is paid. Keep away from the edge", "Day 2, on the way to Sula", "Someshwar Waterfall"]
+  - [extra-anjaneri.jpg, "Anjaneri", "On the road to Trimbak, about 25 km", "A hill fort that people believe is the birthplace of Hanuman. Clouds and flowers in the rains.", "Two to three hours up. Go by day and ask about the path in heavy rain", "A separate morning", "=Anjaneri Fort, Maharashtra"]
+  - [extra-brahmagiri.jpg, "Brahmagiri", "Above Trimbak", "The hill where the Godavari begins, with old stone steps up from the town.", "About 700 steps, one to two hours up. No ticket found", "Day 3, if you start early", "=Brahmagiri Hill, Trimbak"]
+
+prices:    # place, hours, closed, price per person
+  - ["Trimbakeshwar Temple", "About 5:30 AM to 9 PM", "5 Dec 2026 to 31 Jan 2027", "No ticket, or ₹200 paid line"]
+  - ["Sula, tour and tasting", "About 11:30 AM to 6:30 PM", "Ask about dry days", "₹600 paid, ₹700 weekends"]
+  - ["Ram Kund", "All day, best about 7 PM", "Open daily", "No ticket. A diya is extra"]
+  - ["Shared van to Trimbak", "By day", "", "₹40 each way, paid"]
+  - ["Train from Mumbai", "11:30 AM, 11061", "Check IRCTC", "₹151 in sleeper, paid"]
+  - ["Auto, station to the city", "Any time", "", "₹350 for three, paid"]
+prices_note: "Prices marked paid are from my own trip in June 2025. The rest come from official and travel sites in December 2026 and can change, so check first."
+
+backup:
+  - ["Trimbakeshwar is closed", "Do Pandavleni Caves and Kalaram Temple in the morning, and keep Ram Kund for the evening"]
+  - ["Very heavy rain", "Stay off the hills and the river steps. Sula is mostly indoors"]
+  - ["No seat on the day train", "Look for another train that reaches before dark. The ghats are the reason to go by day"]
+  - ["You do not drink wine", "Take the tour without the tasting, or give the day to Pandavleni and Someshwar"]
+  - ["Only two days", "One at Sula and one at Trimbakeshwar"]
+contacts:
+  - ["Emergency, all services", "112"]
+  - ["Ambulance", "108"]
+  - ["Railway enquiry", "139"]
+  - ["Hotel in Nashik", ""]
+  - ["Cab driver", ""]

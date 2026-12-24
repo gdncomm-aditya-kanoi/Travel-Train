@@ -14,7 +14,10 @@ cover: /assets/images/nashik/cover.jpg
 cover_alt: "A collage: a railway bridge in the green ghats, the path at Sula Vineyards, the Trimbakeshwar temple in the rain, and a diya at Ram Kund"
 cover_strip: true             # show the cover whole at full width
 card: /assets/images/nashik/card.jpg
+banner: /assets/images/nashik/banner.svg
 gallery: []
+# Printable guide, made by tools/build_trip_guide.py from _data/guides/nashik.yml
+guide_pdf: /assets/maps/nashik-travel-guide.pdf
 
 # The two pages of this trip link to each other at the top of the page.
 series: maharashtra-trip
@@ -29,7 +32,7 @@ instagram:
 
 expenses:                   # rupees, per person
   - category: Stay
-    note: "My share of one night at Hotel Panchvati Inn, ₹3,500 for three. The other two nights were free"
+    note: "My share of one night at Hotel Panchvati Inn, ₹3,500 for three. I paid nothing for the other two nights"
     amount: 1167
   - category: Trains
     note: "Mumbai to Nashik ₹151 in sleeper, and about the same coming back"
@@ -95,7 +98,7 @@ planner_note: "The three days as I did them. Do Sula on a weekday if you can, be
 # Coordinates come from my photos, or are picked by eye. "route" opens in Google Maps with every stop in order.
 days:
   - title: "Train through the ghats to Nashik"
-    route: "https://www.google.com/maps/dir/?api=1&origin=19.0696,72.8915&destination=20.0319,73.6982&waypoints=19.7000,73.5300%7C19.9476,73.8421&travelmode=driving"
+    route: "https://www.google.com/maps/dir/?api=1&origin=19.0696,72.8915&destination=20.0319,73.6982&waypoints=19.6733,73.5189%7C19.9476,73.8421&travelmode=driving"
     stops:
       - name: "Lokmanya Tilak Terminus"
         type: train
@@ -105,8 +108,8 @@ days:
       - name: "Kasara ghat"
         type: waterfall
         note: "Seen from the train: green hills, bridges and waterfalls in the rain"
-        lat: 19.7
-        lng: 73.53
+        lat: 19.67329
+        lng: 73.51892
       - name: "Nashik Road station"
         type: train
         note: "Reach at 2:50 PM. ₹350 by auto to the hotel, for three"
@@ -158,6 +161,32 @@ days:
         note: "Street food for dinner: chaat, bhaji pav and kulfi"
         lat: 20.0025
         lng: 73.7863
+credits:
+  - title: "Brahmagiri a mountain range of Maharashtra"
+    author: "Ketankale"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Brahmagiri_a_mountain_range_of_Maharashtra.jpg"
+  - title: "Anjaneri mountain,nashik"
+    author: "Mahi29"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Anjaneri_mountain,nashik.jpg"
+  - title: "Someshwar Dhabdaba,nashik"
+    author: "Mahi29"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Someshwar_Dhabdaba,nashik.jpg"
+  - title: "Kalaram Temple, Panchavati, Nashik"
+    author: "K.Venkataramana"
+    license: "CC0"
+    license_url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    source: "https://commons.wikimedia.org/wiki/File:Kalaram_Temple,_Panchavati,_Nashik.jpg"
+  - title: "Pandavleni Caves Nashik"
+    author: "Katyare"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    source: "https://commons.wikimedia.org/wiki/File:Pandavleni_Caves_Nashik.jpg"
 ---
 
 Three days around Nashik in the first rains, with two friends: up through the ghats by train from Mumbai, wine at Sula Vineyards, the black stone temple at Trimbakeshwar, and lamps on the Godavari. The [day-wise plan with maps](#day-planner) is further down, and the city half of the trip is on the [Mumbai page]({{ '/trips/mumbai/' | relative_url }}).
@@ -294,6 +323,18 @@ Back in Nashik, go to **Ram Kund** on the Godavari around 7 PM. People come to p
 {% include shot.html file="chaat.webp" class="full" caption="Chaat" %}
 {% include shot.html file="bhaji-pav.webp" class="full" caption="Bhaji pav" %}
 {% include shot.html file="kulfi.webp" class="full" caption="Kulfi" %}
+</div>
+
+### More places to see
+
+I have not been to these yet, but they are the popular ones to add if you have time. Timings are what I found online in December 2026, so check before you go. These photos are from Wikimedia Commons.
+
+<div class="shots wide">
+{% include shot.html file="extra-pandavleni.webp" caption="Pandavleni Caves, old Buddhist caves on a hill, about 200 steps up" %}
+{% include shot.html file="extra-kalaram.webp" caption="Kalaram Temple in Panchavati, close to Ram Kund. No ticket" %}
+{% include shot.html file="extra-someshwar.webp" caption="Someshwar waterfall, on the way to Sula. Best in the rains" %}
+{% include shot.html file="extra-anjaneri.webp" caption="Anjaneri, the hill on the road to Trimbak, for a morning trek" %}
+{% include shot.html file="extra-brahmagiri.webp" caption="Brahmagiri above Trimbak, where the Godavari begins" %}
 </div>
 
 ### Tickets

@@ -64,7 +64,7 @@ things_to_do:
   - "Shop at Dilli Haat after Qutub Minar"
 things_to_skip:
   - "The food at Qutub Cafe: poor quality and a high price. Go only for the view"
-  - "Mondays for Red Fort and the museums: they are closed"
+  - "Mondays for the museums: they are closed"
   - "Going to Rashtrapati Bhavan without an online booking"
   - "Crossing the city back and forth: do one area at a time"
 
@@ -106,18 +106,18 @@ details:
   - label: How long
     value: "4 to 5 days is comfortable. With 2 days, do Red Fort, Humayun's Tomb, Qutub Minar and CP"
   - label: Closed on Mondays
-    value: "Red Fort, National Museum, National Gallery of Modern Art, Lotus Temple, Akshardham"
+    value: "National Museum, National Gallery of Modern Art, Lotus Temple, Akshardham"
   - label: Book before you go
     value: "Rashtrapati Bhavan"
   - label: Budget level
     value: "Backpacker"
 
-planner_note: "A plan you can follow, one part of the city a day. Swap the days if you like, but keep Red Fort and the museums off a Monday. Day 6 is for extra time."
+planner_note: "A plan you can follow, one part of the city a day. Swap the days if you like, but keep the museums off a Monday. Day 6 is for extra time."
 
 # Coordinates are from OpenStreetMap or picked by eye. "route" opens in Google Maps with every stop in order.
 days:
   - title: "Connaught Place, Jantar Mantar and Bangla Sahib"
-    route: "https://www.google.com/maps/dir/?api=1&origin=28.6272,77.2166&destination=28.6252,77.2094&waypoints=28.6266,77.2135%7C28.6287,77.2186%7C28.6260,77.2250%7C28.6303,77.2224&travelmode=walking"
+    route: "https://www.google.com/maps/dir/?api=1&origin=28.6272,77.2166&destination=28.6252,77.2094&waypoints=28.6282,77.2152%7C28.6287,77.2186%7C28.6260,77.2250%7C28.6303,77.2224&travelmode=walking"
     stops:
       - name: "Jantar Mantar"
         type: palace
@@ -127,8 +127,8 @@ days:
       - name: "Palika Kendra"
         type: town
         note: "Brutalist towers on Sansad Marg. Seen from the street, free"
-        lat: 28.6266
-        lng: 77.2135
+        lat: 28.62819
+        lng: 77.21516
       - name: "DePaul's and Janpath market"
         type: town
         note: "Bottled cold coffee, then books and clothes on the street"
@@ -150,13 +150,13 @@ days:
         lat: 28.6252
         lng: 77.2094
   - title: "Red Fort and Old Delhi"
-    route: "https://www.google.com/maps/dir/?api=1&origin=28.6561,77.2408&destination=28.6507,77.2334&waypoints=28.6560,77.2322&travelmode=driving"
+    route: "https://www.google.com/maps/dir/?api=1&origin=28.6559,77.2387&destination=28.6507,77.2334&waypoints=28.6560,77.2322&travelmode=driving"
     stops:
       - name: "Red Fort"
         type: palace
-        note: "₹35 online, or ₹56 with the museums. Closed on Mondays. Try the momos and lassi"
-        lat: 28.6561
-        lng: 77.2408
+        note: "₹35 online, or ₹56 with the museums. Open every day since February 2026. Try the momos and lassi"
+        lat: 28.6559
+        lng: 77.23873
       - name: "Chandni Chowk"
         type: town
         note: "The old market, across the road from the fort"
@@ -437,7 +437,7 @@ For a break, have chai in a clay cup near Janpath, or the bottled cold coffee at
 
 ### Red Fort and Chandni Chowk
 
-You walk into the **Red Fort** through Chatta Chowk, a covered bazaar, and the palaces are behind it: Diwan-i-Khas, Rang Mahal and the gardens. We had momos and lassi inside and both were very good. It is closed on Mondays. I booked the ticket with the museums online on the same day, ₹56 each. It was valid from 9 AM to 5 PM. **Chandni Chowk** market is across the road. Go back after dark if you can, because the walls are lit up and you can see them from outside.
+You walk into the **Red Fort** through Chatta Chowk, a covered bazaar, and the palaces are behind it: Diwan-i-Khas, Rang Mahal and the gardens. We had momos and lassi inside and both were very good. Since February 2026 it is <a href="https://www.business-standard.com/india-news/red-fort-to-remain-open-on-all-days-of-week-asi-126022100547_1.html" target="_blank" rel="noopener">open every day</a>, Mondays too. I booked the ticket with the museums online on the same day, ₹56 each. It was valid from 9 AM to 5 PM. **Chandni Chowk** market is across the road. Go back after dark if you can, because the walls are lit up and you can see them from outside.
 
 <div class="shots stories">
 {% include shot.html file="red-fort.webp" class="full" caption="The Red Fort" %}
@@ -619,7 +619,7 @@ I did not get to these, so this is a list to choose from and not my own review. 
 <div class="table-scroll"><table class="timetable"><thead><tr><th>Place</th><th>Online</th><th>Cash</th><th>Good to know</th></tr></thead><tbody>
 <tr><td>Jantar Mantar</td><td>₹20</td><td>₹25</td><td></td></tr>
 <tr><td>Agrasen ki Baoli</td><td>Free</td><td>Free</td><td>No ticket</td></tr>
-<tr><td>Red Fort</td><td>₹35</td><td>₹40 to ₹50</td><td>Closed on Mondays. I paid ₹56 online with the museums</td></tr>
+<tr><td>Red Fort</td><td>₹35</td><td>₹40 to ₹50</td><td>Open every day since February 2026. I paid ₹56 online with the museums</td></tr>
 <tr><td>Humayun's Tomb</td><td>₹35</td><td>₹40</td><td></td></tr>
 <tr><td>Sunder Nursery</td><td>₹50</td><td>₹50</td><td>₹25 for ages 5 to 12</td></tr>
 <tr><td>Qutub Minar</td><td>₹35</td><td>₹50</td><td></td></tr>
@@ -635,7 +635,7 @@ Children under 15 are free at Jantar Mantar, Red Fort, Humayun's Tomb and Qutub 
 
 <div class="callout"><strong>If you only remember five things:</strong>
 <ul>
-<li><strong>Do not plan the big sights for a Monday.</strong> Red Fort and the museums are closed. Use Monday for CP, Bangla Sahib and Agrasen ki Baoli.</li>
+<li><strong>Do not plan the museums for a Monday.</strong> They are closed, and so are the Lotus Temple and Akshardham. Use Monday for CP, Bangla Sahib and Agrasen ki Baoli.</li>
 <li><strong>One area at a time.</strong> The city is big and the traffic is slow.</li>
 <li><strong>Book Rashtrapati Bhavan first</strong> and plan the rest around that slot.</li>
 <li><strong>Save evenings</strong> for Qutub Minar, Sunder Nursery, Bangla Sahib and India Gate. They are all better with the lights on.</li>
