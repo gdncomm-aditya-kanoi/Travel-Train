@@ -1,0 +1,42 @@
+_trips/naggar-jana.md
+  s_0ed0e360bbcd8f::t_28057f9af37bfa 75,80-81,85-86,90-91,95-96,100-101,105-106,110-111,115-116,120-121
+_trips/manali.md
+  s_0ed0e360bbcd8f::t_fdc424b2bf65e3 105-106
+  s_0ed0e360bbcd8f::t_f99c194c95edce 85,90-91,95-96,100-101,113,118-119,123-124,128-129,133-134
+_data/guides/mangalore.yml
+  s_0ed0e360bbcd8f::t_4cc9e82f09f4a2 61-73,99,121,125
+  s_0ed0e360bbcd8f::t_b2273f7ae43571 54,77,114
+  s_0ed0e360bbcd8f::t_e32dd171580984 122-124
+  s_0ed0e360bbcd8f::t_e44fe6f486cda9 83,101
+  s_0ed0e360bbcd8f::t_848ad319a4eeff 7-8,81
+  s_0ed0e360bbcd8f::t_a6600a9a0779a6 1-6,9-53,55-60,74-76,78-80,82,84-98,100,102-113,115-120,126-150
+_trips/mangalore.md
+  s_0ed0e360bbcd8f::t_e32dd171580984 118-137
+  s_0ed0e360bbcd8f::t_28057f9af37bfa 73,78-79,83-84,88-89,93-94,98-99
+  s_0ed0e360bbcd8f::t_4cc9e82f09f4a2 18,108-112,182-191
+  s_0ed0e360bbcd8f::t_c642410b56ff61 113-117
+  s_0ed0e360bbcd8f::t_458bebcb0605ee 192-193
+_trips/hampta-pass.md
+  s_0ed0e360bbcd8f::t_28057f9af37bfa 148,153-154,158-159,163-164,166,171-172,176-177,179,184-185,189-190,194-195,197,202-203,207-208,212-213
+_trips/ooty.md
+  s_0ed0e360bbcd8f::t_28057f9af37bfa 121-122,126-127,131-132,136-137,151-152,159-160,164-165,169-170,179-180,184-185,189-190,194-195,204-205,212-213,217-218,222-223,227-228,232-233
+_data/guide_info/mangalore.json
+  s_0ed0e360bbcd8f::t_7c72fbb48c8e1c 3
+  s_0ed0e360bbcd8f::t_aec5320fb8cf1e 1-2,4-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "0eb5cfe233ca5e715831033e567dc6954807d325",
+  "prompts": {},
+  "sessions": {
+    "s_0ed0e360bbcd8f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5b96e5b9-1d57-41c4-94d9-391a383f6440",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
