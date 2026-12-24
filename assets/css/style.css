@@ -130,8 +130,9 @@ code { font-size: .9em; background: var(--paper); padding: 1px 6px; border-radiu
 .ig-card { background: var(--paper); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
 .ig-card .instagram-media { margin: 0 !important; min-width: 0 !important; width: 100% !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; }
 /* Instagram's own header is 54px tall and turns messy with long song names or several collaborators, so it is cropped off; our "Open in Instagram" bar takes its place */
-.ig-clip { overflow: hidden; border-top: 1px solid var(--line); }
-.ig-card .ig-clip iframe.instagram-media { display: block; margin-top: -55px !important; }
+/* position: relative matters: Instagram measures each post while it is absolutely positioned, and without this it is as wide as the page then, so the frame ends up far too tall */
+.ig-clip { position: relative; overflow: hidden; border-top: 1px solid var(--line); }
+.ig-card .ig-clip iframe.instagram-media { display: block; min-height: 380px !important; margin-top: -55px !important; }
 .ig-card blockquote.instagram-media { padding: 48px 16px; text-align: center; background: var(--ph); }
 .ig-open { display: flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 16px; font-weight: 600; font-size: 15px; text-decoration: none; }
 
