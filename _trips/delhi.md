@@ -14,7 +14,10 @@ cover: /assets/images/delhi/cover.jpg
 cover_alt: "A collage of Delhi: the Red Fort, Qutub Minar at dusk, two people at Agrasen ki Baoli and the garden path to Rashtrapati Bhavan"
 cover_strip: true             # show the cover whole at full width
 card: /assets/images/delhi/card.jpg
+banner: /assets/images/delhi/banner.svg
 gallery: []
+# Printable guide, made by tools/build_trip_guide.py from _data/guides/delhi.yml
+guide_pdf: /assets/maps/delhi-travel-guide.pdf
 
 instagram:
   - https://www.instagram.com/p/DPxrGULCWXY/
@@ -248,6 +251,21 @@ days:
         lng: 77.2773
 credits_note: "Most photos on this page are mine. The ones listed here are from Wikimedia Commons, cropped and resized; tap a name for the original."
 credits:
+  - title: "PXL 20231130 051658841 Bara Gumbad Mosque and Bara Gumbad Lodhi Gardens, Lodhi Estate, New Delhi, Delhi 110003 08"
+    author: "Sourabh.biswas003"
+    license: "CC BY-SA 4.0"
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:PXL_20231130_051658841_Bara_Gumbad_Mosque_and_Bara_Gumbad_Lodhi_Gardens,_Lodhi_Estate,_New_Delhi,_Delhi_110003_08.jpg
+  - title: "Dilapidated watchtower, Tughlaqabad Fort, Delhi"
+    author: "SpeakingArch"
+    license: "CC BY-SA 4.0"
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:Dilapidated_watchtower,_Tughlaqabad_Fort,_Delhi.jpg
+  - title: "India Delhi Safdarjung tomb"
+    author: "Alessio"
+    license: "CC BY-SA 4.0"
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:India_Delhi_Safdarjung_tomb.jpg
   - title: "Select Citywalk, Saket"
     author: "KuwarOnline"
     license: "CC BY-SA 3.0"
@@ -582,6 +600,9 @@ I did not get to these, so this is a list to choose from and not my own review. 
 {% include shot.html file="jama-masjid.webp" class="full" caption="Jama Masjid" %}
 {% include shot.html file="hauz-khas.webp" class="full" caption="Hauz Khas" %}
 {% include shot.html file="purana-qila.webp" class="full" caption="Purana Qila" %}
+{% include shot.html file="lodhi-garden.webp" class="full" caption="Lodhi Garden" %}
+{% include shot.html file="extra-safdarjung.webp" class="full" caption="Safdarjung&#39;s Tomb, near Lodhi Garden. About ₹25" %}
+{% include shot.html file="extra-tughlaqabad.webp" class="full" caption="Tughlaqabad Fort, a huge ruined fort in the south-east. About ₹20 to ₹25" %}
 </div>
 
 <div class="table-scroll"><table class="timetable"><thead><tr><th>Place</th><th>Why go</th><th>Good to know</th></tr></thead><tbody>

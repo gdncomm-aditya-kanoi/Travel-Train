@@ -1,0 +1,257 @@
+# Content of the printable guide, assets/maps/delhi-travel-guide.pdf. Build it with: python3 tools/build_trip_guide.py delhi
+# Positions are from OpenStreetMap. Prices and timings were checked in December 2026.
+title: Delhi
+kicker: "5 days + 1 extra day · New Delhi and Old Delhi"
+cover_word: DELHI
+cover_local: दिल्ली
+cover_photo: red-fort.jpg
+cover_crop: [60, 130, 1020, 1282]      # left, top, right, bottom in the photo
+cover_strip: "RED FORT · HUMAYUN'S TOMB · QUTUB MINAR · CP"
+colors: {main: "#9A2C1C", accent: "#F1DDBB", dark: "#1D2B45"}
+city: "New Delhi"
+intro: "Days 1 to 5 are the places I went to in October 2025, put together one area a day. The order and the clock times are suggestions. Day 6, and Jama Masjid on Day 2, are a plan I have not done yet."
+
+inside:
+  - "5-day plan with timings, and an extra day"
+  - "A road map for every day"
+  - "Codes that open each place in Google Maps"
+  - "Where to eat and what to order"
+  - "Markets and shops, by name"
+  - "Prices, timings and closing days"
+  - "5 extra places, with photos"
+  - "Booking and packing checklists"
+
+# every place once; the number on the overview map is its place in this list
+places:
+  zostel:    {name: "Zostel Delhi", short: Zostel, type: Stay, area: "5 Arakashan Road, Paharganj", lat: 28.64565, lng: 77.21740, q: "Zostel Delhi Arakashan Road"}
+  jantar:    {name: "Jantar Mantar", short: Jantar, type: Sight, area: "", lat: 28.62710, lng: 77.21660, q: "Jantar Mantar"}
+  palika:    {name: "Palika Kendra", short: Palika, type: Sight, area: "", lat: 28.62819, lng: 77.21516, q: "Palika Kendra Sansad Marg"}
+  depaul:    {name: "DePaul's, Janpath", short: "DePaul's", type: Food, area: "", lat: 28.62889, lng: 77.21867, q: "Depaul's Janpath"}
+  agrasen:   {name: "Agrasen ki Baoli", short: Baoli, type: Sight, area: "", lat: 28.62609, lng: 77.22501, q: "Agrasen ki Baoli"}
+  cp:        {name: "Connaught Place", short: CP, type: Market, area: "By Statesman House", lat: 28.63034, lng: 77.22253, q: "Statesman House Barakhamba Road"}
+  bangla:    {name: "Gurudwara Bangla Sahib", short: Bangla, type: Temple, area: "", lat: 28.62631, lng: 77.20909, q: "Gurudwara Bangla Sahib"}
+  redfort:   {name: "Red Fort", short: Red Fort, type: Sight, area: "", lat: 28.65590, lng: 77.23873, q: "=Red Fort, Delhi"}
+  chandni:   {name: "Chandni Chowk", short: Chandni, type: Market, area: "", lat: 28.65596, lng: 77.23242, q: "=Gurdwara Sis Ganj Sahib, Chandni Chowk, Delhi"}
+  jama:      {name: "Jama Masjid", short: Jama, type: Mosque, area: "", lat: 28.65069, lng: 77.23347, q: "=Jama Masjid, Meena Bazaar, Delhi"}
+  humayun:   {name: "Humayun's Tomb", short: Humayun, type: Sight, area: "Nizamuddin East", lat: 28.59328, lng: 77.25075, q: "Humayun's Tomb"}
+  sunder:    {name: "Sunder Nursery", short: Sunder, type: Garden, area: "", lat: 28.59685, lng: 77.24743, q: "Sunder Nursery"}
+  sabz:      {name: "Sabz Burj", short: Sabz, type: Sight, area: "Opposite Humayun's Tomb", lat: 28.59317, lng: 77.24364, q: "Sabz Burj Nizamuddin"}
+  gate:      {name: "India Gate", short: India Gate, type: Sight, area: "", lat: 28.61293, lng: 77.22949, q: "India Gate"}
+  qutub:     {name: "Qutub Minar", short: Qutub, type: Sight, area: "", lat: 28.52442, lng: 77.18545, q: "Qutub Minar"}
+  mehrauli:  {name: "Mehrauli Archaeological Park", short: Mehrauli, type: Sight, area: "With Qutub Cafe", lat: 28.52120, lng: 77.18588, q: "Qutub Cafe Mehrauli"}
+  haat:      {name: "Dilli Haat, INA", short: Dilli Haat, type: Market, area: "", lat: 28.57319, lng: 77.20725, q: "Dilli Haat INA"}
+  ngma:      {name: "National Gallery of Modern Art", short: NGMA, type: Museum, area: "Jaipur House, by India Gate", lat: 28.60964, lng: 77.23424, q: "National Gallery of Modern Art Jaipur House"}
+  museum:    {name: "National Museum", short: Museum, type: Museum, area: "", lat: 28.61162, lng: 77.21931, q: "National Museum Janpath"}
+  bhavan:    {name: "Rashtrapati Bhavan", short: Bhavan, type: Sight, area: "Go to the gate printed on your ticket", lat: 28.61437, lng: 77.19953, q: "Rashtrapati Bhavan"}
+  cathedral: {name: "Church of the Redemption", short: Church, type: Church, area: "", lat: 28.61797, lng: 77.20188, q: "Cathedral Church of the Redemption"}
+  lodhi:     {name: "Lodhi Garden", short: Lodhi, type: Garden, area: "", lat: 28.59348, lng: 77.21956, q: "Lodhi Garden"}
+  lotus:     {name: "Lotus Temple", short: Lotus, type: Temple, area: "", lat: 28.55336, lng: 77.25862, q: "Lotus Temple"}
+  akshar:    {name: "Akshardham Temple", short: Akshardham, type: Temple, area: "", lat: 28.61251, lng: 77.27736, q: "Swaminarayan Akshardham"}
+
+route_table:
+  - ["Day 1", "Zostel Delhi", "Jantar Mantar, Janpath, Agrasen ki Baoli, CP, Bangla Sahib at night"]
+  - ["Day 2", "Zostel Delhi", "Red Fort, Chandni Chowk, Jama Masjid"]
+  - ["Day 3", "Zostel Delhi", "Humayun's Tomb, Sunder Nursery, Sabz Burj, India Gate late at night"]
+  - ["Day 4", "Zostel Delhi", "Qutub Minar at dusk, Mehrauli, Dilli Haat"]
+  - ["Day 5", "Zostel Delhi, or home", "Two museums, Rashtrapati Bhavan, the Cathedral"]
+  - ["Day 6", "Extra day", "Lodhi Garden, Lotus Temple, Akshardham"]
+
+pick_days:
+  title: "Going before 22 March 2027? Read this first"
+  text: "Red Fort, Qutub Minar, Humayun's Tomb, Jantar Mantar and some other monuments need an India Biennale pass until 21 March 2027: ₹100 for one day, ₹200 for three. The two museums are about ₹100 each in this time. On any date, keep Days 5 and 6 off a Monday, and book Rashtrapati Bhavan before you fix the other days."
+
+before:
+  - ["Rashtrapati Bhavan tour", "₹50 each. Book online only, on visit.rashtrapatibhavan.gov.in. My slot was a Friday at 2:30 PM", "First, before anything else"]
+  - ["Flights or train", "I paid ₹5,343 to come and ₹6,093 to go home, both from and to Bengaluru", "Check which airport: Hindon is not the main one"]
+  - ["Zostel Delhi, 5 nights", "₹5,034 with GST for a bed in a 6-bed dorm. Check-in 1 PM, check-out 10 AM", "Weekends and winter fill up"]
+  - ["Biennale pass, or monument tickets", "The pass until 21 March 2027. After that, tickets on asi.paygov.org.in", "The day before"]
+  - ["Metro", "₹11 to ₹64 by distance. A smart card saves 10%", "At any station"]
+  - ["Offline map", "Download Delhi in Google Maps", "Before you leave"]
+carry:
+  - "Government photo ID, for the tour and the hostel"
+  - "Cash in small notes for autos, markets and shoe stands"
+  - "A scarf to cover your head, and clothes that cover shoulders and knees"
+  - "Water, good shoes, and a power bank"
+stay:
+  text: "5 Arakashan Road, Paharganj, near New Delhi railway station. I stayed here for 5 nights, about ₹1,007 a night with GST. CP and the Red Fort are both a short auto ride away."
+weather_title: "Typical weather in Delhi"
+weather:       # month, high, low, share of days with 1 mm of rain or more. Open-Meteo, 2016 to 2025
+  - [Jan, 19, 8, 12]
+  - [Feb, 24, 11, 11]
+  - [Mar, 30, 16, 12]
+  - [Apr, 37, 22, 9]
+  - [May, 39, 26, 17]
+  - [Jun, 38, 28, 31]
+  - [Jul, 34, 27, 73]
+  - [Aug, 33, 26, 66]
+  - [Sep, 33, 25, 39]
+  - [Oct, 32, 20, 8]
+  - [Nov, 27, 15, 4]
+  - [Dec, 22, 10, 4]
+weather_note: "October to March is the easiest time. November can be smoky, and December and January bring fog that delays trains and flights. Averages of 2016 to 2025 from Open-Meteo."
+
+days:
+  - title: "Connaught Place, Jantar Mantar and Bangla Sahib"
+    tag: "I went to all of these. The order is a suggestion"
+    map: [zostel, jantar, palika, depaul, agrasen, cp, bangla]
+    route: [zostel, jantar, palika, depaul, agrasen, cp, bangla]
+    photos: [[jantar-samrat.jpg, "Samrat Yantra, Jantar Mantar"], [agrasen.jpg, "Agrasen ki Baoli"], [cp-night.jpg, "Connaught Place at night"], [bangla-sahib.jpg, "Bangla Sahib at night"]]
+    map_note: "Take an auto from Zostel to Jantar Mantar. After that it is all walkable, and it still works on a rainy day, which is how I saw it."
+    facts: [["Good on", "Monday, when the museums are shut"], ["Tickets", "Only Jantar Mantar, ₹20 online"], ["Best light", "Bangla Sahib after dark"], ["Dress", "Cover your head at Bangla Sahib"]]
+    carry: ["An umbrella if rain is likely", "A scarf for the gurudwara", "Cash for Janpath", "Comfortable shoes"]
+    blanks: ["Auto price", "Dinner"]
+    rows:
+      - ["10:00", "20 min", "Leave Zostel", "CP was ₹25 for me by auto. A fair price is about ₹40 to ₹50", [zostel]]
+      - ["10:30", "1 h", "Jantar Mantar", "Giant red instruments that read the sun and the stars. ₹20 online, about sunrise to sunset", [jantar]]
+      - ["11:30", "20 min", "Palika Kendra", "Big concrete towers. Look up at Jawahar Vyapar Bhawan too, on the way to Janpath. All seen from the street", [palika]]
+      - ["12:00", "1 h", "Janpath and DePaul's", "Books, clothes and bags on the street. DePaul's is known for bottled cold coffee; I had hazelnut", [depaul]]
+      - ["13:00", "1 h", "Lunch in CP", "I had chole chawal at Jain Chole Wale. More names are on the food page", []]
+      - ["14:30", "45 min", "Agrasen ki Baoli", "An old stepwell hidden between the towers. No ticket in normal times. About 9 AM to 5:30 PM, so check", [agrasen]]
+      - ["15:30", "3 h", "Statesman House and Connaught Place", "Walk the white circle, shop, and stay until the lights come on", [cp]]
+      - ["19:00", "1 h 15", "Gurudwara Bangla Sahib", "No ticket. Sit by the water after dark. Leave your shoes outside. My auto to Paharganj was ₹98", [bangla]]
+  - title: "Red Fort and Old Delhi"
+    tag: "I went to the fort and the market. Jama Masjid is a plan"
+    map: [redfort, chandni, jama]
+    route: [redfort, chandni, jama]
+    photos: [[red-fort.jpg, "The Red Fort"], [chatta-chowk.jpg, "Chatta Chowk, inside the fort"], [chandni-lights.jpg, "A shop of lights, Chandni Chowk"], [jama-masjid.jpg, "Jama Masjid"]]
+    map_note: "All three are close together, so walk. The lanes are crowded; cycle rickshaws are easy to find."
+    facts: [["Not on", "Sunday: many shops shut"], ["Red Fort", "Open on Mondays too since February 2026"], ["Ticket", "₹56 online with the museums, paid"], ["Jama Masjid", "No visitors at prayer times"]]
+    carry: ["Clothes that cover arms and legs", "Cash in small notes", "Water and a cap", "A bag for shopping"]
+    blanks: ["Fort ticket", "Things to buy"]
+    rows:
+      - ["09:00", "20 min", "Auto to the Red Fort", "I paid ₹49 from Paharganj", []]
+      - ["09:30", "2 h 30", "Red Fort", "Enter through Chatta Chowk, a covered bazaar. Then Diwan-i-Khas, Rang Mahal and the gardens. My ticket was valid 9 AM to 5 PM", [redfort]]
+      - ["12:00", "30 min", "Momos and lassi in the fort", "We had both here and they were very good", []]
+      - ["13:00", "2 h", "Chandni Chowk", "Across the road. Lights, earrings from ₹30, silver, spices and sweets. The names are on the shops page", [chandni]]
+      - ["15:00", "30 min", "Dahi bhalla or jalebi", "Natraj and Old Famous Jalebi Wala are the popular stops on the main road. I have not eaten there", [chandni]]
+      - ["15:45", "1 h", "Jama Masjid", "Listed 7 AM to noon and 1:30 to 6:30 PM. No ticket for Indians, camera about ₹300 on some sites", [jama]]
+      - ["17:30", "1 h", "Early dinner at Karim's", "Kebabs and korma in the lane by the mosque. A popular place I have not tried", [jama]]
+      - ["19:00", "30 min", "Red Fort walls, lit up", "Seen from outside, after dark", [redfort]]
+  - title: "Humayun's Tomb, Sunder Nursery and India Gate"
+    tag: "I went to all of these. The order is a suggestion"
+    map: [humayun, sunder, sabz, gate]
+    route: [humayun, sunder, sabz, gate]
+    photos: [[humayun.jpg, "Humayun's Tomb"], [sunder-arch.jpg, "Sunder Nursery at night"], [blue-tomb.jpg, "Sabz Burj"], [india-gate.jpg, "India Gate, with the road empty"]]
+    map_note: "The first three are next to each other. India Gate is about 4 km away by auto or cab, and it is best late."
+    facts: [["Humayun museum", "Some sites say shut on Monday"], ["Tickets", "₹35 and ₹50, normal prices"], ["Sunset", "Be in Sunder Nursery before it"], ["Late night", "Agree the auto price first"]]
+    carry: ["Monument tickets on your phone", "Water", "A light layer for the night", "Mosquito cream for the garden"]
+    blanks: ["Auto to India Gate", "Auto back"]
+    rows:
+      - ["11:00", "1 h 30", "Humayun's Tomb", "₹35 online. Go under the big arch and look at the light through the stone screens", [humayun]]
+      - ["12:30", "1 h 15", "Humayun's Tomb museum", "Worth the time, with a film on a big curved screen. Closing times differ between sites, so do it before 4 PM", [humayun]]
+      - ["14:00", "1 h 15", "Lunch", "Karim's has a branch in Nizamuddin West, or eat a snack and keep space for dinner", []]
+      - ["15:45", "2 h 30", "Sunder Nursery", "₹50. Flowers first, then the small tombs lit up. About 7 AM to 10 PM on one site, earlier on others", [sunder]]
+      - ["18:30", "1 h", "Dinner at Carnatic Cafe", "Inside Sunder Nursery. We had podi masala dosa and filter coffee", [sunder]]
+      - ["19:45", "15 min", "Sabz Burj", "A small tomb with a blue dome in the middle of the traffic, on the way out", [sabz]]
+      - ["22:00", "45 min", "India Gate", "No ticket. The road was completely empty when we went late, with the gate lit at the end of it", [gate]]
+  - title: "Qutub Minar, Mehrauli and Dilli Haat"
+    tag: "I went to all of these. The morning is a suggestion"
+    map: [qutub, mehrauli, haat]
+    route: [qutub, mehrauli, haat]
+    photos: [[qutub.jpg, "Qutub Minar"], [qutub-lit.jpg, "When the lights come on"], [alai-minar.jpg, "Alai Minar, never finished"], [dilli-haat-stalls.jpg, "Dilli Haat"]]
+    map_note: "Qutub Minar is far from Paharganj, so take the Yellow Line Metro and an auto from the station. Dilli Haat has its own Metro stop, Dilli Haat INA."
+    facts: [["Best time", "Late afternoon, then the lights"], ["Tickets", "₹35, ₹50 for the park, ₹30 for Dilli Haat"], ["Dilli Haat", "Closes 8 PM or 10 PM; check"], ["Skip", "The food at Qutub Cafe"]]
+    carry: ["Metro card", "Cash for Dilli Haat", "Water", "A bag for shopping"]
+    blanks: ["Things to buy", "Last Metro"]
+    rows:
+      - ["11:00", "2 h", "Slow morning, or a market", "Sarojini Nagar for cheap clothes, on the Pink Line. It is mostly shut on Mondays", []]
+      - ["13:30", "1 h", "Lunch before you go south", "Eat well now. Qutub Cafe is not the place for it", []]
+      - ["15:30", "2 h 30", "Qutub Minar", "₹35 online. See the carved pillars and Alai Minar, the tower that was never finished", [qutub]]
+      - ["18:00", "20 min", "The lights come on", "I was there after dark in October. Many sites list 5 PM as closing time, so ask at the gate", [qutub]]
+      - ["18:30", "45 min", "View from Qutub Cafe", "In the park in Mehrauli. We paid ₹50 each to go in. A really nice view, but the momos were poor and overpriced", [mehrauli]]
+      - ["20:00", "1 h 30", "Dilli Haat, INA", "₹30. Crafts and food from many states. I bought a tea pot set for ₹300. If it shuts at 8 PM that day, come here before Qutub Minar", [haat]]
+  - title: "The two museums and Rashtrapati Bhavan"
+    tag: "I went to all of these. The order is a suggestion"
+    map: [ngma, museum, bhavan, cathedral]
+    route: [ngma, museum, bhavan, cathedral]
+    photos: [[jaipur-house.jpg, "Jaipur House, the National Gallery"], [nataraja.jpg, "Nataraja, National Museum"], [rashtrapati-garden.jpg, "Rashtrapati Bhavan"], [mitti-samosa.jpg, "Samosa and chai at Mitti Cafe"]]
+    map_note: "About 6 km in all, by auto. The gate for the tour can change, so read it on your ticket. Mine was Gate No. 38."
+    facts: [["Not on", "Monday: both museums closed"], ["Book first", "The Rashtrapati Bhavan tour"], ["Tickets", "₹20, ₹20 and ₹50, normal prices"], ["Lunch", "The National Museum canteen"]]
+    carry: ["Photo ID and the tour ticket", "Only a small bag", "Water", "A layer for the museum halls"]
+    blanks: ["Tour slot", "Gate number"]
+    rows:
+      - ["10:00", "1 h 15", "National Gallery of Modern Art", "In Jaipur House. Look for the metal banyan on the lawn. ₹20 in normal times", [ngma]]
+      - ["11:30", "1 h 30", "National Museum", "10 AM to 6 PM. The Nataraja, the Buddha gallery and much more. ₹20 in normal times", [museum]]
+      - ["13:00", "45 min", "Chole bhature in the canteen", "At the National Museum. Very good", [museum]]
+      - ["14:00", "2 h", "Rashtrapati Bhavan tour", "₹50, guided. My slot was 2:30 PM. Reach the gate early for the checks", [bhavan]]
+      - ["16:00", "45 min", "Mitti Cafe", "On the campus, run by people with disabilities. Samosa and chai, one of the nicest stops of the trip", [bhavan]]
+      - ["17:00", "30 min", "Cathedral Church of the Redemption", "A big old church with a red dome. No ticket. Sunday hours are different because of the services", [cathedral]]
+      - ["18:00", "1 h", "Early dinner in CP", "Then your bags, if you travel tonight", []]
+  - title: "Extra day: Lodhi Garden, Lotus Temple and Akshardham"
+    tag: "A plan, not done yet"
+    map: [lodhi, lotus, akshar]
+    route: [lodhi, lotus, akshar]
+    photos: [[lodhi-garden.jpg, "Bara Gumbad, Lodhi Garden"], [lotus-temple.jpg, "Lotus Temple"], [akshardham-temple.jpg, "Akshardham"]]
+    map_note: "The three are far apart, about 20 km in all by cab. All of them are also near a Metro station."
+    facts: [["Not on", "Monday: both temples closed"], ["Tickets", "No ticket for all three"], ["Phones", "Not allowed inside Akshardham"], ["Dress", "Cover shoulders and knees"]]
+    carry: ["As little as you can: Akshardham has a cloakroom", "Cash for the water show", "Clothes for the temples", "Water"]
+    blanks: ["Cab price", "Show time"]
+    rows:
+      - ["08:30", "1 h 30", "Lodhi Garden", "Old tombs in a green park, good for a morning walk. No ticket", [lodhi]]
+      - ["10:45", "1 h 15", "Lotus Temple", "The white Baháʼí temple. No ticket. Winter hours are listed as about 9 AM to 5 PM", [lotus]]
+      - ["12:15", "1 h", "Lunch", "Near Kalkaji or Nehru Place, both close to the temple", []]
+      - ["14:00", "3 h 30", "Akshardham Temple", "Listed from about 9:30 AM, last entry about 6 PM. No entry ticket, exhibitions are paid. Leave the phone in the cloakroom", [akshar]]
+      - ["18:00", "1 h", "The evening water show", "After sunset. About ₹80 to ₹90 on the sites I checked, and the start changes with the season", [akshar]]
+      - ["19:30", "1 h", "Metro back", "Akshardham station is on the Blue Line, which goes to Rajiv Chowk (CP)", []]
+
+food_title: "Where to eat"
+food_note: "I ate at the first four. The others are popular places from food guides that I have not tried yet."
+dishes: [[chole-bhature.jpg, "Chole bhature, National Museum canteen"], [carnatic.jpg, "Podi masala dosa, Carnatic Cafe"], [mitti-cafe.jpg, "Mitti Cafe"]]
+food:      # name, area, what to order, Google Maps search
+  - ["Jain Chole Wale", "Connaught Place", "Chole chawal. I ate here", "Jain Chawal Wale Connaught Place"]
+  - ["DePaul's", "Janpath", "Bottled cold coffee. I had hazelnut", "Depaul's Janpath"]
+  - ["Carnatic Cafe", "Inside Sunder Nursery", "Podi masala dosa, filter coffee. I ate here", "Carnatic Cafe Sunder Nursery"]
+  - ["National Museum canteen", "Janpath", "Chole bhature. I ate here", "National Museum Janpath"]
+  - ["Karim's", "Gali Kababian, Jama Masjid", "Kebabs, mutton korma, khamiri roti", "=Karim's, Gali Kababian, Jama Masjid, Delhi"]
+  - ["Natraj Dahi Bhalle", "Chandni Chowk", "Dahi bhalla and aloo tikki", "=Natraj Dahi Bhalle, Chandni Chowk, Delhi"]
+  - ["Kake Da Hotel", "Outer Circle, CP", "Butter chicken, saag meat. Often a queue", "Kake Da Hotel Connaught Place"]
+  - ["Saravana Bhavan", "CP and Janpath", "South Indian meals, dosa, filter coffee", "Saravana Bhavan Janpath"]
+shops_title: "Shops and what to buy"
+shop_photos: [[dilli-haat-craft.jpg, "Carved stone at Dilli Haat"], [chandni-earrings.jpg, "Earrings for ₹30, Chandni Chowk"], [janpath-books.jpg, "Books on the street at Janpath"]]
+shops:
+  - ["Dilli Haat, INA", "By INA market", "Crafts from many states. My tea pot set was ₹300", "Dilli Haat INA"]
+  - ["Janpath market", "Janpath, near CP", "Books, clothes, bags, jewellery. Bargain", "Janpath Market"]
+  - ["Central Cottage Industries Emporium", "Jawahar Vyapar Bhawan, Janpath", "Government craft shop, fixed prices. Some sites say shut on Sunday", "Central Cottage Industries Emporium Janpath"]
+  - ["Gulab Singh Johri Mal", "Dariba Kalan, Chandni Chowk", "Attar, the old oil perfumes. The lane is also known for silver", "=Gulab Singh Johrimal, Dariba Kalan, Delhi"]
+  - ["Khari Baoli", "West end of Chandni Chowk", "Spices, tea and dry fruit. Many shops shut on Sunday", "=Khari Baoli Spice Market, Delhi"]
+  - ["Sarojini Nagar Market", "Pink Line Metro", "Cheap clothes. Bargain. Mostly shut on Monday", "Sarojini Nagar Market"]
+  - ["Palika Bazaar", "Under Connaught Place", "Clothes, covers and gadgets. Bargain hard. Maybe shut on Sunday", "Palika Bazaar Connaught Place"]
+
+extras_title: "More places to see"
+extras_note: "Not in the day plans, and I have not been yet. Add one if you have more time. Prices were found online in December 2026 and differ between sites."
+extras:    # photo, name, where, why go, hours and price, when it fits, Google Maps search
+  - [extra-safdarjung.jpg, "Safdarjung's Tomb", "Near Lodhi Garden", "A big garden tomb with palms and water in front, quieter than Humayun's Tomb.", "About sunrise to sunset. About ₹25, or the Biennale pass until 21 March 2027", "Day 6, right after Lodhi Garden", "Safdarjung Tomb"]
+  - [hauz-khas.jpg, "Hauz Khas", "South Delhi", "Old ruins by a lake, with cafes and small shops in the village next to them.", "About 9:30 AM to 5:30 PM for the ruins. ₹20 to ₹25, or the Biennale pass", "Day 4, on the way to Qutub Minar", "Hauz Khas Complex"]
+  - [purana-qila.jpg, "Purana Qila", "Near India Gate", "The old fort, with thick walls, big gates and smaller crowds.", "Most sites say 7 AM to 5 PM. ₹20 to ₹30, or the Biennale pass", "Day 3, before Humayun's Tomb", "Purana Qila"]
+  - [extra-tughlaqabad.jpg, "Tughlaqabad Fort", "South-east Delhi", "The ruins of a huge stone fort from the 1300s, with long walls to walk.", "Go by day, about 9 AM to 5 PM. ₹20 to ₹25; normal tickets are back since December 2026", "A half day by cab, with Qutub Minar", "Tughlaqabad Fort"]
+  - [majnu-street.jpg, "Majnu ka Tilla", "North Delhi, the Tibetan colony", "Lanes around a monastery. Eat laphing, momos or thukpa, and look for warm clothes.", "Most shops open by 11 AM. Some guides say shut on Monday. No ticket", "An evening, by Metro to Vidhan Sabha", "=Majnu Ka Tilla Tibetan Colony, Delhi"]
+
+prices:    # place, hours, closed, price per person
+  - ["Jantar Mantar", "About sunrise to sunset", "Open daily", "₹20 online, ₹25 cash"]
+  - ["Red Fort", "9 AM to 5 PM on my ticket. Reported to 9 PM since 2026", "Open daily now", "₹35 online. ₹56 paid with museums"]
+  - ["Jama Masjid", "7 AM to noon, 1:30 to 6:30 PM", "Prayer times", "No ticket for Indians"]
+  - ["Humayun's Tomb", "About sunrise to sunset", "Museum: maybe Monday", "₹35 online, ₹40 cash"]
+  - ["Sunder Nursery", "From about 7 AM. Closing differs, 6 to 10 PM", "Open daily", "₹50"]
+  - ["Qutub Minar", "From 7 AM. 5 PM or 9 PM listed", "Open daily", "₹35 online, ₹50 cash"]
+  - ["Dilli Haat, INA", "11 AM to 8 PM officially, 10 PM on others", "Open daily", "₹30 paid"]
+  - ["National Gallery of Modern Art", "About 10 or 11 AM to 6 PM", "Monday", "₹20, ₹100 in the Biennale"]
+  - ["National Museum", "10 AM to 6 PM", "Monday", "₹20, ₹100 in the Biennale"]
+  - ["Rashtrapati Bhavan", "By slot, online only", "Check the slots", "₹50 paid"]
+  - ["Lotus Temple", "About 9 AM to 5 PM in winter", "Monday", "No ticket"]
+  - ["Akshardham", "About 9:30 AM, last entry 6 PM", "Monday", "No ticket, water show ₹80 to ₹90"]
+prices_note: "Prices marked paid are from my own trip in October 2025. Until 21 March 2027 the India Biennale pass (₹100 a day) replaces the tickets at Red Fort, Qutub Minar, Humayun's Tomb and Jantar Mantar. The rest come from official and travel sites in December 2026, so check at the gate."
+
+backup:
+  - ["You land on a Monday", "Do Day 1 first. The museums, Lotus Temple and Akshardham are all shut"]
+  - ["No Rashtrapati Bhavan slot", "Go to India Gate and Kartavya Path instead, and see the building from the road"]
+  - ["Rain", "Do Day 1, or the two museums. CP and Bangla Sahib look good in the rain"]
+  - ["Smoke or fog in winter", "Do the museums and markets, and leave the view of Qutub Minar for a clear day"]
+  - ["Only two days", "Red Fort, Humayun's Tomb, Qutub Minar and CP"]
+  - ["Going on to the mountains", "Buses to Himachal leave from ISBT Kashmiri Gate, which has its own Metro station"]
+contacts:
+  - ["Emergency, all services", "112"]
+  - ["Ambulance", "102 or 108"]
+  - ["Railway enquiry", "139"]
+  - ["Delhi Metro helpline", "155370"]
+  - ["Zostel Delhi", ""]
+  - ["Auto or cab driver", ""]
