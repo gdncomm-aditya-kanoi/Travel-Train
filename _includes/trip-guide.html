@@ -7,9 +7,10 @@
   </a>
   <div class="guide-text">
     <h2 id="guide-title">Everything you need for {{ page.title }}, in one place</h2>
-    <p class="guide-lede">One free travel guide with the whole trip inside. Save it to your phone or print it, and stop switching between ten tabs.</p>
+    <p class="guide-lede">The whole trip in one PDF. Download it, print it and use it on the way.</p>
+    <h3 class="guide-in">What’s in the PDF</h3>
     <ul class="guide-list">{% for g in info.inside %}<li>{{ g }}</li>{% endfor %}</ul>
-    <a class="btn guide-btn" href="{{ page.guide_pdf | relative_url }}" download><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Download the free guide</a>
-    <p class="guide-meta">PDF, {{ info.pages }} pages, {{ info.mb }} MB. No sign-up.</p>
+    <a class="btn guide-btn" href="{{ page.guide_pdf | relative_url }}" download><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Download the guide</a>
+    <p class="guide-meta">PDF, {{ info.pages }} pages, {{ info.mb }} MB</p>
   </div>
 </section>
