@@ -1,0 +1,140 @@
+# Content of the printable guide, assets/maps/belur-travel-guide.pdf. Build it with: python3 tools/build_trip_guide.py belur
+# Positions are from OpenStreetMap. Prices and timings were checked in December 2026.
+# No shops section: no named shop in Belur could be confirmed, only the souvenir stalls by the temple.
+title: Belur
+kicker: "1 day · Karnataka"
+cover_word: BELUR
+cover_local: ಬೇಲೂರು
+cover_photo: hoysala.jpg
+cover_crop: [20, 0, 1060, 1236]      # left, top, right, bottom in the photo
+cover_strip: "HOYSALA CARVINGS · ON THE WAY TO KUDREMUKH"
+colors: {main: "#3B2F63", accent: "#E3C9A8", dark: "#1F1B2E"}
+city: "Belur, Karnataka"
+intro: "This is the day I did in August 2026: a stop of a few hours in Belur on the way from Bengaluru to Kalasa and the Kudremukh trek. Clock times are suggestions, except the 3:15 PM bus."
+
+inside:
+  - "One-day plan with timings"
+  - "A map of the temple and the town"
+  - "Codes that open each place in Google Maps"
+  - "Which carvings to look for"
+  - "Bus times from Belur to Kalasa"
+  - "Where to eat, by name"
+  - "5 extra places, with photos"
+  - "Prices, closing hours and packing list"
+
+places:
+  majestic: {name: "Kempegowda bus station (Majestic)", short: Majestic, type: Bus, area: "Bengaluru", lat: 12.97815, lng: 77.57242, q: "=Kempegowda Bus Station, Majestic, Bengaluru"}
+  stand:    {name: "Belur bus stand", short: Bus stand, type: Bus, area: "About 800 m from the temple", lat: 13.16565, lng: 75.86636, q: "=Belur KSRTC Bus Stand, Belur, Karnataka"}
+  temple:   {name: "Chennakeshava Temple", short: Temple, type: Temple, area: "End of Temple Road", lat: 13.16291, lng: 75.86028, q: "Chennakeshava Temple"}
+  kappe:    {name: "Kappe Chennigaraya Temple", short: Kappe, type: Temple, area: "Same compound, south side", lat: 13.16247, lng: 75.86037, q: "Kappe Chennigaraya Temple"}
+  vira:     {name: "Veeranarayana shrine", short: Shrine, type: Temple, area: "Same compound, behind the main temple", lat: 13.16283, lng: 75.8599, q: "Veera Narayana Temple Chennakeshava complex"}
+  tank:     {name: "Stepped tank (Kalyani)", short: Tank, type: Sight, area: "Same compound, north-east side", lat: 13.16325, lng: 75.86081, q: "Chennakeshava Temple"}
+  kalasa:   {name: "Kalasa", short: Kalasa, type: Bus, area: "Town for the Kudremukh trek", lat: 13.23222, lng: 75.35824, q: "=Kalasa Bus Stand, Kalasa, Karnataka"}
+
+overview_far: [kappe, vira, tank]
+
+route_table:
+  - ["Day 1", "Samse, near Kalasa", "Bus from Bengaluru, Chennakeshava Temple, lunch, then the 3:15 PM bus to Kalasa"]
+
+pick_days:
+  title: "Plan around the bus and the inner shrine"
+  text: "Buses to Kalasa leave Belur at 1:15, 2:15, 3:15, 4:00, 5:00 and 5:45 PM. The temple is open all day, but the inner shrine is listed as closed from 1 to 3 PM. So be at the temple before 1 PM and have lunch after."
+
+before:
+  - ["Bus to Belur", "I paid ₹640 each from Majestic. About 5 hours, 225 to 245 km", "KSRTC. Take one before 7 AM"]
+  - ["Bus to Kalasa", "₹120 each. The Horanadu express buses stop there, by Mudigere and Kottigehara", "At the stand. Confirm the time when you arrive"]
+  - ["Stay in Samse or Belur", "I went on to a homestay in Samse the same evening", "Before you go"]
+  - ["Kudremukh trek pass", "Only if you go on to the trek. See my Kudremukh guide", "Aranya Vihaara, up to 30 days ahead"]
+  - ["Offline map", "Download Belur, Mudigere and Kalasa in Google Maps", "Before you leave"]
+carry:
+  - "Government photo ID"
+  - "Cash in small notes for buses, shoes and juice"
+  - "Slippers you can take off easily"
+  - "Clothes that cover shoulders and knees"
+stay:
+  title: "If you stay a night"
+  name: "Hotel Mayura Velapuri, Belur"
+  q: "Hotel Mayura Velapuri"
+  text: "State-run (KSTDC) hotel on Temple Road, a short walk from the temple. Listed as basic. I did not stay here, as I moved on to Samse, so check the price and reviews first. A night here gives you time for Halebidu the next morning."
+weather_title: "Typical weather in Belur"
+weather:       # month, high, low, share of days with 1 mm of rain or more. Open-Meteo, 2016 to 2025
+  - [Jan, 27, 15, 5]
+  - [Feb, 30, 16, 3]
+  - [Mar, 32, 18, 8]
+  - [Apr, 32, 20, 19]
+  - [May, 30, 20, 58]
+  - [Jun, 26, 20, 83]
+  - [Jul, 24, 19, 91]
+  - [Aug, 25, 19, 89]
+  - [Sep, 25, 19, 77]
+  - [Oct, 26, 18, 65]
+  - [Nov, 26, 17, 27]
+  - [Dec, 26, 16, 15]
+weather_note: "November to March is the easiest time: dry and not too hot. Averages of 2016 to 2025 from Open-Meteo."
+
+days:
+  - title: "The Hoysala temple, then on to Kalasa"
+    tag: "The day I did"
+    map: [stand, temple, kappe, vira, tank, majestic, kalasa]
+    far: [majestic, kalasa]
+    route: [majestic, stand, temple, stand, kalasa]
+    photos: [[gajasurasamhara.jpg, "Gajasurasamhara"], [shilabalika.jpg, "Shilabalika, a celestial maiden"], [wall.jpg, "Figures along the wall"], [hanuman.jpg, "Hanuman"]]
+    map_note: "The temple is about 800 m from the bus stand, so you can walk. Majestic (6) and Kalasa (7) are off this map; the big code has the whole way."
+    facts: [["Temple", "About 7:30 AM to 6:30 PM"], ["Inner shrine", "Shut 10 to 11, 1 to 3"], ["Ticket", "No entry ticket"], ["Next bus", "3:15 PM to Kalasa, ₹120"]]
+    carry: ["Slippers and socks for the hot stone", "Water and a cap", "Cash for shoes and juice", "Bag for the next bus"]
+    blanks: ["Bus time and seat", "Kalasa bus time", "Homestay phone"]
+    rows:
+      - ["06:15", "5 h", "Bus from Majestic", "I paid ₹640. Breakfast is on the way", [majestic]]
+      - ["11:15", "15 min", "Sugarcane juice by the stand", "₹30 a glass. Ask here for the Kalasa bus time", [stand]]
+      - ["11:35", "10 min", "Walk to the temple", "Straight down Temple Road. Shoe stand outside, I paid ₹10", []]
+      - ["11:45", "45 min", "Inside the main temple", "Go in first, as the inner shrine may shut at 1 PM. Look up: the ceilings and the maidens on the brackets are the best part", [temple]]
+      - ["12:30", "45 min", "Around the outer wall", "Bands of elephants and riders at the bottom, gods above. Look for Gajasurasamhara, Shiva dancing in the elephant's skin", []]
+      - ["13:15", "20 min", "The smaller shrines and the tank", "Kappe Chennigaraya (3), Veeranarayana (4) and the tank (5) are all in the same compound", [kappe]]
+      - ["13:45", "45 min", "Lunch in town", "Ours was ₹138 each. See the food page for names", []]
+      - ["14:45", "30 min", "Back at the bus stand", "Be early to get a seat", [stand]]
+      - ["15:15", "3 h", "Bus to Kalasa", "₹120, about 95 km on hill roads. We had coffee and masala puri in Kalasa, then an auto to Samse", [kalasa]]
+
+food_title: "Where to eat"
+food_note: "We had sugarcane juice on arrival and a plain lunch in town; I do not remember the name. The places below come from food guides and maps. I have not eaten there. Prices are for two people, as listed."
+dishes: [[mohini.jpg, "Mohini, inside the temple"], [hoysala.jpg, "The main temple"]]
+food:
+  - ["Sri Vishnu Bhavan", "Main market", "Dosa, idli, vegetarian thali. About ₹200", "Sri Vishnu Bhavan"]
+  - ["Sri Krishna Bhavan", "Near the temple", "Thali, dosa, filter coffee. About ₹300", "Sri Krishna Bhavan"]
+  - ["SLV Prasad Hotel", "Near the temple", "Dosa, idli, vada. About ₹400", "SLV Prasad Hotel"]
+  - ["Shiva Prasad Grand", "In the town centre", "Vegetarian thali, rava idli. About ₹350", "Shiva Prasad Grand"]
+  - ["Hotel Mayura Velapuri", "Temple Road", "South Indian, some North Indian. About ₹700", "Hotel Mayura Velapuri"]
+  - ["Sri Sai Udipi Hotel", "Temple Road side", "Quick vegetarian food", "Sri Sai Udipi Hotel"]
+
+extras_title: "More places to see"
+extras_note: "Not in my day, and I have not been yet. Add one if you stay a night in Belur. Prices were found online in December 2026 and differ between sites."
+extras:
+  - [extra-halebidu.jpg, "Hoysaleswara Temple, Halebidu", "About 16 to 22 km east", "The sister temple, with even more carving on the outside and two huge Nandi bulls. On the same World Heritage list.", "About 6:30 AM to 6 PM. No ticket in most guides. The museum is shut on Friday", "The next morning. Go early and be back for the afternoon bus", "=Hoysaleswara Temple, Halebidu, Karnataka"]
+  - [extra-belavadi.jpg, "Veera Narayana Temple, Belavadi", "About 29 km, past Halebidu", "A quiet Hoysala temple with three shrines and rows of round, shiny pillars.", "Ask at Halebidu before you go. No ticket listed", "With Halebidu, by auto or cab", "=Veera Narayana Temple, Belavadi, Karnataka"]
+  - [extra-doddagaddavalli.jpg, "Lakshmi Devi Temple, Doddagaddavalli", "About 22 km, on the Hassan side", "One of the earliest Hoysala temples, with four towers, beside a lake.", "Open in the day. No ticket listed", "On the way to or from Hassan", "=Lakshmi Devi Temple, Doddagaddavalli, Karnataka"]
+  - [extra-yagachi.jpg, "Yagachi Dam", "About 4 km from the temple", "A wide lake with speed boats and kayaks when the water is right.", "About 7 AM to 6:30 PM. Water sports run about October to June, and prices vary", "A spare hour before a late bus", "=Yagachi Dam, Belur, Karnataka"]
+  - [extra-shettihalli.jpg, "Shettihalli Rosary Church", "Near Hassan, by the Hemavathi", "A ruined church that stands in the reservoir water after the rains.", "Open all the time, no ticket. Go in daylight", "By cab from Hassan, best July to October", "=Shettihalli Rosary Church, Karnataka"]
+
+prices:
+  - ["Chennakeshava Temple", "About 7:30 AM to 6:30 PM", "Open daily", "No ticket"]
+  - ["Inner shrine", "Not 10 to 11 AM, 1 to 3 PM, 5 to 5:30 PM", "Open daily", "No ticket"]
+  - ["Shoe stand", "Temple hours", "-", "₹10 paid"]
+  - ["Camera", "-", "-", "₹30 on one site, none on others"]
+  - ["Guide at the temple", "Day time", "-", "₹125 to ₹500 listed for a group"]
+  - ["Sugarcane juice", "Day time", "-", "₹30 paid"]
+  - ["Bus Bengaluru to Belur", "Several a day", "-", "₹640 paid"]
+  - ["Bus Belur to Kalasa", "1:15, 2:15, 3:15, 4:00, 5:00, 5:45 PM", "-", "₹120 paid"]
+  - ["Hoysaleswara, Halebidu", "About 6:30 AM to 6 PM", "Museum: Friday", "No ticket in most guides"]
+prices_note: "Prices marked paid are from my own trip in August 2026. The rest come from travel sites in December 2026 and can change, so check at the gate."
+
+backup:
+  - ["The bus from Bengaluru is late", "The last Kalasa bus I noted is 5:45 PM. Tell your homestay you will be late"]
+  - ["You miss the last bus", "Sleep in Belur and take a morning bus, or go to Chikkamagaluru, about 25 km"]
+  - ["The inner shrine is shut", "Do the outer walls first. It is listed to open again at 3 PM, so take the 4:00 PM bus"]
+  - ["Rain", "The inside is dry, and the stone gets slippery. Carry an umbrella for the walls"]
+  - ["You are not going to Kudremukh", "Do Halebidu in the afternoon, then a bus to Hassan and a train or bus home"]
+contacts:
+  - ["Emergency, all services", "112"]
+  - ["Ambulance", "108"]
+  - ["Railway enquiry", "139"]
+  - ["Homestay in Samse", ""]
+  - ["Auto driver, Kalasa", ""]

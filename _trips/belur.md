@@ -16,6 +16,7 @@ cover_strip: true             # show the cover whole at full width
 card: /assets/images/belur/card-home.jpg
 banner: /assets/images/belur/banner.svg
 gallery: []
+guide_pdf: /assets/maps/belur-travel-guide.pdf
 
 series: kudremukh-trip
 series_order: 2
@@ -93,6 +94,32 @@ days:
         note: "Then an auto to the homestay in Samse"
         lat: 13.2380
         lng: 75.3590
+credits:
+  - title: "Capture water sport"
+    author: "Harijibhv"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    source: "https://commons.wikimedia.org/wiki/File:Capture_water_sport.JPG"
+  - title: "In the reflections of Hemavathi - Shettihalli Rosary Church , Hassan 06"
+    author: "Bikashrd"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:In_the_reflections_of_Hemavathi_-_Shettihalli_Rosary_Church_,_Hassan_06.jpg"
+  - title: "Doddagaddavalli Lakshmi temple , Karnataka"
+    author: "SpeakingArch"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Doddagaddavalli_Lakshmi_temple_,_Karnataka.jpg"
+  - title: "6)veera narayana hoysala tample"
+    author: "Anandbora2024"
+    license: "CC0"
+    license_url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    source: "https://commons.wikimedia.org/wiki/File:6)veera_narayana_hoysala_tample.jpg"
+  - title: "Hoysaleswara Temple at Halebidu"
+    author: "Rohit Sharma"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Hoysaleswara_Temple_at_Halebidu.jpg"
 ---
 
 This is **Day 1 of the [Kudremukh trip]({{ '/trips/kudremukh/' | relative_url }})**. There is no direct bus from Bengaluru to Kalasa that suited us, so we went to Belur first, which is where you change. We had a few hours before the Kalasa bus, and we spent them on the Hoysala temple. The permit, the stay and the trek are on the [Kudremukh page]({{ '/trips/kudremukh/' | relative_url }}).
@@ -119,6 +146,18 @@ The carvings that I liked most were the ones up close: the shilabalika, a celest
 {% include shot.html file="shilabalika.webp" class="full" caption="Shilabalika, a celestial maiden" %}
 {% include shot.html file="wall.webp" class="full" caption="Rows of figures along the wall" %}
 {% include shot.html file="hanuman.webp" class="full" caption="Hanuman" %}
+</div>
+
+### More places to see
+
+I have not been to these yet, but they are the popular ones to add if you have time. Timings and prices are what I found online in December 2026, so check before you go.
+
+<div class="shots wide">
+{% include shot.html file="extra-halebidu.webp" caption="Hoysaleswara Temple, Halebidu, the sister temple. About 16 to 22 km from Belur" %}
+{% include shot.html file="extra-belavadi.webp" caption="Veera Narayana Temple, Belavadi, about 29 km, past Halebidu" %}
+{% include shot.html file="extra-doddagaddavalli.webp" caption="Lakshmi Devi Temple, Doddagaddavalli, about 22 km, on the Hassan side" %}
+{% include shot.html file="extra-yagachi.webp" caption="Yagachi Dam, about 4 km from the temple, with boats and kayaks when the water is right" %}
+{% include shot.html file="extra-shettihalli.webp" caption="The ruined Shettihalli Rosary Church, near Hassan, by the reservoir" %}
 </div>
 
 ### Food
