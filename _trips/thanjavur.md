@@ -15,6 +15,7 @@ cover: /assets/images/thanjavur/cover.jpg
 cover_alt: "A collage of Thanjavur: the Brihadisvara temple carvings and tower at dusk, a temple elephant, a drummer inside the temple and the long stone corridor"
 card: /assets/images/thanjavur/card.jpg
 banner: /assets/images/thanjavur/banner.svg
+guide_pdf: /assets/maps/thanjavur-travel-guide.pdf
 gallery: []
 
 map_pdf: /assets/maps/thanjavur-guide.pdf
@@ -143,6 +144,32 @@ days:
         note: "Night bus to Bengaluru"
         lat: 10.75007
         lng: 79.11232
+credits:
+  - title: "Church - N-TN-C191 - 007"
+    author: "Nandhinikandhasamy"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Church_-_N-TN-C191_-_007.jpg"
+  - title: "Punnainallur Mariamman Entrance"
+    author: "Nittavinoda"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Punnainallur_Mariamman_Entrance.jpg"
+  - title: "Kaviri at Thiruvaiyaru"
+    author: "Vadakkan"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    source: "https://commons.wikimedia.org/wiki/File:Kaviri_at_Thiruvaiyaru.jpg"
+  - title: "Swamimalai Murugan Temple"
+    author: "Ravichandar84"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    source: "https://commons.wikimedia.org/wiki/File:Swamimalai_Murugan_Temple.jpg"
+  - title: "Darasuram, Airavatesvara Temple, Dusk, India"
+    author: "Vyacheslav Argenberg"
+    license: "CC BY 4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Darasuram,_Airavatesvara_Temple,_Dusk,_India.jpg"
 ---
 
 Thanjavur (Tanjore to most of us) is where the Cholas put their best stone work, and it sits in the middle of the Cauvery delta, so a bike can reach a lot in a day. I went with a friend for two days: the first around Thanjavur and out to the Kallanai dam, the second on a bike to Kumbakonam and Gangaikonda Cholapuram. I had few notes, so I filled the gaps from a tourist brochure, and I say so where I did.
@@ -218,6 +245,18 @@ Bring water and snacks, keep the petrol in mind (I filled up twice), and give yo
 
 <div class="shots">
 {% include shot.html file="slide-mural.webp" class="slide" caption="Carved wall at Gangaikonda Cholapuram" %}
+</div>
+
+### More places to see
+
+I have not been to these yet, but they are the popular ones to add if you have time. Prices and hours are what I found online in December 2026, so check before you go.
+
+<div class="shots wide">
+{% include shot.html file="extra-darasuram.webp" caption="Airavatesvara Temple, Darasuram, a World Heritage Site on the way to Kumbakonam. No ticket" %}
+{% include shot.html file="extra-swamimalai.webp" caption="Swamimalai, a hilltop Murugan temple in a town that casts bronze idols" %}
+{% include shot.html file="extra-thiruvaiyaru.webp" caption="The Cauvery at Thiruvaiyaru, 13 km north, the town of the saint Thyagaraja" %}
+{% include shot.html file="extra-mariamman.webp" caption="Punnainallur Mariamman Temple, about 6 km east of the city" %}
+{% include shot.html file="extra-schwartz.webp" caption="Schwartz Church, from 1779, in the Sivaganga garden" %}
 </div>
 
 ### Food

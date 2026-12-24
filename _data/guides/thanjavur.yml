@@ -1,0 +1,178 @@
+# Content of the printable guide, assets/maps/thanjavur-travel-guide.pdf. Build it with: python3 tools/build_trip_guide.py thanjavur
+# Positions are from OpenStreetMap; Coffee Palace, Chellammal's and Mangalambika Vilas from their Wanderlog listings. Prices and timings were checked in December 2026.
+title: Thanjavur
+kicker: "2 days · 1 night · Tamil Nadu"
+cover_word: THANJAVUR
+cover_local: தஞ்சாவூர்
+cover_photo: card.jpg
+cover_crop: [375, 0, 1021, 775]
+cover_strip: "BIG TEMPLE · KALLANAI · KUMBAKONAM · CHOLAPURAM"
+colors: {main: "#0F4C5C", accent: "#F2BC83", dark: "#2E1A12"}
+city: "Thanjavur, Tamil Nadu"
+intro: "These are the two days I did, with a friend, in the winter of 2026: the city and the Kallanai dam, then a bike day to Kumbakonam and Gangaikonda Cholapuram. The order is ours. Clock times are suggestions, built around when the temples open."
+
+inside:
+  - "2-day plan with timings"
+  - "A road map for every day"
+  - "Codes that open each place in Google Maps"
+  - "Temple hours, and the midday break"
+  - "Where to eat and what to order"
+  - "Dolls, paintings and bronzes: shops by name"
+  - "5 extra places, with photos"
+  - "Booking and packing checklists"
+
+places:
+  station:   {name: "Thanjavur Junction", short: Station, type: Train, area: "In the middle of the city", lat: 10.7782, lng: 79.13967, q: "Thanjavur Junction Railway Station"}
+  coffee:    {name: "Coffee Palace", short: Coffee, type: Food, area: "Near the palace", lat: 10.79222, lng: 79.13364, q: "Coffee Palace"}
+  temple:    {name: "Brihadeeswarar Temple", short: Big Temple, type: Temple, area: "The Big Temple", lat: 10.7827, lng: 79.13167, q: "Brihadeeswarar Temple"}
+  park:      {name: "Sivaganga Park", short: Park, type: Nature, area: "Next door to the Big Temple", lat: 10.78387, lng: 79.13144, q: "Sivaganga Park"}
+  lunch:     {name: "Chellammal's Manpaanai Samayal", short: Lunch, type: Food, area: "South Street, by the Sathya stadium", lat: 10.77757, lng: 79.12589, q: "Chellammals Manpaanai Samayal"}
+  palace:    {name: "Thanjavur Maratha Palace", short: Palace, type: Sight, area: "East Main Street", lat: 10.79141, lng: 79.13612, q: "Thanjavur Maratha Palace"}
+  krishna:   {name: "Sri Krishna Bhavan, KRA Complex", short: Dinner, type: Food, area: "Opposite the Big Temple", lat: 10.7851, lng: 79.13386, q: "Sri Krishna Bhavan KRA Complex"}
+  kallanai:  {name: "Kallanai, the Grand Anicut", short: Kallanai, type: Sight, area: "About 42 km west of the city", lat: 10.83039, lng: 78.81811, q: "=Kallanai Dam, Tamil Nadu"}
+  kumbes:    {name: "Adi Kumbeswarar Temple", short: Kumbeswarar, type: Temple, area: "Kumbakonam", lat: 10.95845, lng: 79.37106, q: "=Adi Kumbeswarar Temple, Kumbakonam, Tamil Nadu"}
+  mangala:   {name: "Mangalambika Vilas Coffee Hotel", short: Coffee, type: Food, area: "By the Kumbeswarar temple", lat: 10.95871, lng: 79.37283, q: "=Sri Mangalambika Vilas Coffee Hotel, Kumbakonam, Tamil Nadu"}
+  saranga:   {name: "Sarangapani Temple", short: Sarangapani, type: Temple, area: "Kumbakonam", lat: 10.95926, lng: 79.3748, q: "=Sarangapani Temple, Kumbakonam, Tamil Nadu"}
+  ramas:     {name: "Ramaswamy Temple", short: Ramaswamy, type: Temple, area: "Kumbakonam", lat: 10.95696, lng: 79.37369, q: "=Ramaswamy Temple, Kumbakonam, Tamil Nadu"}
+  nages:     {name: "Nageswaran Temple", short: Nageswaran, type: Temple, area: "Kumbakonam", lat: 10.9586, lng: 79.3781, q: "=Nageswaran Temple, Kumbakonam, Tamil Nadu"}
+  gkc:       {name: "Gangaikonda Cholapuram", short: Cholapuram, type: Temple, area: "About 35 km north of Kumbakonam", lat: 11.2063, lng: 79.44878, q: "=Gangaikonda Cholapuram Temple, Tamil Nadu"}
+  newbus:    {name: "Thanjavur New Bus Stand", short: Bus stand, type: Bus, area: "South-west of the city", lat: 10.75012, lng: 79.11232, q: "Thanjavur New Bus Stand"}
+
+route_table:
+  - ["Day 1", "Guest house", "Big Temple, Sivaganga Park, Maratha Palace, Kallanai dam at dusk, Big Temple at night"]
+  - ["Day 2", "Night bus", "By bike: Kumbakonam temples, Gangaikonda Cholapuram, back to Thanjavur"]
+
+pick_days:
+  title: "Not on a Wednesday, and mind the midday break"
+  text: "The palace library and the Royal Museum shut on Wednesdays. The temples close their inner shrines from about noon or 12:30 to 4 PM, so see them early or late and keep lunch, the palace and the long rides for the middle. October to March is the comfortable time."
+
+before:
+  - ["Bengaluru to Thanjavur, train", "Overnight. I paid ₹390", "IRCTC, before you go"]
+  - ["Thanjavur to Bengaluru, bus", "Overnight. I paid ₹919", "Online. Pick a departure after 9 PM"]
+  - ["A room for one night", "I paid ₹750 each for a double at ABM Guest House", "A few days before"]
+  - ["Bike for Day 2", "₹800 for the trip, and about ₹760 of petrol. Bring your driving licence", "Fix it on Day 1, for an early start"]
+  - ["Cab or bike to Kallanai", "About 42 km each way, so agree the return trip too", "On the morning of Day 1"]
+  - ["Offline map", "Download Thanjavur and Kumbakonam in Google Maps", "Before you leave"]
+carry:
+  - "Clothes that cover shoulders and knees, for the temples"
+  - "Driving licence and ID, for the bike"
+  - "Slippers that come off fast. The stone gets very hot"
+  - "Cash in small notes, for shoes, parking and tea"
+  - "Cap, sunscreen and a lot of water"
+stay:
+  name: "ABM Guest House"
+  q: "ABM Guest House"
+  text: "Where I stayed: ₹1,500 for the room, so ₹750 each. Simple and cheap, and I did not need more. If it is full, look between the railway station and the Big Temple, so you can walk to the temple at night. Check the price and the latest reviews first."
+weather_title: "Typical weather in Thanjavur"
+weather:       # month, high, low, share of days with 1 mm of rain or more. Open-Meteo, 2016 to 2025
+  - [Jan, 30, 21, 22]
+  - [Feb, 32, 21, 10]
+  - [Mar, 35, 23, 14]
+  - [Apr, 37, 26, 22]
+  - [May, 37, 27, 39]
+  - [Jun, 37, 27, 35]
+  - [Jul, 36, 27, 39]
+  - [Aug, 35, 26, 50]
+  - [Sep, 35, 26, 50]
+  - [Oct, 32, 24, 66]
+  - [Nov, 30, 23, 73]
+  - [Dec, 29, 22, 47]
+weather_note: "January and February are the best: warm, and mostly dry. October to December brings the north-east monsoon. Averages of 2016 to 2025 from Open-Meteo."
+
+days:
+  - title: "Big Temple, palace, old dam"
+    tag: "The day I did"
+    map: [station, coffee, temple, park, lunch, palace, kallanai, krishna]
+    route: [station, coffee, temple, park, lunch, palace, kallanai, temple, krishna]
+    far: [kallanai]
+    photos: [[card.jpg, "The Big Temple at dusk"], [slide-palace.jpg, "The Maratha Palace"], [slide-kallanai.jpg, "Kallanai dam"], [slide-peruvudaiyar.jpg, "The Big Temple at night"]]
+    map_note: "Kallanai (7) is off the map, 42 km west, about an hour each way. Then back to the Big Temple (3)."
+    facts: [["Not on", "Wednesday: museum shut"], ["Temple break", "About 12:30 to 4 PM"], ["Dress", "Cover shoulders and knees"], ["Tickets", "₹60 each at the palace, paid"]]
+    carry: ["Cash for autos, shoes and tickets", "Water and a cap", "Clothes for the temple", "A light for the ride back"]
+    blanks: ["Train, coach and seat", "Bike or cab price"]
+    rows:
+      - ["07:00", "1 h", "Arrive at Thanjavur Junction", "Drop the bags at your stay. Autos in town were ₹200 a ride", [station]]
+      - ["08:00", "45 min", "Breakfast at Coffee Palace", "Rava dosa and filter coffee. ₹250 for two. I went both mornings", [coffee]]
+      - ["09:00", "2 h", "Brihadeeswarar Temple", "Go to the Nandi, then around the tower. No entry fee. Shoes come off", [temple]]
+      - ["11:00", "45 min", "Sivaganga Park", "A walled old tank beside the temple. Ask at the gate for the fee", [park]]
+      - ["12:00", "1 h", "Lunch in clay pots", "The buffet at Chellammal's. About ₹200 to ₹400 a person listed", [lunch]]
+      - ["13:15", "2 h 30", "Maratha Palace, then the doll shops", "Durbar Hall first. The gallery breaks from 1 to 2 PM. I paid ₹650 for a dancing doll and a magnet nearby", [palace]]
+      - ["16:00", "2 h 30", "Kallanai dam for dusk", "An hour's ride each way. Karikala Chola's dam, and it still works. Stay well back from the edge", [kallanai]]
+      - ["19:30", "1 h", "The Big Temple again, lit up", "Usually open until 8:30 PM. A different place at night", [temple]]
+      - ["20:30", "45 min", "Dinner at Sri Krishna Bhavan", "Order the dosa. Listed 8 AM to 10:30 PM", [krishna]]
+  - title: "By bike to Kumbakonam and Cholapuram"
+    tag: "The day I did"
+    map: [coffee, kumbes, mangala, saranga, ramas, nages, gkc, newbus]
+    route: [coffee, kumbes, mangala, saranga, nages, gkc, newbus]
+    photos: [[slide-kumbakonam.jpg, "The alone god, Kumbakonam"], [slide-cholapuram.jpg, "Gangaikonda Cholapuram"], [slide-mural.jpg, "Carved wall, Cholapuram"]]
+    map_note: "39 km to Kumbakonam, 35 km to Cholapuram, about 80 km back. Riding back the way you came is shorter."
+    facts: [["Riding", "About 155 km, 4 to 5 h"], ["Petrol", "₹760 for two, paid"], ["Temple break", "About 12 or 12:30 to 4 PM"], ["Tickets", "None, only shoe money"]]
+    carry: ["Licence, helmet and bike papers", "Two litres of water, and snacks", "Sunscreen and full sleeves", "Bags, if the stay will not keep them"]
+    blanks: ["Bike shop phone", "Night bus time", "Seat"]
+    rows:
+      - ["07:00", "45 min", "Breakfast and the bike", "Coffee Palace again, ₹200 for two. Check the brakes, and fill up", [coffee]]
+      - ["07:45", "1 h 15", "Ride to Kumbakonam", "About 39 km. Darasuram is on this road, see the extra places", []]
+      - ["09:00", "1 h", "Adi Kumbeswarar Temple", "The biggest Shiva temple in town, with a long pillared street in front", [kumbes]]
+      - ["10:00", "30 min", "Degree coffee", "Mangalambika Vilas, open since 1914. I have not been, but it is the famous one", [mangala]]
+      - ["10:30", "1 h 30", "Two or three more temples", "Sarangapani, Ramaswamy and Nageswaran are a short walk apart. They close about noon", [saranga, nages]]
+      - ["12:15", "3 h", "Lunch, a rest, and the ride north", "A banana-leaf meal in Kumbakonam, then about 35 km to Cholapuram. Quiet stretches, so carry water", []]
+      - ["15:30", "2 h", "Gangaikonda Cholapuram", "Rajendra Chola's temple, from about 1035. Walk the lawns first. The shrine opens again about 4 PM", [gkc]]
+      - ["17:30", "2 h 30", "Ride back to Thanjavur", "About 80 km, and the last part is in the dark. Leave earlier if you do not like that", []]
+      - ["20:15", "1 h", "Return the bike, eat, night bus", "Eggs and Kerala parotta at the small shops by the New Bus Stand", [newbus]]
+
+food_title: "Where to eat"
+food_note: "The first four are from my own list for the trip. The rest are popular ones from food guides that I have not tried yet."
+dishes: []
+food:
+  - ["Coffee Palace", "Near the palace, Thanjavur", "Rava dosa, filter coffee. Breakfast", "Coffee Palace"]
+  - ["Sri Krishna Bhavan", "KRA Complex, by the Big Temple", "Dosa. Dinner", "Sri Krishna Bhavan KRA Complex"]
+  - ["Chellammal's Manpaanai Samayal", "South Street, Thanjavur", "Lunch buffet cooked in clay pots", "Chellammals Manpaanai Samayal"]
+  - ["Shops near the New Bus Stand", "Thanjavur", "Eggs and Kerala parotta. Cheap", "Thanjavur New Bus Stand"]
+  - ["Sathars", "Gandhiji Road, Thanjavur", "Biryani and Chettinad chicken", "Sathars Restaurant Gandhiji Road"]
+  - ["Mangalambika Vilas Coffee Hotel", "By Kumbeswarar temple, Kumbakonam", "Degree coffee, soft idli", "=Sri Mangalambika Vilas Coffee Hotel, Kumbakonam, Tamil Nadu"]
+  - ["Sri Venkatramana Hotel", "Kumbakonam", "Vegetarian meals on a banana leaf", "=Sri Venkatramana Hotel, Kumbakonam, Tamil Nadu"]
+  - ["Murali Cafe", "Kumbakonam", "Degree coffee and tiffin", "=Murali Cafe, Kumbakonam, Tamil Nadu"]
+shops_title: "Shops and what to buy"
+shop_photos: [[slide-dolls.jpg, "Tanjore dancing dolls"], [slide-flowers.jpg, "Flowers over water"]]
+shops:
+  - ["Stalls near the palace", "East Main Street", "Dancing dolls and magnets. I paid ₹650 for one of each", "Thanjavur Maratha Palace"]
+  - ["Poompuhar", "Gandhiji Road", "Dolls, art plates and bronzes, state-run and fixed price", "Poompuhar Handicrafts Emporium Gandhiji Road"]
+  - ["Kandiya Heritage", "East Main Street", "Old bronzes, paintings, antiques", "Kandiya Heritage East Main Street"]
+  - ["Chola Art Galerie", "78/799 East Main Street", "Bronzes and wood carving. 10 AM to 7 PM", "Chola Art Galerie East Main Street"]
+  - ["Serfoji Market", "East of the palace", "Everyday things, sweets, brass", "Sarafoji Market"]
+  - ["Bronze workshops", "Swamimalai, near Kumbakonam", "See idols cast in wax and clay. Call first", "=Bronze casting workshop, Swamimalai, Tamil Nadu"]
+
+extras_title: "More places to see"
+extras_note: "Not in the 2-day plan, and I have not been yet. All five fit near one of the two routes. Hours were found online in December 2026 and differ between sites."
+extras:
+  - [extra-darasuram.jpg, "Airavatesvara Temple, Darasuram", "On the way to Kumbakonam", "The third great Chola temple and a World Heritage Site. Small, with very fine carving and a stone chariot.", "About 8 AM to 12:30 PM, and 4 to 7:30 PM. No ticket", "Day 2, first stop, at about 8:45 AM", "=Airavatesvara Temple, Darasuram, Tamil Nadu"]
+  - [extra-swamimalai.jpg, "Swamimalai", "8 km west of Kumbakonam", "A hilltop Murugan temple, in a town where families still cast bronze idols.", "About 6 AM to noon, and 4 to 9 PM. No ticket", "Day 2, after Darasuram", "=Swamimalai Murugan Temple, Tamil Nadu"]
+  - [extra-thiruvaiyaru.jpg, "Thiruvaiyaru", "13 km north, on the Cauvery", "The river town of the singer-saint Thyagaraja, with the big Aiyarappar temple. Music festival in January.", "About 6 AM to noon, and 4 to 8:30 PM. No ticket", "Early on Day 1, before the Big Temple", "=Aiyarappar Temple, Thiruvaiyaru, Tamil Nadu"]
+  - [extra-mariamman.jpg, "Punnainallur Mariamman Temple", "About 6 km east of the city", "A busy goddess temple. The main image is made of earth, so it is never washed with water.", "About 6 AM to 1 PM, and 4:30 to 8:30 PM. No ticket", "Day 1, early, or on the way to Kumbakonam", "Punnainallur Mariamman Temple"]
+  - [extra-schwartz.jpg, "Schwartz Church", "In the Sivaganga garden", "A plain white church of 1779, with a marble carving of the missionary Schwartz and the Maratha king.", "About 9 AM to 5 PM. It may be locked, so ask the caretaker", "Day 1, with Sivaganga Park", "Schwartz Church"]
+
+prices:
+  - ["Brihadeeswarar Temple", "About 6 AM to 12:30 PM, 4 to 8:30 PM", "Open daily", "No entry fee"]
+  - ["Maratha Durbar Hall", "10 AM to 5 PM", "Check holidays", "₹60 paid for the palace"]
+  - ["Art Gallery, palace", "9 AM to 1 PM, 2 to 5 PM", "National holidays", "In the palace tickets, ask"]
+  - ["Saraswathi Mahal Library", "10 AM to 5:30 PM", "Wednesday, holidays", "In the palace tickets, ask"]
+  - ["Royal Museum, palace", "9:30 AM to 6 PM", "Wednesday, holidays", "Ask at the gate"]
+  - ["Sivaganga Park", "Daytime, check first", "Ask at the gate", "Ask at the gate"]
+  - ["Kallanai dam", "Daylight. Some sites say until 6 PM", "Open daily", "No entry fee"]
+  - ["Adi Kumbeswarar Temple", "About 6 AM to 12:30 PM, 4 to 8 PM", "Open daily", "No entry fee"]
+  - ["Other Kumbakonam temples", "About 6 AM to noon, 4 to 8:30 PM", "Open daily", "No entry fee"]
+  - ["Gangaikonda Cholapuram", "About 6 AM to noon, 4 to 8 PM", "Open daily", "No entry fee"]
+prices_note: "Palace hours come from a Tamil Nadu tourism brochure of December 2020, the rest from temple and travel sites in December 2026. Prices marked paid are my own. Festivals change temple hours, so check on the day."
+
+backup:
+  - ["You land on a Wednesday", "Swap the days: do the bike ride first, and the palace the next day"]
+  - ["You do not ride", "Take a train or bus to Kumbakonam, about 1 h, and a cab from there to Cholapuram and back"]
+  - ["Heavy rain", "Skip Kallanai and the bike. Stay with the palace, and take a cab to Kumbakonam"]
+  - ["A temple is shut for a festival or a ritual", "Walk the outer court, and come back after 4 PM"]
+  - ["Only one day", "Big Temple, palace and Kallanai as in Day 1, then the night bus"]
+contacts:
+  - ["Emergency, all services", "112"]
+  - ["Ambulance", "108"]
+  - ["Railway enquiry", "139"]
+  - ["Your stay", ""]
+  - ["Bike rental shop", ""]
