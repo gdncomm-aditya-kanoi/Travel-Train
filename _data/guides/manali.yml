@@ -1,0 +1,169 @@
+# Content of the printable guide, assets/maps/manali-travel-guide.pdf. Build it with: python3 tools/build_trip_guide.py manali
+# Positions are from OpenStreetMap, except The Social Stays (placed on Manu Temple Road by its address). Prices and timings were checked in December 2026.
+title: Manali
+kicker: "2 days · Old Manali and Sissu · Himachal Pradesh"
+cover_word: MANALI
+cover_local: मनाली
+cover_photo: hidimba.jpg
+cover_crop: [0, 385, 900, 1465]      # left, top, right, bottom in the photo; leaves out the drawn line
+cover_strip: "HIDIMBA · OLD MANALI · MONASTERY · SISSU"
+colors: {main: "#1D4B36", accent: "#A9D6A0", dark: "#12241C"}
+city: "Manali, Himachal Pradesh"
+intro: "Both days are ones I actually did, in autumn 2025: Day 1 before the Hampta Pass trek, Day 2 after it. Clock times are suggestions, except the bus arrival from my ticket."
+
+inside:
+  - "2-day plan with timings"
+  - "A road map for each day"
+  - "Codes that open each place in Google Maps"
+  - "Where to eat, from dhabas to river cafés"
+  - "Shops and what to buy"
+  - "Road, permit and winter closing notes"
+  - "4 extra places, with photos"
+  - "Booking and packing checklists"
+
+places:
+  bus:     {name: "Manali bus stand (HRTC)", short: Bus, type: Bus, area: "The Mall, Manali town", lat: 32.24411, lng: 77.18987, q: "HRTC Bus Stand Manali"}
+  social:  {name: "The Social Stays", short: Stay, type: Stay, area: "Ink Chowk, Manu Temple Road (pin is approximate)", lat: 32.25500, lng: 77.17690, q: "The Social Stays Old Manali"}
+  krishna: {name: "Krishna Dhaba", short: Krishna, type: Food, area: "Below the Manu Temple", lat: 32.25637, lng: 77.17584, q: "Krishna Dhaba Old Manali"}
+  hidimba: {name: "Hidimba Devi Temple", short: Hidimba, type: Temple, area: "Dhungri forest", lat: 32.24841, lng: 77.18092, q: "Hidimba Devi Temple"}
+  rocky:   {name: "Rocky Cafe", short: Rocky, type: Food, area: "Top of Old Manali", lat: 32.25881, lng: 77.17742, q: "Rocky Cafe Old Manali"}
+  zostel:  {name: "Zostel Old Manali", short: Zostel, type: Stay, area: "Goshal Road, Old Manali", lat: 32.25614, lng: 77.17877, q: "Zostel Old Manali"}
+  gompa:   {name: "Himalayan Nyingmapa Monastery", short: Gompa, type: Temple, area: "Gompa Road, near the Mall", lat: 32.24222, lng: 77.18824, q: "Himalayan Nyingmapa Buddhist Monastery"}
+  mall:    {name: "The Mall Road", short: Mall, type: Market, area: "Manali town", lat: 32.24450, lng: 77.18944, q: "Mall Road Manali"}
+  tunnel:  {name: "Atal Tunnel, south portal", short: Tunnel, type: Road, area: "Dhundi, past Solang", lat: 32.36323, lng: 77.13311, q: "=Atal Tunnel South Portal, Himachal Pradesh"}
+  sissu:   {name: "Sissu village", short: Sissu, type: Sight, area: "Lahaul, about 3,100 m", lat: 32.46885, lng: 77.13233, q: "=Sissu, Lahaul, Himachal Pradesh"}
+
+route_table:
+  - ["Day 1", "The Social Stays, Old Manali", "Bus in, a slow afternoon, Hidimba Devi, the Old Manali lanes and cafés"]
+  - ["Day 2", "Zostel, Old Manali", "Monastery, Mall Road, then through the Atal Tunnel to Sissu and back"]
+
+pick_days:
+  title: "Pick your months first"
+  text: "September to November has the clear skies, and March to June is the other good time. July and August bring the most rain. In deep winter Sissu can shut to visitors: it was reported closed from 20 January to 28 February in 2026, so ask in Manali before you go up."
+
+before:
+  - ["Overnight bus from Delhi", "I paid ₹900 each. It left Kashmiri Gate at 11:55 PM and got in at 11:05 AM", "HRTC website or a bus app, a week before"]
+  - ["Bed in Old Manali", "My dorm was ₹953 a person for two nights. Government ID needed", "Early, for late September and October"]
+  - ["Way to Sissu and back", "Taxi, bus or rented bike, about 40 km each way", "The evening before"]
+  - ["Rented bike, if you ride", "Himalayan Inder Motors, Two Wheel Himalayas and Biker Point were on my list. ₹1,500 to ₹2,500 a day reported for a Himalayan", "The day before. Carry your licence"]
+  - ["Road news", "Snow and slides shut roads here. Ask at your stay or a taxi stand", "On the morning"]
+  - ["Offline map", "Download Manali and Lahaul in Google Maps", "Before you leave"]
+carry:
+  - "Government photo ID, and driving licence if you rent a bike"
+  - "Cash: small dhabas and parking may not take cards"
+  - "A warm jacket, even in the afternoon"
+  - "Shoes with grip, power bank and personal medicine"
+stay:
+  name: "The Social Stays"
+  q: "The Social Stays Old Manali"
+  text: "Ink Chowk, Manu Temple Road, Old Manali. We took a 6-bed mixed dorm with a balcony and a valley view, room only, ₹953 a person for two nights. After the trek I took a cheaper Zostel bed in Old Manali for one night."
+weather_title: "Typical weather in Manali"
+weather:       # month, high, low, share of days with 1 mm of rain or more. Open-Meteo, 2016 to 2025
+  - [Jan, 9, 2, 60]
+  - [Feb, 10, 2, 65]
+  - [Mar, 13, 5, 56]
+  - [Apr, 17, 9, 44]
+  - [May, 21, 12, 55]
+  - [Jun, 24, 16, 60]
+  - [Jul, 24, 19, 78]
+  - [Aug, 24, 19, 73]
+  - [Sep, 23, 17, 53]
+  - [Oct, 19, 11, 41]
+  - [Nov, 15, 6, 44]
+  - [Dec, 11, 3, 41]
+weather_note: "October and November are the driest easy months. Sissu is about 1,000 m higher, so expect it to be much colder. Averages of 2016 to 2025 from Open-Meteo."
+
+days:
+  - title: "Arrive and settle in Old Manali"
+    tag: "The day I did"
+    map: [bus, social, krishna, hidimba, rocky]
+    route: [bus, social, krishna, hidimba, rocky]
+    photos: [[hidimba-forest.jpg, "The forest at Hidimba Devi"], [mural.jpg, "A mural in Old Manali"], [cat.jpg, "A cat on the walk"], [valley.jpg, "The valley, from the stay"]]
+    map_note: "Take an auto up to Old Manali with your bags, about 2 km. After that everything is on foot, with some steep lanes."
+    facts: [["Altitude", "About 2,050 m, so keep the day slow"], ["Temple", "8 AM to 6 PM"], ["Tickets", "None on this day"], ["Getting around", "On foot after the auto"]]
+    carry: ["Bus ticket and ID", "Warm jacket for the evening", "Cash for the auto and the dhaba", "Water"]
+    blanks: ["Bus and seat", "Dorm bed", "Bike shop"]
+    rows:
+      - ["11:05", "45 min", "Get down in Manali", "My bus was due at 11:05 AM. Some Volvo buses stop at a separate stand south of the town. Auto to Old Manali, ask the price first", [bus]]
+      - ["12:00", "1 h", "Drop the bags", "Our dorm had a balcony and a valley view. Ask to leave bags if the bed is not ready", [social]]
+      - ["13:00", "1 h", "Lunch at Krishna Dhaba", "A simple dhaba near the stay. I had it on my list for breakfast", [krishna]]
+      - ["14:30", "1 h 30", "Hidimba Devi Temple", "Stacked wooden roofs in a cedar forest, with carved doors. 8 AM to 6 PM, no ticket. I went in the morning, when it was quiet", [hidimba]]
+      - ["16:15", "1 h 15", "Old Manali lanes", "Painted walls, small shops, cats and dogs on every step", []]
+      - ["17:30", "30 min", "Fix the bike for tomorrow", "For Naggar and Jana, my next day. Check the brakes and the fuel before you pay", []]
+      - ["18:30", "1 h 30", "Rocky Cafe or the river cafés", "Rocky has the view, Backyard Cafe is by the river. Both are expensive", [rocky]]
+      - ["20:30", "30 min", "Walk back after dark", "The cafés light up after sunset. Then sleep early", []]
+  - title: "The monastery, the Mall and Sissu"
+    tag: "The day I did, after the trek"
+    map: [zostel, gompa, mall, tunnel, sissu]
+    route: [zostel, gompa, mall, tunnel, sissu]
+    photos: [[masks.jpg, "Tibetan masks and script"], [cups.jpg, "Painted cups on the Mall"], [atal-tunnel.jpg, "Atal Tunnel, north side"], [see-you.jpg, "See you tomorrow"]]
+    map_note: "Pins 1, 2 and 3 are all in Manali. Then the road goes up past Solang and through the Atal Tunnel to Sissu, about 40 km each way. The code shows the way up; come back the same way."
+    facts: [["Distance", "About 80 km there and back"], ["Permit", "None reported for the tunnel and Sissu"], ["Winter", "Sissu may be shut, ask first"], ["Tickets", "None. A local vehicle fee may apply"]]
+    carry: ["Down jacket, cap and gloves", "Cash, there are few ATMs", "Full tank if you ride", "Water and snacks"]
+    blanks: ["Taxi or bike price", "Driver's phone"]
+    rows:
+      - ["08:00", "45 min", "Himalayan Nyingmapa Monastery", "Prayer flags and Tibetan masks. 6 AM to 7 PM, no ticket. ₹20 for photos reported", [gompa]]
+      - ["09:00", "1 h", "Breakfast on the Mall", "Momos, thukpa or parathas. Most shops open about 10 AM", [mall]]
+      - ["10:00", "1 h", "Drive up to the Atal Tunnel", "Past Solang. Do not stop or take photos inside the tunnel. It is about 9 km long", [tunnel]]
+      - ["11:15", "2 h", "Sissu", "The valley turns dry and wide on the other side. The waterfall is across the river from the village", [sissu]]
+      - ["13:15", "1 h", "Meal at Sanju Dhaba", "On the roadside on the Sissu trip, for a meal and tea. The code is on the food page", []]
+      - ["14:30", "1 h 30", "Drive back to Manali", "Be down before dark. Traffic builds up near Solang", []]
+      - ["16:30", "1 h 30", "Mall Road shops", "Painted cups, shawls and roasted corn. See the shops page", [mall]]
+      - ["18:30", "1 h", "Tibetan dinner", "Momos and thukpa. Woodo Cafe in Old Manali was near our first stay", []]
+      - ["20:00", "", "Zostel, or the night bus", "I took a cheap bed here to rest after the trek", [zostel]]
+
+food_title: "Where to eat"
+food_note: "The first six are from the list on my trip page. I have not eaten at Cafe 1947 or The Lazy Dog, but they are the popular ones in most food guides. Many Old Manali cafés shut from January to March."
+dishes: [[momos.jpg, "Momos and thukpa"], [breakfast.jpg, "Poha, a paratha and tea"], [corn.jpg, "Roasted corn"]]
+food:
+  - ["Krishna Dhaba", "Old Manali", "Breakfast, simple meals", "Krishna Dhaba Old Manali"]
+  - ["Woodo Cafe", "Old Manali, near Social Stays", "Momos and soups, Tibetan food", "Woodo Cafe Old Manali"]
+  - ["Rocky Cafe", "Top of Old Manali", "Any meal, with a view. Expensive", "Rocky Cafe Old Manali"]
+  - ["Backyard Cafe", "Old Manali, by the river", "Evening snacks. Expensive", "Backyard Cafe Old Manali"]
+  - ["Hangout 2020 Cafe", "Old Manali", "Lunch special", "Hangout 2020 Cafe Old Manali"]
+  - ["Sanju Dhaba", "Sissu", "Meal and tea by the road", "=Sanju Dhaba, Sissu, Himachal Pradesh"]
+  - ["Cafe 1947", "Old Manali, by the river", "Italian food and music. ₹400 to ₹700 a person reported", "Cafe 1947 Old Manali"]
+  - ["The Lazy Dog", "Old Manali, by the river", "Coffee, pizza, Asian plates. From about 11 AM", "The Lazy Dog Old Manali"]
+shops_title: "Shops and what to buy"
+shop_photos: [[cups.jpg, "Painted cups on the Mall Road"], [masks.jpg, "Tibetan masks"]]
+shops:
+  - ["Bhuttico", "The Mall Road", "Kullu shawls and stoles from the weavers' co-operative. 10 AM to 7 PM listed", "Bhuttico Mall Road"]
+  - ["Manu Market", "Behind the bus stand", "Woollen caps, dried fruit, cheap clothes. About 10 AM to 6 PM", "Manu Market"]
+  - ["Tibetan Market", "Siyal, off the Mall", "Sweaters, rugs, prayer flags. About 10 AM to 7 PM", "Tibetan Market"]
+  - ["Tribes India", "Near the Mall", "Handicrafts, state-run", "Tribes India"]
+  - ["Bookworm", "Manali town", "Books and maps", "Bookworm bookshop"]
+  - ["Painted-cup shops", "The Mall Road", "Hand-painted mugs and plates. Compare two shops first", "Mall Road Manali"]
+
+extras_title: "More places to see"
+extras_note: "Not in the 2-day plan, and I have not been yet. Add one if you have a spare half day. Prices were found online in December 2026 and differ between sites."
+extras:
+  - [extra-vashisht.jpg, "Vashisht", "About 3 km, across the Beas", "A hillside village with a carved temple and hot spring baths.", "Baths about 7 AM to 1 PM and 2 to 9 PM. No ticket", "Morning of Day 1 or 2, before the road trip", "Vashisht Temple"]
+  - [extra-jogini.jpg, "Jogini Falls", "Above Vashisht", "A forest walk to a tall waterfall, with small pools at the bottom.", "Daylight only, no ticket. About 3 km from Vashisht", "With Vashisht, half a day in all", "Jogini Waterfall"]
+  - [extra-solang.jpg, "Solang Valley", "About 13 km, on the Sissu road", "Meadows under snow peaks, a ropeway and paragliding.", "Ropeway ₹500 to ₹750 reported, about 9 or 10 AM to 6 PM", "Day 2, on the way back from Sissu", "Solang Valley"]
+  - [extra-rohtang.jpg, "Rohtang Pass", "About 51 km, 3,980 m", "The old high pass to Lahaul, with snow into the summer.", "Usually open mid May to November. Vehicle permit ₹550 on rohtangpermits.hp.gov.in. Tuesday may be shut", "A full extra day", "=Rohtang Pass, Himachal Pradesh"]
+
+prices:
+  - ["Hidimba Devi Temple", "8 AM to 6 PM", "Open daily", "No ticket"]
+  - ["Himalayan Nyingmapa Monastery", "6 AM to 7 PM", "Open daily", "No ticket, ₹20 for photos reported"]
+  - ["Atal Tunnel and Sissu", "Daylight is best", "Snow days. 20 Jan to 28 Feb in 2026", "No permit reported"]
+  - ["Vashisht hot springs", "About 7 AM to 1 PM, 2 to 9 PM", "Open daily", "No ticket"]
+  - ["Solang ropeway", "About 9 or 10 AM to 6 PM", "Bad weather", "₹500 to ₹750 reported"]
+  - ["Rohtang Pass", "Mid May to November", "Maybe Tuesday, check", "₹550 a car, permit"]
+  - ["Rented scooter", "Day rental", "", "₹500 to ₹800 a day reported"]
+  - ["Rented Himalayan bike", "Day rental", "", "₹1,500 to ₹2,500 a day reported"]
+  - ["Delhi to Manali bus", "Overnight", "", "₹900 paid"]
+  - ["Dorm bed, two nights", "Check-in after lunch", "", "₹953 paid"]
+prices_note: "Prices marked paid are from my own trip. The rest come from travel sites and the state permit site in December 2026 and can change, so check on the day."
+
+backup:
+  - ["Snow or a slide on the Sissu road", "Do Vashisht and Jogini Falls instead, both close to town"]
+  - ["Rain", "Stay with the cafés, the monastery and the Mall. Leave the high road for a clear day"]
+  - ["The bus is hours late", "Drop the lanes, keep Hidimba Devi. It shuts at 6 PM"]
+  - ["You feel unwell from the height", "Rest, drink water and do not go up to Sissu that day. See a doctor if it gets worse"]
+  - ["A trek straight after", "Keep Day 1 easy and leave Sissu for after the trek. That is what I did"]
+contacts:
+  - ["Emergency, all services", "112"]
+  - ["Ambulance", "108"]
+  - ["District disaster control room", "1077"]
+  - ["The Social Stays", ""]
+  - ["Taxi or bike shop", ""]

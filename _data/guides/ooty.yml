@@ -1,0 +1,200 @@
+# Content of the printable guide, assets/maps/ooty-travel-guide.pdf. Build it with: python3 tools/build_trip_guide.py ooty
+# Positions are from OpenStreetMap, except: Zostel (Hostelworld listing), La Belle Vie (Wanderlog listing), 9th Mile (plus code),
+# and the 6th and 8th Mile, which are placed by road distance. Prices and timings were checked in December 2026.
+title: Ooty and Coonoor
+kicker: "3 days · 2 nights · Tamil Nadu"
+cover_word: OOTY
+cover_local: ஊட்டி
+cover_photo: card.jpg
+cover_crop: [330, 0, 1080, 900]
+cover_strip: "TOY TRAIN · PYKARA · TEA HILLS · COONOOR"
+colors: {main: "#1D3F72", accent: "#CFE3A6", dark: "#16301F"}
+city: "Ooty, Tamil Nadu"
+intro: "These are the three days I did, in September 2026, from the overnight train to Coimbatore to the night train home. The order and what we paid are ours. Clock times are suggestions, except the toy train."
+
+inside:
+  - "3-day plan with timings"
+  - "A road map for every day"
+  - "Codes that open each place in Google Maps"
+  - "Toy train timings, fare and booking tips"
+  - "Where to eat, and shops by name"
+  - "Entry prices, and what we paid"
+  - "5 extra places, with photos"
+  - "Booking and packing checklists"
+
+places:
+  bus:       {name: "Ooty Main Bus Stand", short: Bus stand, type: Bus, area: "Near Charing Cross", lat: 11.41148, lng: 76.70518, q: "Ooty Main Bus Stand"}
+  zostel:    {name: "Zostel Ooty (Pudumund)", short: Zostel, type: Stay, area: "193A Marlimund Road, Pudumund", lat: 11.43288, lng: 76.70212, q: "Zostel Ooty Pudumund"}
+  lake:      {name: "Ooty Lake Boat House", short: Lake, type: Nature, area: "North Lake Road", lat: 11.4064, lng: 76.68842, q: "Ooty Lake Boat House"}
+  tea:       {name: "Tea Factory and Tea Museum", short: Tea, type: Museum, area: "Doddabetta Road", lat: 11.41172, lng: 76.72078, q: "The Tea Factory and The Tea Museum"}
+  garden:    {name: "Government Botanical Garden", short: Garden, type: Nature, area: "Garden Road", lat: 11.41744, lng: 76.7105, q: "Government Botanical Garden"}
+  moddys:    {name: "Moddy's and Modern Stores", short: Moddy's, type: Food, area: "Garden Road", lat: 11.41473, lng: 76.70906, q: "Moddys Confectionery Modern Stores"}
+  pine:      {name: "Pine Forest", short: Pines, type: Nature, area: "Gudalur Road, about 9 km from town", lat: 11.43985, lng: 76.66001, q: "Pine Forest"}
+  sixth:     {name: "6th Mile Shooting Point", short: 6th Mile, type: View, area: "Gudalur Road", lat: 11.44556, lng: 76.64884, q: "6th Mile Shooting Point"}
+  eighth:    {name: "8th Mile", short: 8th Mile, type: View, area: "Gudalur Road", lat: 11.43435, lng: 76.63175, q: "8th Mile"}
+  ninth:     {name: "9th Mile, Wenlock Downs", short: 9th Mile, type: View, area: "Gudalur Road", lat: 11.4431, lng: 76.6231, q: "Wenlock Downs 9th Mile Shooting Point"}
+  falls:     {name: "Pykara Waterfall", short: Falls, type: Nature, area: "Pykara", lat: 11.4725, lng: 76.60474, q: "Pykara Waterfalls"}
+  pykara:    {name: "Pykara Lake Boat House", short: Pykara Lake, type: Nature, area: "Pykara", lat: 11.45444, lng: 76.59746, q: "Pykara Boat House"}
+  uam:       {name: "Ooty railway station (UAM)", short: Ooty station, type: Train, area: "Udhagamandalam", lat: 11.40518, lng: 76.69635, q: "Udhagamandalam Railway Station"}
+  onr:       {name: "Coonoor railway station (ONR)", short: Coonoor station, type: Train, area: "Lower Coonoor", lat: 11.34424, lng: 76.79129, q: "=Coonoor Railway Station, Coonoor, Tamil Nadu"}
+  dolphin:   {name: "Dolphin's Nose", short: Dolphin's Nose, type: View, area: "About 14 km from Coonoor station", lat: 11.36909, lng: 76.85957, q: "=Dolphin's Nose View Point, Coonoor, Tamil Nadu"}
+  belle:     {name: "La Belle Vie, 180 McIver", short: La Belle Vie, type: Food, area: "Orange Grove Road, Coonoor", lat: 11.35538, lng: 76.79482, q: "=La Belle Vie @ 180 McIver, Coonoor, Tamil Nadu"}
+
+route_table:
+  - ["Day 1", "Zostel Ooty", "Coimbatore, bus to Ooty, lake, tea factory, Botanical Garden, hot chocolate"]
+  - ["Day 2", "Zostel Ooty", "Pine Forest, the Mile viewpoints, Pykara Waterfall and Lake, campfire"]
+  - ["Day 3", "Night train", "Toy train to Coonoor, Dolphin's Nose, La Belle Vie, Coimbatore"]
+
+pick_days:
+  title: "Fix the toy train first"
+  text: "Everything else fits around it. I booked about five weeks ahead for a Friday, and all three of us got seats. Bring steel bottles: plastic water and soft drink bottles are banned in the Nilgiris and bags are checked on the way up. Coming in your own car? Get the e-pass from epass.tnega.org first. We came by bus and did not need one."
+
+before:
+  - ["Toy train, Ooty to Coonoor", "Train 56139, second sitting. ₹160 each plus the IRCTC fee when I booked", "IRCTC: search UAM to ONR, weeks ahead"]
+  - ["Bengaluru to Coimbatore, both ways", "Overnight trains. The bus up to Ooty needs no booking", "IRCTC, with the toy train"]
+  - ["Zostel Ooty, 2 nights", "There are two in Ooty. Mine is the one in Pudumund, not the one near the lake", "Zostel app. Weekends fill up"]
+  - ["Cab for the Pykara day", "₹2,000 for the car, for the whole day", "Ask at the hostel the evening before"]
+  - ["E-pass, only for your own vehicle", "Asked of vehicles from outside the district. Daily limits have applied in the season, so check the rule", "epass.tnega.org, before you drive"]
+  - ["Offline map", "Download Ooty, Pykara and Coonoor in Google Maps", "Before you leave"]
+carry:
+  - "A proper jacket. It was 12 degrees and windy at night"
+  - "Rain cover, and shoes that can get wet"
+  - "Steel water bottle, no plastic ones"
+  - "Original photo ID, and the train ticket"
+  - "Cash in small notes. The entry fees add up"
+  - "Medicine for the ghat road, if bends make you sick"
+stay:
+  text: "193A Marlimund Road, Pudumund, about 4 km from the bus stand. I stayed two nights in a dorm. Views over the hills, a common room with books and games, and a campfire. Check-in 1 PM, check-out 10 AM. Our auto from the bus stand was ₹250."
+weather_title: "Typical weather in Ooty"
+weather:       # month, high, low, share of days with 1 mm of rain or more. Open-Meteo, 2016 to 2025
+  - [Jan, 18, 9, 28]
+  - [Feb, 20, 9, 14]
+  - [Mar, 21, 11, 32]
+  - [Apr, 22, 12, 39]
+  - [May, 21, 14, 83]
+  - [Jun, 19, 13, 79]
+  - [Jul, 18, 13, 85]
+  - [Aug, 18, 12, 80]
+  - [Sep, 19, 12, 76]
+  - [Oct, 19, 12, 79]
+  - [Nov, 18, 11, 67]
+  - [Dec, 18, 10, 41]
+weather_note: "January to April is the driest time, with cold nights. I went in September: cloudy, with some rain. Averages of 2016 to 2025 from Open-Meteo."
+
+days:
+  - title: "Up the hill, then lake, tea and gardens"
+    tag: "The day I did"
+    map: [bus, zostel, lake, tea, garden, moddys]
+    route: [bus, zostel, lake, tea, garden, moddys, zostel]
+    photos: [[ow-14.jpg, "Zostel, Pudumund"], [ow-40.jpg, "Ooty Lake"], [botanical-garden.jpg, "Botanical Garden"], [ow-48.jpg, "Evening over the hills"]]
+    map_note: "About 25 km by auto in town, starting from the Zostel. Coimbatore is about 90 km below, so it is not on this map."
+    facts: [["Bus up", "First about 6 AM, then every 20 min or so"], ["Bus fare", "₹75 each, paid"], ["Autos", "₹250 to ₹500 a ride for the car"], ["Tickets", "About ₹290 each with the boat, paid"]]
+    carry: ["Jacket, kept in the small bag", "Steel water bottle", "Cash for autos and gates", "ID for the hostel"]
+    blanks: ["Train to Coimbatore", "Coach and seat", "Zostel check-in"]
+    rows:
+      - ["07:00", "3 h 30", "Coimbatore to Ooty by bus", "Auto from the station to the bus stop, ₹100 for three. Ooty buses use the New Bus Stand on Mettupalayam Road", [bus]]
+      - ["10:45", "1 h 30", "Zostel: breakfast and a rest", "Auto from the bus stand ₹250. Breakfast was ₹683 for three. Check-in is 1 PM, so leave the bags first", [zostel]]
+      - ["12:45", "1 h", "Ooty Lake", "A pedal boat was ₹550 for the three of us. Then a samosa. Boats run about 9 AM to 6 PM", [lake]]
+      - ["14:15", "1 h", "Tea Factory and Tea Museum", "₹20 each for the factory and ₹20 for the tea garden. The auto was ₹500", [tea]]
+      - ["15:30", "1 h 30", "Government Botanical Garden", "₹200 for three. Groundnuts at the gate. Closes about 6 PM", [garden]]
+      - ["17:15", "30 min", "Tea at De Jones Tea Bar", "A tea stop in town. Its code is on the food page", []]
+      - ["17:45", "45 min", "Hot chocolate at Moddy's", "Hot chocolate, a croissant and puffs, ₹410 for two of us", [moddys]]
+      - ["18:30", "30 min", "Ooty varkey", "Flaky biscuits from the MRC Adduppu Varkey factory. Its code is on the shops page", []]
+      - ["19:15", "20 min", "Auto back to the Zostel", "₹250. Autos get fewer after dark, so do not leave it late", [zostel]]
+  - title: "Pine forests, the Miles and Pykara"
+    tag: "The day I did"
+    map: [zostel, pine, sixth, eighth, ninth, falls, pykara]
+    route: [zostel, pine, sixth, eighth, ninth, falls, pykara, zostel]
+    photos: [[ow-31.jpg, "Looking up in the pines"], [cover.jpg, "Pykara Waterfall"], [ow-42.jpg, "A 10 out of 10 bench"], [ow-46.jpg, "By the water"]]
+    map_note: "One road, out and back, about 50 km. The 6th and 8th Mile pins are placed by distance along the road, so follow the driver. Dashed lines are straight lines, not the road."
+    facts: [["Cab", "₹2,000 for the car, paid"], ["Tickets", "About ₹200 each, paid"], ["Best light", "Morning. Mist comes in later"], ["Boats at Pykara", "About 10 AM to 5:30 PM"]]
+    carry: ["Change for six small tickets", "Jacket and rain cover", "Shoes with grip, for the falls", "Water and snacks"]
+    blanks: ["Cab price", "Driver's phone"]
+    rows:
+      - ["09:00", "20 min", "Breakfast, then the day cab", "Agree one price for the full list before you start", [zostel]]
+      - ["09:30", "45 min", "Pine Forest", "Tall trees on a slope. ₹120 for three", [pine]]
+      - ["10:30", "45 min", "6th Mile Shooting Point", "Open meadows where films are shot, ₹120 for three. We did this after the 9th Mile, but on the road it comes first", [sixth]]
+      - ["11:30", "45 min", "8th Mile and 9th Mile", "Two roadside stops, with grass hills all around", [eighth, ninth]]
+      - ["12:45", "45 min", "Lunch near the waterfall", "A south Indian thali. ₹420 for three", []]
+      - ["13:45", "1 h 30", "Pykara Waterfall", "₹120 for three. Wide, loud steps of water. The rocks are slippery, so take care", [falls]]
+      - ["15:30", "1 h", "Pykara Lake", "₹100 for the car. A bench and a view. Boats are extra, and dear: from about ₹770 a boat", [pykara]]
+      - ["17:00", "1 h 15", "Second pine forest, then Cosmic Cups", "₹120 for three at each. Cosmic Cups is listed 9 AM to 9 PM, and its code is on the food page", []]
+      - ["19:30", "2 h", "Dinner and the campfire", "₹486 for two at the Zostel. It was 12 degrees, so wear everything", [zostel]]
+  - title: "The toy train to Coonoor, then home"
+    tag: "The day I did"
+    map: [zostel, uam, onr, dolphin, belle]
+    route: [zostel, uam, onr, dolphin, belle]
+    photos: [[card.jpg, "The toy train"], [ow-43.jpg, "A station on the line"], [ow-44.jpg, "Blue coaches"], [ow-2.jpg, "The Kapoor and Sons house"]]
+    map_note: "The line on the map is the road. The train follows its own track from 2 to 3. Coimbatore is about 70 km below Coonoor, so it is not on this map."
+    facts: [["Toy train", "9:15 to 10:20, train 56139"], ["Ticket", "₹166 each with the fee, paid"], ["Coonoor auto", "₹1,200 for the day, paid"], ["Bus down", "₹61 each, paid. About 3 h"]]
+    carry: ["Ticket PDF and original ID", "All your bags. You do not come back", "Jacket for the viewpoint", "Snacks for the night train"]
+    blanks: ["Toy train coach, seat", "Night train", "Coach and seat"]
+    rows:
+      - ["08:00", "30 min", "Check out, auto to the station", "₹250 for the car. About 6 km", [zostel]]
+      - ["08:35", "40 min", "Ooty station", "Chai on the platform and photos of the engine. A small railway museum is here too", [uam]]
+      - ["09:15", "1 h 05", "Toy train to Coonoor", "19 km of woods, tea and small stations. Take a window seat", [onr]]
+      - ["10:30", "45 min", "Auto to Dolphin's Nose", "We took one auto for the day, ₹1,200 for three. Agree every stop first", []]
+      - ["11:15", "45 min", "Dolphin's Nose", "A rock over a deep valley. ₹120 for three. Clouds can hide it, so go early", [dolphin]]
+      - ["12:45", "1 h 45", "La Belle Vie", "The house from Kapoor and Sons. Lunch and chai were about ₹610 each. Try to book a table on weekends", [belle]]
+      - ["14:45", "3 h", "Bus to Coimbatore", "A short bus to the Coonoor bus stand, then ₹183 for three. Buses go about every 30 min", []]
+      - ["18:15", "1 h", "Dinner at Valarmathi Mess", "Near Coimbatore station", []]
+      - ["19:30", "", "Wait for the night train", "The AC waiting hall was ₹150 for three. Coimbatore Junction is close to the Mess", []]
+
+food_title: "Where to eat"
+food_note: "The first five are where we ate. The last three are popular ones I have not tried yet. Breakfast at the Zostel was the best of it: parathas, omelette, corn flakes and tea, with a view."
+dishes: [[ow-34.jpg, "Zostel breakfast"], [ow-36.jpg, "South Indian thali"]]
+food:
+  - ["De Jones Tea Bar", "Ooty town", "Tea", "De Jones Tea Bar"]
+  - ["Moddy's", "Garden Road", "Hot chocolate, croissant, puffs", "Moddys Confectionery Modern Stores"]
+  - ["Cosmic Cups", "West Mere, Fern Hill", "Chai, on the way back from Pykara", "Cosmic Cups"]
+  - ["La Belle Vie, 180 McIver", "Orange Grove Road, Coonoor", "Pasta, chai and the veranda. Lunch", "=La Belle Vie @ 180 McIver, Coonoor, Tamil Nadu"]
+  - ["Valarmathi Mess", "By Coimbatore station", "Dinner before the train", "=Valarmathi Mess, Coimbatore"]
+  - ["Shinkow's", "Near Charing Cross", "Old Chinese place, open since 1954", "Shinkow's Chinese Restaurant"]
+  - ["Nahar's Sidewalk Cafe", "Charing Cross", "Vegetarian pizza and pasta", "Nahar's Sidewalk Cafe Charing Cross"]
+  - ["Earl's Secret", "King's Cliff, Havelock Road", "Dinner in a glass room. Costly, book first", "Earl's Secret King's Cliff"]
+shops_title: "Shops and what to buy"
+shops:
+  - ["MRC Adduppu Ooty Varkey Factory", "Ooty", "Ooty varkey, where we bought ours", "MRC Adduppu Ooty Varkey Factory"]
+  - ["Moddy's and Modern Stores", "Garden Road", "Homemade chocolate by weight", "Moddys Confectionery Modern Stores"]
+  - ["Tea Factory shop", "Doddabetta Road", "Nilgiri tea, packed on the spot", "The Tea Factory and The Tea Museum"]
+  - ["Green Shop", "Club Road", "Wild honey, millets, local crafts", "Green Shop Club Road"]
+  - ["Tibetan Market", "By the Botanical Garden", "Sweaters, caps and gloves", "Tibetan Market"]
+  - ["Farmers' Market", "Charing Cross", "Carrots and hill vegetables", "Uzhavar Sandhai Farmers Market"]
+  - ["Green Shop, Coonoor", "Figure of Eight Road", "The same honey, before the bus down", "=Green Shop, Coonoor, Tamil Nadu"]
+shop_photos: [[ow-47.jpg, "Carrots and fruit"], [ow-45.jpg, "Hold your snacks. Monkeys"]]
+
+extras_title: "More places to see"
+extras_note: "Not in the 3-day plan, and I have not been yet. Add one if you have more time. Prices were found online in December 2026 and differ a lot between sites."
+extras:
+  - [extra-doddabetta.jpg, "Doddabetta Peak", "About 9 km from town", "The highest point in the Nilgiris, 2,637 m, with Ooty laid out below.", "About 7 AM to 6 PM. ₹10 to ₹30 listed", "Day 1, just above the tea factory", "Doddabetta Peak"]
+  - [extra-rose-garden.jpg, "Government Rose Garden", "In town, near Charing Cross", "Rows of roses on five terraces. Best from March to June.", "About 7:30 AM to 6:30 PM. ₹50 to ₹75 listed", "Day 1, before the Botanical Garden", "Government Rose Garden"]
+  - [extra-sims-park.jpg, "Sim's Park", "Upper Coonoor", "An old, shady garden in a dip, with flower beds and a pond.", "About 8:30 AM to 6 PM. ₹30 to ₹75 listed", "Day 3, near La Belle Vie", "=Sim's Park, Coonoor, Tamil Nadu"]
+  - [extra-lambs-rock.jpg, "Lamb's Rock", "About 8 km from Coonoor", "A cliff viewpoint over the plains, reached through tea and forest.", "Daylight hours. Carry change for the gate", "Day 3, on the road to Dolphin's Nose", "=Lamb's Rock, Coonoor, Tamil Nadu"]
+  - [extra-avalanche.jpg, "Avalanche Lake", "About 25 km south-west", "Forest and water, far from the crowds. You ride in with the forest department.", "Morning to mid-afternoon. Bus about ₹200, jeep about ₹2,000", "A full extra day. Ask at the hostel if it is open", "Avalanche Lake"]
+
+prices:
+  - ["Toy train, Ooty to Coonoor", "9:15 AM, also 12:15, 2 and 5:30 PM listed", "Runs daily", "₹166 paid, second sitting"]
+  - ["Toy train, whole line", "Up 7:10 to 11:55 AM, down 2 to 5:35 PM", "Slips can stop it in rain", "Second class ₹300 or so, check IRCTC"]
+  - ["Ooty Lake Boat House", "About 9 AM to 6 PM", "Open daily", "₹183 paid, pedal boat"]
+  - ["Tea Factory and Museum", "About 9 AM to 6:30 PM", "Open daily", "₹20 paid, garden ₹20 more"]
+  - ["Government Botanical Garden", "About 7 or 8 AM to 6 PM", "Open daily", "₹67 paid"]
+  - ["Pine Forest", "About 9 AM to 6 PM", "Open daily", "₹40 paid"]
+  - ["6th Mile Shooting Point", "Daylight", "Open daily", "₹40 paid"]
+  - ["9th Mile", "About 7 AM to 6 PM", "Open daily", "₹10 to ₹30 listed"]
+  - ["Pykara Waterfall", "About 9 AM to 5:30 PM", "Open daily", "₹40 paid"]
+  - ["Pykara Lake", "Boats about 10 AM to 5:30 PM", "Open daily", "₹100 a car, paid"]
+  - ["Dolphin's Nose", "About 9 AM to 5:30 PM", "Open daily", "₹40 paid"]
+prices_note: "Prices marked paid are my share of what three of us paid in September 2026. The rest come from travel sites in December 2026 and do not all agree, so check at the gate."
+
+backup:
+  - ["No toy train seat", "Ask at Ooty station for an unreserved ticket, try the 12:15 or 2 PM train, or board at Coonoor instead"]
+  - ["The train is cancelled", "Buses run between Ooty and Coonoor all day and take 45 to 60 min"]
+  - ["Holiday rush", "Southern Railway runs special trains Friday to Monday until 1 March 2027. ₹965 in second class for the whole line"]
+  - ["Heavy rain or mist", "Swap Dolphin's Nose for a longer lunch, and Pykara for the tea factory and chocolate"]
+  - ["Only two days", "Do Day 1 and Day 3, and add the Pine Forest to Day 1 instead of the lake"]
+contacts:
+  - ["Emergency, all services", "112"]
+  - ["Ambulance", "108"]
+  - ["Railway enquiry", "139"]
+  - ["Zostel Ooty", ""]
+  - ["Cab driver, Pykara day", ""]

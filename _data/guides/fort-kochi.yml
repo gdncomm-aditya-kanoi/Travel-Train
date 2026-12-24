@@ -1,0 +1,195 @@
+# Content of the printable guide, assets/maps/fort-kochi-travel-guide.pdf. Build it with: python3 tools/build_trip_guide.py fort-kochi
+# Positions are from OpenStreetMap, except Zostel Kochi (Kumbalangi), which is not on it: that pin is the one on the trip page.
+# Prices and timings were checked in December 2026.
+title: Fort Kochi
+kicker: "3 days · 2 nights · Kerala"
+cover_word: [FORT, KOCHI]
+cover_local: ഫോർട്ട് കൊച്ചി
+cover_photo: fishing-nets.jpg
+cover_crop: [130, 330, 1010, 1190]
+cover_strip: "CAFÉS · FISHING NETS · FERRIES · JEW TOWN"
+colors: {main: "#0C5058", accent: "#F4CFA2", dark: "#43201A"}
+city: "Fort Kochi, Kerala"
+intro: "This is the trip I did with a friend in August 2026, all three days of it, on a rented Activa. Clock times are suggestions, except the bus and the bike shop."
+
+inside:
+  - "3-day plan with timings"
+  - "A road map for every day"
+  - "Codes that open each place in Google Maps"
+  - "The cafés we ate at, by name"
+  - "Shops, and what I paid"
+  - "Prices, ferries and closing days"
+  - "5 extra places, with photos"
+  - "Booking and packing checklists"
+
+places:
+  vytila:    {name: "Vyttila Mobility Hub", short: Bus, type: Bus, area: "Vytila Junction, Ernakulam", lat: 9.96847, lng: 76.32194, q: "=Vyttila Mobility Hub, Kochi, Kerala"}
+  royal:     {name: "Royal Brothers bike rental", short: Bike, type: Bike, area: "Perumanoor, Ernakulam South", lat: 9.96173, lng: 76.29237, q: "=Royal Brothers Bike Rental, Ernakulam South, Kochi"}
+  zostel:    {name: "Zostel Kochi (Kumbalangi)", short: Zostel, type: Stay, area: "Pazhangad, Kumbalangi", lat: 9.8527, lng: 76.2908, q: "=Zostel Kochi Kumbalangi"}
+  kashi:     {name: "Kashi Art Café", short: Kashi, type: Café, area: "Burgher Street", lat: 9.96664, lng: 76.24303, q: "Kashi Art Cafe"}
+  teapot:    {name: "Chez Teapot Café", short: Teapot, type: Café, area: "Peter Celli Street", lat: 9.96539, lng: 76.24192, q: "Chez Teapot Cafe"}
+  metro:     {name: "Fort Kochi Water Metro", short: Metro, type: Ferry, area: "By the fishing nets", lat: 9.96846, lng: 76.24308, q: "Fort Kochi Water Metro"}
+  nets:      {name: "Chinese fishing nets", short: Nets, type: Sight, area: "River Road, on the waterfront", lat: 9.96819, lng: 76.24217, q: "Chinese Fishing Nets"}
+  lila:      {name: "Lila Art Café", short: Lila, type: Café, area: "Ridsdale Road", lat: 9.96544, lng: 76.24127, q: "Lila Art Cafe"}
+  dutch:     {name: "Mattancherry Palace", short: Palace, type: Museum, area: "Palace Road, Mattancherry", lat: 9.95835, lng: 76.25933, q: "=Mattancherry Palace Museum, Kochi, Kerala"}
+  jetty:     {name: "Fort Kochi ferry jetty", short: Ferry, type: Ferry, area: "Bellar Road, for bikes and cars", lat: 9.96871, lng: 76.24501, q: "Fort Kochi Ro-Ro Jetty"}
+  vypin:     {name: "Vypin jetty", short: Vypin, type: Ferry, area: "The other side of the water", lat: 9.97385, lng: 76.24459, q: "=Vypin Jetty, Kochi, Kerala"}
+  chilli:    {name: "Chilli Out Café", short: Lunch, type: Café, area: "Cherai beach", lat: 10.14515, lng: 76.17733, q: "=Chilliout Cafe, Cherai Beach, Kerala"}
+  ginger:    {name: "Ginger House", short: Ginger, type: Food, area: "Jew Town Road, by the water", lat: 9.95674, lng: 76.26091, q: "=Ginger House Museum Restaurant, Jew Town, Mattancherry"}
+  mocha:     {name: "Mocha Art Café", short: Mocha, type: Café, area: "Synagogue Lane, Jew Town", lat: 9.95716, lng: 76.25966, q: "=Mocha Art Cafe, Synagogue Lane, Mattancherry"}
+  navy:      {name: "Indian Naval Maritime Museum", short: Navy, type: Museum, area: "K J Herschel Road", lat: 9.95828, lng: 76.23886, q: "Indian Naval Maritime Museum"}
+
+route_table:
+  - ["Day 1", "Zostel Kochi, Kumbalangi", "Bus in, pick up the bike, drop the bags, three cafés, Water Metro, fishing nets"]
+  - ["Day 2", "Zostel Kochi, Kumbalangi", "Lila Art Café, Mattancherry Palace, ferry to Vypin, lunch on Cherai beach"]
+  - ["Day 3", "Night bus home", "Jew Town, Vypin ferry, Navy museum, give the bike back, bus from Vytila"]
+
+pick_days:
+  title: "Pick your days first"
+  text: "Mattancherry Palace is shut on Fridays, and the Navy museum on Mondays. The synagogue in Jew Town is shut on Saturdays, and for all or part of Friday. I went Friday to Sunday, with the palace on the Saturday. Saturday to Monday does not work: the Navy museum on Day 3 is shut."
+
+before:
+  - ["Night bus, both ways", "I paid ₹571 in and ₹909 home, for one", "FlixBus from Silk Board, before you go"]
+  - ["Zostel Kochi, 2 nights", "Pick Kumbalangi or Fort Kochi: they are two hostels, far apart", "About 21% when you book, the rest there"]
+  - ["Bike for 3 days", "Activa, ₹1,658 for two people sharing it. No deposit", "Royal Brothers, online"]
+  - ["Cloakroom for Day 3", "You check out by 10 AM but the bus is at night", "Ask at the hostel. We paid ₹40"]
+  - ["Offline map", "Download Kochi, Kumbalangi and Cherai in Google Maps", "Before you leave"]
+carry:
+  - "Government photo ID and your driving licence"
+  - "Small notes for the ferry, tickets and tea"
+  - "A raincoat from June to November"
+  - "Sunscreen, cap, water and a power bank"
+stay:
+  text: "This is where we stayed: an 8-bed mixed dorm, ₹734 a night each. It is a backwater village about 17 km from Fort Kochi, so you need a bike or a cab. Check-in 1 PM, check-out 10 AM. There is another Zostel in Fort Kochi itself, so check the name when you book. When we booked, this one could not take foreign guests or anyone under 18."
+weather_title: "Typical weather in Fort Kochi"
+weather:       # month, high, low, share of days with 1 mm of rain or more. Open-Meteo, 2016 to 2025
+  - [Jan, 30, 23, 18]
+  - [Feb, 31, 24, 23]
+  - [Mar, 31, 25, 43]
+  - [Apr, 31, 26, 75]
+  - [May, 30, 25, 92]
+  - [Jun, 28, 25, 100]
+  - [Jul, 27, 24, 98]
+  - [Aug, 27, 24, 96]
+  - [Sep, 28, 24, 96]
+  - [Oct, 28, 24, 85]
+  - [Nov, 29, 24, 64]
+  - [Dec, 29, 24, 31]
+weather_note: "December to February is the driest time. I went in August, when it rains on most days. Averages of 2016 to 2025 from Open-Meteo."
+
+days:
+  - title: "Arrive, bike, cafés and the fishing nets"
+    tag: "The day I did"
+    map: [vytila, royal, zostel, kashi, teapot, metro, nets]
+    route: [vytila, royal, zostel, kashi, teapot, nets]
+    photos: [[fishing-nets.jpg, "Chinese fishing nets"], [postbox.jpg, "A postcard for the future"], [art-street.jpg, "Art on the street"]]
+    map_note: "Vytila to the bike shop is about 5 km, then about 15 km down to Zostel and 17 km up to Fort Kochi. From Kashi on, everything is a short walk."
+    facts: [["Bike pickup", "From 9 AM, Ernakulam South"], ["Check-in", "1 PM, so leave the bag first"], ["Riding", "About 55 km with the ride back"], ["Rain", "Likely from June to November"]]
+    carry: ["Bus ticket, ID and driving licence", "Cash for autos and petrol", "Raincoat", "Phone mount or an earphone for the map"]
+    blanks: ["Bus time and seat", "Bike number", "Km at the start"]
+    rows:
+      - ["08:05", "45 min", "Bus reaches Vytila Junction", "Overnight from Silk Board, Bengaluru, 9:10 PM. Then an auto to the bike shop", [vytila]]
+      - ["09:00", "45 min", "Pick up the bike", "288 km for three days, then ₹4 a km plus tax. Do not go over 70 km/h: they charge ₹500 plus tax. Fill petrol", [royal]]
+      - ["09:45", "1 h 30", "Ride to Zostel, leave the bags", "About 15 km, the last part past the backwaters. Rest a little", [zostel]]
+      - ["12:15", "1 h 15", "Kashi Art Café", "Coffee in a courtyard with art on the walls. ₹420 for two", [kashi]]
+      - ["13:45", "1 h", "Arasta", "Sandwiches on Quiros Street, ₹250 for two. Its code is on the food page", []]
+      - ["15:00", "45 min", "Chez Teapot Café", "Chai and samosa among old teapots, ₹210 for two", [teapot]]
+      - ["16:00", "1 h 15", "Water Metro, out and back", "A clean electric boat across the harbour. High Court is about ₹40 each way, a boat every 20 to 30 min", [metro]]
+      - ["17:30", "1 h 15", "Chinese fishing nets", "Worked in the morning and evening. Stay for the sunset if the sky is clear", [nets]]
+      - ["19:15", "1 h", "Dinner at Bhat's Restaurant", "₹295 for two. Then a slow ride back to Zostel, about 45 min", []]
+  - title: "Mattancherry, Vypin and Cherai"
+    tag: "The day I did"
+    map: [zostel, lila, dutch, jetty, vypin, chilli]
+    route: [zostel, lila, dutch, jetty, vypin, chilli]
+    photos: [[cafe-lila.jpg, "Lila Art Café"], [two-friends.jpg, "Two friends"], [cafe-chilli-out.jpg, "Chilli Out Café, Cherai"]]
+    map_note: "The bike goes on the ferry from (4) to (5), a few minutes on the water. Vypin to Cherai is about 22 km each way. Come back the same way, then ride to Zostel."
+    facts: [["Not on", "Friday: Mattancherry Palace closed"], ["Ferry", "₹10 for the two of us"], ["Riding", "About 85 km, there and back"], ["Last boat", "Ask at the jetty before you cross"]]
+    carry: ["Water and sunscreen", "Small change for the ferry", "Raincoat", "A towel for the beach"]
+    blanks: ["Last ferry back", "Petrol"]
+    rows:
+      - ["08:30", "45 min", "Leave Zostel", "About 17 km to Fort Kochi", [zostel]]
+      - ["09:15", "1 h", "Lila Art Café", "Coffee and a slow breakfast in an old Dutch house. ₹760 for two", [lila]]
+      - ["10:30", "1 h", "Mattancherry Palace", "Old murals and royal things. About ₹5. It may close from 1 to 2 PM", [dutch]]
+      - ["11:45", "45 min", "Ferry to Vypin", "Boats leave when they are full. One broke down in November 2026 and a new one started, so expect a queue", [jetty, vypin]]
+      - ["12:30", "1 h", "Ride to Cherai", "Straight up the island. We filled petrol on the way", []]
+      - ["13:30", "2 h", "Lunch at Chilli Out Café", "Right on the sand. My one big bill, ₹1,620", [chilli]]
+      - ["15:30", "1 h", "Cherai beach", "Walk on the sand. The sea is rough in the monsoon, so ask before you swim", []]
+      - ["16:30", "2 h 30", "Back by the ferry, then to Zostel", "Leave in daylight if you can", [vypin]]
+      - ["19:30", "1 h", "Dinner at the Zostel café", "Dinner and the next breakfast came to ₹500 for two", [zostel]]
+  - title: "Jew Town, Navy museum and home"
+    tag: "The day I did"
+    map: [zostel, ginger, mocha, jetty, vypin, navy, royal, vytila]
+    route: [zostel, ginger, mocha, navy, royal, vytila]
+    photos: [[shapes.jpg, "Shapes in a café window"], [spices.jpg, "Spices for sale"], [church.jpg, "After Sunday prayers"]]
+    map_note: "The road line leaves out the ferry trip from (4) to (5) and back. About 40 km of riding, plus the auto to Vytila (8)."
+    facts: [["Not on", "Monday: Navy museum closed"], ["Check-out", "By 10 AM"], ["Bike back", "By 6:30 PM"], ["Bus home", "At night, from Vytila"]]
+    carry: ["All your bags", "Bus ticket and ID", "Cash for spices and tea", "A light layer for the bus"]
+    blanks: ["Bus time and seat", "Pickup point", "Km at the end"]
+    rows:
+      - ["08:45", "1 h", "Breakfast and check-out", "At the Zostel café. Strap the bags well", [zostel]]
+      - ["10:45", "1 h", "Jew Town on foot", "Antiques, spices and old houses. Compare prices: I paid ₹500 for spices that felt like a scam", []]
+      - ["11:45", "1 h 15", "Ginger House", "Lunch by the water. ₹390 for two", [ginger]]
+      - ["13:00", "45 min", "Mocha Art Café", "Coffee on Synagogue Lane, ₹250 for two", [mocha]]
+      - ["14:00", "45 min", "Snacks and bags", "Cochin Bakery for the bus, ₹210. The cloakroom was ₹40", []]
+      - ["14:45", "45 min", "Vypin ferry, there and back", "Just for the ride. Skip it if there is a queue", [jetty]]
+      - ["15:45", "1 h", "Navy museum", "Ships, guns and models inside the Navy area. We paid ₹50 each. Carry ID", [navy]]
+      - ["17:15", "1 h 15", "Ernakulam, give the bike back", "Coconut ice cream, ₹60, and the bike to the shop by 6:30 PM", [royal]]
+      - ["19:00", "1 h", "Auto to Vytila Junction", "Dinner nearby, then the night bus to Bengaluru", [vytila]]
+
+food_title: "Where to eat"
+food_note: "We ate at the first six. Prices are what two of us paid. Kayees and Fusion Bay are popular ones from food guides that I have not tried. Chez Teapot and Mocha are on the day pages."
+dishes: [[cafe-kashi.jpg, "Kashi Art Café"], [cafe-mocha.jpg, "Mocha Art Café"], [cafe-ginger-house.jpg, "Ginger House"]]
+food:
+  - ["Kashi Art Café", "Burgher Street", "Coffee and cakes. ₹420", "Kashi Art Cafe"]
+  - ["Arasta", "Quiros Street", "Sandwich. ₹250", "Arasta"]
+  - ["Lila Art Café", "Ridsdale Road", "Coffee and breakfast. ₹760", "Lila Art Cafe"]
+  - ["Bhat's Restaurant", "Fort Kochi", "Simple dinner. ₹295", "Bhat's Restaurant"]
+  - ["Ginger House", "Jew Town Road", "Lunch by the water. ₹390", "=Ginger House Museum Restaurant, Jew Town, Mattancherry"]
+  - ["Chilli Out Café", "Cherai beach", "Lunch on the sand. ₹1,620", "=Chilliout Cafe, Cherai Beach, Kerala"]
+  - ["Kayees Biryani", "Gujarathi Road, Mattancherry", "Biryani cooked in ghee. It sells out, so go early", "=Kayees Biryani, Mattancherry, Kochi"]
+  - ["Fusion Bay", "K B Jacob Road side", "Kerala fish and seafood", "Fusion Bay"]
+shops_title: "Shops and what to buy"
+shop_photos: [[spices.jpg, "Spices for sale"], [art-street.jpg, "Paintings on the street"], [cafe-cafes.jpg, "The painted rocks at Cherai"]]
+shops:
+  - ["Chai Curated", "Fort Kochi", "Tea to take home. I spent ₹650", "Chai Curated"]
+  - ["Jew Town Road", "Mattancherry", "Spices and antiques. Ask in three shops first, and take a bill", "=Jew Town Road, Mattancherry, Kochi"]
+  - ["Indian Industries", "Jew Town Road", "Crafts and old-style furniture", "=Indian Industries Arts and Crafts, Jew Town Road, Mattancherry"]
+  - ["Idiom Booksellers", "Bastion Street", "Books on Kerala and Kochi", "Idiom Booksellers"]
+  - ["Pepper House", "Calvathy Road", "Gifts, books and a courtyard café", "Pepper House"]
+  - ["Cochin Bakery", "Fort Kochi", "Snacks for the bus. We spent ₹210", "Cochin Bakery"]
+  - ["Street stalls", "Princess Street and the beach", "Magnet ₹100, model boat ₹100, Kerala chips ₹300", "Princess Street"]
+
+extras_title: "More places to see"
+extras_note: "Not on our three days, as far as my notes go. Add one or two if you have more time. Prices were found online in December 2026 and differ between sites."
+extras:
+  - [extra-synagogue.jpg, "Paradesi Synagogue", "Synagogue Lane, Jew Town", "An old synagogue with a clock tower and blue floor tiles.", "About 10 AM to noon and 3 to 5 PM. Shut Saturday, and part or all of Friday. ₹5 to ₹10", "Day 3, from Mocha Art Café", "=Paradesi Synagogue, Mattancherry, Kochi"]
+  - [extra-basilica.jpg, "Santa Cruz Basilica", "K B Jacob Road", "A tall white church with a painted ceiling.", "About 9 AM to 5 PM, with a break at lunch. No ticket. Sunday is for prayers", "Day 1, between the cafés", "Santa Cruz Cathedral Basilica"]
+  - [extra-francis.jpg, "St. Francis Church", "By the Parade Ground", "Vasco da Gama was first buried here.", "About 9 AM to 5 PM. Closed to visitors on Sunday, on some sites. No ticket", "Day 2, next to Lila Art Café", "St Francis CSI Church"]
+  - [extra-kathakali.jpg, "Kathakali show", "Kerala Kathakali Centre, K B Jacob Road", "See the make-up being done, then the dance. The photo shows figures at Kochi airport.", "Evenings, from about 5 PM. ₹400 reported", "Evening of Day 1", "Kerala Kathakali Centre"]
+  - [extra-hill-palace.jpg, "Hill Palace Museum", "Tripunithura, about 17 km", "The old home of the Kochi kings, now a big museum in a garden.", "9 AM to 12:30 PM and 2 to 4:30 PM, closed Monday. ₹10 to ₹30 listed", "A half day from Ernakulam", "=Hill Palace Museum, Tripunithura, Kerala"]
+
+prices:
+  - ["Mattancherry Palace", "About 9:45 AM to 1 PM, 2 to 4:45 PM", "Friday, Saturday on one site", "About ₹5"]
+  - ["Indian Naval Maritime Museum", "9:30 AM to 1:30 PM, 2:30 to 5:30 PM", "Monday", "₹50 paid"]
+  - ["Paradesi Synagogue", "About 10 AM to noon, 3 to 5 PM", "Saturday, part of Friday", "₹5 to ₹10"]
+  - ["Vypin ferry", "All day, when full. Ask for the last boat", "Repairs, now and then", "₹10 paid for two"]
+  - ["Water Metro, High Court", "About 8 AM to 8:30 PM. Check first", "Early finish on 31 December", "₹40 reported"]
+  - ["Santa Cruz Basilica", "About 9 AM to 5 PM", "Check on Sunday", "No ticket"]
+  - ["Hill Palace Museum", "9 AM to 12:30 PM, 2 to 4:30 PM", "Monday", "₹10 to ₹30"]
+  - ["Kathakali show", "From about 5 PM", "Ask", "₹400 reported"]
+  - ["Bike, Activa", "Pickup from 9 AM", "Open daily", "₹1,658 for three days"]
+prices_note: "Prices marked paid are from my own trip in August 2026. The rest come from travel and news sites in December 2026 and can change, so check at the gate."
+
+backup:
+  - ["Day 2 is a Friday", "Swap the palace for St. Francis Church and the Basilica"]
+  - ["Day 3 is a Monday", "Move the Navy museum to Day 1, before the fishing nets"]
+  - ["The ferry queue is too long", "Leave the bike on the Fort Kochi side and cross on foot and take a bus, or go up through Ernakulam by the bridges"]
+  - ["Heavy rain", "Stay with the cafés, the palace and the Navy museum. Leave Cherai for a dry day"]
+  - ["You do not ride", "Stay in Fort Kochi, not Kumbalangi. Walk, and use the Water Metro and autos"]
+  - ["Only one day", "Kashi, the churches, Jew Town, then the nets at sunset"]
+contacts:
+  - ["Emergency, all services", "112"]
+  - ["Ambulance", "108"]
+  - ["Zostel Kochi, Kumbalangi", ""]
+  - ["Bike rental", ""]
+  - ["Bus operator", ""]

@@ -16,6 +16,8 @@ cover_strip: true             # show the cover whole at full width
 card: /assets/images/fort-kochi/card.jpg
 banner: /assets/images/fort-kochi/banner.svg
 gallery: []
+# Printable guide, made by tools/build_trip_guide.py from _data/guides/fort-kochi.yml
+guide_pdf: /assets/maps/fort-kochi-travel-guide.pdf
 
 instagram:
   - https://www.instagram.com/p/DcC7mljieaB/?img_index=1
@@ -221,6 +223,31 @@ days:
         lng: 76.3219
 
 credits:
+  - title: "Kathakali performance statue in Kochi Airport. 05"
+    author: "Tarunsamanta"
+    license: "CC BY-SA 4.0"
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:Kathakali_performance_statue_in_Kochi_Airport._05.jpg
+  - title: "St Francis Church Fort Kochi DSC 1048"
+    author: "Ranjith Siji"
+    license: "CC BY-SA 4.0"
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:St_Francis_Church_Fort_Kochi_DSC_1048.JPG
+  - title: "Hill Palace (66550)"
+    author: "Janak Bhatta"
+    license: "CC BY-SA 3.0"
+    license_url: https://creativecommons.org/licenses/by-sa/3.0
+    source: https://commons.wikimedia.org/wiki/File:Hill_Palace_(66550).jpg
+  - title: "Santacruz bascillica fortcochin"
+    author: "Challiyan at Malayalam Wikipedia"
+    license: "CC BY 2.5"
+    license_url: https://creativecommons.org/licenses/by/2.5
+    source: https://commons.wikimedia.org/wiki/File:Santacruz_bascillica_fortcochin.jpg
+  - title: "Mattancherry - Pardesi Clocktower"
+    author: "Ingo Mehling"
+    license: "CC BY-SA 4.0"
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:Mattancherry_-_Pardesi_Clocktower.jpg
   - title: "Kochi, Fishing nets at sunset, Kerala, India"
     author: "Vyacheslav Argenberg"
     license: "CC BY 4.0"
@@ -308,6 +335,18 @@ Fort Kochi has three marked heritage walks that all start at Fort Kochi Beach an
 
 {% include shot.html file="walk3-map.webp" class="map" caption="Stroll of Heritage: the map" %}
 {% include shot.html file="walk3-route.webp" class="map" caption="Stroll of Heritage: the stops in order" %}
+
+### More places to see
+
+These are not in my notes from the three days, but they are the popular ones to add if you have time. Prices are what I found online in December 2026, so check before you go.
+
+<div class="shots wide">
+{% include shot.html file="extra-synagogue.webp" caption="Paradesi Synagogue, Jew Town. Shut on Saturday and for all or part of Friday, ₹5 to ₹10" %}
+{% include shot.html file="extra-basilica.webp" caption="Santa Cruz Basilica, K B Jacob Road, near the cafés. No ticket" %}
+{% include shot.html file="extra-francis.webp" caption="St. Francis Church, where Vasco da Gama was first buried. No ticket" %}
+{% include shot.html file="extra-kathakali.webp" caption="Kathakali, shown here by figures at Kochi airport. Evening shows at the Kerala Kathakali Centre, ₹400 reported" %}
+{% include shot.html file="extra-hill-palace.webp" caption="Hill Palace Museum, Tripunithura, about 17 km out. Closed on Monday, ₹10 to ₹30 listed" %}
+</div>
 
 ### Food places and the food map
 

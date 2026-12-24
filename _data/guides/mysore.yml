@@ -11,7 +11,6 @@ colors: {main: "#7A1F2B", accent: "#F2B632", dark: "#10163A"}
 city: "Mysuru, Karnataka"
 intro: "Day 1 is the day I actually did, in August 2025. Days 2 and 3 are a plan I have not done yet. Clock times are suggestions."
 
-preview: [1, 5, 11]      # PDF pages shown in the download section on the trip page
 inside:                  # the ticked list next to them
   - "3-day plan with timings"
   - "A road map for every day"
@@ -97,7 +96,7 @@ days:
       - ["10:00", "3 h", "Mysuru Zoo", "8:30 AM to 5:30 PM. I paid ₹100, reported as ₹120 since August 2025. My bag ticket was ₹30", [zoo]]
       - ["13:15", "45 min", "Local thali opposite the zoo", "We ate at a restaurant facing the zoo gate, about ₹130 to ₹140 each. Several there serve meals", [zoo]]
       - ["14:15", "2 h", "Mysore Palace", "10 AM to 5:30 PM, last entry 5 PM, ₹120. Shoes come off, so keep ₹10 for the stand", [palace]]
-      - ["16:30", "1 h", "St. Philomena's Church", "Free. Auto from the palace was ₹70. We had coffee and masala puri near the church", [church]]
+      - ["16:30", "1 h", "St. Philomena's Church", "No ticket. Auto from the palace was ₹70. We had coffee and masala puri near the church", [church]]
       - ["18:15", "45 min", "Back to the palace", "Get the night show ticket and a place to sit. We paid ₹125 each", [palace]]
       - ["19:00", "1 h", "Sound and light show", "7 to 8 PM. The palace lights up at the end, so keep the camera ready", []]
       - ["20:15", "1 h", "Dinner, then the train or Zostel", "Auto to the station was ₹52. Our dinner at the station was ₹95 each", [station]]
@@ -112,7 +111,7 @@ days:
     blanks: ["Auto or bike price", "Driver's phone"]
     rows:
       - ["07:00", "30 min", "Leave Zostel for the hill", "About 15 km, 20 to 30 min by road. City buses go up too", [zostel]]
-      - ["07:30", "1 h 30", "Chamundeshwari Temple", "Opens 7:30 AM. Free, with paid quick lines (₹30 and ₹100 listed). See the city from the viewpoint", [chamundi]]
+      - ["07:30", "1 h 30", "Chamundeshwari Temple", "Opens 7:30 AM. No ticket, with paid quick lines (₹30 and ₹100 listed). See the city from the viewpoint", [chamundi]]
       - ["09:15", "30 min", "Nandi statue", "A huge bull cut from one rock, part way down. About 1,000 steps link the hill and the city side", [nandi]]
       - ["10:00", "1 h", "Mysore Sand Sculpture Museum", "Listed 8:30 AM to 6:30 PM, about ₹60", [sand]]
       - ["11:15", "1 h 30", "Karanji Lake", "Birds, a butterfly garden and a shaded walk. ₹60 reported", [karanji]]
@@ -175,9 +174,9 @@ prices:    # place, hours, closed, price per person
   - ["Mysuru Zoo", "8:30 AM to 5:30 PM", "Tuesday", "₹100 paid, ₹120 reported now"]
   - ["Mysore Palace", "10 AM to 5:30 PM, last entry 5 PM", "Open daily", "₹120"]
   - ["Sound and light show", "7 to 8 PM", "Sunday, holidays", "₹125 paid"]
-  - ["Palace lights", "7 to 8 PM", "Only Sunday, holidays", "Free in most guides"]
-  - ["St. Philomena's Church", "6 AM to 8 PM", "Open daily", "Free"]
-  - ["Chamundeshwari Temple", "7:30 AM to 2 PM, 3:30 to 6 PM, 7:30 to 9 PM", "Open daily", "Free"]
+  - ["Palace lights", "7 to 8 PM", "Only Sunday, holidays", "No ticket in most guides"]
+  - ["St. Philomena's Church", "6 AM to 8 PM", "Open daily", "No ticket"]
+  - ["Chamundeshwari Temple", "7:30 AM to 2 PM, 3:30 to 6 PM, 7:30 to 9 PM", "Open daily", "No ticket"]
   - ["Sand Sculpture Museum", "8:30 AM to 6:30 PM", "Open daily", "About ₹60"]
   - ["Karanji Lake", "Check at the zoo", "Check for Tuesday", "₹60 reported"]
   - ["Payana Car Museum", "About 9 AM to 8 PM", "Open daily", "About ₹50"]

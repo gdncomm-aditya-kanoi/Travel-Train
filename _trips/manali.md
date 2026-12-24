@@ -17,6 +17,8 @@ card: /assets/images/manali/card-bike.jpg
 banner: /assets/images/manali/banner.svg
 gallery: []
 
+# Printable guide, made by tools/build_trip_guide.py from _data/guides/manali.yml
+guide_pdf: /assets/maps/manali-travel-guide.pdf
 series: himachal-trip
 series_order: 1
 series_title: "The Himachal trip"
@@ -131,6 +133,32 @@ days:
         lat: 32.4260
         lng: 77.1190
         return: true
+credits:
+  - title: "Manali to Rohtang Pass 03"
+    author: "RAJENDRAN TM"
+    license: "CC BY-SA 4.0"
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:Manali_to_Rohtang_Pass_03.jpg
+  - title: "Chandra River from Rohtang Himachal Jul19"
+    author: "Timothy Gonsalves"
+    license: "CC BY-SA 4.0"
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:Chandra_River_from_Rohtang_Himachal_Jul19.jpg
+  - title: "Solang Valley ,Manali, Himachal Pardes, India"
+    author: "Harvinder Chandigarh"
+    license: "CC BY-SA 4.0"
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:Solang_Valley_,Manali,_Himachal_Pardes,_India.JPG
+  - title: "Ktoya, Jogini Falls, Manali 41"
+    author: "Ktoya"
+    license: "CC BY-SA 3.0"
+    license_url: https://creativecommons.org/licenses/by-sa/3.0
+    source: https://commons.wikimedia.org/wiki/File:Ktoya,_Jogini_Falls,_Manali_41.jpg
+  - title: "Vashisht temple near manali"
+    author: "Sharvipul"
+    license: "CC BY-SA 4.0"
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:Vashisht_temple_near_manali.jpg
 ---
 
 Manali is the base for this whole trip. I came in on the Delhi bus before the [Hampta Pass trek]({{ '/trips/hampta-pass/' | relative_url }}) and came back through it after, so this page covers both visits. The next page is [Naggar and Jana]({{ '/trips/naggar-jana/' | relative_url }}), the day I spent on a bike. The costs below are per person.
@@ -245,6 +273,17 @@ After the trek we got back to Manali in the afternoon and I took a cheap Zostel 
 - [Manali to the Hampta trek base camp](https://maps.app.goo.gl/ZhnFdBiAwGF45bbX7)
 - [Manali to Sissu](https://maps.app.goo.gl/4EaFdzzGfmC9xkK66)
 - [Manali to Delhi ISBT](https://maps.app.goo.gl/BRGSkhkoVqDiCsxKA)
+
+### More places to see
+
+I have not been to these yet, but they are the popular ones to add if you have a spare half day. Prices are what I found online in December 2026, so check before you go.
+
+<div class="shots wide">
+{% include shot.html file="extra-vashisht.webp" caption="Vashisht, a hillside village with a carved temple and hot spring baths, about 3 km out" %}
+{% include shot.html file="extra-jogini.webp" caption="Jogini Falls, a forest walk of about 3 km from Vashisht" %}
+{% include shot.html file="extra-solang.webp" caption="Solang Valley, about 13 km out. Ropeway ₹500 to ₹750 reported" %}
+{% include shot.html file="extra-rohtang.webp" caption="The view from Rohtang Pass, usually open mid May to November. Vehicle permit ₹550" %}
+</div>
 
 ### More places worth adding
 

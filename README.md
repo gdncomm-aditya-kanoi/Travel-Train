@@ -74,7 +74,7 @@ days:
 - **Map PDF:** every trip page has *Print or save as PDF*, which prints just the
   planner with all days. To offer your own PDF too, upload it to `assets/maps/`
   and set `map_pdf: /assets/maps/your-file.pdf` in the trip. 
-- **Travel guide PDF:** write `_data/guides/<trip>.yml`, run
+- **Travel guide PDF:** how-to in `tools/GUIDES.md`. In short: write `_data/guides/<trip>.yml`, run
   `python3 tools/build_trip_guide.py <trip>`, and set
   `guide_pdf: /assets/maps/<trip>-travel-guide.pdf` in the trip. The page then shows one
   big download section instead of the map PDF box.

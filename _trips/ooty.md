@@ -15,6 +15,7 @@ cover_alt: "Pykara Waterfall tumbling over rocks and green moss"
 cover_strip: true             # show the cover whole at full width
 card: /assets/images/ooty/card.jpg
 banner: /assets/images/ooty/banner.svg
+guide_pdf: /assets/maps/ooty-travel-guide.pdf
 gallery: []
 
 instagram:
@@ -244,6 +245,37 @@ days:
         type: train
         note: "Night train, arriving on 5 September, then a bus to HSR"
         return: true
+credits:
+  - title: "Botanical Gardens - Ootacamund (Ooty) - India 03"
+    author: "Adam Jones Adam63"
+    license: "CC BY-SA 3.0"
+    license_url: https://creativecommons.org/licenses/by-sa/3.0
+    source: https://commons.wikimedia.org/wiki/File:Botanical_Gardens_-_Ootacamund_(Ooty)_-_India_03.JPG
+  - title: "Rocky Edges, Lamb's Rock, Coonoor"
+    author: "Mrunmaikulkarni"
+    license: "CC BY-SA 4.0"
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:Rocky_Edges,_Lamb%27s_Rock,_Coonoor.jpg
+  - title: "Avalanche lake ooty 1"
+    author: "stonethestone"
+    license: "CC BY 2.0"
+    license_url: https://creativecommons.org/licenses/by/2.0
+    source: https://commons.wikimedia.org/wiki/File:Avalanche_lake_ooty_1.jpg
+  - title: "Sim's Park, Coonoor JEG9192"
+    author: "PJeganathan"
+    license: "CC BY-SA 4.0"
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:Sim%27s_Park,_Coonoor_JEG9192.jpg
+  - title: "Ooty Rose Garden View ...."
+    author: "Mayuri88"
+    license: "CC BY-SA 4.0"
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:Ooty_Rose_Garden_View_.....jpg
+  - title: "Views from Doddabetta 2"
+    author: "Rangan Datta Wiki"
+    license: "CC BY-SA 4.0"
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:Views_from_Doddabetta_2.jpg
 ---
 
 Ooty sits at about 2,240 m in the Nilgiris, and this was a short trip with two friends: a hostel with a view, a lake, a waterfall, tea country and a ride on the Nilgiri Mountain Railway. We split every cost three ways in a shared sheet, and the numbers below are per person.
@@ -330,6 +362,18 @@ This was the cab day, from the Zostel (₹2,000 for the car, about ₹667 each).
 {% include shot.html file="ow-42.webp" class="full" caption="A 10 out of 10 bench" %}
 {% include shot.html file="ow-31.webp" class="full" caption="Looking up in the pine forest, and the window back at the Zostel" %}
 {% include shot.html file="ow-49.webp" class="full" caption="A boat on the water" %}
+</div>
+
+### More places to see
+
+I have not been to these yet, but they are the popular ones to add if you have time. Prices are what I found online in December 2026, so check before you go.
+
+<div class="shots wide">
+{% include shot.html file="extra-doddabetta.webp" caption="Ooty from Doddabetta Peak, the highest point in the Nilgiris. About 9 km from town, ₹10 to ₹30 listed" %}
+{% include shot.html file="extra-rose-garden.webp" caption="Government Rose Garden, in town. ₹50 to ₹75 listed" %}
+{% include shot.html file="extra-sims-park.webp" caption="Sim's Park, Coonoor. ₹30 to ₹75 listed" %}
+{% include shot.html file="extra-lambs-rock.webp" caption="Lamb's Rock, a cliff viewpoint on the way to Dolphin's Nose" %}
+{% include shot.html file="extra-avalanche.webp" caption="Avalanche Lake, about 25 km out, with a forest department ride" %}
 </div>
 
 ### Food
