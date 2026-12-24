@@ -118,23 +118,23 @@ days:
       - name: Zostel Ooty, Pudumund
         type: home
         note: "Auto from the bus stand (₹250), breakfast at the Zostel, a rest"
-        lat: 11.417
-        lng: 76.667
+        lat: 11.43288
+        lng: 76.70212
       - name: Ooty Lake
         type: town
         note: "Pedal boating (₹550 for three) and samosas"
-        lat: 11.402
-        lng: 76.688
+        lat: 11.4064
+        lng: 76.68842
       - name: Tea Factory and Tea Museum
         type: hill
         note: "Entry ₹60, then the tea garden (₹60 entry)"
-        lat: 11.3993
-        lng: 76.7241
+        lat: 11.41172
+        lng: 76.72078
       - name: Government Botanical Garden
         type: hill
         note: "Entry ₹200 for three, groundnuts at the gate"
-        lat: 11.4188
-        lng: 76.7116
+        lat: 11.41744
+        lng: 76.7105
       - name: De Jones Tea Bar
         type: food
         note: "Tea"
@@ -148,26 +148,26 @@ days:
       - name: Zostel Ooty, Pudumund
         type: home
         note: "Auto back to the hostel (₹250)"
-        lat: 11.417
-        lng: 76.667
+        lat: 11.43288
+        lng: 76.70212
   - title: Pykara and the pine forests, from the Zostel (3 September)
     route: "https://www.google.com/maps/dir/?api=1&origin=Zostel+Ooty+Pudumund&destination=Zostel+Ooty+Pudumund&waypoints=Pine+Forest+Ooty%7C8th+Mile+Ooty%7C9th+Mile+Ooty%7C6th+Mile+Shooting+Point+Ooty%7CPykara+Waterfall%7CPykara+Lake&travelmode=driving"
     stops:
       - name: Zostel Ooty, Pudumund
         type: home
         note: "Breakfast, then the cab for the day (₹2,000 for the car)"
-        lat: 11.417
-        lng: 76.667
+        lat: 11.43288
+        lng: 76.70212
       - name: Pine Forest
         type: hill
         note: "Entry ₹120 for three"
-        lat: 11.4339
-        lng: 76.6433
+        lat: 11.43985
+        lng: 76.66001
       - name: 8th Mile
         type: hill
         note: "A roadside viewpoint stop on the way up"
-        lat: 11.4382
-        lng: 76.6339
+        lat: 11.43435
+        lng: 76.63175
       - name: 9th Mile
         type: hill
         note: "Another stop on the same road"
@@ -176,23 +176,23 @@ days:
       - name: 6th Mile Shooting Point
         type: hill
         note: "Entry ₹120 for three, a film shooting spot with open meadows"
-        lat: 11.4299
-        lng: 76.6519
+        lat: 11.44556
+        lng: 76.64884
       - name: Pykara Waterfall
         type: waterfall
         note: "Lunch near the falls (₹420), falls entry ₹120"
-        lat: 11.4729
-        lng: 76.6041
+        lat: 11.4725
+        lng: 76.60474
       - name: Pykara Lake
         type: waterfall
         note: "Car entry ₹100, a boat on the water and a bench with a view"
-        lat: 11.4665
-        lng: 76.6075
+        lat: 11.45444
+        lng: 76.59746
       - name: Pine Forest, second stop
         type: hill
         note: "Entry ₹120 for three"
-        lat: 11.4339
-        lng: 76.6433
+        lat: 11.43985
+        lng: 76.66001
       - name: Cosmic Cups
         type: food
         note: "Chai, ₹120 for three"
@@ -201,36 +201,36 @@ days:
       - name: Zostel Ooty, Pudumund
         type: home
         note: "Dinner at the Zostel (₹486) and a campfire at 12 degrees"
-        lat: 11.417
-        lng: 76.667
+        lat: 11.43288
+        lng: 76.70212
   - title: Toy train to Coonoor, then home (4 September)
     route: "https://www.google.com/maps/dir/?api=1&origin=Zostel+Ooty+Pudumund&destination=Coimbatore+Railway+Station&waypoints=Ooty+Railway+Station%7CCoonoor+Railway+Station%7CDolphin%27s+Nose+Coonoor%7CLa+Bella+Vie+Coonoor&travelmode=driving"
     stops:
       - name: Zostel Ooty, Pudumund
         type: home
         note: "Auto to the Ooty railway station (₹250)"
-        lat: 11.417
-        lng: 76.667
+        lat: 11.43288
+        lng: 76.70212
       - name: Ooty Railway Station (UAM)
         type: train
         note: "Chai (₹55), then the 9:15 toy train, second sitting"
-        lat: 11.4088
-        lng: 76.699
+        lat: 11.40518
+        lng: 76.69635
       - name: Coonoor Railway Station (ONR)
         type: train
         note: "Arrives 10:20, about 19 km. Then a Coonoor auto for the day (₹1,200)"
-        lat: 11.3533
-        lng: 76.7957
+        lat: 11.34424
+        lng: 76.79129
       - name: Dolphin's Nose
         type: hill
         note: "Entry ₹120 for three"
-        lat: 11.348
-        lng: 76.824
+        lat: 11.36909
+        lng: 76.85957
       - name: La Bella Vie
         type: food
         note: "Lunch and chai (₹1,523 and ₹315 for three), the house from Kapoor and Sons"
-        lat: 11.3525
-        lng: 76.794
+        lat: 11.35538
+        lng: 76.79482
       - name: Coonoor bus stand
         type: bus
         note: "A short bus from La Bella Vie, then the bus to Coimbatore (₹183 for three)"

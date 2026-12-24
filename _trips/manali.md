@@ -82,56 +82,56 @@ details:
 # "route" opens in Google Maps with every stop in order.
 days:
   - title: Arrive and settle in Old Manali
-    route: "https://www.google.com/maps/dir/?api=1&origin=32.2432,77.1892&destination=32.2480,77.1760&waypoints=32.2478,77.1800&travelmode=walking"
+    route: "https://www.google.com/maps/dir/?api=1&origin=32.2441,77.1899&destination=32.2550,77.1769&waypoints=32.2484,77.1809&travelmode=walking"
     stops:
       - name: Manali bus stand
         type: bus
         note: "The Delhi bus gets in here in the morning"
-        lat: 32.2432
-        lng: 77.1892
+        lat: 32.24411
+        lng: 77.18987
       - name: The Social Stays, Old Manali
         type: home
         note: "Dorm bed, freshen up, a first look at the valley from the balcony"
-        lat: 32.2480
-        lng: 77.1760
+        lat: 32.255
+        lng: 77.1769
       - name: Hidimba Devi Temple
         type: temple
         note: "The wooden temple in the cedar forest, 8 AM to 6 PM, free"
-        lat: 32.2478
-        lng: 77.1800
+        lat: 32.24841
+        lng: 77.18092
       - name: Old Manali cafés
         type: town
         note: "Rocky Cafe, Backyard Cafe and the riverside lanes"
-        lat: 32.2495
-        lng: 77.1755
+        lat: 32.25637
+        lng: 77.17584
       - name: Bike rental
         type: bike
         note: "Pick up the bike for the next day's ride to Naggar and Jana"
         lat: 32.2440
         lng: 77.1880
   - title: Back from the trek, and on to Sissu
-    route: "https://www.google.com/maps/dir/?api=1&origin=32.2480,77.1760&destination=32.4260,77.1190&waypoints=32.2432,77.1892&travelmode=driving"
+    route: "https://www.google.com/maps/dir/?api=1&origin=32.2561,77.1788&destination=32.4689,77.1323&waypoints=32.2445,77.1894&travelmode=driving"
     stops:
       - name: Old Manali, second stay
         type: home
         note: "The trek drop-off is around 1:30 PM, then a cheap hostel and a rest"
-        lat: 32.2480
-        lng: 77.1760
+        lat: 32.25614
+        lng: 77.17877
       - name: Himalayan Nyingmapa Buddhist Monastery
         type: temple
         note: "The Tibetan monastery on the town side, 6 AM to 7 PM, free"
-        lat: 32.2424
-        lng: 77.1887
+        lat: 32.24222
+        lng: 77.18824
       - name: Mall Road
         type: town
         note: "Momos, thukpa and the painted-cup shops"
-        lat: 32.2432
-        lng: 77.1892
+        lat: 32.2445
+        lng: 77.18944
       - name: Sissu Valley
         type: town
         note: "A day trip up the Lahaul road, tea and a meal at Sanju Dhaba"
-        lat: 32.4260
-        lng: 77.1190
+        lat: 32.46885
+        lng: 77.13233
         return: true
 credits:
   - title: "Manali to Rohtang Pass 03"

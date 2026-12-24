@@ -15,6 +15,7 @@ cover_alt: "St Aloysius Chapel and the Kudroli Gokarnath Temple in Mangalore"
 cover_strip: true             # show the cover whole at full width
 card: /assets/images/mangalore/card.jpg
 banner: /assets/images/mangalore/banner.svg
+guide_pdf: /assets/maps/mangalore-travel-guide.pdf
 gallery: []
 
 series: mulki-trip
@@ -69,33 +70,33 @@ details:
 # "route" opens in Google Maps with every stop in order.
 days:
   - title: Beaches, a chapel and a golden temple
-    route: "https://www.google.com/maps/dir/?api=1&origin=12.9141,74.8560&destination=12.9141,74.8560&waypoints=13.0108,74.7942%7C12.8730,74.8420%7C12.9360,74.8130%7C12.8790,74.8208&travelmode=driving"
+    route: "https://www.google.com/maps/dir/?api=1&origin=12.8632,74.8374&destination=12.8632,74.8374&waypoints=12.9995,74.7909%7C12.8738,74.8454%7C12.9047,74.8097%7C12.8759,74.8314&travelmode=driving"
     stops:
       - name: Mangalore bus stand
         type: bus
         note: "Bus from Mulki, then rent a bike"
-        lat: 12.9141
-        lng: 74.8560
+        lat: 12.86317
+        lng: 74.83735
       - name: Suratkal Beach
         type: beach
         note: "On the way, in the morning"
-        lat: 13.0108
-        lng: 74.7942
+        lat: 12.99947
+        lng: 74.79086
       - name: St Aloysius Chapel
         type: temple
         note: "Afternoon"
-        lat: 12.8730
-        lng: 74.8420
+        lat: 12.8738
+        lng: 74.84536
       - name: Tannirbhavi Beach
         type: beach
         note: "Evening"
-        lat: 12.9360
-        lng: 74.8130
+        lat: 12.90475
+        lng: 74.80967
       - name: Kudroli Gokarnath Temple
         type: temple
         note: "Evening, for the golden lit-up view"
-        lat: 12.8790
-        lng: 74.8208
+        lat: 12.87588
+        lng: 74.83138
       - name: Mulki
         type: home
         note: "Dinner at Vanas, then the bus back, late at night"
@@ -104,6 +105,36 @@ days:
         return: true
 
 credits:
+  - title: "Mangalore Buns"
+    author: "Yakshitha"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Mangalore_Buns.jpg"
+  - title: "Someshwar Beach (4531032078)"
+    author: "Ashwin Kumar from Bangalore, India"
+    license: "CC BY-SA 2.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+    source: "https://commons.wikimedia.org/wiki/File:Someshwar_Beach_(4531032078).jpg"
+  - title: "Barking deer found in Pilikula zoological park"
+    author: "Vinay bhat"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Barking_deer_found_in_Pilikula_zoological_park.jpg"
+  - title: "India PC203230 (6579635009)"
+    author: "Yosomono from Fukuoka, Japan"
+    license: "CC BY 2.0"
+    license_url: "https://creativecommons.org/licenses/by/2.0"
+    source: "https://commons.wikimedia.org/wiki/File:India_PC203230_(6579635009).jpg"
+  - title: "Rundown Fort in Mangalore"
+    author: "Nymishanandini"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Rundown_Fort_in_Mangalore.jpg"
+  - title: "Kadri Manjunath"
+    author: "Jimmyeager"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Kadri_Manjunath.jpg"
   - title: "Near the entrance of Tannirbhavi Beach in Mangalore"
     author: "Aviator423"
     license: "CC BY-SA 4.0"
@@ -146,6 +177,18 @@ We reached Mulki by the morning of 7 March, freshened up and had brunch at the s
 
 <div class="shots stories">
 {% include shot.html file="kudroli.webp" class="full" caption="Kudroli Gokarnath Temple, lit up at night" %}
+</div>
+
+### More places to see
+
+I have not been to these yet, but they are the popular ones to add if you have time. Prices and hours are what I found online in December 2026, so check before you go.
+
+<div class="shots wide">
+{% include shot.html file="extra-panambur.webp" caption="Panambur Beach, the busy one, about 10 km north of the city" %}
+{% include shot.html file="extra-sultan-battery.webp" caption="Sultan Battery, Tipu Sultan's watchtower by the river. No ticket" %}
+{% include shot.html file="extra-kadri.webp" caption="Kadri Manjunath Temple, one of the oldest temples in the city" %}
+{% include shot.html file="extra-pilikula.webp" caption="Pilikula Nisargadhama, a park with a zoo, about 12 km out. Shut on Monday" %}
+{% include shot.html file="extra-someshwara.webp" caption="Someshwara Beach in Ullal, about 12 km south, for the sunset and the rocks" %}
 </div>
 
 ### Food

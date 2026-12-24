@@ -72,53 +72,53 @@ details:
 # "route" opens in Google Maps with every stop in order.
 days:
   - title: Manali, Naggar and Jana, and back
-    route: "https://www.google.com/maps/dir/?api=1&origin=32.2432,77.1892&destination=32.2432,77.1892&waypoints=32.1230,77.1730%7C32.1330,77.2160&travelmode=driving"
+    route: "https://www.google.com/maps/dir/?api=1&origin=32.2432,77.1892&destination=32.2432,77.1892&waypoints=32.1120,77.1646%7C32.0584,77.1567&travelmode=driving"
     stops:
       - name: Manali (bike pick-up)
         type: bike
         note: "Start from Old Manali on the rented bike"
-        lat: 32.2480
-        lng: 77.1760
+        lat: 32.255
+        lng: 77.177
       - name: Naggar Castle
         type: temple
         note: "A 15th-century wood and stone castle, 9 AM to 6 PM, ₹50"
-        lat: 32.1230
-        lng: 77.1730
+        lat: 32.11199
+        lng: 77.16464
       - name: Nicholas Roerich Art Gallery
         type: town
         note: "10 AM to 5 PM, ₹50"
-        lat: 32.1215
-        lng: 77.1700
+        lat: 32.11674
+        lng: 77.16767
       - name: Krishna Temple, Naggar
         type: temple
         note: "9 AM to 8 PM, free"
-        lat: 32.1240
-        lng: 77.1740
+        lat: 32.10883
+        lng: 77.16709
       - name: Tripura Sundari Temple, Naggar
         type: temple
         note: "9 AM to 8 PM, free, a wooden pagoda in the cedars"
-        lat: 32.1180
-        lng: 77.1690
+        lat: 32.11186
+        lng: 77.16743
       - name: Naggar Delight Café
         type: food
         note: "Cake and coffee in the village"
-        lat: 32.1228
-        lng: 77.1728
+        lat: 32.1126
+        lng: 77.1649
       - name: Jana Village
         type: town
         note: "A home meal at Sagar Thakur Dhaba, then down to the waterfall"
-        lat: 32.1330
-        lng: 77.2160
+        lat: 32.05842
+        lng: 77.1567
       - name: Jana Waterfall
         type: waterfall
         note: "A short walk from the village"
-        lat: 32.1350
-        lng: 77.2060
+        lat: 32.05438
+        lng: 77.17285
       - name: Manali
         type: home
         note: "Back by evening, return the bike"
-        lat: 32.2480
-        lng: 77.1760
+        lat: 32.255
+        lng: 77.177
         return: true
 credits:
   - title: "Svestoslav Roreich's study in Urusvati Institute of HImalayan study Manali Himachal Pradesh"

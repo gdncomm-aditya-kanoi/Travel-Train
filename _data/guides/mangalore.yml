@@ -1,0 +1,150 @@
+# Content of the printable guide, assets/maps/mangalore-travel-guide.pdf. Build it with: python3 tools/build_trip_guide.py mangalore
+# Positions are from OpenStreetMap. Prices and timings were checked in December 2026.
+title: Mangalore
+kicker: "1 day · by bike · Karnataka coast"
+cover_word: MANGALORE
+cover_local: ಮಂಗಳೂರು
+cover_photo: own-kudroli.jpg
+cover_crop: [100, 0, 1080, 875]
+cover_strip: "BEACHES · CHAPEL · GOLDEN TEMPLE · SEAFOOD"
+colors: {main: "#A8321C", accent: "#F6E2B8", dark: "#12303A"}
+city: "Mangaluru, Karnataka"
+intro: "This is the day I did, 7 March 2025: a bus in from Mulki, a rented bike, two beaches, a painted chapel and a golden temple. It was Day 1 of a longer coast trip, and Mulki and Udupi have their own guides on this site. Clock times are suggestions."
+
+inside:
+  - "1-day bike plan with timings"
+  - "A road map of the loop"
+  - "Codes that open each place in Google Maps"
+  - "Seafood, ice cream and Mangalore buns"
+  - "Shops, by name"
+  - "Hours and closing days"
+  - "5 extra places, with photos"
+  - "Backup plans, with or without a bike"
+
+places:
+  statebank: {name: "State Bank bus stand", short: State Bank, type: Bus, area: "City centre, behind the Town Hall", lat: 12.86317, lng: 74.83735, q: "State Bank Bus Stand"}
+  suratkal:  {name: "Suratkal Beach", short: Suratkal, type: Beach, area: "About 18 km north of the city", lat: 12.99947, lng: 74.79086, q: "Surathkal Beach"}
+  light:     {name: "Suratkal lighthouse", short: Lighthouse, type: View, area: "On the rocks by the beach", lat: 13.00476, lng: 74.78971, q: "Surathkal Lighthouse"}
+  chapel:    {name: "St Aloysius Chapel", short: Chapel, type: Sight, area: "Lighthouse Hill, inside the college", lat: 12.8738, lng: 74.84536, q: "St Aloysius Chapel"}
+  tannir:    {name: "Tannirbhavi Beach", short: Tannirbhavi, type: Beach, area: "Across the river from the city", lat: 12.90475, lng: 74.80967, q: "Tannirbhavi Beach"}
+  natural:   {name: "Natural Ice Cream", short: Ice cream, type: Food, area: "Near Kadri", lat: 12.87822, lng: 74.85105, q: "Natural Ice Cream"}
+  kudroli:   {name: "Kudroli Gokarnath Temple", short: Kudroli, type: Temple, area: "Kudroli, west of the centre", lat: 12.87588, lng: 74.83138, q: "Kudroli Gokarnath Temple"}
+  central:   {name: "Mangaluru Central station", short: Central, type: Train, area: "City centre", lat: 12.8634, lng: 74.84324, q: "Mangaluru Central Railway Station"}
+
+route_table:
+  - ["Day 1", "Back to Mulki", "Bus in, rent a bike, Suratkal, St Aloysius Chapel, Tannirbhavi, ice cream, Kudroli, seafood"]
+
+pick_days:
+  title: "Not on a Monday, and start before noon"
+  text: "The chapel is listed as closed on Mondays and in the early afternoon. The Kudroli temple is best after dark, and it shuts at about 9 PM. So the order is beach, chapel at 3 PM, beach for sunset, then the temple. You cannot rent a bike without a driving licence."
+
+before:
+  - ["Bike or scooter", "₹200 to ₹1,500 a day listed. Shops are near the station and Pandeshwar", "Online the day before, or on the spot"]
+  - ["Driving licence", "The original. They will not give the bike without it", "Pack it first"]
+  - ["Train home, if this is your last stop", "I paid ₹299 for a sleeper to Bengaluru, two nights later", "IRCTC, weeks ahead"]
+  - ["Which station?", "Trains use Mangaluru Central or Junction, 5 km apart", "Look at the ticket"]
+  - ["Last bus", "If you sleep in Mulki or Udupi, ask for the last bus", "When you arrive"]
+  - ["Offline map", "Download Mangaluru and Suratkal in Google Maps", "Before you leave"]
+carry:
+  - "Driving licence and one more ID"
+  - "Clothes that cover up, for the chapel and the temple"
+  - "Slippers, a towel and a spare T-shirt"
+  - "Water, cap and sunscreen"
+  - "Cash for parking, buses and ice cream"
+  - "Phone holder, for the map"
+stay:
+  title: "If you stay a night"
+  name: "Hampankatta, in the centre"
+  q: "Hotels in Hampankatta"
+  text: "I did not sleep in the city. We went back to our surf stay in Mulki, 30 km north. If you stay, look around Hampankatta and KS Rao Road: it is between the station, the State Bank bus stand and the chapel, and the seafood places are close. Check the price and the reviews first."
+weather_title: "Typical weather in Mangaluru"
+weather:       # month, high, low, share of days with 1 mm of rain or more. Open-Meteo, 2016 to 2025
+  - [Jan, 32, 22, 6]
+  - [Feb, 33, 23, 2]
+  - [Mar, 33, 24, 13]
+  - [Apr, 33, 26, 36]
+  - [May, 31, 26, 65]
+  - [Jun, 28, 24, 98]
+  - [Jul, 27, 24, 100]
+  - [Aug, 27, 24, 96]
+  - [Sep, 28, 24, 87]
+  - [Oct, 29, 24, 74]
+  - [Nov, 31, 23, 38]
+  - [Dec, 32, 23, 21]
+weather_note: "December to March is dry and hot, with warm evenings. June to September is the full monsoon, and the beaches are not safe for swimming. Averages of 2016 to 2025 from Open-Meteo."
+
+days:
+  - title: "Beaches, a chapel, a golden temple"
+    tag: "The day I did"
+    map: [statebank, suratkal, light, chapel, tannir, natural, kudroli, central]
+    route: [statebank, suratkal, light, chapel, tannir, natural, kudroli]
+    photos: [[lighthouse-night.jpg, "Suratkal lighthouse"], [own-chapel.jpg, "The chapel ceiling"], [tannirbhavi.jpg, "Tannirbhavi Beach"], [own-kudroli.jpg, "Kudroli, lit up"]]
+    map_note: "About 70 km on the bike. Suratkal is 18 km up the highway, towards Mulki. Tannirbhavi is across the river: the road goes round by Kuloor bridge."
+    facts: [["Not on", "Monday: chapel listed closed"], ["Bike", "Licence needed. Fill the tank first"], ["Sunset", "About 6:05 PM in December, 6:40 PM in March"], ["Tickets", "Almost none"]]
+    carry: ["Driving licence", "Water, cap and sunscreen", "Clothes that cover up", "Towel and slippers"]
+    blanks: ["Bike price and deposit", "Shop phone", "Last bus"]
+    rows:
+      - ["11:00", "1 h 15", "Bus from Mulki", "After brunch at our stay. Ask for an express bus; private ones end here", [statebank]]
+      - ["12:15", "45 min", "Rent the bike, fill the tank", "Take photos of the bike before you ride off", []]
+      - ["13:30", "1 h", "Suratkal Beach and the lighthouse", "Long sand, with rocks below the lighthouse. Ask at the gate if you can climb it", [suratkal, light]]
+      - ["14:45", "30 min", "Back to the city", "The highway carries port trucks, so ride on the left and take your time", []]
+      - ["15:15", "1 h", "St Aloysius Chapel", "The walls and the ceiling are all paintings. Go inside. No photos if they ask", [chapel]]
+      - ["17:00", "1 h 45", "Tannirbhavi Beach for the sunset", "Trees behind, sea in front. The quieter of the city beaches", [tannir]]
+      - ["19:15", "30 min", "Natural ice cream", "Fresh fruit flavours. Or Pabba's, for a gadbad", [natural]]
+      - ["19:50", "50 min", "Kudroli Gokarnath Temple", "Lit up in gold after dark. Shoes off, shoulders covered. Shuts about 9 PM", [kudroli]]
+      - ["20:45", "1 h", "Seafood at Vanas", "Our dinner. Then the ride or the bus back to Mulki, which got late", []]
+
+food_title: "Where to eat"
+food_note: "The first four are from my own list for the day, and we had dinner at Vanas. The others are popular ones from food guides that I have not tried yet."
+dishes: [[own-vanas.jpg, "Vanas, for seafood"], [mangalore-buns.jpg, "Mangalore buns"]]
+food:
+  - ["Giri Manja's", "Lower Car Street", "Fish fry and fish meals. Lunch", "Giri Manja's"]
+  - ["Vanas", "Mangaluru", "Seafood. Dinner", "Vanas"]
+  - ["Pabba's", "Lalbagh", "Gadbad ice cream. 10 AM to 9 PM listed", "Pabba's Ice Cream Lalbagh"]
+  - ["Natural Ice Cream", "Near Kadri", "Tender coconut, fruit flavours", "Natural Ice Cream"]
+  - ["Machali", "Kodialbail", "Fish thali, prawn ghee roast", "Machali Restaurant"]
+  - ["New Taj Mahal Cafe", "Kodialbail", "Mangalore buns, coffee. Breakfast", "New Taj Mahal Cafe Kodialbail"]
+  - ["Ideal Cafe", "Hampankatta", "The first gadbad, they say", "Ideal Cafe Hampankatta"]
+  - ["Woodlands", "Bunts Hostel Road", "Vegetarian lunch and dosas", "Woodlands Restaurant Bunts Hostel Road"]
+shops_title: "Shops and what to buy"
+shop_photos: []
+shops:
+  - ["Shri Krishna Cashew", "Car Street", "Roasted cashews. Try the pepper ones", "Shri Krishna Cashew Car Street"]
+  - ["Central Market", "Hampankatta", "Fruit, spices, jasmine, dried fish", "Central Market"]
+  - ["Sweet shops", "Hampankatta", "Sweets and banana chips, to take home", "Sweet shops Hampankatta"]
+  - ["Artisan Village, Pilikula", "Moodushedde, 12 km out", "Pottery, cane and handloom", "Pilikula Artisan Village"]
+  - ["City Centre Mall", "KS Rao Road", "Anything you forgot. Food court", "City Centre Mall KS Rao Road"]
+
+extras_title: "More places to see"
+extras_note: "Not in the 1-day plan, and I have not been yet. Pick one or two if you have a second day. Hours were found online in December 2026 and differ between sites."
+extras:
+  - [extra-panambur.jpg, "Panambur Beach", "About 10 km north, by the port", "The busy city beach, with food stalls and jet skis.", "Daytime for water sports. None in the monsoon. Parking fee", "On the ride back from Suratkal", "Panambur Beach"]
+  - [extra-sultan-battery.jpg, "Sultan Battery", "Boloor, on the river", "A small watchtower built by Tipu Sultan in 1784, good at sunset. A ferry crosses to the Tannirbhavi side.", "Daylight. No ticket", "Before Tannirbhavi, if you go by ferry", "Sultan Battery"]
+  - [extra-kadri.jpg, "Kadri Manjunath Temple", "Kadri hills, in the city", "One of the oldest temples here, with bronze statues, water tanks and caves up the hill.", "About 6 AM to 1 PM, and 4 to 8 PM. No ticket", "After the chapel, instead of the ice cream", "Kadri Manjunath Temple"]
+  - [extra-pilikula.jpg, "Pilikula Nisargadhama", "Moodushedde, about 12 km out", "A big green park with a zoo, a lake, a heritage house and an artisan village.", "About 9:30 AM to 5:30 PM, shut on Monday. ₹50 to ₹60 listed, zoo extra", "Half of a second day", "Pilikula Nisargadhama"]
+  - [extra-someshwara.jpg, "Someshwara Beach", "Ullal, about 12 km south", "Rocks, a quiet beach and an old Shiva temple above them. The sea is rough, so look and do not swim.", "Daylight. No ticket", "A sunset, instead of Tannirbhavi", "Someshwara Beach Ullal"]
+
+prices:
+  - ["St Aloysius Chapel", "9:30 AM to 1:30 PM, 3 to 5:30 PM listed", "Monday listed", "Ask at the gate"]
+  - ["Suratkal Beach", "Daylight", "Open daily", "No entry fee"]
+  - ["Suratkal lighthouse", "Usually late afternoon only", "Ask at the gate", "Small fee, ask at the gate"]
+  - ["Tannirbhavi Beach", "About 6 AM to 10 PM", "Open daily", "No entry fee, parking extra"]
+  - ["Kudroli Gokarnath Temple", "About 6 AM to 2 PM, 4:30 to 9 PM", "Open daily", "No entry fee"]
+  - ["Panambur Beach", "Water sports in the day", "No sports June to September", "No entry fee, parking extra"]
+  - ["Pilikula Nisargadhama", "About 9:30 AM to 5:30 PM", "Monday", "₹50 to ₹60 listed, zoo and rides extra"]
+  - ["Bike or scooter", "24 h rental", "Holidays sell out", "₹200 to ₹1,500 a day listed"]
+  - ["Sleeper to Bengaluru", "Overnight", "Runs daily", "₹299 paid"]
+prices_note: "The train fare is what I paid in March 2025. I did not note the bike price. The rest come from travel sites in December 2026 and can change, so check at the gate."
+
+backup:
+  - ["You have no licence", "Skip Suratkal. Take autos to the chapel and Kudroli, and the ferry from Sultan Battery to the Tannirbhavi side"]
+  - ["It is a Monday", "Swap the chapel for Kadri Manjunath Temple"]
+  - ["Rain", "Chapel, lunch and Pabba's. Leave the beaches"]
+  - ["You are late", "Skip Suratkal. Start with lunch, then the chapel at 3 PM"]
+  - ["You have one more day", "Go north to Udupi, or to Mulki for a surf lesson. Both have their own guides"]
+contacts:
+  - ["Emergency, all services", "112"]
+  - ["Ambulance", "108"]
+  - ["Railway enquiry", "139"]
+  - ["Bike rental shop", ""]
+  - ["Your stay", ""]

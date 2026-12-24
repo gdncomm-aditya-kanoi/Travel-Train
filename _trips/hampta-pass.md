@@ -145,72 +145,72 @@ day_start: 2                # the planner starts at Day 2, to match the story an
 planner_note: "Day 1 is the overnight bus from Delhi to Manali. It is on the [Manali page](/Travel-Train/trips/manali/)."
 days:
   - title: Manali to Jobra to Chika
-    route: "https://www.google.com/maps/dir/?api=1&origin=32.2432,77.1892&destination=32.2780,77.2680&waypoints=32.2700,77.2400&travelmode=driving"
+    route: "https://www.google.com/maps/dir/?api=1&origin=32.2441,77.1899&destination=32.2825,77.2562&waypoints=32.2677,77.2459&travelmode=driving"
     stops:
       - name: Manali, Him Trek office
         type: town
         note: "Breakfast, gear rental, leave the extra bag"
-        lat: 32.2432
-        lng: 77.1892
+        lat: 32.24411
+        lng: 77.18987
       - name: Jobra
         type: town
         note: "The road ends here, the trek starts at about 9,000 ft"
-        lat: 32.2700
-        lng: 77.2400
+        lat: 32.26769
+        lng: 77.24589
       - name: Chika camp
         type: hill
         note: "About 4.5 km, 4 to 5 hours, tents on the river, 11,005 ft"
-        lat: 32.2780
-        lng: 77.2680
+        lat: 32.28254
+        lng: 77.25625
   - title: Chika to Balu ka Ghera
-    route: "https://www.google.com/maps/dir/?api=1&origin=32.2780,77.2680&destination=32.2850,77.3350&travelmode=walking"
+    route: "https://www.google.com/maps/dir/?api=1&origin=32.2825,77.2562&destination=32.2763,77.3172&travelmode=walking"
     stops:
       - name: Chika camp
         type: hill
         note: "Start after breakfast"
-        lat: 32.2780
-        lng: 77.2680
+        lat: 32.28254
+        lng: 77.25625
       - name: Balu ka Ghera
         type: hill
         note: "About 9 km, 4 to 5 hours, 12,220 ft. A clear sky and the Milky Way at night"
-        lat: 32.2850
-        lng: 77.3350
+        lat: 32.27626
+        lng: 77.31724
   - title: Balu ka Ghera over the pass to Shea Goru
-    route: "https://www.google.com/maps/dir/?api=1&origin=32.2850,77.3350&destination=32.3150,77.3900&waypoints=32.3010,77.3650&travelmode=walking"
+    route: "https://www.google.com/maps/dir/?api=1&origin=32.2763,77.3172&destination=32.2870,77.3608&waypoints=32.2699,77.3474&travelmode=walking"
     stops:
       - name: Balu ka Ghera
         type: hill
         note: "Leave after an early breakfast"
-        lat: 32.2850
-        lng: 77.3350
+        lat: 32.27626
+        lng: 77.31724
       - name: Hampta Pass
         type: peak
         note: "14,065 ft, about 4 to 5 hours up. Stay 10 to 15 minutes at most, it is windy"
-        lat: 32.3010
-        lng: 77.3650
+        lat: 32.26988
+        lng: 77.34736
       - name: Shea Goru
         type: hill
         note: "About 9 km in all, then a loose-rock descent to the camp, 12,000 ft or so"
-        lat: 32.3150
-        lng: 77.3900
+        lat: 32.287
+        lng: 77.3608
   - title: Shea Goru to Chatru to Chandratal
-    route: "https://www.google.com/maps/dir/?api=1&origin=32.3150,77.3900&destination=32.4755,77.6150&waypoints=32.3860,77.4640&travelmode=driving"
+    route: "https://www.google.com/maps/dir/?api=1&origin=32.2870,77.3608&destination=32.4825,77.6146&waypoints=32.3195,77.3653&travelmode=driving"
     stops:
       - name: Shea Goru
         type: hill
         note: "River crossing first, then an easy walk"
-        lat: 32.3150
-        lng: 77.3900
+        lat: 32.287
+        lng: 77.3608
       - name: Chatru
         type: town
         note: "About 7 km, 4 to 5 hours, 10,785 ft. Lunch at the camp, then a bus or jeep up"
-        lat: 32.3860
-        lng: 77.4640
+        lat: 32.31945
+        lng: 77.36534
       - name: Chandratal Lake
         type: hill
         note: "About 2 hours by road, the entry fee is about ₹150 a head. Back to Chatru for dinner and a fire"
-        lat: 32.4755
-        lng: 77.6150
+        lat: 32.48251
+        lng: 77.61456
         return: true
 credits:
   - title: "Boating in Sissu, Lahoul"
