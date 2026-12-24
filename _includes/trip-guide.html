@@ -1,0 +1,15 @@
+{% assign info = site.data.guide_info[page.slug] %}{% assign shots = '/assets/images/' | append: page.slug | append: '/guide-' %}
+<section id="guide" class="guide no-print" aria-labelledby="guide-title">
+  <a class="guide-pages" href="{{ page.guide_pdf | relative_url }}" target="_blank" rel="noopener" aria-label="Open the {{ page.title }} travel guide">
+    <img src="{{ shots | append: '3.webp' | relative_url }}" alt="" width="640" height="906" loading="lazy">
+    <img src="{{ shots | append: '2.webp' | relative_url }}" alt="" width="640" height="906" loading="lazy">
+    <img src="{{ shots | append: '1.webp' | relative_url }}" alt="Cover of the {{ page.title }} travel guide" width="640" height="906" loading="lazy">
+  </a>
+  <div class="guide-text">
+    <h2 id="guide-title">Everything you need for {{ page.title }}, in one place</h2>
+    <p class="guide-lede">One free travel guide with the whole trip inside. Save it to your phone or print it, and stop switching between ten tabs.</p>
+    <ul class="guide-list">{% for g in info.inside %}<li>{{ g }}</li>{% endfor %}</ul>
+    <a class="btn guide-btn" href="{{ page.guide_pdf | relative_url }}" download><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Download the free guide</a>
+    <p class="guide-meta">PDF, {{ info.pages }} pages, {{ info.mb }} MB. No sign-up.</p>
+  </div>
+</section>

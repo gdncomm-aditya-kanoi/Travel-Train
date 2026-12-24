@@ -46,6 +46,7 @@ layout: default
     {% if page.expenses.size > 0 %}<a href="#expenses">Expenses</a>{% endif %}
     <a href="#dos">Do and skip</a>
     {% if page.eat.size > 0 %}<a href="#eat">Where to eat</a>{% endif %}
+    {% if page.guide_pdf %}<a href="#guide">Free guide (PDF)</a>{% endif %}
     {% if page.days.size > 0 %}<a href="#day-planner">Day planner</a>{% endif %}
   </nav>
 
@@ -110,6 +111,8 @@ layout: default
   <img class="mid-banner" src="{{ page.banner | relative_url }}" alt="" role="presentation">
   {% endif %}
 
+  {% if page.guide_pdf %}{% include trip-guide.html %}{% endif %}
+
   {% if page.days.size > 0 %}
   <section id="day-planner" class="planner">
     {% assign day_base = page.day_start | default: 1 | minus: 1 %}
@@ -148,6 +151,7 @@ layout: default
     {% endfor %}
 
     <div class="map-actions no-print">
+      {% unless page.guide_pdf %}
       <div class="panel panel-outline map-download">
         <svg width="48" height="58" viewBox="0 0 56 68" aria-hidden="true"><path d="M4 4 H38 L52 18 V64 H4 Z" fill="#F7F1E4" stroke="#14204F" stroke-width="2"/><path d="M38 4 V18 H52" fill="none" stroke="#14204F" stroke-width="2"/><path d="M12 50 L22 34 L30 44 L36 36 L44 50 Z" fill="currentColor"/><circle cx="18" cy="26" r="3" fill="currentColor"/></svg>
         <div>
@@ -159,6 +163,7 @@ layout: default
           </div>
         </div>
       </div>
+      {% endunless %}
       <div class="panel">
         <h3>Routes in Google Maps</h3>
         <ul class="route-links">

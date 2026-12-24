@@ -62,3 +62,29 @@
 
 /* Room for the round stats button in the corner */
 .to-top { bottom: 76px; }
+
+/* Trip pages: the travel guide download */
+.guide { margin-top: 88px; padding: 56px; border-radius: 16px; background: var(--navy); color: #E4E8F5; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 64px; align-items: center; scroll-margin-top: 76px; overflow: hidden; }
+.guide-pages { position: relative; display: block; aspect-ratio: 1 / 1.12; }
+.guide-pages img { position: absolute; width: 66%; height: auto; border-radius: 4px; box-shadow: 0 10px 28px rgba(5, 9, 30, .5); transition: transform .25s ease; }
+.guide-pages img:nth-child(1) { right: 0; top: 12%; transform: rotate(7deg); }
+.guide-pages img:nth-child(2) { right: 13%; top: 7%; transform: rotate(3deg); }
+.guide-pages img:nth-child(3) { left: 0; top: 4%; transform: rotate(-3deg); }
+.guide-pages:hover img:nth-child(1) { transform: translateX(6px) rotate(9deg); }
+.guide-pages:hover img:nth-child(3) { transform: translateX(-6px) rotate(-5deg); }
+.guide .guide-text h2 { color: #fff; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.12; margin: 0; text-wrap: balance; }
+.guide-lede { margin: 16px 0 0; font-size: 18px; line-height: 1.55; }
+.guide-list { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 28px; }
+.guide-list li { position: relative; padding-left: 28px; line-height: 1.4; }
+.guide-list li::before { content: ""; position: absolute; left: 3px; top: 3px; width: 7px; height: 13px; border: solid #F2B632; border-width: 0 2.5px 2.5px 0; transform: rotate(42deg); }
+.guide-btn { margin-top: 32px; gap: 10px; min-height: 54px; padding: 0 28px; font-size: 18px; font-weight: 600; background: #F2B632; color: var(--navy); }
+.guide-btn:hover { background: #FFCB57; color: var(--navy); }
+.guide-btn:focus-visible, .guide-pages:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.guide-meta { margin: 12px 0 0; font-size: 15px; color: #B9C3E3; }
+@media (max-width: 900px) { .guide { padding: 40px 32px; gap: 36px; } .guide-list { grid-template-columns: 1fr; } }
+@media (max-width: 700px) {
+  .guide { margin-top: 64px; padding: 32px 22px; grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .guide-pages { width: min(100%, 300px); margin: 0 auto; }
+  .guide-btn { width: 100%; justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) { .guide-pages img { transition: none; } }

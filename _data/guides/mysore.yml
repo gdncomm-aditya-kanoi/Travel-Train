@@ -11,6 +11,17 @@ colors: {main: "#7A1F2B", accent: "#F2B632", dark: "#10163A"}
 city: "Mysuru, Karnataka"
 intro: "Day 1 is the day I actually did, in August 2025. Days 2 and 3 are a plan I have not done yet. Clock times are suggestions."
 
+preview: [1, 5, 11]      # PDF pages shown in the download section on the trip page
+inside:                  # the ticked list next to them
+  - "3-day plan with timings"
+  - "A road map for every day"
+  - "Codes that open each place in Google Maps"
+  - "Where to eat and what to order"
+  - "Shops, by name"
+  - "Prices, timings and closing days"
+  - "5 extra places, with photos"
+  - "Booking and packing checklists"
+
 # every place once; the number on the overview map is its place in this list
 places:
   bus:       {name: "Mysuru bus stand (KSRTC)", short: Bus, type: Bus, area: "Bengaluru–Nilgiri Road", lat: 12.3121, lng: 76.6588, q: "Mysuru KSRTC Suburban Bus Stand"}

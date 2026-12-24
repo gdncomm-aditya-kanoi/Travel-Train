@@ -73,8 +73,11 @@ days:
 - Days with no stops show "Stops for this day are coming soon".
 - **Map PDF:** every trip page has *Print or save as PDF*, which prints just the
   planner with all days. To offer your own PDF too, upload it to `assets/maps/`
-  and set `map_pdf: /assets/maps/your-file.pdf` in the trip. The full travel guides
-  are made from `_data/guides/<trip>.yml` with `python3 tools/build_trip_guide.py <trip>`.
+  and set `map_pdf: /assets/maps/your-file.pdf` in the trip. 
+- **Travel guide PDF:** write `_data/guides/<trip>.yml`, run
+  `python3 tools/build_trip_guide.py <trip>`, and set
+  `guide_pdf: /assets/maps/<trip>-travel-guide.pdf` in the trip. The page then shows one
+  big download section instead of the map PDF box.
 
 ## 5. Money
 

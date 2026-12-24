@@ -17,7 +17,7 @@ card: /assets/images/mysore/card.jpg
 banner: /assets/images/mysore/banner.svg
 gallery: []
 # Printable guide, made by tools/build_trip_guide.py from _data/guides/mysore.yml
-map_pdf: /assets/maps/mysore-travel-guide.pdf
+guide_pdf: /assets/maps/mysore-travel-guide.pdf
 
 instagram:
   - https://www.instagram.com/p/DDYq2oLz_lx/?img_index=1

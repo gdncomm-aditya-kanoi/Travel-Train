@@ -7,7 +7,7 @@ build_trip_maps.py, writes one HTML page, and prints it to assets/maps/<slug>-tr
 Usage:  python3 tools/build_trip_guide.py mysore [--out DIR]
 Needs:  pip install reportlab pyyaml pillow   (reportlab makes the QR codes), and Google Chrome.
 """
-import base64, html, io, os, subprocess, sys, tempfile, time, urllib.parse as up
+import base64, html, io, json, os, subprocess, sys, tempfile, time, urllib.parse as up
 import yaml
 from PIL import Image
 from reportlab.graphics.barcode.qrencoder import QRCode, QRErrorCorrectLevel
@@ -171,7 +171,29 @@ def build(slug, out):
         last = size
     if p.poll() is None: p.kill()
     if not os.path.exists(pdf): sys.exit("Chrome did not write the PDF")
+    previews(slug, g, pdf)
     print(pdf, os.path.getsize(pdf) // 1024, "KB")
+
+
+SWIFT = """import PDFKit
+let a = CommandLine.arguments, d = PDFDocument(url: URL(fileURLWithPath: a[1]))!
+print(d.pageCount)
+for n in a[3...] { let p = d.page(at: Int(n)! - 1)!, i = p.thumbnail(of: NSSize(width: 1280, height: 1812), for: .mediaBox)
+  try! NSBitmapImageRep(data: i.tiffRepresentation!)!.representation(using: .png, properties: [:])!.write(to: URL(fileURLWithPath: a[2] + n + ".png")) }"""
+
+
+def previews(slug, g, pdf):
+    """Pictures of a few pages, plus the page count and size, for the download section on the trip page (macOS only)."""
+    work = tempfile.mkdtemp(prefix="guide-"); src = os.path.join(work, "p.swift"); open(src, "w").write(SWIFT)
+    nums = [str(n) for n in g.get("preview", [1, 5, 6])]
+    pages = int(subprocess.run(["swift", src, pdf, work + "/", *nums], capture_output=True, text=True, check=True).stdout)
+    for i, n in enumerate(nums):
+        img = Image.open(os.path.join(work, n + ".png")).convert("RGB").resize((640, 906), Image.LANCZOS)
+        img.save(os.path.join(ROOT, "assets", "images", slug, "guide-%d.webp" % (i + 1)), "WEBP", quality=82, method=6)
+    path = os.path.join(ROOT, "_data", "guide_info.json")
+    info = json.load(open(path)) if os.path.exists(path) else {}
+    info[slug] = {"pages": pages, "mb": round(os.path.getsize(pdf) / 1e6, 1), "inside": g["inside"]}
+    json.dump(info, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
 if __name__ == "__main__":
