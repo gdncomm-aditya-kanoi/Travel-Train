@@ -1,0 +1,182 @@
+# Content of the printable guide, assets/maps/barot-travel-guide.pdf. Build it with: python3 tools/build_trip_guide.py barot
+# Positions are from OpenStreetMap, except the trout farm and Lapas waterfall (placed by their description). The days come from the page text. Prices were checked in December 2026.
+title: Barot Valley
+kicker: "3 days · 2 nights · Himachal Pradesh"
+cover_word: BAROT
+cover_local: बरोट
+cover_photo: lapas-waterfall.jpg
+cover_crop: [0, 60, 1200, 1500]      # left, top, right, bottom in the photo
+cover_strip: "LAPAS WATERFALL · UHL RIVER · TROUT FARM"
+colors: {main: "#6B3410", accent: "#F4D38C", dark: "#1F2E1B"}
+city: "Barot, Himachal Pradesh"
+intro: "All three days are ones I actually did, from 3 to 5 October 2025, coming from Manali. The 6 PM and 8 PM on Day 1, the 7 AM farm visit and the 7 PM bus are from my notes. Other times are suggestions."
+
+inside:
+  - "3-day plan with timings"
+  - "A road map for every day"
+  - "Buses, cab and the way back to Delhi"
+  - "Codes that open each place in Google Maps"
+  - "Where to eat, from chai to trout"
+  - "Prices I paid, and cash notes"
+  - "4 extra places, with photos"
+  - "Booking and packing checklists"
+
+places:
+  manali:  {name: "Manali bus stand", short: Manali, type: Bus, area: "Start of Day 1 (off the route map)", lat: 32.24411, lng: 77.18987, q: "=HRTC Bus Stand Manali, Himachal Pradesh"}
+  mandi:   {name: "Mandi bus stand", short: Mandi, type: Bus, area: "Change buses here", lat: 31.70512, lng: 76.93666, q: "=Mandi Bus Stand, Himachal Pradesh"}
+  ghata:   {name: "Ghatasani", short: Ghatasani, type: Bus, area: "Turning for Barot, on the Mandi to Joginder Nagar road", lat: 31.94459, lng: 76.86647, q: "=Ghatasani, Mandi, Himachal Pradesh"}
+  barot:   {name: "Barot bus stop and market", short: Barot, type: Town, area: "By the river bridge", lat: 32.03827, lng: 76.84593, q: "=Barot Bus Stop, Himachal Pradesh"}
+  dam:     {name: "Barot dam", short: Dam, type: Sight, area: "On the Uhl, by the market", lat: 32.03719, lng: 76.84510, q: "=32.03719,76.84510"}
+  slide:   {name: "Water slide", short: Slide, type: Sight, area: "Canal below the dam", lat: 32.03556, lng: 76.84632, q: "=32.03556,76.84632"}
+  tank:    {name: "The turquoise water tank", short: Tank, type: Sight, area: "End of the canal, with a bench", lat: 32.03439, lng: 76.84687, q: "=32.03439,76.84687"}
+  bochang: {name: "Bochang bus stop", short: Bochang, type: Bus, area: "On the Ghatasani road", lat: 32.00986, lng: 76.86005, q: "=32.00986,76.86005"}
+  lapas:   {name: "Lapas waterfall", short: Lapas, type: Nature, area: "Beyond Lapas village (pin is at the village)", lat: 32.02134, lng: 76.85705, q: "=Lapas Waterfall, Barot, Himachal Pradesh"}
+  farm:    {name: "Trout Fish Farm", short: Farm, type: Sight, area: "By the river, near the PWD rest house (pin is approximate)", lat: 32.03900, lng: 76.84200, q: "Trout Fish Farm"}
+  jogi:    {name: "Joginder Nagar bus stand", short: "Joginder Nagar", type: Bus, area: "Night bus to Delhi", lat: 31.99026, lng: 76.78947, q: "=Joginder Nagar Bus Stand, Himachal Pradesh"}
+overview_far: [manali]
+
+route_table:
+  - ["Day 1", "Hotel Hidden Heaven, Barot", "Bus from Manali to Mandi and Ghatasani, then a cab to Barot"]
+  - ["Day 2", "Hotel Hidden Heaven, Barot", "Bettey's Point, the water slide, Lapas waterfall, the village fair"]
+  - ["Day 3", "Night bus to Delhi", "Trout farm, coffee by the dam, bus to Joginder Nagar"]
+
+pick_days:
+  title: "Pick your month first"
+  text: "March to June, and mid September to November, are the easy months. In July and August it rains almost every day here and the hill road can slide. The Himachali fair I went to was in early October; ask in the village for the date. Carry cash: my hotel took nothing else."
+
+before:
+  - ["Hotel Hidden Heaven, 2 nights", "₹2,512 for the room in all, ₹1,256 each. Check-in 1 PM to 11 PM", "Booking site. Cash at the hotel"]
+  - ["Bus, Manali to Ghatasani", "Change at Mandi. Leave in the morning to arrive by evening", "At the bus stand"]
+  - ["Cab, Ghatasani to Barot", "₹800 for two, about 25 km. Local buses run too, but few", "At the bus stop"]
+  - ["Bus, Joginder Nagar to Delhi", "HRTC Himdhara, 7 PM. ₹1,134 each", "HRTC website, some days before"]
+  - ["Cash", "The bank in Barot is listed without an ATM. Take money out in Mandi or Joginder Nagar", "Before Ghatasani"]
+  - ["Offline map", "Download Barot in Google Maps", "Before you leave Manali"]
+carry:
+  - "Government photo ID, for the hotel and the bus"
+  - "Cash for the room, meals and the farm"
+  - "Shoes with grip for the waterfall walk"
+  - "A warm layer: nights are cold by October"
+  - "Rain jacket or umbrella"
+  - "Power bank and personal medicine"
+stay:
+  name: "Hotel Hidden Heaven"
+  q: "Hotel Hidden Heaven"
+  text: "Barot Valley road, by the Uhl river. We had a pine-panelled room with a big window, a balcony and a terrace. ₹2,101 for the booked night, and about ₹400 for an extra night. No meals. Cash only. Check-in 1 PM to 11 PM, check-out 6 AM to 11 AM. For two single beds, ask before you arrive."
+weather_title: "Typical weather in Barot"
+weather:       # month, high, low, share of days with 1 mm of rain or more. Open-Meteo, 2016 to 2025
+  - [Jan, 8, -1, 32]
+  - [Feb, 9, 0, 33]
+  - [Mar, 13, 4, 48]
+  - [Apr, 18, 9, 52]
+  - [May, 21, 12, 61]
+  - [Jun, 22, 15, 73]
+  - [Jul, 21, 17, 98]
+  - [Aug, 21, 17, 99]
+  - [Sep, 20, 15, 90]
+  - [Oct, 17, 9, 41]
+  - [Nov, 14, 5, 18]
+  - [Dec, 11, 2, 13]
+weather_note: "October and November are the driest easy months. July and August have rain on nearly every day. Averages of 2016 to 2025 from Open-Meteo."
+
+days:
+  - title: "Manali to Barot, by bus and cab"
+    tag: "The day I did"
+    map: [manali, mandi, ghata, barot]
+    route: [manali, mandi, ghata, barot]
+    photos: [[barot-sign.jpg, "The Barot sign on the road in"], [river-smoke.jpg, "The valley"], [room.jpg, "Our room"]]
+    map_note: "Down the Kullu valley to Mandi, then up the Joginder Nagar road to Ghatasani, where the small road to Barot turns off. The whole day goes in travel."
+    facts: [["Buses", "Two, with a change at Mandi"], ["Cab", "₹800 for two, about 25 km"], ["Arrive", "I got in at about 8 PM"], ["Network", "Tell the hotel you are late, from Mandi"]]
+    carry: ["Snacks and water", "Cash for the cab and the room", "Something for bends, if you get sick", "A warm layer for the evening"]
+    blanks: ["Bus times", "Hotel phone", "Cab driver"]
+    rows:
+      - ["10:00", "4 h", "Bus from Manali to Mandi", "I left in the morning. An earlier bus gets you to Barot by daylight", [manali]]
+      - ["14:00", "1 h", "Lunch and change at Mandi", "Ask for a bus towards Joginder Nagar that stops at Ghatasani", [mandi]]
+      - ["15:30", "2 h 30", "Bus to Ghatasani", "Tell the conductor where you get down", []]
+      - ["18:00", "15 min", "Get down at Ghatasani", "I was here at about 6 PM. Agree the cab price before you get in", [ghata]]
+      - ["18:15", "1 h 45", "Private cab to Barot", "₹400 each. A narrow hill road, dark by now", []]
+      - ["20:00", "1 h", "Check in at Hotel Hidden Heaven", "Room only, cash only. Then sleep", [barot]]
+  - title: "The hill, the water and Lapas waterfall"
+    tag: "The day I did"
+    map: [barot, dam, slide, tank, bochang, lapas]
+    route: [barot, bochang, lapas]
+    photos: [[guide-slide.jpg, "The water slide"], [tank-bench.jpg, "The bench by the water tank"], [omelette.jpg, "Omelette at the waterfall"], [field-path.jpg, "A path in the fields"]]
+    map_note: "Pins 1 to 4 are a short walk apart in the village. Then a local bus down to Bochang (5) and a walk up past Lapas village (6)."
+    facts: [["Bus", "₹15 to Bochang"], ["Walk", "About 1 km past Lapas village"], ["Tickets", "None on this day"], ["Evening", "Village fair, if it is on"]]
+    carry: ["Shoes with grip, the rocks are wet", "Small notes for the bus", "Water and a cap", "Your own rubbish bag"]
+    blanks: ["Last bus back", "Fair or not"]
+    rows:
+      - ["07:30", "1 h 15", "Walk up to Bettey's Point", "A short walk up the hill for the view. Ask at the hotel for the path", []]
+      - ["09:00", "45 min", "The dam and the water slide", "A steep concrete channel where the river rushes down in white foam. Stay behind the rail", [dam, slide]]
+      - ["09:45", "30 min", "The water tank", "A square tank of turquoise water, with a bench", [tank]]
+      - ["10:15", "1 h", "Breakfast at The Bunny Cafe", "Omelette, paratha and chai. We ate every meal here", []]
+      - ["11:30", "30 min", "Local bus to Bochang", "₹15. Few buses, so ask for the return time", [bochang]]
+      - ["12:00", "1 h", "Walk to Lapas", "Village paths, then the stream", []]
+      - ["13:00", "2 h", "Lapas waterfall", "Stand on the big rock in front of it. Omelette, chai and Maggi at Rajender Cafe and Camping", [lapas]]
+      - ["15:00", "1 h 30", "Walk back and take the bus", "Ask before you pick apples or corn", [barot]]
+      - ["17:00", "2 h", "Himachali fair, then dinner", "The local fair was on that evening", []]
+  - title: "Trout farm, coffee by the dam and home"
+    tag: "The day I did"
+    map: [farm, dam, barot, jogi]
+    route: [farm, dam, barot, jogi]
+    photos: [[guide-farm.jpg, "Trout in the farm tank"], [guide-river.jpg, "The river beside the farm"], [canal.jpg, "Steps along the canal"], [dam-view.jpg, "The dam and the town"]]
+    map_note: "The farm, the dam and the market are close together. The bus to Joginder Nagar goes back through Ghatasani, about 40 km."
+    facts: [["Farm", "I went at 7 AM. ₹650 for two"], ["Check-out", "By 11 AM"], ["Night bus", "7 PM from Joginder Nagar"], ["Vegetarian?", "The farm is still worth a look"]]
+    carry: ["Bus ticket and ID", "Cash for the farm and the hotel", "All bags packed before breakfast", "A layer for the night bus"]
+    blanks: ["Bus from Barot", "Night bus seat"]
+    rows:
+      - ["07:00", "1 h 15", "Trout farm", "Long concrete tanks by the river. You catch one with help. ₹325 each, with the cooking", [farm]]
+      - ["08:30", "45 min", "Coffee by the dam", "Quiet at this hour", [dam]]
+      - ["09:30", "1 h", "Pack and check out", "By 11 AM. Ask to leave the bags", []]
+      - ["11:00", "1 h 30", "Lunch at The Bunny Cafe", "They cooked the catch as pan garlic fish, with fries and salad. I am vegetarian, so my friend ate it", []]
+      - ["13:30", "2 h 30", "Bus to Joginder Nagar", "Ask for the time the day before, and take an early one", [barot]]
+      - ["16:00", "2 h 30", "Wait in Joginder Nagar", "Tea and dinner near the bus stand", [jogi]]
+      - ["19:00", "Night", "HRTC Himdhara to Delhi", "3x2 AC bus to Kashmiri Gate. ₹1,134 each", []]
+
+food_title: "Where to eat"
+food_note: "I ate at the first three. The others are on the map in Barot and I have not tried them. The village market is small and shuts early, about 7 PM by one report."
+dishes: [[cafe-food.jpg, "Parathas and a scramble"], [chai.jpg, "Chai by the water"], [guide-trout.jpg, "Pan fried trout"]]
+food:
+  - ["The Bunny Cafe", "Barot", "Omelette, paratha, chai, cooked trout", "The Bunny Cafe"]
+  - ["Rajender Cafe and Camping", "By Lapas waterfall", "Omelette, chai and Maggi", "Rajender Cafe and Camping"]
+  - ["Trout Fish Farm", "Barot", "Catch a trout, cooked for you nearby", "Trout Fish Farm"]
+  - ["Naresh Dhaba", "By the bridge, Barot", "Simple meals", "Naresh Dhaba"]
+  - ["Taj River View Restaurant", "Multhan, across the river", "Indian meals", "Taj River View Restaurant"]
+shops_title: "Shops and what to buy"
+shop_photos: [[corn.jpg, "Corn, with the tank behind"], [village-house.jpg, "Marigolds being picked"], [sheep-gate.jpg, "Sheep everywhere you go"]]
+shops:
+  - ["Barot market", "By the bus stop", "Pahadi rajma, wool socks, daily things", "Barot Market"]
+  - ["Handloom shops", "Barot village", "Shawls woven on a khaddi. Ask which house sells them", "Barot Handloom"]
+  - ["Joginder Nagar market", "By the bus stand", "Snacks and food for the night bus", "=Joginder Nagar Market, Himachal Pradesh"]
+  - ["Indira Market", "Mandi", "A sunken market around a garden. Good for the bus change", "=Indira Market, Mandi, Himachal Pradesh"]
+
+extras_title: "More places to see"
+extras_note: "Not in my three days, and I have not been yet. Add one if you have more time. Details were found online in December 2026, so check the road locally."
+extras:
+  - [extra-panchvaktra.jpg, "Panchvaktra Temple", "Mandi, where the Suketi meets the Beas", "A carved stone Shiva temple on the river bank, near the old bridge.", "Daylight, no ticket reported", "Day 1, between the two buses at Mandi", "=Panchvaktra Temple, Mandi, Himachal Pradesh"]
+  - [extra-rewalsar.jpg, "Rewalsar Lake", "About 25 km from Mandi", "A small lake with Buddhist, Hindu and Sikh shrines, under a giant golden statue.", "Statue about 6 AM to 6 PM. No ticket reported", "A half day from Mandi", "=Rewalsar Lake, Himachal Pradesh"]
+  - [extra-prashar.jpg, "Prashar Lake", "About 50 km from Mandi, high up", "A round lake with a floating island and an old wooden temple.", "No ticket reported. Snow in winter, slides in the rains", "One full extra day from Mandi", "=Prashar Lake, Himachal Pradesh"]
+  - [extra-shanan.jpg, "Shanan power house", "Joginder Nagar", "The 1932 power house that runs on the water you see in Barot. Shown in an old photo. A steep trolley line climbs behind it, reported not running.", "Ask at the gate about visitors", "Day 3, before the night bus", "=Shanan Power House, Joginder Nagar, Himachal Pradesh"]
+
+prices:
+  - ["Hotel Hidden Heaven", "Check-in 1 PM to 11 PM", "", "₹1,256 paid, two nights"]
+  - ["Trout farm, with cooking", "I went at 7 AM. May stop late afternoon", "Ask first", "₹325 paid"]
+  - ["Angling licence for the river", "Fisheries office", "Ask for the season", "About ₹100 a day reported"]
+  - ["Cab, Ghatasani to Barot", "Any time, few at night", "", "₹400 paid (₹800 a cab)"]
+  - ["Bus to Bochang", "Few a day", "", "₹15 paid"]
+  - ["Lapas waterfall", "Daylight", "Open daily", "No ticket"]
+  - ["Meals, tea and coffee", "Two days", "", "₹1,065 paid"]
+  - ["HRTC Himdhara to Delhi", "7 PM from Joginder Nagar", "", "₹1,134 paid"]
+prices_note: "Prices marked paid are from my own trip, per person. The rest come from travel sites in December 2026 and can change, so check on the day."
+
+backup:
+  - ["No bus to Ghatasani in time", "Stay in Mandi and go up in the morning"]
+  - ["No cab at Ghatasani", "Wait for the bus to Barot, or ask your hotel to send a car"]
+  - ["Heavy rain or a slide", "Do not start up the hill road. Wait in Mandi or Joginder Nagar"]
+  - ["You do not eat fish", "Look at the farm and the river, and have the parathas. That is what I did"]
+  - ["Only one full day", "Do Day 2 as written, and see the farm early next morning"]
+contacts:
+  - ["Emergency, all services", "112"]
+  - ["Ambulance", "108"]
+  - ["District disaster control room", "1077"]
+  - ["Hotel Hidden Heaven", ""]
+  - ["Cab driver", ""]

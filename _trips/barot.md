@@ -13,7 +13,10 @@ stay_short: "Hotel Hidden Heaven, Barot (2 nights)"
 cover: /assets/images/barot/cover.jpg
 cover_alt: "Standing on a rock in front of Lapas waterfall, Barot Valley"
 card: /assets/images/barot/card.jpg
+banner: /assets/images/barot/banner.svg
 
+# Printable guide, made by tools/build_trip_guide.py from _data/guides/barot.yml
+guide_pdf: /assets/maps/barot-travel-guide.pdf
 series: himachal-trip
 series_order: 5
 series_title: "The Himachal trip"
@@ -89,6 +92,27 @@ details:
     value: "The Uhl river runs through the valley"
   - label: Budget level
     value: "Backpacker"
+credits:
+  - title: "Panchvaktra Temple 2"
+    author: "Vertalm"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Panchvaktra_Temple_2.jpg"
+  - title: "The power house of th Uhl scheme at Jogindarnagar"
+    author: "Photo Division, Ministry of Information & Broadcasting, Government of India"
+    license: "Public domain"
+    license_url: "https://commons.wikimedia.org/wiki/File:The_power_house_of_th_Uhl_scheme_at_Jogindarnagar.jpg"
+    source: "https://commons.wikimedia.org/wiki/File:The_power_house_of_th_Uhl_scheme_at_Jogindarnagar.jpg"
+  - title: "2010.India 593-screen-padma"
+    author: "Tar-ba-gan"
+    license: "CC BY 3.0"
+    license_url: "https://creativecommons.org/licenses/by/3.0"
+    source: "https://commons.wikimedia.org/wiki/File:2010.India_593-screen-padma.jpg"
+  - title: "A scenic hiking trail Prashar Lake Himachal Pradesh India views forest nature 2015"
+    author: "Ashish Gupta from Noida, India"
+    license: "CC BY 2.0"
+    license_url: "https://creativecommons.org/licenses/by/2.0"
+    source: "https://commons.wikimedia.org/wiki/File:A_scenic_hiking_trail_Prashar_Lake_Himachal_Pradesh_India_views_forest_nature_2015.jpg"
 ---
 
 This is the **Barot Valley page of the [Himachal trip]({{ '/trips/manali/' | relative_url }})**. From Sissu, two of us went on to Barot, a quiet valley in Himachal on the Uhl river. We stayed two nights at Hotel Hidden Heaven, walked through the village and the fields, saw a waterfall and a water slide, and caught and ate our own trout. The costs below are per person.
@@ -234,6 +258,17 @@ We went at 7 AM, had coffee at the dam side, then took our catch to **The Bunny 
 </tbody></table></div>
 
 <div class="callout"><strong>A note from me.</strong> I am a vegetarian, so I do not eat or harm fish. I paid my share and came for the experience, and I took the photos while my friend did the fishing and ate it. If you want the same day without the fish, the river and the farm are still worth the visit. Go vegetarian, go compassionate!</div>
+
+### More places to see
+
+I have not been to these yet, but they fit on the way in or out. Details are what I found online in December 2026, so check before you go.
+
+<div class="shots wide">
+{% include shot.html file="extra-panchvaktra.webp" caption="Panchvaktra Temple on the river at Mandi, where you change buses" %}
+{% include shot.html file="extra-rewalsar.webp" caption="Rewalsar Lake and its golden statue, about 25 km from Mandi" %}
+{% include shot.html file="extra-prashar.webp" caption="Prashar Lake, with its floating island, about 50 km from Mandi" %}
+{% include shot.html file="extra-shanan.webp" caption="Shanan power house at Joginder Nagar, in an old photo. It runs on the water from Barot" %}
+</div>
 
 ### Nights and trails
 

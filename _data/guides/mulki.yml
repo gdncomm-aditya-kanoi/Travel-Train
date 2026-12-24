@@ -1,0 +1,185 @@
+# Content of the printable guide, assets/maps/mulki-travel-guide.pdf. Build it with: python3 tools/build_trip_guide.py mulki
+# Positions are from OpenStreetMap. The surf stay pin marks the stretch where the surf schools are. Prices and timings were checked in December 2026.
+title: Mulki
+kicker: "3 days · 2 nights · Karnataka coast"
+cover_word: MULKI
+cover_local: ಮೂಲ್ಕಿ
+cover_photo: sunset-camp.jpg
+cover_crop: [0, 0, 1000, 1200]
+cover_strip: "SURF · BACKWATERS · MANGALORE · UDUPI"
+colors: {main: "#0A5A8A", accent: "#FFCBA4", dark: "#0B2A3C"}
+city: "Mulki, Karnataka"
+intro: "These are the three days we did, five friends, from 7 to 9 March 2025, with the night train before and after. Mulki was the base for all of it. Mangalore and Udupi were day trips, and each has its own guide on this site. Clock times are suggestions."
+
+inside:
+  - "3-day plan, surf sessions first"
+  - "A road map for every day"
+  - "Codes that open each place in Google Maps"
+  - "What the surf stay cost, and how we booked"
+  - "Surf packing list"
+  - "Where to eat in Mulki and on the day trips"
+  - "4 extra places, with photos"
+  - "Backup plans for rain and rough sea"
+
+places:
+  station:   {name: "Mulki railway station", short: Station, type: Train, area: "Konkan line, about 6 km from the surf stretch", lat: 13.06896, lng: 74.80527, q: "Mulki Railway Station"}
+  stay:      {name: "Surf stay, Mulki", short: Surf stay, type: Stay, area: "Kolachikambla, by the river mouth", lat: 13.083, lng: 74.78156, q: "Kayak Boy Surf Club"}
+  bus:       {name: "Mulki bus stand", short: Bus stand, type: Bus, area: "On the Mangalore to Udupi highway", lat: 13.09082, lng: 74.78742, q: "Mulki Bus Stand"}
+  fish:      {name: "Mulki fish market", short: Fish market, type: Market, area: "By the bus stand", lat: 13.09121, lng: 74.78681, q: "Mulki Fish Market"}
+  bappa:     {name: "Bappanadu Temple", short: Bappanadu, type: Temple, area: "Just north of the bus stand", lat: 13.09492, lng: 74.78613, q: "Bappanadu Durgaparameshwari Temple"}
+  suratkal:  {name: "Suratkal Beach and lighthouse", short: Suratkal, type: Beach, area: "Between Mulki and Mangalore", lat: 13.00476, lng: 74.78971, q: "=Surathkal Lighthouse, Mangaluru, Karnataka"}
+  statebank: {name: "State Bank bus stand", short: State Bank, type: Bus, area: "Mangalore, for buses to Mulki and Udupi", lat: 12.86317, lng: 74.83735, q: "=State Bank Bus Stand, Mangaluru, Karnataka"}
+  chapel:    {name: "St Aloysius Chapel", short: Chapel, type: Sight, area: "Lighthouse Hill, Mangalore", lat: 12.8738, lng: 74.84536, q: "=St Aloysius Chapel, Mangaluru, Karnataka"}
+  kudroli:   {name: "Kudroli Gokarnath Temple", short: Kudroli, type: Temple, area: "Mangalore", lat: 12.87588, lng: 74.83138, q: "=Kudroli Gokarnath Temple, Mangaluru, Karnataka"}
+  central:   {name: "Mangaluru Central station", short: Central, type: Train, area: "Mangalore", lat: 12.8634, lng: 74.84324, q: "=Mangaluru Central Railway Station, Karnataka"}
+  matha:     {name: "Udupi Sri Krishna Matha", short: Krishna Matha, type: Temple, area: "Car Street, Udupi", lat: 13.34118, lng: 74.75204, q: "=Sri Krishna Matha, Udupi, Karnataka"}
+  malpe:     {name: "Malpe Beach", short: Malpe, type: Beach, area: "About 6 km west of Udupi", lat: 13.36197, lng: 74.69753, q: "=Malpe Beach, Udupi, Karnataka"}
+
+route_table:
+  - ["Day 1", "Surf stay, Mulki", "Night train in, brunch, bus to Mangalore, rent a bike, Suratkal, chapel, golden temple"]
+  - ["Day 2", "Surf stay, Mulki", "Two surf sessions, ice bath, then the afternoon and evening in Udupi"]
+  - ["Day 3", "Night train", "Last session, checkout, a walk around Mulki, bike back, train home"]
+
+pick_days:
+  title: "Come between October and March"
+  text: "The sea is calmest for beginners then, and dry. From June to September it rains almost every day and the sea is rough, so ask the school before you book. Fix the surf stay first and the trains second. Weekends fill up."
+
+before:
+  - ["Surf lessons with a dorm bed", "I paid ₹6,100 for 3 days, with an A/C dorm. ₹1,500 of it was the online advance", "@mulki.in on Instagram, 2 to 3 weeks ahead"]
+  - ["Bengaluru to Mulki, night train", "Sleeper. I paid ₹329", "IRCTC, before the surf stay fills up"]
+  - ["Mangalore to Bengaluru, night train", "Sleeper. I paid ₹299", "IRCTC, with the first one"]
+  - ["Bike in Mangalore", "We kept it from Day 1 to Day 3. You need your driving licence", "Compare two shops near the station"]
+  - ["Can you swim?", "Tell the school before you pay. Ask what they give to weak swimmers", "When you book"]
+  - ["Offline map", "Download Mulki, Mangalore and Udupi in Google Maps", "Before you leave"]
+carry:
+  - "Swimwear, quick-dry shorts and a rash guard"
+  - "Sunscreen, surf hat, cap"
+  - "Towel, slippers, and one pair of shoes"
+  - "Driving licence and Aadhaar card"
+  - "Waterproof pouch for the phone"
+  - "Bedsheet or shawl for the train"
+  - "Toothbrush, and a few emergency tablets"
+  - "Cash. Small shops and autos may not take UPI"
+stay:
+  title: "Where I stayed"
+  name: "The surf school's own stay"
+  q: "=Kayak Boy Surf Club, Mulki, Karnataka"
+  text: "By the backwaters, with a riverside deck, tents, hammocks and a couple of cats. A/C dorm, in the ₹6,100 package. I did not note the exact address, so take the pin as the area and ask @mulki.in for the location. We booked through Kayak Boy on Ticketshifu, whose site was closed for a relaunch in December 2026."
+weather_title: "Typical weather in Mulki"
+weather:       # month, high, low, share of days with 1 mm of rain or more. Open-Meteo, 2016 to 2025
+  - [Jan, 31, 22, 7]
+  - [Feb, 32, 23, 4]
+  - [Mar, 33, 25, 14]
+  - [Apr, 33, 26, 38]
+  - [May, 32, 26, 68]
+  - [Jun, 28, 24, 99]
+  - [Jul, 27, 24, 100]
+  - [Aug, 27, 24, 97]
+  - [Sep, 28, 24, 87]
+  - [Oct, 29, 24, 77]
+  - [Nov, 30, 23, 43]
+  - [Dec, 31, 23, 21]
+weather_note: "Dry from December to March. June to September is the full monsoon. Averages of 2016 to 2025 from Open-Meteo."
+
+days:
+  - title: "Mulki in the morning, Mangalore after brunch"
+    tag: "The day I did"
+    map: [station, stay, bus, statebank, suratkal, chapel, kudroli]
+    route: [station, stay, bus, statebank, suratkal, chapel, kudroli, stay]
+    photos: [[own-station.jpg, "Mulki station"], [slow-morning.jpg, "Slow morning on the deck"], [own-cat.jpg, "Bagad Billa, the resident cat"]]
+    map_note: "Mangalore is about 30 km south, an hour by bus. Suratkal (5) is on the way back north, so we rode there once we had the bike."
+    facts: [["Bus to Mangalore", "About 1 h. Frequent"], ["Chapel", "Listed closed on Monday"], ["Bike", "Driving licence needed"], ["Surf", "None. You arrive too late for it"]]
+    carry: ["Driving licence", "Water, cap and sunscreen", "Clothes that cover up, for the temple", "Cash for the bus"]
+    blanks: ["Train, coach and seat", "Bike price", "Bike shop phone"]
+    rows:
+      - ["08:00", "30 min", "Mulki station", "Look for the yellow sign. This is the town where surfing started in India. Then an auto to the stay", [station]]
+      - ["08:45", "2 h", "Freshen up and brunch", "Slow morning on the deck by the river. Meet the cats", [stay]]
+      - ["11:00", "1 h 15", "Bus to Mangalore", "From Mulki bus stand. Private buses end at State Bank", [bus]]
+      - ["12:15", "45 min", "Rent a bike", "Check the brakes and take photos of any scratches", [statebank]]
+      - ["13:45", "1 h", "Suratkal Beach", "The lighthouse stands on the rocks above the sand", [suratkal]]
+      - ["15:30", "1 h", "St Aloysius Chapel", "Painted from floor to ceiling. Afternoon hours listed 3 to 5:30 PM", [chapel]]
+      - ["17:00", "2 h", "Tannirbhavi Beach at sunset", "Then Natural ice cream in the city. See the Mangalore guide", []]
+      - ["19:30", "1 h", "Kudroli Gokarnath Temple", "Go after dark, when the gold is lit. Open until about 9 PM", [kudroli]]
+      - ["20:45", "2 h", "Dinner, then back to Mulki", "Seafood at Vanas. We reached Mulki late, so check the last bus if you have no bike", [stay]]
+  - title: "Two surf sessions, then Udupi"
+    tag: "The day I did"
+    map: [stay, matha, malpe]
+    route: [stay, matha, malpe, stay]
+    photos: [[own-waves.jpg, "First boards on the beach"], [own-board.jpg, "The joy of small waves"], [sunset-camp.jpg, "Sunset by the tents"]]
+    map_note: "The surfing is at the stay. Udupi is about 37 km north, 45 min to an hour, and Malpe is 6 km beyond it. About 85 km there and back."
+    facts: [["Sessions", "Two today, for the one missed on Day 1"], ["Board", "The school gives it"], ["Before surfing", "Eat light, drink water"], ["Udupi", "Leave by 12:30"]]
+    carry: ["Rash guard and sunscreen", "Dry clothes and a towel", "Clothes that cover up, for the temple", "Two bottles of water"]
+    blanks: ["Session times", "Instructor", "High tide"]
+    rows:
+      - ["06:30", "30 min", "Tea and sunscreen", "Leave the phone and rings in the room. Ask about the tide and the current", [stay]]
+      - ["07:00", "2 h", "First surf session", "Sand first: lie flat, paddle, pop up. Then small waves with the instructor", []]
+      - ["09:15", "45 min", "Bread omelette and filter coffee", "The breakfast after the surf. Bring a book", [stay]]
+      - ["10:00", "1 h 45", "Second session", "You are tired now, so fall flat and keep your hands over your head", []]
+      - ["11:45", "45 min", "Ice bath, shower, change", "They made me jump in first", [stay]]
+      - ["12:30", "1 h", "Ride up to Udupi", "Drink water before you leave. I got tired and dehydrated on this day", []]
+      - ["13:30", "2 h", "Sri Krishna Matha and the old streets", "The temple chariots, wooden houses, pani puri. Shoulders and knees covered", [matha]]
+      - ["15:45", "3 h 15", "Lunch and sunset at Malpe Beach", "Fisherman's Bay for a late lunch, then the sea walk and the sunset", [malpe]]
+      - ["19:15", "1 h", "Back to Mulki", "Early night. There is a session in the morning", [stay]]
+  - title: "Last session, a walk in Mulki, and home"
+    tag: "The day I did"
+    map: [stay, bappa, fish, bus, statebank, central]
+    route: [stay, bappa, fish, bus, statebank, central]
+    photos: [[own-sunrise.jpg, "Sunrise on the river"], [essentials.jpg, "Surfing essentials"], [life-is-better.jpg, "Life is better when you surf"]]
+    map_note: "The Mulki stops are 2 km apart. Then 30 km south to give the bike back near the centre, and a short auto to Mangaluru Central (6)."
+    facts: [["Leave Mulki", "By 4 PM"], ["Bike back", "By 6 PM"], ["Station", "Check the ticket: Central or Junction"], ["Ticket home", "₹299 sleeper, paid"]]
+    carry: ["Wet clothes in a separate bag", "Train ticket and ID", "Bike papers and deposit slip", "Dinner for the train"]
+    blanks: ["Checkout time", "Train, coach and seat"]
+    rows:
+      - ["07:00", "2 h", "Last surf session", "The one where it starts to work. Ask someone to film it", [stay]]
+      - ["09:30", "2 h", "Breakfast, pack, check out", "Ask to leave the bags at the stay until 4 PM", [stay]]
+      - ["11:30", "45 min", "Bappanadu Temple", "Mulki's main temple, by the river, known for a very big drum. I am suggesting it; we just wandered", [bappa]]
+      - ["12:15", "45 min", "Fish market and bus stand", "The small town centre. Best early, before the fish is gone", [fish]]
+      - ["13:00", "2 h 30", "Lunch and the deck", "Last hours by the water", []]
+      - ["15:45", "1 h 30", "Ride to Mangalore", "We left by 4 PM. Evening traffic builds up in the city", [bus]]
+      - ["17:30", "45 min", "Return the bike", "By 6 PM. Fill the petrol to the level you got it", [statebank]]
+      - ["18:30", "", "Auto to the station, night train", "Dinner near the station. We were home the next morning", [central]]
+
+food_title: "Where to eat"
+food_note: "We mostly ate at the stay in Mulki. The first four are where we ate or planned to eat on the trip. The others are popular places I have not tried yet."
+dishes: []
+food:
+  - ["The stay's riverside deck", "Mulki", "Bread omelette, filter coffee, brunch", "=Kayak Boy Surf Club, Mulki, Karnataka"]
+  - ["Giri Manja's", "Car Street, Mangalore", "Fish fry and meals. Lunch", "=Giri Manja's, Mangaluru, Karnataka"]
+  - ["Vanas", "Mangalore", "Seafood. Dinner on Day 1", "=Vanas, Mangaluru, Karnataka"]
+  - ["Fisherman's Bay", "Malpe Beach, Udupi", "Seafood by the sand", "=Fisherman's Bay Beach Cafe, Malpe, Karnataka"]
+  - ["Hotel Matsyatunga", "Padubidri side of Mulki", "Crab masala fry, fish meals", "=Hotel Matsyatunga, Padubidri, Karnataka"]
+  - ["Just Bake", "Opposite Mulki bus stand", "Cakes and snacks for the ride", "Just Bake"]
+  - ["Mitra Samaj", "By the Krishna Matha, Udupi", "Masala dosa, buns. Shut on Wednesday", "=Mitra Samaj, Car Street, Udupi, Karnataka"]
+
+extras_title: "More places to see"
+extras_note: "Not in the 3-day plan, and I have not been yet. All are within an hour or so of Mulki. Hours were found online in December 2026, so check first."
+extras:
+  - [extra-sasihithlu.jpg, "Sasihithlu Beach", "About 11 km south by road", "A long quiet beach by a river mouth. Surf contests are held here.", "Daylight. No ticket", "The spare hours on Day 3, or a sunset", "Sasihithlu Beach"]
+  - [extra-kaup.jpg, "Kaup Beach and lighthouse", "About 19 km north, off the highway", "Big rocks, wide sand and a striped lighthouse from 1901 that you can climb.", "Beach in daylight. Lighthouse in the late afternoon, sites disagree on hours. ₹10 to ₹20 listed", "On the ride back from Udupi", "Kaup Beach Lighthouse"]
+  - [extra-moodbidri.jpg, "Thousand Pillar Basadi", "Moodbidri, about 30 km inland", "A big Jain temple of the 1400s. They say no two pillars are the same.", "About 8 AM to 6 PM. ₹20 listed", "Half a day with a bike", "Thousand Pillar Basadi Moodbidri"]
+  - [extra-karkala.jpg, "Gomateshwara, Karkala", "About 37 km north-east", "A 42 feet stone statue of Bahubali from 1432, on a hill of bare rock.", "About 7 AM to 6 PM. No ticket", "Same half day as Moodbidri", "Gomateshwara Statue Karkala"]
+
+prices:
+  - ["3-day surf package with dorm", "3 sessions for us", "Ask in the monsoon", "₹6,100 paid, in March 2025"]
+  - ["One lesson, other Mulki school", "About 2 to 2.5 h", "Ask in the monsoon", "About ₹2,500 plus tax listed"]
+  - ["5-day course, other Mulki school", "One session a day", "Ask in the monsoon", "About ₹12,000 listed, no stay"]
+  - ["Mulki to Mangalore bus", "Through the day", "Runs daily", "Under ₹50. Ask the conductor"]
+  - ["Bappanadu Temple", "About 6 AM to 9:30 PM", "Open daily", "No entry fee"]
+  - ["St Aloysius Chapel", "9:30 AM to 1:30 PM, 3 to 5:30 PM listed", "Monday listed", "Ask at the gate"]
+  - ["Kudroli Gokarnath Temple", "About 6 AM to 2 PM, 4:30 to 9 PM", "Open daily", "No entry fee"]
+  - ["Udupi Sri Krishna Matha", "About 5 AM to 9 PM, afternoon break likely", "Open daily", "No entry fee"]
+  - ["Malpe Beach", "All day", "No swimming in the monsoon", "No entry fee"]
+prices_note: "Prices marked paid are my own, from March 2025. The rest come from surf school and travel sites in December 2026 and can change, so ask before you book."
+
+backup:
+  - ["The sea is too rough", "Ask for a kayak or a stand-up paddle on the river instead, and move the session to the next morning"]
+  - ["Your train is late", "Do Mangalore from lunch on, and drop Suratkal"]
+  - ["You are too sore for two sessions", "Do one, sleep, and go to Udupi. Ask if the other can move to Day 3"]
+  - ["Nobody has a driving licence", "Buses run all along the coast road. In the cities, take autos"]
+  - ["Only one night", "Do Day 2 and Day 3, and take the night train straight into the first session"]
+contacts:
+  - ["Emergency, all services", "112"]
+  - ["Ambulance", "108"]
+  - ["Railway enquiry", "139"]
+  - ["Surf school", ""]
+  - ["Bike rental, Mangalore", ""]

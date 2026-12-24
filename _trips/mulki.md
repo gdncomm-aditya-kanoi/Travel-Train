@@ -15,6 +15,7 @@ cover_alt: "Mulki: a collage of the railway sign, a surf board, a camper van and
 cover_strip: true             # show the cover whole at full width
 card: /assets/images/mulki/card.jpg
 banner: /assets/images/mulki/banner.svg
+guide_pdf: /assets/maps/mulki-travel-guide.pdf
 gallery: []
 
 series: mulki-trip
@@ -73,47 +74,68 @@ days:
       - name: Mulki railway station
         type: train
         note: "Arrive on the morning of 7 March"
-        lat: 13.0900
-        lng: 74.7900
+        lat: 13.06896
+        lng: 74.80527
       - name: Mulki surf stay
         type: home
         note: "Freshen up and have brunch"
-        lat: 13.0800
-        lng: 74.7850
+        lat: 13.083
+        lng: 74.78156
       - name: Mangalore
         type: bus
         note: "Bus to Mangalore, rent a bike, explore, back to Mulki late at night"
-        lat: 12.9141
-        lng: 74.8560
+        lat: 12.86317
+        lng: 74.83735
   - title: Two surf sessions, then Udupi
     stops:
       - name: Mulki surf stay
         type: home
         note: "Two sessions in the morning"
-        lat: 13.0800
-        lng: 74.7850
+        lat: 13.083
+        lng: 74.78156
       - name: Udupi
         type: town
         note: "Afternoon and evening on the Udupi side"
-        lat: 13.3411
-        lng: 74.7517
+        lat: 13.34118
+        lng: 74.75204
   - title: Last session and the journey home
     stops:
       - name: Mulki surf stay
         type: home
         note: "Final session, then checkout and a wander around Mulki"
-        lat: 13.0800
-        lng: 74.7850
+        lat: 13.083
+        lng: 74.78156
       - name: Mangalore
         type: bus
         note: "Leave Mulki by 4 PM, return the bike by 6 PM"
-        lat: 12.9141
-        lng: 74.8560
+        lat: 12.86317
+        lng: 74.83735
       - name: Mangalore railway station
         type: train
         note: "Local auto to the station, train to Bengaluru"
-        lat: 12.8700
-        lng: 74.8420
+        lat: 12.8634
+        lng: 74.84324
+credits:
+  - title: "Bahubali Statue 2"
+    author: "Tejeshmavinamar"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Bahubali_Statue_2.jpg"
+  - title: "Breathtaking view of Kaup beach"
+    author: "Greeshma Pathri Suresh"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Breathtaking_view_of_Kaup_beach.jpg"
+  - title: "ಸಶಿಹಿತ್ಲು ಕಡಲ್"
+    author: "Hithesh Karkera"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:%E0%B2%B8%E0%B2%B6%E0%B2%BF%E0%B2%B9%E0%B2%BF%E0%B2%A4%E0%B3%8D%E0%B2%B2%E0%B3%81_%E0%B2%95%E0%B2%A1%E0%B2%B2%E0%B3%8D.jpg"
+  - title: "1000 pillar temple - moodabidri"
+    author: "Original uploaded by നിരക്ഷരൻ."
+    license: "CC BY 3.0"
+    license_url: "https://creativecommons.org/licenses/by/3.0"
+    source: "https://commons.wikimedia.org/wiki/File:1000_pillar_temple_-_moodabidri.jpg"
 ---
 
 Mulki is a tiny, laid-back surf village near Mangalore, where mornings start with waves and evenings end with good food and new friends. This page is the parent of a 4-day coast trip with four friends: we based ourselves in Mulki the whole time, surfed there, and made two day trips from it, one south to [Mangalore]({{ '/trips/mangalore/' | relative_url }}) and one north to [Udupi]({{ '/trips/udupi/' | relative_url }}). Read this page first, then open the other two for the details of each day.
@@ -178,6 +200,17 @@ After the session, breakfast was a bread omelette and filter coffee, and then an
 **Day 2: two sessions, then Udupi.** Two sessions in the morning, then we got ready and went to Udupi. The places and the shortlist are on the [Udupi page]({{ '/trips/udupi/' | relative_url }}).
 
 **Day 3: the last session, then home.** One more session, then checkout and a wander around Mulki. We left by 4 PM for Mangalore, returned the bike by 6 PM and took a local auto to the railway station for the train to Bengaluru. On Day 4 we reached Bengaluru and took a cab home.
+
+### More places to see
+
+I have not been to these yet, but they are the popular ones to add if you have time. Prices and hours are what I found online in December 2026, so check before you go.
+
+<div class="shots wide">
+{% include shot.html file="extra-sasihithlu.webp" caption="Sasihithlu Beach, about 11 km south" %}
+{% include shot.html file="extra-kaup.webp" caption="Kaup Beach from the lighthouse, about 19 km north" %}
+{% include shot.html file="extra-moodbidri.webp" caption="Thousand Pillar Basadi, Moodbidri" %}
+{% include shot.html file="extra-karkala.webp" caption="Gomateshwara statue, Karkala" %}
+</div>
 
 ### What to pack
 
