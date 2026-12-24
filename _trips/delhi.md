@@ -41,8 +41,8 @@ expenses:                   # rupees, per person
     note: "Bus stand to the hostel ₹177, CP to the hostel ₹98, hostel to Red Fort ₹49, hostel to CP ₹25, car to Hindon airport ₹124"
     amount: 473
   - category: Entry tickets
-    note: "About, at the online prices for Indians: Jantar Mantar ₹20, Red Fort ₹35, Humayun's Tomb ₹35, Sunder Nursery ₹50, Qutub Minar ₹35, the park at Qutub Cafe ₹50, National Gallery of Modern Art ₹20, National Museum ₹20, Rashtrapati Bhavan ₹50, Dilli Haat ₹30"
-    amount: 345
+    note: "About, at the online prices for Indians: Jantar Mantar ₹20, Red Fort with museums ₹56, Humayun's Tomb ₹35, Sunder Nursery ₹50, Qutub Minar ₹35, the park at Qutub Cafe ₹50, National Gallery of Modern Art ₹20, National Museum ₹20, Rashtrapati Bhavan ₹50, Dilli Haat ₹30"
+    amount: 366
   - category: Shopping
     note: "A tea pot set from Dilli Haat"
     amount: 300
@@ -151,7 +151,7 @@ days:
     stops:
       - name: "Red Fort"
         type: palace
-        note: "₹35 online. Closed on Mondays. Try the momos and lassi"
+        note: "₹35 online, or ₹56 with the museums. Closed on Mondays. Try the momos and lassi"
         lat: 28.6561
         lng: 77.2408
       - name: "Chandni Chowk"
@@ -419,7 +419,7 @@ For a break, have chai in a clay cup near Janpath, or the bottled cold coffee at
 
 ### Red Fort and Chandni Chowk
 
-You walk into the **Red Fort** through Chatta Chowk, a covered bazaar, and the palaces are behind it: Diwan-i-Khas, Rang Mahal and the gardens. We had momos and lassi inside and both were very good. It is closed on Mondays. **Chandni Chowk** market is across the road. Go back after dark if you can, because the walls are lit up and you can see them from outside.
+You walk into the **Red Fort** through Chatta Chowk, a covered bazaar, and the palaces are behind it: Diwan-i-Khas, Rang Mahal and the gardens. We had momos and lassi inside and both were very good. It is closed on Mondays. I booked the ticket with the museums online on the same day, ₹56 each. It was valid from 9 AM to 5 PM. **Chandni Chowk** market is across the road. Go back after dark if you can, because the walls are lit up and you can see them from outside.
 
 <div class="shots stories">
 {% include shot.html file="red-fort.webp" class="full" caption="The Red Fort" %}
@@ -438,6 +438,8 @@ You walk into the **Red Fort** through Chatta Chowk, a covered bazaar, and the p
 {% include shot.html file="chandni-earrings.webp" class="full" caption="Earrings for ₹30, Chandni Chowk" %}
 {% include shot.html file="red-fort-cafe.webp" class="full" caption="Coffee and cake at a cafe in the Red Fort" %}
 </div>
+
+{% include shot.html file="red-fort-ticket.webp" class="map" caption="My Red Fort ticket with the museums, ₹56 (name, ticket number and QR code hidden)" %}
 
 ### Humayun's Tomb, Sunder Nursery and Sabz Burj
 
@@ -596,7 +598,7 @@ I did not get to these, so this is a list to choose from and not my own review. 
 <div class="table-scroll"><table class="timetable"><thead><tr><th>Place</th><th>Online</th><th>Cash</th><th>Good to know</th></tr></thead><tbody>
 <tr><td>Jantar Mantar</td><td>₹20</td><td>₹25</td><td></td></tr>
 <tr><td>Agrasen ki Baoli</td><td>Free</td><td>Free</td><td>No ticket</td></tr>
-<tr><td>Red Fort</td><td>₹35</td><td>₹40 to ₹50</td><td>Closed on Mondays</td></tr>
+<tr><td>Red Fort</td><td>₹35</td><td>₹40 to ₹50</td><td>Closed on Mondays. I paid ₹56 online with the museums</td></tr>
 <tr><td>Humayun's Tomb</td><td>₹35</td><td>₹40</td><td></td></tr>
 <tr><td>Sunder Nursery</td><td>₹50</td><td>₹50</td><td>₹25 for ages 5 to 12</td></tr>
 <tr><td>Qutub Minar</td><td>₹35</td><td>₹50</td><td></td></tr>

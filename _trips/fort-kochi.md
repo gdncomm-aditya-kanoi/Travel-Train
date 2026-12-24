@@ -268,7 +268,7 @@ For the water we used the Water Metro and the Vypin ferry, which cost very littl
 
 ### Day 1: arrive, bike and cafés
 
-From the bus we took an auto to the bike shop, filled the tank, and went café to café: a coffee at Kashi Art Café, a sandwich at Arasta, and chai with a samosa at Chez Teapot. We also took the Water Metro out and back, saw the Chinese fishing nets, and had dinner at Bhat's Restaurant.
+From the bus we took an auto to the bike shop, filled the tank, and rode to the Zostel first. Then we went café to café in Fort Kochi: a coffee at Kashi Art Café, a sandwich at Arasta, and chai with a samosa at Chez Teapot. We also took the Water Metro out and back, saw the Chinese fishing nets, and had dinner at Bhat's Restaurant.
 
 <div class="shots stories">
 {% include shot.html file="two-friends.webp" class="full" caption="Two friends" %}
@@ -278,7 +278,7 @@ From the bus we took an auto to the bike shop, filled the tank, and went café t
 
 ### Day 2: Mattancherry, Vypin and Cherai
 
-We started at Lila Art Café, then rode to Mattancherry Palace (a tiny entry fee, and the old murals inside are the reason to go, from reading around). From the Fort Kochi jetty we took the ferry to Vypin and rode up to Cherai beach for lunch at Chilli Out Café, right on the sand. Then back on the ferry, a refuel, and dinner at the Zostel café.
+We started at Lila Art Café, then rode to Mattancherry Palace (a tiny entry fee, and the old murals inside are the reason to go, from reading around). From the Fort Kochi jetty we took the ferry to Vypin (₹10 for the two of us), filled petrol on the way, and rode up to Cherai beach for lunch at Chilli Out Café, right on the sand. Then back on the ferry, and dinner at the Zostel café.
 
 <div class="shots stories">
 {% include shot.html file="art-street.webp" class="full" caption="Art on the street" %}
@@ -288,7 +288,7 @@ We started at Lila Art Café, then rode to Mattancherry Palace (a tiny entry fee
 
 ### Day 3: Jew Town, Ernakulam and home
 
-Breakfast at the Zostel café in Kumbalangi, then Ginger House for lunch by the water in Jew Town and Mocha Art Café for coffee. This is where I bought spices that felt like a scam, so compare before you buy. The rest of the day, roughly in this order: snacks at Cochin Bakery, a cloakroom for the bags, the Vypin to Fort Kochi ferry, the Navy museum, a coconut ice cream in Ernakulam, the bike back by 6:30 PM, an auto to Vytila Junction and the bus home.
+Breakfast at the Zostel café in Kumbalangi, then Ginger House for lunch by the water in Jew Town and Mocha Art Café for coffee. This is where I bought spices that felt like a scam, so compare before you buy. The rest of the day, roughly in this order: snacks at Cochin Bakery, a cloakroom for the bags (₹40), the Vypin ferry there and back, the Navy museum (₹100 for two), a coconut ice cream in Ernakulam, the bike back to the shop, an auto to Vytila Junction and the bus home.
 
 ### Curated heritage walks
 
@@ -342,6 +342,24 @@ The map goes Arasta, Kashi Art Café, Chez Teapot, Lila, Mocha and Ginger House.
 {% include shot.html file="cafe-chilli-out.webp" class="full" caption="Chilli Out Café, Cherai" %}
 {% include shot.html file="cafe-kampify.webp" class="full" caption="Café Kampify" %}
 </div>
+
+### What I spent on top
+
+The total on this page is only what we split. These are the things I paid for myself, so keep some extra for shopping and one big lunch.
+
+<div class="table-scroll"><table class="timetable"><thead><tr><th>What</th><th>I paid</th></tr></thead><tbody>
+<tr><td>Lunch at Chilli Out Café, Cherai</td><td>₹1,620</td></tr>
+<tr><td>Chai Curated</td><td>₹650</td></tr>
+<tr><td>Spices, the ones that felt like a scam</td><td>₹500</td></tr>
+<tr><td>Kerala chips</td><td>₹300</td></tr>
+<tr><td>Spain football jersey</td><td>₹200</td></tr>
+<tr><td>Fridge magnet</td><td>₹100</td></tr>
+<tr><td>Model boat</td><td>₹100</td></tr>
+<tr><td>Coconut ice cream, Ernakulam</td><td>₹60</td></tr>
+<tr><td>Phone sticker</td><td>₹50</td></tr>
+<tr><td>Bus from the stop to my home</td><td>₹30</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>₹3,610</strong></td></tr>
+</tbody></table></div>
 
 ### What I'd add to this plan
 
