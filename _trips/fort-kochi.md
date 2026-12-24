@@ -2,13 +2,13 @@
 title: Fort Kochi
 seo_title: "Fort Kochi 3-Day Itinerary, Cost and Cafés"   # shown in Google and the browser tab
 state: Kerala
-date: 2026-08-02            # used to sort trips, newest first (placeholder: I do not have the real dates yet)
+date: 2026-08-07            # used to sort trips, newest first (the trip ran 7 to 9 August 2026)
 summary: "Three days of cafés, heritage lanes, Chinese fishing nets and ferries in Fort Kochi, with Mattancherry, Cherai and Ernakulam on the side."
-month: ""                   # real dates not known, so none are shown
+month: "August 2026"
 days_count: 3
 best_season: "Nov – Feb"
 cost_note: "per person, split between two"
-stay_short: "Zostel Kochi"
+stay_short: "Zostel Kochi, Kumbalangi"
 
 cover: /assets/images/fort-kochi/cover.jpg
 cover_alt: "A Chinese fishing net at sunset off Fort Kochi beach"
@@ -37,16 +37,16 @@ instagram:
 
 expenses:                   # rupees per person (2 of us, split evenly, from my sheet; things I paid for myself are left out)
   - category: Bus from Bengaluru
-    note: "Bengaluru to Kochi, ₹1,142 for two"
+    note: "FlixBus, Bengaluru to Kochi, ₹1,142 for two"
     amount: 571
   - category: Bus home
     note: "Kochi to Bengaluru, ₹1,818 for two"
     amount: 909
   - category: Stay
-    note: "Zostel Kochi, ₹2,936 for two"
+    note: "Zostel Kochi (Kumbalangi), two nights in an 8-bed dorm, ₹2,936 for two"
     amount: 1468
   - category: Bike rental
-    note: "Three days, ₹1,658 for two"
+    note: "Honda Activa from Royal Brothers, three days, ₹1,658 for two"
     amount: 829
   - category: Petrol
     note: "Three fills: ₹300, ₹200 and ₹100 shared in the sheet"
@@ -98,13 +98,13 @@ eat:
 
 details:
   - label: Getting there
-    value: "Overnight bus from Bengaluru to Kochi"
+    value: "Overnight FlixBus from Silk Board, Bengaluru, to Vytila Junction, Kochi"
   - label: Getting home
     value: "Bus from Vytila Junction, Ernakulam, to Bengaluru"
   - label: Stay
-    value: "Zostel Kochi, in Fort Kochi"
+    value: "Zostel Kochi in Kumbalangi, about 17 km from Fort Kochi"
   - label: Getting around
-    value: "A rented bike, plus the Water Metro and ferries"
+    value: "A rented Activa, plus the Water Metro and ferries"
   - label: Budget level
     value: "Backpacker, with a café habit"
 
@@ -112,20 +112,30 @@ details:
 # "route" opens in Google Maps with every stop in order.
 days:
   - title: Arrive, bike, cafés and the fishing nets
-    route: "https://www.google.com/maps/dir/?api=1&origin=9.9650,76.2425&destination=9.9650,76.2425&waypoints=9.9657,76.2430%7C9.9650,76.2428%7C9.9672,76.2420%7C9.9680,76.2418&travelmode=driving"
+    route: "https://www.google.com/maps/dir/?api=1&origin=9.9685,76.3219&destination=9.8527,76.2908&waypoints=9.9615,76.2915%7C9.8527,76.2908%7C9.9666,76.2430%7C9.9650,76.2428%7C9.9654,76.2419%7C9.9680,76.2418&travelmode=driving"
     stops:
-      - name: Zostel Kochi
-        type: home
-        note: "Check in and leave your bag"
-        lat: 9.9650
-        lng: 76.2425
+      - name: Vytila Junction
+        type: bus
+        note: "The night bus is due at 8:05 AM"
+        lat: 9.9685
+        lng: 76.3219
+        far: true
       - name: Royal Brothers bike rental
         type: town
-        note: "Auto from the stay, then the first petrol fill"
+        note: "Ernakulam South, pickup from 9 AM, then the first petrol fill"
+        lat: 9.9615
+        lng: 76.2915
+        far: true
+      - name: Zostel Kochi, Kumbalangi
+        type: home
+        note: "Leave your bag. Check-in is from 1 PM"
+        lat: 9.8527
+        lng: 76.2908
+        far: true
       - name: Kashi Art Café
         type: town
         note: "Coffee, Burger Street"
-        lat: 9.9657
+        lat: 9.9666
         lng: 76.2430
       - name: Arasta
         type: town
@@ -135,8 +145,8 @@ days:
       - name: Chez Teapot Café
         type: town
         note: "Chai and samosa"
-        lat: 9.9672
-        lng: 76.2420
+        lat: 9.9654
+        lng: 76.2419
       - name: Chinese fishing nets
         type: beach
         note: "Evening, on the waterfront"
@@ -146,7 +156,7 @@ days:
         type: town
         note: "Dinner"
   - title: Mattancherry, Vypin and Cherai
-    route: "https://www.google.com/maps/dir/?api=1&origin=9.9628,76.2414&destination=9.9650,76.2425&waypoints=9.9585,76.2598%7C9.9656,76.2437%7C10.1420,76.1780&travelmode=driving"
+    route: "https://www.google.com/maps/dir/?api=1&origin=9.9628,76.2414&destination=9.8527,76.2908&waypoints=9.9585,76.2598%7C9.9656,76.2437%7C10.1420,76.1780&travelmode=driving"
     stops:
       - name: Lila Art Café
         type: town
@@ -171,22 +181,21 @@ days:
       - name: Zostel Kochi
         type: home
         note: "Dinner at the Zostel café"
-        lat: 9.9650
-        lng: 76.2425
-        return: true
+        lat: 9.8527
+        lng: 76.2908
   - title: Jew Town, Ernakulam and home
-    route: "https://www.google.com/maps/dir/?api=1&origin=9.9650,76.2425&destination=9.9680,76.3190&waypoints=9.9566,76.2596%7C9.9573,76.2593%7C9.9650,76.2690&travelmode=driving"
+    route: "https://www.google.com/maps/dir/?api=1&origin=9.8527,76.2908&destination=9.9685,76.3219&waypoints=9.9568,76.2605%7C9.9573,76.2593%7C9.9582,76.2389%7C9.9615,76.2915&travelmode=driving"
     stops:
       - name: Zostel Kochi
         type: home
-        note: "Breakfast at the Zostel café, then check out"
-        lat: 9.9650
-        lng: 76.2425
+        note: "Breakfast at the Zostel café. Check-out is by 10 AM"
+        lat: 9.8527
+        lng: 76.2908
       - name: Ginger House
         type: town
         note: "Lunch by the water, Jew Town"
-        lat: 9.9566
-        lng: 76.2596
+        lat: 9.9568
+        lng: 76.2605
       - name: Mocha Art Café
         type: town
         note: "Coffee on Synagogue Lane"
@@ -197,14 +206,19 @@ days:
         note: "Snacks for the bus"
       - name: Navy museum
         type: palace
-        note: "The maritime museum"
-        lat: 9.9650
-        lng: 76.2690
+        note: "The maritime museum, in Fort Kochi"
+        lat: 9.9582
+        lng: 76.2389
+      - name: Royal Brothers bike rental
+        type: town
+        note: "Return the bike by 6:30 PM"
+        lat: 9.9615
+        lng: 76.2915
       - name: Vytila Junction
         type: bus
         note: "Auto from Ernakulam, then the night bus to Bengaluru"
-        lat: 9.9680
-        lng: 76.3190
+        lat: 9.9685
+        lng: 76.3219
 
 credits:
   - title: "Kochi, Fishing nets at sunset, Kerala, India"
@@ -214,9 +228,9 @@ credits:
     source: https://commons.wikimedia.org/wiki/File:Kochi,_Fishing_nets_at_sunset,_Kerala,_India.jpg
 ---
 
-Fort Kochi is the old Portuguese, Dutch and British quarter at the tip of Kochi, a few streets of white churches, painted gates, galleries and cafés beside the sea. I went with a friend for three days on a rented bike, with Mattancherry, Cherai and Ernakulam as the side trips, and all the costs below are per person.
+Fort Kochi is the old Portuguese, Dutch and British quarter at the tip of Kochi, a few streets of white churches, painted gates, galleries and cafés beside the sea. I went with a friend for three days in August 2026 on a rented Activa, with Mattancherry, Cherai and Ernakulam as the side trips, and all the costs below are per person.
 
-<div class="callout"><strong>The short version.</strong> Night bus in, a Zostel in Fort Kochi, a bike for three days, cafés for most meals, the fishing nets at sunset, a ferry to Vypin and Cherai on Day 2, and Jew Town and the Navy museum on the way home on Day 3.</div>
+<div class="callout"><strong>The short version.</strong> Night bus in, a Zostel by the backwaters in Kumbalangi, an Activa for three days, cafés for most meals, the fishing nets at sunset, a ferry to Vypin and Cherai on Day 2, and Jew Town and the Navy museum on the way home on Day 3.</div>
 
 <div class="shots stories">
 {% include shot.html file="postcards.webp" class="full" caption="Postcards from Fort Kochi" %}
@@ -226,15 +240,35 @@ Fort Kochi is the old Portuguese, Dutch and British quarter at the tip of Kochi,
 
 ### Getting there and getting around
 
-We took an overnight bus from Bengaluru, with a chai stop in Tamil Nadu on the way, and reached Kochi in the morning. The bus home left from Vytila Junction in Ernakulam, so on the last day we took an auto there. In Kochi we rented a bike from Royal Brothers (an auto to the shop first), and filled it up three times. For the water we used the Water Metro and the Vypin ferry, which cost very little.
+We took an overnight FlixBus from Silk Board in Bengaluru to Vytila Junction in Kochi, with a chai stop in Tamil Nadu on the way. The bus home also left from Vytila Junction, so on the last day we took an auto there.
+
+<div class="table-scroll"><table class="timetable"><thead><tr><th>Booking</th><th>When</th><th>For two</th></tr></thead><tbody>
+<tr><td>FlixBus, Bengaluru (Silk Board) to Kochi (Vytila Junction)</td><td>6 August, 9:10 PM to 8:05 AM</td><td>₹1,142</td></tr>
+<tr><td>Honda Activa 6G, Royal Brothers, Ernakulam South</td><td>7 August, 9 AM to 9 August, 6:30 PM</td><td>₹1,658</td></tr>
+<tr><td>Bus home, Kochi (Vytila Junction) to Bengaluru</td><td>Night of 9 August</td><td>₹1,818</td></tr>
+</tbody></table></div>
+
+The bike shop is near the SA Bridge in Ernakulam South, and the bus came in about an hour before our pickup time. The price includes tax and ₹29.50 for a phone holder, with no deposit. Petrol is extra, and we filled up three times. The limit was 288 km for the three days, and after that it is ₹4 a km plus tax. They also charge ₹500 plus tax if you go over 70 km/h.
+
+For the water we used the Water Metro and the Vypin ferry, which cost very little.
+
+{% include shot.html file="ticket-blr-kochi.webp" class="map" caption="Bengaluru to Kochi, one of our two bus tickets, ₹567 each (details hidden)" %}
+{% include shot.html file="ticket-activa.webp" class="map" caption="The Activa for three days, ₹1,658 (details hidden)" %}
 
 ### Where to stay
 
-Zostel Kochi, in Fort Kochi, which was ₹2,936 for two. The café at the Zostel did our dinner on Day 2 and breakfast on Day 3, and it sits in the middle of the lanes, so you can walk to most of the cafés.
+**Zostel Kochi** in Kumbalangi, a backwater village about 17 km by road from Fort Kochi. We had two beds in an 8-bed mixed dorm for two nights, ₹2,936 for two, or ₹734 a night each. The café there did our dinner on Day 2 and breakfast on Day 3. You need a bike or a cab to stay here, because you cannot walk to the Fort Kochi cafés.
+
+- **There is also a Zostel in Fort Kochi,** so check which one you are booking.
+- **Check-in is from 1 PM and check-out is by 10 AM.**
+- **You usually pay 21% when you book** and the rest when you arrive. There is no refund in the last 6 days before check-in.
+- **Carry a government ID.** Under-18s cannot stay. When we booked, this Zostel could not take foreign guests either.
+
+{% include shot.html file="ticket-zostel.webp" class="map" caption="Two dorm beds for two nights, ₹2,936 (details hidden)" %}
 
 ### Day 1: arrive, bike and cafés
 
-After checking in we took an auto to the bike shop, filled the tank, and went café to café: a coffee at Kashi Art Café, a sandwich at Arasta, and chai with a samosa at Chez Teapot. We also took the Water Metro out and back, saw the Chinese fishing nets, and had dinner at Bhat's Restaurant.
+From the bus we took an auto to the bike shop, filled the tank, and went café to café: a coffee at Kashi Art Café, a sandwich at Arasta, and chai with a samosa at Chez Teapot. We also took the Water Metro out and back, saw the Chinese fishing nets, and had dinner at Bhat's Restaurant.
 
 <div class="shots stories">
 {% include shot.html file="two-friends.webp" class="full" caption="Two friends" %}
@@ -254,7 +288,7 @@ We started at Lila Art Café, then rode to Mattancherry Palace (a tiny entry fee
 
 ### Day 3: Jew Town, Ernakulam and home
 
-Breakfast at the Zostel café, then Ginger House for lunch by the water in Jew Town and Mocha Art Café for coffee. This is where I bought spices that felt like a scam, so compare before you buy. The rest of the day, roughly in this order: snacks at Cochin Bakery, a cloakroom for the bags, the Vypin to Fort Kochi ferry, the Navy museum, a coconut ice cream in Ernakulam, an auto to Vytila Junction and the bus home.
+Breakfast at the Zostel café in Kumbalangi, then Ginger House for lunch by the water in Jew Town and Mocha Art Café for coffee. This is where I bought spices that felt like a scam, so compare before you buy. The rest of the day, roughly in this order: snacks at Cochin Bakery, a cloakroom for the bags, the Vypin to Fort Kochi ferry, the Navy museum, a coconut ice cream in Ernakulam, the bike back by 6:30 PM, an auto to Vytila Junction and the bus home.
 
 ### Curated heritage walks
 
@@ -286,14 +320,14 @@ Almost every meal was in a café. These are the ones from the trip, with what we
 <tr><td><a href="https://www.google.com/maps/search/?api=1&query=Bhat%27s+Restaurant+Fort+Kochi" target="_blank" rel="noopener">Bhat's Restaurant</a></td><td>Fort Kochi</td><td>Dinner, Day 1</td><td>₹295</td></tr>
 <tr><td><a href="https://www.google.com/maps/search/?api=1&query=Lila+Art+Cafe+Fort+Kochi" target="_blank" rel="noopener">Lila Art Café</a></td><td>Ridsdale Rd, Fort Kochi</td><td>Coffee and breakfast, Day 2</td><td>₹760</td></tr>
 <tr><td><a href="https://www.google.com/maps/search/?api=1&query=Chilli+Out+Cafe+Cherai+Beach" target="_blank" rel="noopener">Chilli Out Café</a></td><td>Cherai Beach</td><td>Lunch on the sand, Day 2 (paid by card, not split)</td><td>₹1,620</td></tr>
-<tr><td><a href="https://www.google.com/maps/search/?api=1&query=Zostel+Kochi" target="_blank" rel="noopener">Zostel Café</a></td><td>Zostel Kochi</td><td>Dinner on Day 2, breakfast on Day 3</td><td>₹500</td></tr>
+<tr><td><a href="https://www.google.com/maps/search/?api=1&query=Zostel+Kochi+Kumbalangi" target="_blank" rel="noopener">Zostel Café</a></td><td>Zostel Kochi, Kumbalangi</td><td>Dinner on Day 2, breakfast on Day 3</td><td>₹500</td></tr>
 <tr><td><a href="https://www.google.com/maps/search/?api=1&query=Ginger+House+Mattancherry" target="_blank" rel="noopener">Ginger House</a></td><td>Kappalandimukku, Jew Town</td><td>Lunch by the water, Day 3</td><td>₹390</td></tr>
 <tr><td><a href="https://www.google.com/maps/search/?api=1&query=Mocha+Art+Cafe+Mattancherry" target="_blank" rel="noopener">Mocha Art Café</a></td><td>Synagogue Ln, Jew Town</td><td>Coffee, Day 3</td><td>₹250</td></tr>
 <tr><td><a href="https://www.google.com/maps/search/?api=1&query=Cochin+Bakery+Fort+Kochi" target="_blank" rel="noopener">Cochin Bakery</a></td><td>Fort Kochi</td><td>Snacks and water for the bus, Day 3</td><td>₹210</td></tr>
 <tr><td><a href="https://www.google.com/maps/search/?api=1&query=Cafe+Kampify+Kochi" target="_blank" rel="noopener">Café Kampify</a></td><td>Kanakkanatt Rd</td><td>On my shortlist, with kayaks and a garden</td><td>—</td></tr>
 </tbody></table></div>
 
-<iframe class="live-map no-print" title="Google map of the Fort Kochi and Jew Town cafés" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?output=embed&saddr=9.9650,76.2428&daddr=9.9657,76.2430+to:9.9672,76.2420+to:9.9628,76.2414+to:9.9573,76.2593+to:9.9566,76.2596"></iframe>
+<iframe class="live-map no-print" title="Google map of the Fort Kochi and Jew Town cafés" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?output=embed&saddr=9.9650,76.2428&daddr=9.9666,76.2430+to:9.9654,76.2419+to:9.9628,76.2414+to:9.9573,76.2593+to:9.9568,76.2605"></iframe>
 
 The map goes Arasta, Kashi Art Café, Chez Teapot, Lila, Mocha and Ginger House. The pins are approximate, so check them in Google Maps.
 
