@@ -15,6 +15,8 @@ cover_alt: "A strip of Wayanad photos from the monsoon: misty green hills, tea e
 card: /assets/images/wayanad/card.jpg
 banner: /assets/images/wayanad/banner.svg
 gallery: []
+# Printable guide, made by tools/build_trip_guide.py from _data/guides/wayanad.yml
+guide_pdf: /assets/maps/wayanad-travel-guide.pdf
 
 map_pdf: /assets/maps/wayanad-tourist-map.pdf
 
@@ -171,6 +173,31 @@ days:
         lat: 11.2480
         lng: 75.7830
 credits:
+  - title: "Lakkidi view point - vinnila2k24 (1)"
+    author: "Vinayaraj"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Lakkidi_view_point_-_vinnila2k24_(1).jpg"
+  - title: "Kuruva Island Wayanad"
+    author: "Mrriyad"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    source: "https://commons.wikimedia.org/wiki/File:Kuruva_Island_Wayanad.JPG"
+  - title: "Thirunelli Temple"
+    author: "RajeshUnuppally"
+    license: "CC0"
+    license_url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    source: "https://commons.wikimedia.org/wiki/File:Thirunelli_Temple.JPG"
+  - title: "Wayanad Wildlife Sanctuary, Muthanga Range - panoramio (9)"
+    author: "Jaseem Hamza"
+    license: "CC BY 3.0"
+    license_url: "https://creativecommons.org/licenses/by/3.0"
+    source: "https://commons.wikimedia.org/wiki/File:Wayanad_Wildlife_Sanctuary,_Muthanga_Range_-_panoramio_(9).jpg"
+  - title: "Karapuzha dam, Wayanad"
+    author: "Soumendra Kumar Sahoo"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Karapuzha_dam,_Wayanad.jpg"
   - title: "Chembra Peak Heart Lake (home page card)"
     author: "Ravi Dwivedi"
     license: "CC BY-SA 4.0"
@@ -227,6 +254,18 @@ The Chembra Peak trek (₹75) was closed when I went, so I had grape tea at the 
 {% include shot.html file="photo-2-3.webp" class="full" caption="On the road through the tea" %}
 {% include shot.html file="photo-2-4.webp" class="full" caption="Night shadows at the hostel" %}
 {% include shot.html file="photo-2-5.webp" class="full" caption="Around the campfire" %}
+</div>
+
+### More places to see
+
+I have not been to these yet, but they are the popular ones to add if you have time. Prices are from the district tourism site in December 2026. In heavy rain the district shuts most places, so call before you go.
+
+<div class="shots wide">
+{% include shot.html file="extra-karapuzha.webp" caption="Karapuzha Dam, a lake with a garden and rides, on the way to Edakkal Caves. ₹30" %}
+{% include shot.html file="extra-muthanga.webp" caption="Muthanga Wildlife Sanctuary, by bus or jeep in the early morning or late afternoon. ₹350 by bus" %}
+{% include shot.html file="extra-kuruva.webp" caption="Kuruva Island, small river islands in the forest. ₹220, shut in the rains" %}
+{% include shot.html file="extra-thirunelli.webp" caption="Thirunelli Temple, about 48 km north of Kalpetta" %}
+{% include shot.html file="extra-lakkidi.webp" caption="Lakkidi View Point, above the hairpin road" %}
 </div>
 
 ### Prices I saw

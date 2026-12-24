@@ -1,0 +1,186 @@
+# Content of the printable guide, assets/maps/wayanad-travel-guide.pdf. Build it with: python3 tools/build_trip_guide.py wayanad
+# Positions are from OpenStreetMap. The 900 Kandi pin is Kalladi, where the jeeps start, and the En Ooru pin is Pookode Junction, where its jeeps start.
+# Prices and timings were checked in December 2026, mostly on dtpcwayanad.com, the district tourism site.
+title: Wayanad
+kicker: "3 days · 2 nights · Kerala"
+cover_word: WAYANAD
+cover_local: വയനാട്
+cover_photo: photo-2-1.jpg
+cover_crop: [60, 545, 1020, 1600]
+cover_strip: "TEA HILLS · DAM · GLASS BRIDGE · CAVES"
+colors: {main: "#1F5A34", accent: "#D6E3A8", dark: "#1C2B3A"}
+city: "Wayanad, Kerala"
+intro: "This is the trip I did with a friend in June 2024, on a rented bike. Clock times are suggestions. Wayanad has changed since then: there were big landslides in July 2024 and again in July 2026, so please read the box below."
+
+inside:
+  - "3-day plan with timings"
+  - "A road map for every day"
+  - "Codes that open each place in Google Maps"
+  - "What to ask before you go, after the landslides"
+  - "Where to eat, by name"
+  - "Entry prices from the district tourism site"
+  - "5 extra places, with photos"
+  - "Booking and packing checklists"
+
+places:
+  zostel:    {name: "Zostel Plus Wayanad", short: Zostel, type: Stay, area: "Chembra Estate, near Meppadi", lat: 11.55191, lng: 76.10457, q: "Zostel Plus Wayanad"}
+  dam:       {name: "Banasura Sagar Dam", short: Dam, type: Nature, area: "Padinjarathara", lat: 11.67122, lng: 75.95647, q: "Banasura Sagar Dam"}
+  meen:      {name: "Banasura Meenmutty Waterfalls", short: Falls, type: Nature, area: "3 km from the dam", lat: 11.67550, lng: 75.93883, q: "Banasura Meenmutty Waterfalls"}
+  pookode:   {name: "Pookode Lake", short: Lake, type: Nature, area: "Near Vythiri", lat: 11.54029, lng: 76.02718, q: "Pookode Lake"}
+  enooru:    {name: "En Ooru Heritage Village", short: En Ooru, type: Sight, area: "Jeeps start near Pookode Junction", lat: 11.53566, lng: 76.02884, q: "En Ooru Tribal Heritage Village"}
+  kandi:     {name: "900 Kandi glass bridge", short: Bridge, type: Sight, area: "Jeeps start at Kalladi, Meppadi", lat: 11.52215, lng: 76.13351, q: "900 Kandi Glass Bridge"}
+  soochi:    {name: "Soochipara Waterfalls", short: Falls, type: Nature, area: "Past Meppadi", lat: 11.51122, lng: 76.16343, q: "Soochipara Waterfalls"}
+  edakkal:   {name: "Edakkal Caves", short: Caves, type: Sight, area: "Ambukuthi hills, near Ambalavayal", lat: 11.62668, lng: 76.23548, q: "Edakkal Caves"}
+  chembra:   {name: "Chembra Peak ticket counter", short: Chembra, type: Nature, area: "By the tea estate, near Zostel", lat: 11.55381, lng: 76.10195, q: "Chembra Peak Ticket Counter"}
+  kalpetta:  {name: "Kalpetta New Bus Stand", short: Bus, type: Bus, area: "Kalpetta", lat: 11.60568, lng: 76.08471, q: "Kalpetta New Bus Stand"}
+  clt:       {name: "Kozhikode (Calicut) railway station", short: Train, type: Train, area: "Kozhikode city", lat: 11.24591, lng: 75.78039, q: "=Kozhikode Railway Station"}
+
+route_table:
+  - ["Day 1", "Zostel Plus Wayanad", "Zip line, Banasura Sagar Dam, Meenmutty if it is open, En Ooru"]
+  - ["Day 2", "Zostel Plus Wayanad", "900 Kandi glass bridge, Soochipara if it is open, Edakkal Caves"]
+  - ["Day 3", "Night train home", "Chembra base, Kalpetta, bus to Kozhikode"]
+
+pick_days:
+  title: "Call before you go"
+  text: "In heavy rain the district shuts everything: on 1 August 2026 all tourist spots and treks were closed. The road from Meppadi to 900 Kandi and Soochipara passes Kalladi, where a landslide killed eight people in July 2026. I found no news of what is open this week, so ask your stay or the tourism office. Edakkal Caves is shut on Mondays."
+
+before:
+  - ["Bus or train, both ways", "Our sleeper bus up was ₹1,470 for two, and the train home from Kozhikode ₹708 for two", "Book both early"]
+  - ["Zostel Plus Wayanad, 2 nights", "Check-in about 1 PM, check-out 10 AM. One listing says the café is under repair, so ask", "Weekends fill up"]
+  - ["Bike", "Royal Brothers was about ₹1,300 for the trip, plus ₹880 of petrol", "Before you leave"]
+  - ["What is open", "Falls, Chembra and 900 Kandi close for rain, fire and forest rules", "The evening before each day"]
+  - ["Offline map", "Download Wayanad and Kozhikode in Google Maps", "Signal is weak in the hills"]
+carry:
+  - "Raincoat, and a plastic cover for the phone"
+  - "Shoes that grip, socks and a sweatshirt"
+  - "Cash: most tickets are sold only at the gate"
+  - "Government ID and your driving licence"
+stay:
+  text: "This is where we stayed, about ₹3,900 for two of us for two nights. It is on a tea estate up in the hills, with a long view, a pool and a bonfire at night. The nearest town is Meppadi, and Kalpetta is about 14 km. Under-18s cannot stay."
+overview_far: [clt]
+weather_title: "Typical weather in Wayanad"
+weather:       # month, high, low, share of days with 1 mm of rain or more. Open-Meteo, 2016 to 2025
+  - [Jan, 29, 15, 11]
+  - [Feb, 31, 16, 8]
+  - [Mar, 32, 19, 28]
+  - [Apr, 31, 21, 54]
+  - [May, 28, 21, 86]
+  - [Jun, 25, 20, 96]
+  - [Jul, 25, 20, 98]
+  - [Aug, 25, 20, 94]
+  - [Sep, 26, 20, 88]
+  - [Oct, 27, 19, 75]
+  - [Nov, 27, 18, 48]
+  - [Dec, 28, 16, 24]
+weather_note: "December to February is dry and cool. I went in June, when it rains on almost every day. Averages of 2016 to 2025 from Open-Meteo."
+
+days:
+  - title: "Zip line, Banasura Dam and En Ooru"
+    tag: "The day I did"
+    map: [zostel, dam, meen, pookode, enooru]
+    route: [zostel, dam, meen, enooru, zostel]
+    photos: [[own-dam.jpg, "By the water at the dam"], [own-tea.jpg, "Tea estates"], [own-road.jpg, "On the road through the tea"]]
+    map_note: "About 90 km as a loop: 39 km up to the dam, 3 km to the falls, 29 km down to Pookode, 20 km home. The zip line is not on the map because the listings disagree on where it is."
+    facts: [["Riding", "About 90 km, 2 h 30 or more"], ["Last entry", "En Ooru about 4:30 PM"], ["Tickets", "About ₹535 with the zip line"], ["Rain", "The zip line and the falls stop"]]
+    carry: ["Raincoat and dry socks", "Cash for five small tickets", "Water and snacks", "Full tank before the dam"]
+    blanks: ["Zip line booked for", "Km at the start"]
+    rows:
+      - ["08:00", "45 min", "Leave Zostel", "Breakfast first. Fill petrol in Meppadi or Kalpetta", [zostel]]
+      - ["09:00", "1 h", "Muddy Boots zip line", "I paid ₹350. Call for the exact place and time: one listing says it is shut on Sunday. Its code is on the shops page", []]
+      - ["11:15", "2 h", "Banasura Sagar Dam", "9 AM to 5:30 PM, ₹40, parking ₹10. The van to the top is ₹25 both ways, good on a wet day", [dam]]
+      - ["13:15", "45 min", "Lunch near the dam", "Lunch Box has Kerala meals", []]
+      - ["14:00", "1 h", "Meenmutty Waterfalls", "Only if it is open: 10 AM to 5 PM, ₹100. It often closes in heavy rain. If shut, go on to Pookode Lake", [meen]]
+      - ["16:00", "1 h 15", "En Ooru Heritage Village", "Thatched huts on a hill. ₹50, and the shared jeep was ₹30, now listed at ₹40. Last entry about 4:30 PM", [enooru]]
+      - ["17:15", "30 min", "Pookode Lake, if there is time", "9 AM to 6 PM, ₹40", [pookode]]
+      - ["18:00", "1 h", "Back to Zostel", "Be home before dark: wet hill roads have no lights", [zostel]]
+  - title: "Glass bridge and Edakkal Caves"
+    tag: "The day I did"
+    map: [zostel, kandi, soochi, edakkal]
+    route: [zostel, kandi, soochi, edakkal, zostel]
+    photos: [[own-clouds.jpg, "Cloud views from the rail"], [own-hills.jpg, "The misty hills"], [own-campfire.jpg, "Around the campfire"]]
+    map_note: "About 76 km as a loop. (2) and (3) are on the same road past Meppadi. From there it is 33 km to the caves. Leave the last part of the jeep track to the jeeps."
+    facts: [["Not on", "Monday: Edakkal Caves closed"], ["Caves", "No entry to the top after 4 PM"], ["Riding", "About 76 km, 2 h 30 or more"], ["Tickets", "About ₹500, and ₹150 for Soochipara"]]
+    carry: ["Shoes for wet stone steps", "Raincoat", "Water, the caves are a climb", "Cash for the jeep"]
+    blanks: ["Road to 900 Kandi open?", "Soochipara open?"]
+    rows:
+      - ["08:00", "30 min", "Leave Zostel", "11 km through Meppadi to Kalladi. Ask in Meppadi if the road is open", [zostel]]
+      - ["08:45", "2 h 15", "900 Kandi glass bridge", "₹250, jeep up and back ₹200, parking ₹10. Listed 6:30 AM to 6:30 PM", [kandi]]
+      - ["11:15", "1 h 15", "Soochipara Waterfalls", "Only if it is open: 8 AM to 5 PM, ₹150, and 500 people a day. I have no ticket for it in my notes", [soochi]]
+      - ["12:30", "1 h", "Lunch", "Meppadi has small places on the way back", []]
+      - ["14:30", "2 h", "Edakkal Caves", "Old carvings on rock, after a steep climb. I paid ₹50, parking ₹10. 1,920 people a day, and it can fill up by afternoon", [edakkal]]
+      - ["16:30", "1 h", "Ride back through the tea", "About 26 km. Stop for chai where the view is good", []]
+      - ["18:30", "2 h", "Dinner and the bonfire", "At Zostel", [zostel]]
+  - title: "Chembra, Kalpetta and the train"
+    tag: "The day I did"
+    map: [zostel, chembra, kalpetta, clt]
+    route: [zostel, chembra, kalpetta, clt]
+    photos: [[own-zostel.jpg, "The Zostel sign at dusk"], [own-tea.jpg, "Tea estates"], [own-road.jpg, "The way down"]]
+    map_note: "1 km to the Chembra counter, 14 km to Kalpetta, then about 70 km down the ghat road to Kozhikode by bus."
+    facts: [["Bus", "About 3 h, I paid ₹87"], ["Ghat road", "Long jams, mostly on holidays"], ["Check-out", "By 10 AM"], ["Train", "Leave 2 h spare in Kozhikode"]]
+    carry: ["All your bags", "Train ticket and ID", "Cash for the bus", "Food and water for the ghat road"]
+    blanks: ["Bus time", "Train number", "Coach and seat"]
+    rows:
+      - ["08:30", "1 h 15", "Chembra base and grape tea", "The trek was closed when I went. Now it is listed at ₹4,000 for a group of five, 88 people a day, offline only, and not to the top", [chembra]]
+      - ["09:45", "30 min", "Check out", "By 10 AM", [zostel]]
+      - ["10:45", "1 h 15", "Kalpetta", "Give the bike back, buy vegetables, spices and tea, and eat early", [kalpetta]]
+      - ["12:30", "3 h", "KSRTC bus to Kozhikode", "₹87 then, ₹98 on the board. In December 2026 the ghat road had hours of traffic, so take an early bus", []]
+      - ["15:30", "30 min", "Auto to the station", "₹50 from the bus stop", []]
+      - ["16:00", "3 h", "Wait, tea and dinner", "The 16528 to Yesvantpur is listed at about 7:25 PM. Check it on the railway app", [clt]]
+
+food_title: "Where to eat"
+food_note: "The first six are from my own list, and I had lunch at India Gate. The last two are popular in other guides and I have not tried them."
+food:
+  - ["Chattiyum Chorum", "Kalpetta", "Kerala meals. Best in the evening", "=Chattiyum Chorum, Kalpetta, Kerala"]
+  - ["Udupi", "Kalpetta", "South Indian, vegetarian. Evening", "=Swamy's Udupi, Kalpetta, Kerala"]
+  - ["Dosa Cafe", "Kalpetta", "Dosa for breakfast", "=Dosa Cafe, Kalpetta, Kerala"]
+  - ["India Gate", "Vythiri", "Lunch. Open afternoon to evening", "=India Gate Restaurant, Vythiri, Wayanad"]
+  - ["Mywo Restaurant", "Vythiri", "Lunch, normal prices", "=Mywo Restaurant, Vythiri, Wayanad"]
+  - ["Lunch Box", "Near Banasura", "Kerala meals. Afternoon", "=Lunch Box Restaurant, Padinjarathara, Wayanad"]
+  - ["1980's A Nostalgic Restaurant", "Bypass Road, Kalpetta", "Kerala dishes, about ₹400 for two", "=1980's A Nostalgic Restaurant, Kalpetta, Kerala"]
+  - ["Jubilee Restaurant", "Sulthan Bathery", "Biryani and Malabar parotta. Near Edakkal", "=Jubilee Restaurant, Sulthan Bathery, Kerala"]
+shops_title: "Bookings and shops"
+shop_photos: [[own-huts.jpg, "Thatched huts on the hills"], [own-tea.jpg, "Tea estates"]]
+shops:
+  - ["Muddy Boots zip line", "Kalpetta or Vythiri side, call first", "₹350 when I went. About 9 AM to 6 PM", "Muddy Boots Zip Line"]
+  - ["Royal Brothers bike rental", "Wayanad", "About ₹1,300 for the trip", "Royal Brothers Bike Rental"]
+  - ["Kalpetta market", "Kalpetta town", "Pepper, cardamom, coffee, vegetables", "=Kalpetta Market, Kalpetta, Kerala"]
+  - ["Uravu", "Thrikkaipetta, about 10 km from Kalpetta", "Bamboo lamps, baskets and masks", "=Uravu Bamboo, Thrikkaipetta, Wayanad"]
+  - ["En Ooru shops", "Inside the village", "Things made by tribal families. Look for honey", "En Ooru Tribal Heritage Village"]
+  - ["Tea stalls near Chembra", "Chembra base", "Tea to take home. I had the grape tea", "Chembra Peak Ticket Counter"]
+
+extras_title: "More places to see"
+extras_note: "Not in my three days. Prices are from the district tourism site in December 2026 where it lists them. Call first in the rains."
+extras:
+  - [extra-karapuzha.jpg, "Karapuzha Dam", "About 20 km from Zostel", "A wide lake with a garden, a zip line and a giant swing beside it.", "9 AM to 6 PM. ₹30, rides are extra", "Day 2, on the way to Edakkal Caves", "Karapuzha Dam"]
+  - [extra-muthanga.jpg, "Muthanga Wildlife Sanctuary", "About 40 km from Kalpetta", "A forest ride by bus or jeep, with a chance of deer and elephants.", "6 to 10 AM and 3 to 6 PM. ₹350 by bus. Few seats, so be early", "An extra morning, before Edakkal Caves", "Muthanga Wildlife Sanctuary"]
+  - [extra-kuruva.jpg, "Kuruva Island", "About 31 km north of Kalpetta", "Small river islands in the forest, crossed on bamboo rafts.", "9 AM to 3:30 PM, 488 people a day. ₹220. Shut in the rains, and on Monday on some sites. Call first", "A full extra day", "Kuruva Island"]
+  - [extra-thirunelli.jpg, "Thirunelli Temple", "About 48 km north of Kalpetta", "An old stone temple in the hills, with forest all around.", "About 5:30 AM to noon and 5:30 to 8 PM. No ticket", "The same day as Kuruva Island", "Thirunelli Temple"]
+  - [extra-lakkidi.jpg, "Lakkidi View Point", "Top of the ghat road, near Pookode", "The hairpin road and the plains, far below you.", "In daylight, on a clear day. No ticket", "Day 1, after Pookode Lake", "Lakkidi View Point"]
+
+prices:
+  - ["Banasura Sagar Dam", "9 AM to 5:30 PM", "In heavy rain", "₹40 paid, van ₹25"]
+  - ["Meenmutty (Banasura)", "10 AM to 5 PM", "In heavy rain", "₹100"]
+  - ["En Ooru", "9 AM to 5 PM, 6 PM on weekends", "Ask", "₹50 paid, jeep ₹40"]
+  - ["Pookode Lake", "9 AM to 6 PM, boats to 5 PM", "Ask", "₹40, boat for two ₹300"]
+  - ["900 Kandi (Skypark)", "6:30 AM to 6:30 PM", "In heavy rain", "₹250 paid, jeep ₹200"]
+  - ["Soochipara Waterfalls", "8 AM to 5 PM, 500 people a day", "In heavy rain", "₹150"]
+  - ["Edakkal Caves", "8:30 AM, no entry after 4 PM", "Monday", "₹50 paid, jeep ₹70"]
+  - ["Chembra trek", "7 AM to 3 PM, 88 people a day", "Fire season and rain", "₹4,000 for five"]
+  - ["Muddy Boots zip line", "About 9 AM to 6 PM", "Sunday, on one site", "₹350 paid"]
+  - ["KSRTC bus to Kozhikode", "All day", "Ask", "₹87 paid, ₹98 on the board"]
+prices_note: "Prices marked paid are from my trip in June 2024. The rest are from dtpcwayanad.com and news sites in December 2026 and can change, so check at the gate."
+
+backup:
+  - ["A red or orange rain alert", "Do not ride. Everything is shut on those days, and the hill roads are not safe"]
+  - ["Meenmutty is shut", "Pookode Lake, then En Ooru. That was our plan too"]
+  - ["The road past Kalladi is shut", "Go to Edakkal Caves in the morning, then Karapuzha Dam"]
+  - ["Day 2 is a Monday", "Swap Day 1 and Day 2, so the caves fall on another day"]
+  - ["The ghat road is jammed", "Take the bus before noon, or go home from Kalpetta by a night bus to Bengaluru"]
+  - ["You do not ride", "Share a cab for each day. Buses are few between these places"]
+contacts:
+  - ["Emergency, all services", "112"]
+  - ["Ambulance", "108"]
+  - ["Wayanad emergency control room", "04936 204151"]
+  - ["Railway enquiry", "139"]
+  - ["Zostel Plus Wayanad", ""]
+  - ["Bike rental", ""]
