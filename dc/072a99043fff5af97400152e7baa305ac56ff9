@@ -1,0 +1,42 @@
+_trips/hampi.md
+  s_0ed0e360bbcd8f::t_3703a0a6dcff73 196-210
+  s_0ed0e360bbcd8f::t_d101a762b4fee8 22,211-215,224,328-337
+  s_0ed0e360bbcd8f::t_6915f0c4291f76 223,226-240
+  s_0ed0e360bbcd8f::t_7d4704770892c3 216-220
+  s_0ed0e360bbcd8f::t_55d87578f4b466 221-222,225,338-339
+_data/guide_info/agra.json
+  s_0ed0e360bbcd8f::t_4f3902af8d97a2 1-14
+_trips/agra.md
+  s_0ed0e360bbcd8f::t_bd63c28726f903 132-172
+  s_0ed0e360bbcd8f::t_bfa198a2e9adff 213-223
+  s_0ed0e360bbcd8f::t_2d666e00275d8a 19-20,33,105,110-111,210-212,224
+_data/guides/agra.yml
+  s_0ed0e360bbcd8f::t_8a2a717b411f8c 128-129
+  s_0ed0e360bbcd8f::t_bfa198a2e9adff 8,21,87,97,114,135-138
+  s_0ed0e360bbcd8f::t_6ccd7da16d8d4d 1-7,9-20,22-86,88-96,98-113,115-127,130-134,139-163
+_data/guides/hampi.yml
+  s_0ed0e360bbcd8f::t_ef2608136d6d89 1-33,35-51,55-94,96-98,102-105,107-108,110,112-119,121-126,128,130-138,140-155,157-166,168-177,181,183-211
+  s_0ed0e360bbcd8f::t_51dd08c64d9cc3 34,139,179-180
+  s_0ed0e360bbcd8f::t_3703a0a6dcff73 99-100,156,167,178,182
+  s_0ed0e360bbcd8f::t_ed9e967ccbb73a 52-54,95,101,106,109,111,120,127,129
+_data/guide_info/hampi.json
+  s_0ed0e360bbcd8f::t_dc2520ab168a88 3
+  s_0ed0e360bbcd8f::t_4e692f86cc5512 1,4-14
+  s_0ed0e360bbcd8f::t_ed9e967ccbb73a 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "dc072a99043fff5af97400152e7baa305ac56ff9",
+  "prompts": {},
+  "sessions": {
+    "s_0ed0e360bbcd8f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5b96e5b9-1d57-41c4-94d9-391a383f6440",
+        "model": "unknown"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
