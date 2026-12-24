@@ -1,0 +1,192 @@
+# Content of the printable guide, assets/maps/gokarna-murudeshwar-travel-guide.pdf. Build it with: python3 tools/build_trip_guide.py gokarna-murudeshwar
+# Positions are from OpenStreetMap. Prices and timings were checked in December 2026.
+title: "Gokarna and Murudeshwar"
+kicker: "3 days · 2 nights · Karnataka"
+cover_word: [GOKARNA, MURUDESHWAR]
+cover_local: "ಗೋಕರ್ಣ · ಮುರುಡೇಶ್ವರ"
+cover_photo: card.jpg
+cover_crop: [430, 130, 1330, 1190]
+cover_strip: "BEACH TREK · FORT · CAVES · GIANT SHIVA"
+colors: {main: "#0F4C81", accent: "#F6DDB0", dark: "#5A2A1B"}
+city: "Gokarna, Karnataka"
+intro: "This is the trip I did with a friend in 2024: two nights in Gokarna, then one long day in Murudeshwar. Prices marked paid are from then. Clock times are suggestions."
+
+inside:
+  - "3-day plan with timings"
+  - "The beach trek, stop by stop"
+  - "A road map for the fort, falls and caves"
+  - "Codes that open each place in Google Maps"
+  - "Cafés and bike rentals, by name"
+  - "Prices, timings and temple rules"
+  - "5 extra places, with photos"
+  - "Booking and packing checklists"
+
+places:
+  station:   {name: "Gokarna Road railway station", short: Train, type: Train, area: "About 8 km from town", lat: 14.58385, lng: 74.36773, q: "Gokarna Road Railway Station"}
+  bus:       {name: "Gokarna bus stand", short: Bus, type: Bus, area: "In the town", lat: 14.54615, lng: 74.31917, q: "Gokarna Bus Stand"}
+  zostel:    {name: "Zostel Gokarna", short: Zostel, type: Stay, area: "Kudle Beach Road", lat: 14.53986, lng: 74.31559, q: "Zostel Gokarna"}
+  belekan:   {name: "Belekan Beach", short: Belekan, type: Beach, area: "South of town, start of the trek", lat: 14.52070, lng: 74.34610, q: "Belekan Beach"}
+  paradise:  {name: "Paradise Beach", short: Paradise, type: Beach, area: "Also called Full Moon Beach", lat: 14.51815, lng: 74.33742, q: "Paradise Beach"}
+  half:      {name: "Half Moon Beach", short: Half Moon, type: Beach, area: "On foot or by boat only", lat: 14.51797, lng: 74.33115, q: "Half Moon Beach"}
+  om:        {name: "Om Beach", short: Om, type: Beach, area: "Cafés and an auto stand", lat: 14.51908, lng: 74.32227, q: "Om Beach"}
+  kudle:     {name: "Kudle Beach", short: Kudle, type: Beach, area: "End of the trek", lat: 14.52832, lng: 74.31529, q: "Kudle Beach"}
+  mirjan:    {name: "Mirjan Fort", short: Fort, type: Sight, area: "Mirjan, on the Kumta side", lat: 14.48906, lng: 74.41748, q: "=Mirjan Fort, Kumta, Karnataka"}
+  vibhuti:   {name: "Vibhuti Falls", short: Falls, type: Nature, area: "Mabage, on the way to Yana", lat: 14.59835, lng: 74.55137, q: "=Vibhuti Falls, Mabage, Karnataka"}
+  yana:      {name: "Yana Caves", short: Caves, type: Nature, area: "Yana village, in the forest", lat: 14.58975, lng: 74.56720, q: "=Yana Caves, Kumta, Karnataka"}
+  honnavar:  {name: "Honnavar bus stand", short: Bus, type: Bus, area: "Change buses here", lat: 14.27950, lng: 74.44380, q: "=Honnavar KSRTC Bus Stand, Karnataka"}
+  shiva:     {name: "Murudeshwar Shiva statue", short: Shiva, type: Temple, area: "On the hill behind the temple", lat: 14.09359, lng: 74.48376, q: "=Murudeshwar Shiva Statue, Karnataka"}
+  gopura:    {name: "Raja Gopura, Murudeshwar Temple", short: Tower, type: Temple, area: "By the beach", lat: 14.09420, lng: 74.48501, q: "=Raja Gopura, Murudeshwar Temple, Karnataka"}
+  murstn:    {name: "Murudeshwar railway station", short: Train, type: Train, area: "About 3 km from the temple", lat: 14.10082, lng: 74.50542, q: "=Murdeshwar Railway Station, Karnataka"}
+
+route_table:
+  - ["Day 1", "Zostel Gokarna", "Train in, then the beach trek: Belekan, Paradise, Half Moon, Om, Kudle"]
+  - ["Day 2", "Zostel Gokarna", "Mirjan Fort, Vibhuti Falls and Yana Caves by scooty"]
+  - ["Day 3", "Night train home", "Two buses to Murudeshwar: the temple, the tower, the statue and the beach"]
+
+pick_days:
+  title: "Pick your month first"
+  text: "Go from October to May. From June to September the trek is slippery, the sea is rough, many shacks shut, and people are kept out of the sea at Murudeshwar. The temples close for a few hours at midday, so plan around that."
+
+before:
+  - ["Night train, both ways", "About ₹900 in all, on RAC tickets, where two people share a berth", "Bengaluru to Gokarna Road, and Murudeshwar to Bengaluru"]
+  - ["Zostel Gokarna, 2 nights", "I paid about ₹2,460 for two nights. Check-in about 1 PM, check-out 10 AM", "Weekends fill up"]
+  - ["Scooty for Day 2", "About ₹350 a day when I went. Ask the price first", "The evening of Day 1"]
+  - ["Cash", "Phones and cards often fail here, and there is no signal at Yana", "Take it out before you go"]
+  - ["Offline map", "Download Gokarna, Kumta and Murudeshwar in Google Maps", "Before you leave"]
+carry:
+  - "Proper shoes for the trek, not flip-flops"
+  - "1.5 litres of water each, a cap and sunscreen"
+  - "Cash in small notes"
+  - "Clothes that cover shoulders and knees, for the temples"
+stay:
+  text: "This is where we stayed. It is one of the prettiest Zostels I have seen, with the beach and the sea from the window, a pool table and a lovely common area. Mantra Cafe is inside, nice but pricey. It is above Kudle Beach, about 1 km from the town."
+weather_title: "Typical weather in Gokarna"
+weather:       # month, high, low, share of days with 1 mm of rain or more. Open-Meteo, 2016 to 2025
+  - [Jan, 31, 20, 3]
+  - [Feb, 32, 21, 1]
+  - [Mar, 32, 23, 6]
+  - [Apr, 32, 26, 19]
+  - [May, 32, 26, 45]
+  - [Jun, 28, 25, 97]
+  - [Jul, 27, 24, 99]
+  - [Aug, 27, 24, 98]
+  - [Sep, 28, 24, 90]
+  - [Oct, 30, 24, 74]
+  - [Nov, 32, 23, 21]
+  - [Dec, 32, 22, 9]
+weather_note: "December to February is dry with cooler nights. June to September is almost all rain. Averages of 2016 to 2025 from Open-Meteo."
+
+days:
+  - title: "The beach trek, Belekan to Kudle"
+    tag: "The day I did"
+    map: [zostel, belekan, paradise, half, om, kudle]
+    route: [belekan, paradise, half, om, kudle]
+    mode: walking
+    photos: [[card.jpg, "On the trek"], [own-stay.jpg, "The view from Zostel"], [own-waves.jpg, "Waves and a happy dog"]]
+    map_note: "8 to 11 km on foot, about 6 hours. The first line, from Zostel (1) to Belekan (2), is by auto. The path climbs over rocks and through small patches of jungle, so follow the arrows and other walkers. A straight dashed line means the path is not on the map."
+    facts: [["Distance", "8 to 11 km, about 6 h"], ["Hard part", "After Paradise Beach"], ["Way out", "Boats and autos at Om Beach"], ["Not in", "June to September"]]
+    carry: ["1.5 litres of water each", "Shoes that grip", "Swimwear and a small towel", "Cash for shacks, boats and autos"]
+    blanks: ["Train number", "Coach and seat"]
+    rows:
+      - ["07:00", "1 h", "Train reaches Gokarna Road", "The 16595 is listed at about 6:57 AM. The bus to town was ₹17. The station (1 on the first map) is about 8 km out", []]
+      - ["08:15", "1 h 15", "Leave the bags, eat breakfast", "Local South Indian shops in the town are cheap and good", [zostel]]
+      - ["09:30", "30 min", "Auto to Belekan Beach", "About 8 km from Zostel. Start walking before it gets hot", [belekan]]
+      - ["10:30", "1 h 15", "Paradise Beach", "A short walk. No road comes here, but there are shops: fill up on water and snacks", [paradise]]
+      - ["12:15", "45 min", "Half Moon Beach", "The hard part, over rocks and hills. A small patch of clean sand", [half]]
+      - ["13:45", "2 h", "Om Beach", "Two curves joined like the Om sign. Late lunch at Namaste Cafe or Dolphin Bay Cafe", [om]]
+      - ["16:15", "2 h", "Kudle Beach", "The popular one, with volleyball and backpackers. Stay for the sunset", [kudle]]
+      - ["18:45", "1 h 30", "Back to Zostel, then dinner", "Auto to your stay. Book the scooty for tomorrow", []]
+  - title: "Fort, waterfall and caves by scooty"
+    tag: "The day I did"
+    map: [zostel, mirjan, vibhuti, yana]
+    route: [zostel, mirjan, vibhuti, yana, zostel]
+    photos: [[own-mirjan.jpg, "Mirjan Fort"], [own-vibhuti.jpg, "Vibhuti Falls"], [own-yana.jpg, "The rocks at Yana"]]
+    map_note: "About 120 km as a loop: 25 km to the fort, 45 km to the falls, a short hop to Yana and 48 km home. I took the Harlur Road route to reach Yana."
+    facts: [["Riding", "About 120 km, 3 h 30 or more"], ["Yana", "8 AM to 6 PM"], ["Tickets", "Under ₹100 in all"], ["Signal", "None near the caves"]]
+    carry: ["Full tank and a helmet each", "Driving licence", "Cash: no cards or UPI at Yana", "A change of clothes for the falls"]
+    blanks: ["Scooty number", "Km at the start"]
+    rows:
+      - ["08:00", "45 min", "Leave Zostel", "Fill petrol first, about 25 km to the fort", [zostel]]
+      - ["08:45", "1 h 15", "Mirjan Fort", "Red walls, wells and green grass. About 8 AM to 6 PM, no ticket", [mirjan]]
+      - ["10:00", "1 h 15", "Ride to the falls", "About 45 km, the last part through forest and on a rough road", []]
+      - ["11:15", "1 h 30", "Vibhuti Falls", "A short walk in, and a pool to sit by. About 9 AM to 5 PM, ₹10 to ₹20 reported", [vibhuti]]
+      - ["13:00", "45 min", "Lunch", "Small places near Yana. Pack snacks in case they are shut", []]
+      - ["14:00", "2 h", "Yana Caves", "Tall black rocks with a temple and a cave. Parking ₹20 and ticket ₹20 when I went. Bring your plastic back", [yana]]
+      - ["16:15", "1 h 45", "Ride home", "About 48 km. Leave before dark, the forest road has no lights", []]
+      - ["18:30", "2 h", "Sunset and dinner", "Give the scooty back, or keep it for the morning", [zostel]]
+  - title: "Murudeshwar and the night train"
+    tag: "The day I did"
+    map: [bus, honnavar, shiva, gopura, murstn]
+    route: [bus, honnavar, gopura, murstn]
+    photos: [[own-shiva.jpg, "The Shiva statue"], [gopuram-night.jpg, "The tower at night"], [own-boat.jpg, "A boat on the beach"]]
+    map_note: "51 km to Honnavar, 26 km to Murudeshwar, then a 3 km auto to the station. The statue (3) and the tower (4) stand next to each other, by the beach."
+    facts: [["Buses", "₹74 and then ₹30"], ["Temple break", "About 1 to 3 PM"], ["Bags", "Temple clock room or counter, ₹40"], ["Sea", "Swim only where the lifeguards allow"]]
+    carry: ["All your bags", "Train ticket and ID", "Clothes for the temple", "Small notes for the lift and shoes"]
+    blanks: ["Train number", "Coach and seat"]
+    rows:
+      - ["09:00", "1 h 45", "Bus from Gokarna to Honnavar", "Check out by 10 AM. The bus was ₹74", [bus]]
+      - ["11:00", "45 min", "Bus from Honnavar to Murudeshwar", "₹30. Buses are frequent in the day", [honnavar]]
+      - ["12:00", "1 h", "Leave the bags, see the temple", "₹40 at the counter. Open about 6 AM to 1 PM and 3 to 8:30 PM. Shoes come off", [gopura]]
+      - ["13:00", "1 h 30", "Lunch by the sea", "Naveen Hotel stands over the water next to the temple", []]
+      - ["15:00", "1 h", "Up the tower", "The lift was ₹20. The whole coast is below you. Lift hours differ between sites, so ask first", [gopura]]
+      - ["16:00", "1 h", "Shiva statue and the cave", "One of the tallest in the world. The cave under it was ₹20", [shiva]]
+      - ["17:00", "1 h 45", "The beach at sunset", "In the monsoon nobody is allowed into the sea", []]
+      - ["19:00", "1 h", "Auto to the station", "₹25 then. The evening 16596 leaves Gokarna Road about 6:35 PM and comes here later. The 16586 is listed at about 2:25 PM, so check which one you have", [murstn]]
+
+food_title: "Where to eat"
+food_note: "For breakfast I mostly ate at small South Indian shops in the town. The first six are from my own café list. The last two are popular in other guides and I have not tried them."
+dishes: []
+food:
+  - ["Dolphin Bay Cafe", "Om Beach", "Cheap breakfast. 8 AM to 10 PM", "Dolphin Bay Cafe"]
+  - ["Shankar Cafe", "On the beach", "Cheap. 9 AM to 9 PM", "Shankar Cafe"]
+  - ["Namaste Cafe", "Om Beach", "Seafood and a big menu", "Namaste Cafe Om Beach"]
+  - ["Sunset Cafe", "Kudle Beach side", "Dinner, 6:30 to 10:30 PM", "Sunset Cafe"]
+  - ["Cafe De Mulgudi", "Gokarna", "Dinner, or an omelette in the morning", "Cafe De Mulgudi"]
+  - ["Mantra Cafe", "Inside Zostel", "The view, at a price. 9 AM to 10 PM", "Mantra Cafe Zostel"]
+  - ["Chez Christophe", "Gokarna main beach", "French food and seafood", "Chez Christophe"]
+  - ["Pai Restaurant", "Car Street, in the town", "Vegetarian thali and dosa", "Pai Restaurant Car Street"]
+shops_title: "Bike rentals and shops"
+shop_photos: []
+shops:
+  - ["We Gokarna Bike Rentals", "Gokarna", "My top pick. About ₹350 a day", "We Gokarna Bike Rentals"]
+  - ["Maahasati Bike Rental", "Gokarna", "Cheap in the reviews, so check the price", "Maahasati Bike Rental"]
+  - ["Sara Bike Rent", "Gokarna", "My second choice", "Sara Bike Rent"]
+  - ["Car Street", "By the main temple", "Brass lamps, beads, incense, beach clothes. Bargain a little", "Car Street"]
+  - ["Sri Radhakrishna Book Store", "Car Street", "Old and new books", "Sri Radhakrishna Book Store"]
+  - ["Temple stalls, Murudeshwar", "On the road to the temple", "Small gifts and shells", "=Murudeshwar Temple, Karnataka"]
+
+extras_title: "More places to see"
+extras_note: "Not in my three days. Add one if you have more time. Details were found online in December 2026, so check before you go."
+extras:
+  - [extra-mahabaleshwar.jpg, "Mahabaleshwar Temple", "Gokarna town, near Car Street", "The old Shiva temple that pilgrims come here for.", "6 AM to 12:30 PM and 5 to 8 PM. No ticket. Dhoti for men, saree or salwar for women, no jeans or shorts", "Day 1, before the trek, or the evening of Day 2", "Mahabaleshwar Temple"]
+  - [extra-apsarakonda.jpg, "Apsarakonda Falls", "Near Honnavar, about 22 km from Murudeshwar", "A small waterfall and pool, down a flight of steps and close to the sea.", "In daylight, 8 AM to 6 PM on one site. ₹10 to ₹20 for the garden", "Day 3, by auto or cab from Honnavar", "=Apsarakonda Falls, Honnavar, Karnataka"]
+  - [extra-idagunji.jpg, "Idagunji Ganesh Temple", "About 19 km before Murudeshwar", "A much loved Ganesh temple just off the highway.", "6 AM to 1 PM and 3 to 8:30 PM. No ticket", "Day 3, between Honnavar and Murudeshwar", "=Idagunji Ganapati Temple, Karnataka"]
+  - [extra-netrani.jpg, "Netrani Island", "In the sea off Murudeshwar", "Clear water for scuba diving and snorkelling. Book a dive shop first.", "About mid September to May. ₹1,900 to ₹2,400 listed for a dive, half a day", "An extra morning at Murudeshwar", "=Netrani Island, Karnataka"]
+  - [extra-jog.jpg, "Jog Falls", "About 96 km from Murudeshwar", "One of the tallest waterfalls in India, falling in four streams.", "In daylight, hours differ between sites. ₹10 to ₹30. Best from July to October", "A full extra day by cab", "=Jog Falls, Karnataka"]
+
+prices:
+  - ["Bus, station to Gokarna", "Around the trains", "Ask", "₹17 paid"]
+  - ["Auto, Belekan to Om Beach", "Daytime", "Ask", "₹240 paid for two"]
+  - ["Scooty", "Daytime", "Ask", "About ₹350 a day paid"]
+  - ["Mirjan Fort", "About 8 AM to 6 PM", "Open daily", "No ticket"]
+  - ["Vibhuti Falls", "About 9 AM to 5 PM", "Ask in heavy rain", "₹10 to ₹20 reported"]
+  - ["Yana Caves", "8 AM to 6 PM", "Open daily", "₹20 paid, ₹20 to ₹50 now"]
+  - ["Mahabaleshwar Temple", "6 AM to 12:30 PM, 5 to 8 PM", "Midday", "No ticket"]
+  - ["Murudeshwar Temple", "About 6 AM to 1 PM, 3 to 8:30 PM", "Midday", "No ticket"]
+  - ["Tower lift, Murudeshwar", "Ask, sites differ", "Ask", "₹20 paid"]
+  - ["Cave under the statue", "Ask", "Ask", "₹20 paid"]
+  - ["Bag counter, Murudeshwar", "Daytime", "Ask", "₹40 paid"]
+prices_note: "Prices marked paid are from my own trip in 2024. The rest come from Karnataka Tourism and travel sites in December 2026 and can change, so check at the gate."
+
+backup:
+  - ["Your legs give up on the trek", "Take a shared boat from Paradise or Half Moon to Om Beach. ₹150 to ₹200 reported. Agree the price first"]
+  - ["It rains", "Skip the trek and the falls. See the temples, Mirjan Fort and the cafés"]
+  - ["You do not ride", "Share a cab for Day 2. No bus joins the three places well"]
+  - ["Your train leaves Murudeshwar at 2:25 PM", "Take the first bus from Gokarna, see the temple before 1 PM, and skip the sunset"]
+  - ["No train seat", "Overnight buses run from Gokarna and Murudeshwar to Bengaluru"]
+contacts:
+  - ["Emergency, all services", "112"]
+  - ["Ambulance", "108"]
+  - ["Railway enquiry", "139"]
+  - ["Zostel Gokarna", ""]
+  - ["Scooty rental", ""]

@@ -16,6 +16,8 @@ cover_alt: "Two of us on a Gokarna beach"
 card: /assets/images/gokarna-murudeshwar/card.jpg
 banner: /assets/images/gokarna-murudeshwar/banner.svg
 gallery: []
+# Printable guide, made by tools/build_trip_guide.py from _data/guides/gokarna-murudeshwar.yml
+guide_pdf: /assets/maps/gokarna-murudeshwar-travel-guide.pdf
 
 map_pdf: /assets/maps/gokarna-murudeshwar-guide.pdf
 
@@ -178,6 +180,32 @@ days:
         note: "Overnight train to Bengaluru"
         lat: 14.1008
         lng: 74.5054
+credits:
+  - title: "Idagunji Ganesh Temple's Entrance - panoramio"
+    author: "Deepak Patil"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    source: "https://commons.wikimedia.org/wiki/File:Idagunji_Ganesh_Temple%27s_Entrance_-_panoramio.jpg"
+  - title: "Jog Falls, Sep, 2016"
+    author: "Nikhilb239"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Jog_Falls,_Sep,_2016.jpg"
+  - title: "Apsarkonda Falls 02"
+    author: "Kartik Ramanathan"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Apsarkonda_Falls_02.jpg"
+  - title: "NETRANI ISLAND(Arabian sea)"
+    author: "Subhas nayak"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:NETRANI_ISLAND(Arabian_sea).jpg"
+  - title: "Main entry to the Mahabaleshwar Temple at Gokaran"
+    author: "Nvvchar"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    source: "https://commons.wikimedia.org/wiki/File:Main_entry_to_the_Mahabaleshwar_Temple_at_Gokaran.jpg"
 ---
 
 Gokarna is a pilgrim town with some of Karnataka's best beaches a short walk (or scooty ride) away, and Murudeshwar is a day trip up the coast to one of the tallest Shiva statues in the world. I did both in 3 days with a friend, using two nights in Gokarna and one long day in Murudeshwar. I found the information scattered all over the place, so I put it here.
@@ -248,6 +276,18 @@ I took a local bus from Gokarna to Honnavar (₹74) and another to Murudeshwar (
 - **Kudle Beach:** the popular one, with greenery, volleyball and backpackers.
 - **Half Moon Beach:** reached by the coastal hike or a boat from Om Beach, with a small patch of clean sand.
 - **Paradise Beach:** also called Full Moon Beach, with no road. Walk 20 minutes from Half Moon or take a boat, and about 70% of it is rocks.
+
+### More places to see
+
+I did not get to these on this trip, but they fit well around Gokarna and Murudeshwar. Timings and tickets are in the printable guide.
+
+<div class="shots wide">
+{% include shot.html file="extra-mahabaleshwar.webp" caption="Mahabaleshwar Temple: the old Shiva temple in Gokarna town. There is a dress code" %}
+{% include shot.html file="extra-apsarakonda.webp" caption="Apsarakonda Falls: a small waterfall and pool near Honnavar" %}
+{% include shot.html file="extra-idagunji.webp" caption="Idagunji Ganesh Temple: just off the road to Murudeshwar" %}
+{% include shot.html file="extra-netrani.webp" caption="Netrani Island: boat and diving trips from Murudeshwar in the dry months" %}
+{% include shot.html file="extra-jog.webp" caption="Jog Falls: a full extra day inland, best just after the rains" %}
+</div>
 
 ### Food
 
