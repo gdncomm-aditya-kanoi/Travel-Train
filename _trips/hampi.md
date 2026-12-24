@@ -19,6 +19,7 @@ gallery: []
 
 # Cheat-sheet PDF and line-art banner are made by tools/build_assets.py
 map_pdf: /assets/maps/hampi-guide.pdf
+guide_pdf: /assets/maps/hampi-travel-guide.pdf
 
 instagram:
   - https://www.instagram.com/p/DIISz40zrSf/
@@ -192,6 +193,51 @@ days:
         lng: 75.8160
 
 credits:
+  - title: "A beautiful monument at Hampi"
+    author: "Naveen P.G"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    source: "https://commons.wikimedia.org/wiki/File:A_beautiful_monument_at_Hampi.jpg"
+  - title: "12th-15th century ruins of market and Shaivism Virupaksha temple, Hampi Hindu monuments Karnataka 2"
+    author: "Ms Sarah Welch"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:12th-15th_century_ruins_of_market_and_Shaivism_Virupaksha_temple,_Hampi_Hindu_monuments_Karnataka_2.jpg"
+  - title: "Jolad Rotti Meal"
+    author: "Reema Jalihal"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Jolad_Rotti_Meal.jpg"
+  - title: "Sloth Bear-3302"
+    author: "Rudraksha Chodankar"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Sloth_Bear-3302.jpg"
+  - title: "Ancient Tree at Mahakuta Temple complex - panoramio"
+    author: "Deepak Patil"
+    license: "CC BY-SA 3.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/3.0"
+    source: "https://commons.wikimedia.org/wiki/File:Ancient_Tree_at_Mahakuta_Temple_complex_-_panoramio.jpg"
+  - title: "Jambulingeshwara Temple, Pattadakal"
+    author: "Naveen R Gowda"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Jambulingeshwara_Temple,_Pattadakal.jpg"
+  - title: "Durga Temple - Aihole with cloud"
+    author: "AmlanTheTramp"
+    license: "CC BY-SA 4.0"
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:Durga_Temple_-_Aihole_with_cloud.jpg
+  - title: "Tungabhadra Dam 01"
+    author: "Pavanaja"
+    license: "CC BY-SA 3.0"
+    license_url: https://creativecommons.org/licenses/by-sa/3.0
+    source: https://commons.wikimedia.org/wiki/File:Tungabhadra_Dam_01.jpg
+  - title: "Hanuman temple on Anjanadri (04)"
+    author: "iMahesh"
+    license: "CC BY-SA 4.0"
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    source: https://commons.wikimedia.org/wiki/File:Hanuman_temple_on_Anjanadri_(04).jpg
   - title: "Lotus Mahal"
     author: "Vyacheslav Argenberg"
     license: "CC BY 4.0"
@@ -277,6 +323,18 @@ Unless you have your own vehicle, skip it.
 <div class="shots">
 {% include shot.html file="u-badami-vishnu.webp" caption="Vishnu seated on the serpent Sesha, Badami caves" %}
 {% include shot.html file="u-badami-lake.webp" caption="Agastya Lake, Badami, with the Bhoothnath temples" %}
+</div>
+
+### More places to see
+
+I have not been to these yet, but they are the popular ones to add if you have time. Timings and prices are what I found online in December 2026, so check before you go.
+
+<div class="shots wide">
+{% include shot.html file="extra-anjanadri.webp" caption="Anjanadri Hill, Anegundi, across the river. About 570 steps up to the temple" %}
+{% include shot.html file="extra-tb-dam.webp" caption="Tungabhadra Dam, Hospet, with a garden and an evening fountain. ₹20 reported" %}
+{% include shot.html file="extra-bear.webp" caption="Daroji Sloth Bear Sanctuary, about 20 km from Kamalapura. Go in the late afternoon, ₹50 reported" %}
+{% include shot.html file="extra-aihole.webp" caption="The Durga Temple at Aihole, about 13 km past Pattadakal" %}
+{% include shot.html file="extra-mahakuta.webp" caption="Mahakuta Temples, about 13 km from Badami, under big old trees" %}
 </div>
 
 ### Food

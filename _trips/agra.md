@@ -16,6 +16,8 @@ cover_strip: true             # show the cover whole at full width
 card: /assets/images/agra/card.jpg
 banner: /assets/images/agra/banner.svg
 gallery: []
+# Printable guide, made by tools/build_trip_guide.py from _data/guides/agra.yml
+guide_pdf: /assets/maps/agra-travel-guide.pdf
 
 instagram:
   - https://www.instagram.com/p/DQOFevQicgY/
@@ -28,7 +30,7 @@ expenses:                   # rupees per person, for the one day I did (2 of us;
     note: "Kongu Express sleeper Delhi to Agra (₹371.80 for two) and Vande Bharat chair car back (₹1,643.60 for two)"
     amount: 1008
   - category: Entry and small fees
-    note: "Taj Mahal ₹50 plus the ₹200 main mausoleum ticket, Agra Fort ₹50, ₹10 footwear bag. Baggage keeping was free"
+    note: "Taj Mahal ₹50 plus the ₹200 main mausoleum ticket, Agra Fort ₹50, ₹10 footwear bag. No charge for baggage keeping"
     amount: 310
   - category: Local transport
     note: "Agra Metro, ₹10 for one ride"
@@ -100,13 +102,13 @@ days:
         lat: 27.1580
         lng: 77.9890
   - title: "A better 2 days: Mehtab Bagh, the tombs and Fatehpur Sikri (plan)"
-    route: "https://www.google.com/maps/dir/?api=1&origin=27.1680,78.0420&destination=27.1680,78.0420&waypoints=27.1796,78.0434%7C27.1925,78.0306%7C27.2207,77.9455%7C27.0940,77.6679&travelmode=driving"
+    route: "https://www.google.com/maps/dir/?api=1&origin=27.1644,78.0559&destination=27.1644,78.0559&waypoints=27.1796,78.0434%7C27.1925,78.0306%7C27.2207,77.9455%7C27.0940,77.6679&travelmode=driving"
     stops:
       - name: Zostel Agra
         type: home
         note: "Base for the 2 days, on Fatehabad Road. Map: https://maps.app.goo.gl/UFk5gKp1AuU2iT6EA"
-        lat: 27.1680
-        lng: 78.0420
+        lat: 27.1644
+        lng: 78.0559
       - name: Mehtab Bagh
         type: town
         note: "The garden across the river, for the Taj at sunset. Entry ₹25"
@@ -127,6 +129,47 @@ days:
         note: "About 40 km from Agra. Entry ₹50"
         lat: 27.0940
         lng: 77.6679
+credits:
+  - title: "Buland Darwaza, Fatehpur Sikri, Agra"
+    author: "Fastestfaraz1"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Buland_Darwaza,_Fatehpur_Sikri,_Agra.jpg"
+  - title: "Main Gate to the Akbar's Tomb, Sikandra"
+    author: "*_*"
+    license: "CC BY-SA 2.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+    source: "https://commons.wikimedia.org/wiki/File:Main_Gate_to_the_Akbar%27s_Tomb,_Sikandra.jpg"
+  - title: "Mariam-uz-Zamani Ka Maqbara"
+    author: "Sharvarism"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Mariam-uz-Zamani_Ka_Maqbara.jpg"
+  - title: "Chhatri at Aram Bagh 1"
+    author: "Rangan Datta Wiki"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Chhatri_at_Aram_Bagh_1.jpg"
+  - title: "Chini ka Rauza, Agra"
+    author: "Varun Shiv Kapur"
+    license: "CC BY 2.0"
+    license_url: "https://creativecommons.org/licenses/by/2.0"
+    source: "https://commons.wikimedia.org/wiki/File:Chini_ka_Rauza,_Agra.jpg"
+  - title: "Agra Jama Masjid (9960553353)"
+    author: "Varun Shiv Kapur from New Delhi, India"
+    license: "CC BY 2.0"
+    license_url: "https://creativecommons.org/licenses/by/2.0"
+    source: "https://commons.wikimedia.org/wiki/File:Agra_Jama_Masjid_(9960553353).jpg"
+  - title: "Itimad-ud-Daulah’s Tomb"
+    author: "Rohit Sharma"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Itimad-ud-Daulah%E2%80%99s_Tomb.jpg"
+  - title: "Aks The Reflection Taj Mahal"
+    author: "Antrix3"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Aks_The_Reflection_Taj_Mahal.jpg"
 ---
 
 Agra is the Taj Mahal city, and it is close enough to Delhi to do in a day. I did exactly that: a morning train in, the Taj Mahal, Agra Fort, a short Metro ride and a Vande Bharat back the same night. It works, but I would not do it this way again. This page has what I spent, what I did, and a 2-day plan for doing it properly.
@@ -163,6 +206,21 @@ For the 2-day version, stay at **Zostel Agra** ([open it in Google Maps](https:/
 </div>
 
 **Day 2: Mehtab Bagh, the tombs and Fatehpur Sikri (plan).** I have not done this day, but it is what I would do next time. Start at Itimad-ud-Daulah and Akbar's Tomb in the morning. Go to Fatehpur Sikri, about 40 km away, in the afternoon. End at Mehtab Bagh, the garden across the river, to see the Taj at sunset. Check the timings before you go.
+
+### More places to see
+
+I have not been to any of these yet. The first four are the Day 2 plan above, and the others are extra, if you have more time. Prices are what I found online in December 2026, so check before you go.
+
+<div class="shots wide">
+{% include shot.html file="itimad.webp" caption="Itimad-ud-Daulah, the baby Taj. ₹30" %}
+{% include shot.html file="akbar-tomb.webp" caption="The gate of Akbar&#39;s Tomb, Sikandra. ₹30" %}
+{% include shot.html file="fatehpur-sikri.webp" caption="Buland Darwaza at Fatehpur Sikri. ₹50 for the palaces" %}
+{% include shot.html file="mehtab-bagh.webp" caption="The Taj across the river, from the Mehtab Bagh side. ₹25" %}
+{% include shot.html file="extra-chini-ka-rauza.webp" caption="Chini ka Rauza, a tomb with old Persian tiles, near Itimad-ud-Daulah" %}
+{% include shot.html file="extra-ram-bagh.webp" caption="Ram Bagh, one of the oldest Mughal gardens. ₹25" %}
+{% include shot.html file="extra-mariam-tomb.webp" caption="Mariam&#39;s Tomb, close to Akbar&#39;s Tomb. ₹25" %}
+{% include shot.html file="extra-jama-masjid.webp" caption="Inside Jama Masjid, near the Fort. No ticket" %}
+</div>
 
 ### Food
 

@@ -1,0 +1,163 @@
+# Content of the printable guide, assets/maps/agra-travel-guide.pdf. Build it with: python3 tools/build_trip_guide.py agra
+# Positions are from OpenStreetMap. Prices and timings were checked in December 2026.
+title: Agra
+kicker: "1 or 2 days · Uttar Pradesh"
+cover_word: AGRA
+cover_local: आगरा
+cover_photo: taj-arches.jpg
+cover_crop: [56, 52, 1016, 1212]      # left, top, right, bottom in the photo
+cover_strip: "TAJ MAHAL · AGRA FORT · FATEHPUR SIKRI"
+colors: {main: "#0F5B5E", accent: "#F6DDD3", dark: "#3A2530"}
+city: "Agra, Uttar Pradesh"
+intro: "Day 1 is the day I actually did, in October 2025, by train from Delhi and back. Day 2 is a plan I have not done yet. Clock times are suggestions, except the trains I took."
+
+inside:
+  - "2-day plan with timings, or just Day 1"
+  - "A road map for each day"
+  - "Codes that open each place in Google Maps"
+  - "Where to eat and what to order"
+  - "Markets and shops, by name"
+  - "Ticket prices, with the Friday ones"
+  - "4 extra places, with photos"
+  - "Booking and packing checklists"
+
+# every place once; the number on the overview map is its place in this list
+places:
+  station:   {name: "Agra Cantt railway station", short: Station, type: Train, area: "Agra Cantonment", lat: 27.15895, lng: 77.99005, q: "Agra Cantt railway station"}
+  taj:       {name: "Taj Mahal", short: Taj, type: Sight, area: "West gate and east gate are open", lat: 27.17501, lng: 78.04209, q: "Taj Mahal"}
+  fort:      {name: "Agra Fort", short: Fort, type: Sight, area: "Rakabganj", lat: 27.17982, lng: 78.02104, q: "Agra Fort"}
+  metro:     {name: "Mankameshwar Metro station", short: Metro, type: Metro, area: "Near the Fort", lat: 27.17829, lng: 78.01710, q: "Mankameshwar Mandir Metro Station"}
+  zostel:    {name: "Zostel Agra", short: Zostel, type: Stay, area: "Amar Lok Colony, Fatehabad Road", lat: 27.16435, lng: 78.05586, q: "Zostel Agra"}
+  itimad:    {name: "Itimad-ud-Daulah", short: Itimad, type: Sight, area: "East bank of the Yamuna", lat: 27.19281, lng: 78.03143, q: "Tomb of Itimad-ud-Daulah"}
+  akbar:     {name: "Akbar's Tomb", short: Akbar, type: Sight, area: "Sikandra", lat: 27.22042, lng: 77.95040, q: "Akbar's Tomb Sikandra"}
+  sikri:     {name: "Fatehpur Sikri", short: Sikri, type: Sight, area: "About 40 km west of Agra", lat: 27.09431, lng: 77.66279, q: "=Buland Darwaza, Fatehpur Sikri"}
+  mehtab:    {name: "Mehtab Bagh", short: Mehtab, type: Garden, area: "Across the river from the Taj", lat: 27.17967, lng: 78.04203, q: "Mehtab Bagh"}
+
+route_table:
+  - ["Day 1", "Train home, or Zostel Agra", "Taj Mahal, Agra Fort, a Metro ride"]
+  - ["Day 2", "Train home", "Itimad-ud-Daulah, Akbar's Tomb, Fatehpur Sikri, Mehtab Bagh at sunset"]
+
+pick_days:
+  title: "Not on a Friday"
+  text: "The Taj Mahal is closed on Fridays. The Fort and the other monuments stay open, and most cost a little less. If you can only come over a Friday, do Day 2 on Friday and the Taj on Saturday. If you have only one day, do Day 1 as written; it works, but I would stay two days next time."
+
+before:
+  - ["Train from Delhi and back", "I paid ₹372 for two in sleeper going, and ₹1,644 for two in the Vande Bharat coming back", "IRCTC, as early as you can"]
+  - ["Taj Mahal ticket", "₹50, and ₹200 more to go inside the main mausoleum. Buy both together", "On tajmahal.gov.in, before you go"]
+  - ["Zostel Agra, 1 night", "For the 2-day plan. I have not stayed here", "Check the rate in the app"]
+  - ["Cab for Day 2", "About 100 km in all, so agree one price for the whole day", "The evening before"]
+  - ["The Vande Bharat's day off", "Sites say train 22469 does not run on Mondays", "Check on IRCTC"]
+  - ["Offline map", "Download Agra and Fatehpur Sikri in Google Maps", "Before you leave"]
+carry:
+  - "Government photo ID, for the train and the hostel"
+  - "A small bag only; big bags stay at the baggage counter"
+  - "Cash for autos, the footwear bag and food"
+  - "Water, a cap and comfortable shoes"
+stay:
+  text: "Plot No. 11, Amar Lok Colony, Fatehabad Road, near Jalma Hospital. About 1.5 km from the Taj Mahal. Listings say breakfast is included. I did not stay here on my one-day trip, so check the price and reviews first."
+weather_title: "Typical weather in Agra"
+weather:       # month, high, low, share of days with 1 mm of rain or more. Open-Meteo, 2016 to 2025
+  - [Jan, 20, 8, 12]
+  - [Feb, 25, 12, 6]
+  - [Mar, 31, 17, 9]
+  - [Apr, 38, 23, 5]
+  - [May, 39, 26, 13]
+  - [Jun, 39, 28, 27]
+  - [Jul, 34, 27, 70]
+  - [Aug, 32, 26, 73]
+  - [Sep, 32, 25, 46]
+  - [Oct, 32, 20, 7]
+  - [Nov, 27, 15, 3]
+  - [Dec, 22, 10, 4]
+weather_note: "October to March is the easiest time. On December and January mornings fog can hide the Taj and delay trains. Averages of 2016 to 2025 from Open-Meteo."
+
+days:
+  - title: "Taj Mahal and Agra Fort in one day"
+    tag: "The day I did"
+    map: [station, taj, fort, metro]
+    route: [station, taj, fort, metro, station]
+    photos: [[taj-gate.jpg, "The Great Gate"], [taj-minarets.jpg, "The dome and minarets"], [diwan-e-aam.jpg, "Diwan-e-Aam, Agra Fort"], [fort-view.jpg, "The Taj, seen from the Fort"]]
+    map_note: "The station to the Taj is about 7 km. The Fort and the Metro stop are next to each other. After that you go back to the station (1)."
+    facts: [["Not on", "Friday: Taj Mahal closed"], ["Tickets", "₹310 per person, all I paid"], ["Taj gates", "Enter by west or east, not south"], ["Last train", "21:00 Vande Bharat, 23:10 in Delhi"]]
+    carry: ["Train tickets and ID", "The Taj ticket on your phone", "Cash for autos and food", "Water and a cap"]
+    blanks: ["Train there", "Train back", "Coach and seat"]
+    rows:
+      - ["07:00", "2 h 10", "Train from Hazrat Nizamuddin, Delhi", "I took the Kongu Express in sleeper class. 188 km. An earlier train gives you more time at the Taj", []]
+      - ["09:10", "45 min", "Agra Cantt and breakfast", "Aloo paratha and tea near the station. A paratha was ₹70", [station]]
+      - ["10:15", "3 h", "Taj Mahal", "₹50, plus ₹200 for the main mausoleum and ₹10 for a footwear bag. They kept our bags and charged nothing", [taj]]
+      - ["13:45", "1 h 45", "Agra Fort", "₹50. See Diwan-e-Aam, and the Taj far away across the river bend", [fort]]
+      - ["15:30", "1 h", "Lunch", "We had chole bhature and noodles after the Fort. Names to try are on the food page", []]
+      - ["16:45", "45 min", "A ride on the Agra Metro", "₹10 when I rode it from the first stop to the last. Fares of up to ₹25 are listed now", [metro]]
+      - ["17:45", "2 h", "Sadar Bazaar, petha and a cafe", "A suggestion for the evening, on the way to the station. Names are on the shops page", []]
+      - ["20:15", "45 min", "Back at Agra Cantt", "The Vande Bharat (22469) left at 21:00 and reached Delhi at 23:10", [station]]
+  - title: "The tombs, Fatehpur Sikri and the Taj at sunset"
+    tag: "A plan, not done yet"
+    map: [zostel, itimad, akbar, sikri, mehtab]
+    route: [zostel, itimad, akbar, sikri, mehtab]
+    photos: [[itimad.jpg, "Itimad-ud-Daulah"], [akbar-tomb.jpg, "The gate of Akbar's Tomb"], [fatehpur-sikri.jpg, "Buland Darwaza, Fatehpur Sikri"], [mehtab-bagh.jpg, "The Taj from the river, Mehtab Bagh side"]]
+    map_note: "The two tombs come first, then Fatehpur Sikri, and back across the river for sunset. About 100 km in all, so take one cab for the day."
+    facts: [["Friday", "All four are open"], ["Tickets", "About ₹135 per person"], ["Distance", "About 100 km by cab"], ["Sunset", "Be at Mehtab Bagh an hour before"]]
+    carry: ["Your bags, if you leave tonight", "Cash for tickets and the shuttle", "Clothes that cover shoulders and knees, for the mosque", "Water and a cap"]
+    blanks: ["Cab price", "Driver's phone", "Train home"]
+    rows:
+      - ["08:00", "1 h", "Itimad-ud-Daulah", "The small marble tomb people call the baby Taj. ₹30. Listed as open from sunrise to sunset", [itimad]]
+      - ["09:30", "1 h 15", "Akbar's Tomb, Sikandra", "A big red gate and a quiet garden. ₹30", [akbar]]
+      - ["10:45", "1 h", "Drive to Fatehpur Sikri", "About 35 km from Sikandra", []]
+      - ["11:45", "2 h 30", "Fatehpur Sikri", "Akbar's old city: the palaces, the mosque and the very tall Buland Darwaza. ₹50 for the palaces. The shuttle from the parking is about ₹10", [sikri]]
+      - ["14:15", "45 min", "Lunch", "Eat here, or carry something and eat back in Agra", []]
+      - ["15:00", "1 h 15", "Drive back to Agra", "About 45 km to the river side", []]
+      - ["16:15", "1 h 30", "Mehtab Bagh at sunset", "The garden across the river, facing the back of the Taj. ₹25. In winter the sun sets about 5:30 PM", [mehtab]]
+      - ["18:30", "1 h 30", "Dinner, then the train or Zostel", "Pick a place from the food page", [zostel]]
+
+food_title: "Where to eat"
+food_note: "We ate aloo paratha and tea near the station, and chole bhature with noodles for lunch; I did not note the names. Old England Cafe is in my photos. The others are popular places from food guides that I have not tried yet."
+dishes: [[cafe.jpg, "Old England Cafe"], [taj-courtyard.jpg, "The red courtyard at the Taj"], [fort-wall.jpg, "Agra Fort"]]
+food:      # name, area, what to order, Google Maps search
+  - ["Old England Cafe", "Agra. Check that it is open", "Coffee and a snack", "Old England Cafe"]
+  - ["Deviram Sweets", "Several branches", "Bedai with aloo, and jalebi. Breakfast", "Deviram Sweets and Restaurant"]
+  - ["Beniram Chole Bhature Wale", "Ask for directions", "Chole bhature", "Beniram Chole Bhature Wale"]
+  - ["Agra Chat Bhandar", "Ask for directions", "Aloo tikki, papdi chaat, golgappa", "Agra Chat Bhandar"]
+  - ["Mama Franky House", "Sadar Bazaar", "Rolls. Evening", "Mama Franky House Sadar Bazaar"]
+  - ["Pinch of Spice", "Fatehabad Road and Wazirpura Road", "North Indian, mutton seekh kebab", "Pinch of Spice Fatehabad Road"]
+  - ["Joney's Place", "Taj Ganj, near the Taj", "Banana lassi and simple meals", "Joney's Place Taj Ganj"]
+shops_title: "Shops and what to buy"
+shops:
+  - ["Panchhi Petha", "Sadar Bazaar, and branches", "Petha, the city's sweet: plain, angoori, kesar", "Panchhi Petha Sadar Bazaar"]
+  - ["Gopal Das Pethe Wale", "Two shops in the city", "Petha. A shop local people suggest", "Gopal Das Pethe Wale"]
+  - ["Sadar Bazaar", "Agra Cantonment, near the station", "Leather shoes, bags, and evening snacks", "Sadar Bazaar Agra Cantt"]
+  - ["Kinari Bazaar", "Behind Jama Masjid", "The old wholesale market: brass work, boxes and trays", "Kinari Bazaar"]
+  - ["Subhash Bazaar", "Near Jama Masjid", "An old city market for handicrafts and gifts", "Subhash Bazaar"]
+  - ["J.K. Cottage Industries", "Ask before you go", "Marble inlay. Ask if it is marble or soapstone, and take a bill", "J.K. Cottage Industries"]
+
+extras_title: "More places to see"
+extras_note: "Not in the 2-day plan, and I have not been yet. Add one if you have more time. The ₹25 prices are on the Taj Mahal's official ticket page; the rest were found online in December 2026."
+extras:    # photo, name, where, why go, hours and price, when it fits, Google Maps search
+  - [extra-chini-ka-rauza.jpg, "Chini ka Rauza", "East bank, just north of Itimad-ud-Daulah", "A quiet tomb that was once covered in coloured Persian tiles. Some are still there.", "Sunrise to sunset on most sites. I found no ticket price, so ask at the gate", "Day 2, right after Itimad-ud-Daulah", "Chini Ka Rauza"]
+  - [extra-ram-bagh.jpg, "Ram Bagh", "East bank, further up the river", "One of the oldest Mughal gardens in India, from the time of Babur, with small pavilions by the river.", "Sunrise to sunset on most sites. ₹25", "Day 2, after Chini ka Rauza", "Ram Bagh Aram Bagh"]
+  - [extra-mariam-tomb.jpg, "Mariam's Tomb", "Sikandra, near Akbar's Tomb", "The red sandstone tomb of Akbar's wife, in a garden with few visitors.", "Sunrise to sunset on most sites. ₹25", "Day 2, right after Akbar's Tomb", "Mariam's Tomb Sikandra"]
+  - [extra-jama-masjid.jpg, "Jama Masjid, Agra", "Opposite the Fort railway station", "The big old mosque built in the time of Shah Jahan, with the bazaars all around it.", "No ticket. Not at prayer times. Take your shoes off and dress modestly", "Day 1, after the Fort, with Kinari Bazaar", "Jama Masjid Agra Fort railway station"]
+
+prices:    # place, hours, closed, price per person
+  - ["Taj Mahal", "30 min before sunrise to 30 min before sunset", "Friday", "₹50 paid"]
+  - ["Main mausoleum of the Taj", "With the Taj ticket", "Friday", "₹200 more, paid"]
+  - ["Agra Fort", "Sunrise to sunset", "Open daily", "₹50 paid, ₹40 on Friday"]
+  - ["Fort light and sound show", "Evening, about 7:30 PM in Hindi", "Check first", "Ask at the gate"]
+  - ["Agra Metro", "From about 6 AM", "Open daily", "₹10 paid, up to ₹25 listed"]
+  - ["Itimad-ud-Daulah", "Sunrise to sunset", "Open daily", "₹30, ₹25 on Friday"]
+  - ["Akbar's Tomb, Sikandra", "Sunrise to sunset", "Open daily", "₹30, ₹25 on Friday"]
+  - ["Fatehpur Sikri palaces", "Sunrise to sunset", "Open daily", "₹50, ₹40 on Friday"]
+  - ["Mehtab Bagh", "Sunrise to sunset", "Open daily", "₹25"]
+prices_note: "Prices are for Indian visitors. The ones marked paid are from my own trip. The monument prices are on the official page, tajmahal.gov.in, seen in December 2026. Children under 15 do not pay at the Fort."
+
+backup:
+  - ["You land on a Friday", "Do Day 2 first. The Fort is open too, and costs ₹40"]
+  - ["Fog in the morning", "Start with the Fort, and go to the Taj after 11 AM"]
+  - ["No seat on the Vande Bharat", "Look at other trains from Agra Cantt, or buses to Delhi on the Yamuna Expressway"]
+  - ["Fatehpur Sikri is too far", "Do the two tombs and Mehtab Bagh only. That is a relaxed half day"]
+  - ["Only one day", "Do Day 1 as written. That is what I did"]
+contacts:
+  - ["Emergency, all services", "112"]
+  - ["Ambulance", "108"]
+  - ["Railway enquiry", "139"]
+  - ["Zostel Agra", ""]
+  - ["Cab driver", ""]

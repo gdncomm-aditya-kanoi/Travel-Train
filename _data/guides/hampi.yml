@@ -1,0 +1,211 @@
+# Content of the printable guide, assets/maps/hampi-travel-guide.pdf. Build it with: python3 tools/build_trip_guide.py hampi
+# Positions are from OpenStreetMap (Kadirampura is approximate). Prices and timings were checked in December 2026.
+title: Hampi and Badami
+kicker: "3 days · 2 nights · Karnataka"
+cover_word: HAMPI
+cover_local: ಹಂಪಿ
+cover_photo: u-cycle.jpg
+cover_crop: [60, 200, 1020, 1290]     # left, top, right, bottom in the photo
+cover_strip: "RUINS · CYCLE RIDES · BADAMI · PATTADAKAL"
+colors: {main: "#9A3412", accent: "#F6C48E", dark: "#17383B"}
+city: "Hampi, Karnataka"
+intro: "This is the trip I did in July 2024: two days on a cycle in Hampi, then one long day to Badami and Pattadakal. The places and the order are mine. Clock times are suggestions."
+
+inside:
+  - "3-day plan with timings"
+  - "A map for every day"
+  - "Codes that open each place in Google Maps"
+  - "Hampi to Badami by bus or train"
+  - "Where to eat, by name"
+  - "Lambani, banana fibre and Ilkal shops"
+  - "5 extra places, with photos"
+  - "Prices, closing days and packing lists"
+
+places:
+  station:    {name: "Hosapete Junction", short: Station, type: Train, area: "Hospet, 13 km from Hampi", lat: 15.28654, lng: 76.38658, q: "=Hosapete Junction railway station, Hosapete, Karnataka"}
+  hospet:     {name: "Hospet bus stand", short: Hospet, type: Bus, area: "Hospet, near the JSW terminal", lat: 15.27519, lng: 76.38926, q: "=Hosapete Bus Stand, Hosapete, Karnataka"}
+  kadi:       {name: "Kadirampura", short: Stay, type: Stay, area: "Village on the Hospet road", lat: 15.3122, lng: 76.4504, q: "=Veeru Homestay, Kadirampura, Hampi, Karnataka"}
+  happy:      {name: "Happy Hampi Cafe", short: Cafe, type: Food, area: "Kadirampura", lat: 15.31495, lng: 76.45128, q: "Happy Hampi Cafe"}
+  virupaksha: {name: "Virupaksha Temple", short: Virupaksha, type: Temple, area: "Hampi Bazaar", lat: 15.33517, lng: 76.45868, q: "Virupaksha Temple"}
+  gopi:       {name: "Gopi Roof Restaurant", short: Gopi, type: Food, area: "Lanes behind Hampi Bazaar", lat: 15.33616, lng: 76.46024, q: "Gopi Roof Restaurant"}
+  ganesha:    {name: "Sasivekalu Ganesha", short: Ganesha, type: Temple, area: "Hemakuta Hill, south side", lat: 15.3314, lng: 76.45997, q: "Sasivekalu Ganesha"}
+  krishna:    {name: "Krishna Temple", short: Krishna, type: Temple, area: "On the main road south", lat: 15.33021, lng: 76.46044, q: "Sri Krishna Temple"}
+  narasimha:  {name: "Ugra Narasimha and the Shivling", short: Narasimha, type: Temple, area: "Just below Krishna Temple", lat: 15.32902, lng: 76.45907, q: "Lakshmi Narasimha Temple"}
+  vittala:    {name: "Vittala Temple", short: Vittala, type: Temple, area: "Stone chariot, by the river", lat: 15.3410, lng: 76.4770, q: "Vijaya Vittala Temple"}   # pin on the bazaar side of the temple (OpenStreetMap: 15.34227, 76.47547), so the road line comes from Kamalapura and not from across the river
+  hazara:     {name: "Hazara Rama Temple", short: Hazara, type: Temple, area: "Royal enclosure", lat: 15.31781, lng: 76.46887, q: "Hazara Rama Temple"}
+  victory:    {name: "Mahanavami Dibba", short: Platform, type: Sight, area: "Royal enclosure, the victory platform", lat: 15.31596, lng: 76.47084, q: "Mahanavami Dibba"}
+  lotus:      {name: "Lotus Mahal", short: Lotus, type: Sight, area: "Zenana enclosure", lat: 15.32028, lng: 76.47139, q: "Lotus Mahal"}
+  elephant:   {name: "Elephant Stable", short: Stable, type: Sight, area: "Zenana enclosure", lat: 15.32111, lng: 76.47278, q: "Elephant Stables"}
+  queens:     {name: "Queen's Bath", short: Bath, type: Sight, area: "On the Kamalapura road", lat: 15.3134, lng: 76.4728, q: "Queen's Bath"}
+  matanga:    {name: "Matanga Hill", short: Matanga, type: Viewpoint, area: "End of Hampi Bazaar", lat: 15.33157, lng: 76.46838, q: "Matanga Hill"}
+  ilkal:      {name: "Ilkal bus stand", short: Ilkal, type: Bus, area: "Change buses here", lat: 15.96595, lng: 76.11268, q: "=Ilkal Bus Stand, Ilkal, Karnataka"}
+  badbus:     {name: "Badami bus stand", short: Bus, type: Bus, area: "Station Road, Badami", lat: 15.92342, lng: 75.67847, q: "=Badami Bus Station, Badami, Karnataka"}
+  caves:      {name: "Badami Caves", short: Caves, type: Sight, area: "South side of the lake", lat: 15.91837, lng: 75.68438, q: "=Badami Cave Temples, Badami, Karnataka"}
+  bhuta:      {name: "Bhoothnath Temple", short: Bhoothnath, type: Temple, area: "East end of Agastya Lake", lat: 15.92083, lng: 75.68774, q: "=Bhutanatha Temple, Badami, Karnataka"}
+  fort:       {name: "Badami Fort and Upper Shivalaya", short: Fort, type: Sight, area: "North side, above the museum", lat: 15.9224, lng: 75.68401, q: "=Upper Shivalaya, Badami, Karnataka"}
+  patta:      {name: "Pattadakal monuments", short: Pattadakal, type: Temple, area: "About 22 km from Badami", lat: 15.94927, lng: 75.81625, q: "=Group of Monuments at Pattadakal, Karnataka"}
+  bdm:        {name: "Badami railway station", short: Station, type: Train, area: "About 5 km north of the town", lat: 15.95927, lng: 75.67682, q: "=Badami Railway Station, Karnataka"}
+
+overview_far: [kadi, happy, gopi, ganesha, krishna, narasimha, vittala, hazara, victory, lotus, elephant, queens, matanga, bhuta, fort]
+
+route_table:
+  - ["Day 1", "Kadirampura", "Virupaksha, Ganesha statues, Krishna Temple, Ugra Narasimha, Vittala"]
+  - ["Day 2", "Kadirampura", "Hazara Rama, Lotus Mahal, Elephant Stable, Queen's Bath, Matanga Hill"]
+  - ["Day 3", "Train home", "Bus to Badami by Ilkal: caves, lake and fort, then Pattadakal"]
+
+pick_days:
+  title: "Think about Day 3 first"
+  text: "Badami is about 4.5 hours of bus from Hampi, plus waiting. I did it in one day and it was a rush. If you can, sleep one night in Badami. The museums in Kamalapura and Badami are listed as shut on Fridays. October to February is easier than the hot months."
+
+before:
+  - ["Train to Hospet", "I took 16592 Hampi Express, sleeper, about ₹254 with fees. Leaves KSR Bengaluru about 9:50 PM, in by about 7 AM", "IRCTC. I booked about six weeks ahead"]
+  - ["Train home from Badami", "I paid ₹357 to Bengaluru. 16536 Gol Gumbaz is listed at about 8:17 PM", "IRCTC. Check the time again"]
+  - ["Stay in Kadirampura, 2 nights", "I paid ₹1,756 for a room for two, both nights", "Goibibo gave me a discount"]
+  - ["Cycle", "₹100 plain, ₹200 basket, ₹300 geared, for a day", "At the shop in the morning. Return it at night"]
+  - ["Vittala Temple ticket", "₹35 on my trip, ₹40 reported now", "At the gate. Keep it for the Lotus Mahal the same day"]
+  - ["Offline maps", "Download Hampi, Ilkal and Badami in Google Maps", "Before you leave"]
+carry:
+  - "Government photo ID, for the train and the stay"
+  - "Cash. ATMs are few, and small shops may not take UPI"
+  - "A hat, water and sunscreen. The rock gets very hot"
+  - "A torch for Matanga Hill and the ride back"
+stay:
+  name: "Veeru Homestay, Kadirampura"
+  q: "=Veeru Homestay, Kadirampura, Hampi, Karnataka"
+  text: "I paid ₹1,756 for a room for two for two nights in July 2024 (₹439 each a night). Clean, with a balcony and a terrace. Check-in from 12 PM, check-out by 10:30 AM. The monuments are 2 to 2.5 km away and cafés are about 300 m away."
+weather_title: "Typical weather in Hampi"
+weather:       # month, high, low, share of days with 1 mm of rain or more. Open-Meteo, 2016 to 2025
+  - [Jan, 31, 19, 2]
+  - [Feb, 34, 20, 0]
+  - [Mar, 37, 23, 1]
+  - [Apr, 39, 26, 5]
+  - [May, 37, 26, 23]
+  - [Jun, 32, 24, 54]
+  - [Jul, 30, 23, 67]
+  - [Aug, 30, 23, 62]
+  - [Sep, 30, 23, 62]
+  - [Oct, 31, 22, 44]
+  - [Nov, 31, 20, 20]
+  - [Dec, 30, 19, 8]
+weather_note: "November to February is the easiest time: dry, warm days and cooler nights. March to May is very hot for cycling. Averages of 2016 to 2025 from Open-Meteo."
+
+days:
+  - title: "Temples and the stone chariot"
+    tag: "The day I did"
+    map: [station, kadi, virupaksha, gopi, ganesha, krishna, narasimha, vittala]
+    far: [station]
+    route: [kadi, virupaksha, gopi, ganesha, krishna, narasimha, vittala, kadi]
+    mode: bicycling
+    photos: [[u-virupaksha-tank.jpg, "Virupaksha Temple"], [u-ganesha-shrine.jpg, "Sasivekalu Ganesha"], [u-kadalekalu.jpg, "The giant Ganesha"], [guide-vittala.jpg, "Vittala Temple"]]
+    map_note: "The line to Vittala Temple (8) is the river path, which is partly for walking. By cycle, take the main road through Kamalapura, about 8 km. The station (1) is in Hospet, about 10 km from Kadirampura, off this map."
+    facts: [["Get around", "Cycle, ₹100 a day"], ["Ticket", "Vittala only. ₹35 on my trip"], ["Sunset", "6 PM in winter, 7 in July"], ["Dress", "Cover shoulders and knees"]]
+    carry: ["Train ticket and ID", "Water and a hat", "Cash in small notes", "A torch for the ride back"]
+    blanks: ["Train coach and seat", "Cycle number", "Cycle shop phone"]
+    rows:
+      - ["07:00", "45 min", "Hospet Junction", "Do not take the ₹600 to ₹1,000 autos outside. Walk to the JSW bus terminal, over 1 km on the map", [station]]
+      - ["07:45", "1 h 30", "Bus to Kadirampura, hire a cycle", "₹15. Leave the bags, as rooms open at 12 PM. Hire a cycle and ask the shop to explain the map: ours did, and it saved us hours", [kadi]]
+      - ["09:15", "1 h 45", "Breakfast and Virupaksha Temple", "Dosa in the bazaar, then the temple and its tank. Open about sunrise to sunset", [virupaksha]]
+      - ["11:15", "45 min", "The two Ganesha statues", "Sasivekalu is in the open. Kadalekalu, the giant one, is inside a shrine up the slope", [ganesha]]
+      - ["12:00", "1 h", "Krishna Temple, Ugra Narasimha", "Narasimha (7) is just below: a big carved statue, with the Shivling in the next shrine", [krishna]]
+      - ["13:15", "1 h 30", "Lunch on a roof", "Gopi Roof is an easy pick. Veg or egg only near the bazaar", [gopi]]
+      - ["15:00", "3 h", "Ride to Vittala Temple", "About an hour on the cycle. The stone chariot from the ₹50 note. Closes about 6 PM and the light is best late", [vittala]]
+      - ["18:00", "1 h", "Ride back and dinner", "Shanti Cafe in Kadirampura is cheap", [kadi]]
+  - title: "Royal enclosure and Matanga Hill"
+    tag: "The day I did"
+    map: [kadi, happy, hazara, victory, lotus, elephant, queens, matanga]
+    route: [kadi, happy, hazara, victory, lotus, elephant, queens, matanga, kadi]
+    mode: bicycling
+    photos: [[04-lotus-mahal.jpg, "Lotus Mahal"], [05-elephant-stables.jpg, "Elephant Stable"], [card.jpg, "View from Matanga Hill"], [06-coracles.jpg, "Coracles on the river"]]
+    map_note: "The royal sites are close together, so most of the day is on foot. Matanga Hill is back near Hampi Bazaar."
+    facts: [["Get around", "Cycle, then on foot"], ["Ticket", "₹40 reported at Lotus Mahal"], ["Best light", "Before 9 AM, and after 4 PM"], ["Climb", "Matanga Hill, steep"]]
+    carry: ["Water and a hat", "Shoes with grip for the hill", "A torch for the way down", "Cash for the coracle"]
+    blanks: ["Cycle number", "Bus time for Day 3"]
+    rows:
+      - ["07:30", "45 min", "Breakfast", "Happy Hampi Cafe, 300 m or so from the homestays", [happy]]
+      - ["08:30", "45 min", "Hazara Rama Temple", "The Ramayana carved in bands along the walls", [hazara]]
+      - ["09:30", "1 h", "Mahanavami Dibba", "The victory platform, with the stepped tank next to it. No shade, so do it early", [victory]]
+      - ["10:45", "1 h 30", "Lotus Mahal and Elephant Stable", "Two minutes apart. 6 AM to 6 PM. The Vittala ticket is reported to be good here on the same day", [lotus]]
+      - ["12:30", "1 h 30", "Lunch and a rest", "Mango Tree in Kamalapura is the popular one. I have not eaten there", []]
+      - ["14:15", "45 min", "Queen's Bath", "Plain outside, a big sunken pool inside. Then tea, or a coracle: agree the price first", [queens]]
+      - ["16:30", "2 h 30", "Matanga Hill", "The widest view in Hampi. Go up by 5 PM and come down before it is fully dark", [matanga]]
+      - ["19:15", "45 min", "Return the cycle, dinner", "Pack tonight. Tomorrow starts early", [kadi]]
+  - title: "Badami and Pattadakal"
+    tag: "The day I did"
+    map: [badbus, caves, bhuta, fort, patta, bdm, kadi, hospet, ilkal]
+    far: [patta, bdm, kadi, hospet, ilkal]
+    route: [kadi, hospet, ilkal, badbus, caves, bhuta, fort, patta, bdm]
+    lines: false
+    photos: [[u-badami-lake.jpg, "Agastya Lake, Badami"], [u-badami-vishnu.jpg, "Vishnu on Sesha, Badami caves"], [guide-pattadakal.jpg, "Pattadakal"]]
+    map_note: "This map is the old part of Badami, around the lake. Pattadakal (5) is about 21 km east and the station (6) is about 5 km north. The big code has the whole way from Kadirampura."
+    facts: [["Buses", "₹15 + ₹140 + ₹81"], ["On the road", "About 4.5 h to Badami, plus waiting"], ["Friday", "Badami museum shut"], ["Take", "Only Superfast buses from Ilkal"]]
+    carry: ["All your bags", "Food and water for the bus", "Cash for buses and an auto", "Train ticket and ID"]
+    blanks: ["Auto price, Pattadakal", "Train number", "Coach and seat"]
+    rows:
+      - ["06:00", "45 min", "Eat, then bus to Hospet", "₹15 from Kadirampura. There is almost nothing to eat on the way, so carry something", [kadi]]
+      - ["07:00", "2 h 30", "Bus from Hospet to Ilkal", "₹140", [hospet]]
+      - ["09:45", "2 h", "Change at Ilkal", "₹81 to Badami. Superfast only, as mine stopped in every village. Watch your bags", [ilkal]]
+      - ["12:00", "1 h 30", "Badami Caves", "Four caves cut in red rock, up a set of steps. About 9 AM to 5:30 PM. Mind the monkeys", [badbus, caves]]
+      - ["13:30", "1 h", "Bhoothnath Temple and the lake", "A walk around the water. In the rains there are falls behind the temple", [bhuta]]
+      - ["14:30", "45 min", "The fort", "Steps through a narrow gorge, by the museum", [fort]]
+      - ["15:30", "2 h 15", "Pattadakal", "About 45 min each way by auto or bus. Listed 9 AM to 5:30 PM, so be in by 4:30", [patta]]
+      - ["18:30", "1 h 30", "Dinner in Badami", "I liked Hotel Paradise. It is on the way to the station", []]
+      - ["20:00", "", "Badami station", "Train to Bengaluru. Check the time again before you go", [bdm]]
+
+food_title: "Where to eat"
+food_note: "The first six are the ones I liked and would go back to. The last two are popular places from food guides that I have not tried. Near Hampi Bazaar expect veg or egg only."
+dishes: [[guide-thali.jpg, "Jolada rotti meal"], [06-coracles.jpg, "The river at Hampi"]]
+food:
+  - ["Happy Hampi Cafe", "Kadirampura", "Breakfast", "Happy Hampi Cafe"]
+  - ["Gopi Roof Restaurant", "Hampi, behind the bazaar", "Lunch on the roof", "Gopi Roof Restaurant"]
+  - ["Chillout Bamboo", "Hampi", "Lunch. A bit pricey, lovely setting", "Chillout Bamboo"]
+  - ["Old Chill Out Ganesh", "Hampi", "Indian food", "Old Chill Out Ganesh"]
+  - ["Shanti Cafe", "Kadirampura", "Cheap, all meals", "Shanti Cafe Kadirampura"]
+  - ["Hotel Paradise", "Station Road, Badami", "Cheap, all meals", "=Hotel Paradise, Badami, Karnataka"]
+  - ["Mango Tree", "Kamalapura", "Thali and South Indian. Not tried yet", "Mango Tree Restaurant Kamalapura"]
+  - ["Banashree", "Opposite Badami bus stand", "Jolada rotti with brinjal. Not tried yet", "=Banashree Restaurant, Badami, Karnataka"]
+shops_title: "Shops and what to buy"
+shop_photos: [[guide-bazaar.jpg, "Hampi Bazaar from the steps"], [guide-bazaar-pillars.jpg, "The old bazaar pillars"]]
+shops:
+  - ["Hampi Bazaar stalls", "In front of Virupaksha", "Stone carvings, Lambani bags, books on Hampi", "Hampi Bazaar"]
+  - ["The Kishkinda Trust shop", "Anegundi, across the river", "Banana fibre baskets and mats, handwoven cloth", "=The Kishkinda Trust, Anegundi, Karnataka"]
+  - ["Sandur Kushala Kala Kendra", "Sandur, about an hour away", "Lambani embroidery from the women who make it", "=Sandur Kushala Kala Kendra, Sandur, Karnataka"]
+  - ["P K Guled", "Kulkarni Pet, Ilkal", "Ilkal sarees, an old family of makers", "=P K Guled Ilkal Saree, Ilkal, Karnataka"]
+  - ["N S Sarode", "Near Basaveshwar Circle, Ilkal", "Ilkal sarees", "=N S Sarode Ilkal Saree, Ilkal, Karnataka"]
+
+extras_title: "More places to see"
+extras_note: "Not in the 3-day plan, and I have not been yet. Add one if you have more time. Prices were found online in December 2026 and differ between sites."
+extras:
+  - [extra-anjanadri.jpg, "Anjanadri Hill, Anegundi", "Across the river from Hampi", "Said to be the birthplace of Hanuman. About 570 steps up to a hilltop temple, with a view over the river and the rocks.", "About 6 AM to 6 PM, no ticket listed", "Sunrise or sunset on an extra day in Hampi", "=Anjanadri Hill, Anegundi, Karnataka"]
+  - [extra-tb-dam.jpg, "Tungabhadra Dam", "Hospet, about 8 km from the station", "A huge reservoir with a garden, and a musical fountain in the evening.", "About 8 AM to 8 PM, fountain after about 7:15 PM. ₹20 reported", "The evening before a train from Hospet", "=Tungabhadra Dam Garden, Hosapete, Karnataka"]
+  - [extra-bear.jpg, "Daroji Sloth Bear Sanctuary", "About 20 km from Kamalapura", "Sloth bears come out on the rocks in the late afternoon. You watch from a tower.", "Go about 2 PM to 6 PM. ₹50, and a car may be charged extra", "An afternoon, by auto or cab", "=Daroji Sloth Bear Sanctuary, Karnataka"]
+  - [extra-aihole.jpg, "Aihole", "About 13 km past Pattadakal", "More than a hundred old temples in one village. The rounded Durga Temple is the famous one.", "About 9 AM to 5:30 PM. The museum is shut on Friday", "With Pattadakal, if you sleep in Badami", "=Durga Temple, Aihole, Karnataka"]
+  - [extra-mahakuta.jpg, "Mahakuta Temples", "About 13 km from Badami", "A quiet group of temples around a spring-fed tank, under big trees.", "6 AM to 8 PM, no ticket listed", "On the way to Pattadakal, by auto", "=Mahakuta Group of Temples, Badami, Karnataka"]
+
+prices:
+  - ["Virupaksha Temple", "Sunrise to sunset", "Open daily", "₹2 listed, camera ₹50"]
+  - ["Vittala Temple", "About 8:30 AM to 6 PM. Some say 6 AM", "Open daily", "₹35 paid, ₹40 reported now"]
+  - ["Lotus Mahal, Elephant Stable", "6 AM to 6 PM", "Open daily", "Same-day Vittala ticket"]
+  - ["Hazara Rama, Queen's Bath", "6 AM to 6 PM", "Open daily", "No ticket"]
+  - ["Matanga Hill", "Go in daylight", "Open daily", "No ticket"]
+  - ["Museum, Kamalapura", "10 AM to 5 PM", "Friday", "₹5 on an old list"]
+  - ["Badami Caves", "9 AM to 5:30 PM", "Open daily", "₹25 to ₹40 reported"]
+  - ["Badami Museum", "9 AM to 5 PM", "Friday", "₹5 on an old list"]
+  - ["Pattadakal", "9 AM to 5:30 PM", "Open daily", "₹35 to ₹40 reported"]
+  - ["Cycle", "Morning to night", "-", "₹100, ₹200 or ₹300"]
+  - ["Auto in Hampi, whole day", "-", "-", "About ₹1,500 for the auto"]
+prices_note: "₹35 for Vittala, the cycle and the auto prices are from my own trip in 2024. The rest come from official and travel sites in December 2026 and can change, so check at the gate."
+
+backup:
+  - ["No Superfast bus at Ilkal", "Wait for one if it is close. The ordinary bus took me 2 hours"]
+  - ["You do not want the buses", "Train 11140 from Hospet is on Badami station's board at 4:13 PM. Go on Day 3 and see Badami on Day 4"]
+  - ["No train back from Badami", "Go to Hubballi, about 105 km, which has more trains and buses to Bengaluru"]
+  - ["Rain", "Do the royal enclosure first. Leave Matanga Hill, as the rock gets slippery"]
+  - ["Too hot to cycle", "Hire an auto for the day, or ride from 6 AM and rest from 12 to 3"]
+  - ["Only two days", "Do Days 1 and 2, and leave Badami for another trip"]
+contacts:
+  - ["Emergency, all services", "112"]
+  - ["Ambulance", "108"]
+  - ["Railway enquiry", "139"]
+  - ["Homestay", ""]
+  - ["Cycle shop", ""]
+  - ["Auto driver, Badami", ""]
