@@ -1,0 +1,21 @@
+_layouts/trip.html
+  s_0ed0e360bbcd8f::t_9cfd96f5d3715f 185
+tools/guide_photos.py
+  s_0ed0e360bbcd8f::t_9cfd96f5d3715f 12,19-35,57-60,85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "b683f07b657a8475f6df42a123ae4f6b70bc7234",
+  "prompts": {},
+  "sessions": {
+    "s_0ed0e360bbcd8f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5b96e5b9-1d57-41c4-94d9-391a383f6440",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
