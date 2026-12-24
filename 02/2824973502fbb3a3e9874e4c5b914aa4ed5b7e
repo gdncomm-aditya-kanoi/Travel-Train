@@ -1,0 +1,28 @@
+_trips/gokarna-murudeshwar.md
+  s_0ed0e360bbcd8f::t_bfa198a2e9adff 183,199-208
+  s_0ed0e360bbcd8f::t_946479e1d27eaa 184-198
+  s_0ed0e360bbcd8f::t_018011640f981c 19-20,280-291
+_data/guide_info/gokarna-murudeshwar.json
+  s_0ed0e360bbcd8f::t_5292613e5b3c6f 1,4-14
+  s_0ed0e360bbcd8f::t_1f2075107b40d4 3
+  s_0ed0e360bbcd8f::t_06dc03f098ac17 2
+_data/guides/gokarna-murudeshwar.yml
+  s_0ed0e360bbcd8f::t_1f2075107b40d4 121-149
+  s_0ed0e360bbcd8f::t_eca0da6280e00e 1-120,150-192
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "022824973502fbb3a3e9874e4c5b914aa4ed5b7e",
+  "prompts": {},
+  "sessions": {
+    "s_0ed0e360bbcd8f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5b96e5b9-1d57-41c4-94d9-391a383f6440",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
