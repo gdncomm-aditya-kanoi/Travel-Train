@@ -1,0 +1,32 @@
+_data/guides/hampta-pass.yml
+  s_0ed0e360bbcd8f::t_b2273f7ae43571 22,173-174,176
+  s_0ed0e360bbcd8f::t_0e1d197bbad3c2 1-11,13-21,23-54,57-63,65-68,70-90,93-107,110-125,128-143,145-159,162-165,167-172,177-199
+  s_0ed0e360bbcd8f::t_cc5a695d5862a4 160
+  s_0ed0e360bbcd8f::t_3f578466126672 166
+  s_0ed0e360bbcd8f::t_7e515aaaeebdff 12,55-56,64,69,91-92,108-109,126-127,144,161,175
+_trips/hampta-pass.md
+  s_0ed0e360bbcd8f::t_50e588e1122605 17
+  s_0ed0e360bbcd8f::t_5c8923c20d52f2 215-235
+  s_0ed0e360bbcd8f::t_b8d06cd1b0fde9 20-21,413-423
+_data/guide_info/hampta-pass.json
+  s_0ed0e360bbcd8f::t_7e515aaaeebdff 2-3
+  s_0ed0e360bbcd8f::t_5c8923c20d52f2 1,4-14
+assets/images/hampta-pass/banner.svg
+  s_0ed0e360bbcd8f::t_970c85a5f06463 1-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "8dc328e57b549c62f473cc9281cb5896b93dc1bc",
+  "prompts": {},
+  "sessions": {
+    "s_0ed0e360bbcd8f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5b96e5b9-1d57-41c4-94d9-391a383f6440",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
