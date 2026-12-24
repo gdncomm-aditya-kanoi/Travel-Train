@@ -349,7 +349,7 @@ The total on this page is only what we split. These are the things I paid for my
 
 <div class="table-scroll"><table class="timetable"><thead><tr><th>What</th><th>I paid</th></tr></thead><tbody>
 <tr><td>Lunch at Chilli Out Café, Cherai</td><td>₹1,620</td></tr>
-<tr><td>Chai Curated</td><td>₹650</td></tr>
+<tr><td>Chai Curated, tea to take home</td><td>₹650</td></tr>
 <tr><td>Spices, the ones that felt like a scam</td><td>₹500</td></tr>
 <tr><td>Kerala chips</td><td>₹300</td></tr>
 <tr><td>Spain football jersey</td><td>₹200</td></tr>
