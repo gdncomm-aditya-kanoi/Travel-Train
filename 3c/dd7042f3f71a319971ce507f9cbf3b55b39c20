@@ -1,0 +1,34 @@
+_trips/delhi.md
+  s_0ed0e360bbcd8f::t_2796f35d5e7af5 67,109,115,120,130-131,153,157-159,440,622,638
+_data/guides/nashik.yml
+  s_0ed0e360bbcd8f::t_5220d2b584e34c 32
+  s_0ed0e360bbcd8f::t_a5277018f8aed9 95,152
+  s_0ed0e360bbcd8f::t_9f41ff9c111a76 157-161
+  s_0ed0e360bbcd8f::t_b44745388f5c7c 1-31,33-94,96-151,153-156,162-183
+assets/images/nashik/banner.svg
+  s_0ed0e360bbcd8f::t_970c85a5f06463 1-185
+_data/guide_info/nashik.json
+  s_0ed0e360bbcd8f::t_8d7f9d18fa0a5e 1-14
+_trips/nashik.md
+  s_0ed0e360bbcd8f::t_4a981b0150b639 17
+  s_0ed0e360bbcd8f::t_90e162db776743 35,101,111-112
+  s_0ed0e360bbcd8f::t_14adcf1c791ef8 164-189
+  s_0ed0e360bbcd8f::t_41de3c6e29115e 19-20,328-337
+  s_0ed0e360bbcd8f::t_30e91e341b46ff 338-339
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "3cdd7042f3f71a319971ce507f9cbf3b55b39c20",
+  "prompts": {},
+  "sessions": {
+    "s_0ed0e360bbcd8f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5b96e5b9-1d57-41c4-94d9-391a383f6440",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
