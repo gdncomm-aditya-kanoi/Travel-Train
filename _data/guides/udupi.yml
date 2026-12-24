@@ -1,0 +1,143 @@
+# Content of the printable guide, assets/maps/udupi-travel-guide.pdf. Build it with: python3 tools/build_trip_guide.py udupi
+# Positions are from OpenStreetMap; Hasta Shilpa from its Wanderlog listing. Prices and timings were checked in December 2026.
+title: Udupi
+kicker: "1 day · temple town and coast · Karnataka"
+cover_word: UDUPI
+cover_local: ಉಡುಪಿ
+cover_photo: chariot.jpg
+cover_crop: [45, 45, 1030, 1185]
+cover_strip: "KRISHNA MATHA · OLD STREETS · MALPE BEACH"
+colors: {main: "#7A2E0E", accent: "#C4E4DA", dark: "#0F3B36"}
+city: "Udupi, Karnataka"
+intro: "This is the afternoon and evening I did on 8 March 2025, after two surf sessions in Mulki. It works as a half day from Mulki or Mangalore, or as a full day if you add the island. Mulki and Mangalore have their own guides on this site. Clock times are suggestions."
+
+inside:
+  - "Half-day plan, with a full-day option"
+  - "A road map of the day"
+  - "Codes that open each place in Google Maps"
+  - "Temple hours and the dress code"
+  - "Where to eat, from dosas to fish"
+  - "Shops, by name"
+  - "5 extra places, with photos"
+  - "Island boat times and backup plans"
+
+places:
+  mulki:     {name: "Mulki bus stand", short: Mulki, type: Bus, area: "About 35 km south, where we stayed", lat: 13.09082, lng: 74.78742, q: "=Mulki Bus Stand, Mulki, Karnataka"}
+  matha:     {name: "Udupi Sri Krishna Matha", short: Krishna Matha, type: Temple, area: "Car Street, in the old town", lat: 13.34118, lng: 74.75204, q: "Sri Krishna Matha"}
+  mitra:     {name: "Mitra Samaj", short: Mitra Samaj, type: Food, area: "Car Street, by the Matha", lat: 13.34075, lng: 74.75242, q: "Mitra Samaj Car Street"}
+  fisher:    {name: "Fisherman's Bay", short: Lunch, type: Food, area: "Malpe Beach", lat: 13.36252, lng: 74.69829, q: "=Fisherman's Bay Beach Cafe, Malpe, Karnataka"}
+  seawalk:   {name: "Malpe Sea Walk", short: Sea walk, type: View, area: "By the harbour, south end of the beach", lat: 13.34789, lng: 74.69552, q: "=Malpe Sea Walk, Malpe, Karnataka"}
+  jetty:     {name: "St Mary's Island boat jetty", short: Jetty, type: Boat, area: "Next to the sea walk", lat: 13.34737, lng: 74.69811, q: "=St Mary's Island Boarding Point, Malpe, Karnataka"}
+  malpe:     {name: "Malpe Beach", short: Malpe, type: Beach, area: "About 6 km west of the temple", lat: 13.36197, lng: 74.69753, q: "=Malpe Beach, Malpe, Karnataka"}
+
+route_table:
+  - ["Day 1", "Back to Mulki", "Krishna Matha, the old streets, pani puri, Fisherman's Bay, sea walk, Malpe Beach at sunset"]
+
+pick_days:
+  title: "Dress for the temple before you leave"
+  text: "The Krishna Matha has asked for traditional clothes all day since January 2026. Men should carry a dhoti or formal trousers and expect to take the shirt off inside; women a saree or a full-length Indian dress. The boats to St Mary's Island stop from June to September."
+
+before:
+  - ["Clothes for the temple", "Shoulders and knees covered. No shorts", "Pack them on top"]
+  - ["How you get here", "Express buses run from Mangalore and Mulki, or ride up on a rented bike", "Ask for the last one back"]
+  - ["Island, if you want it", "₹300 to ₹400 return listed. The boat waits until it fills up", "At the Malpe jetty, in the morning"]
+  - ["Water", "I got tired and dehydrated here. Buy it before the old streets", "Before you arrive"]
+  - ["Offline map", "Download Udupi and Malpe in Google Maps", "Before you leave"]
+carry:
+  - "Clothes that cover up, and slippers that come off fast"
+  - "Two bottles of water, cap and sunscreen"
+  - "Cash for pani puri, flowers and parking"
+  - "Towel and spare clothes for the beach"
+  - "A bag to carry your shoes in the temple"
+  - "Light jacket if you ride back at night"
+stay:
+  title: "If you stay a night"
+  name: "Near the Krishna Matha"
+  q: "Hotels near Sri Krishna Matha"
+  text: "I did not sleep here. We went back to our surf stay in Mulki. If you stay, choose the old town for the temple in the early morning, or Malpe for the beach and the first boat to the island. Check the price and the reviews first."
+weather_title: "Typical weather in Udupi"
+weather:       # month, high, low, share of days with 1 mm of rain or more. Open-Meteo, 2016 to 2025
+  - [Jan, 31, 21, 6]
+  - [Feb, 32, 22, 2]
+  - [Mar, 33, 24, 13]
+  - [Apr, 33, 26, 33]
+  - [May, 32, 26, 64]
+  - [Jun, 28, 24, 98]
+  - [Jul, 27, 24, 100]
+  - [Aug, 27, 24, 96]
+  - [Sep, 28, 24, 88]
+  - [Oct, 29, 23, 72]
+  - [Nov, 31, 23, 33]
+  - [Dec, 31, 22, 17]
+weather_note: "December to March is dry. From June to September it rains almost every day, and the island boats stop. Averages of 2016 to 2025 from Open-Meteo."
+
+days:
+  - title: "Krishna Matha, the old streets and Malpe"
+    tag: "The day I did"
+    map: [matha, mitra, fisher, seawalk, jetty, malpe]
+    route: [matha, mitra, fisher, seawalk, malpe]
+    photos: [[card.jpg, "The golden gopuram"], [tulunadu.jpg, "Tulunadu architecture"], [chariot.jpg, "The temple chariot"], [malpe.jpg, "Malpe"]]
+    map_note: "Only about 12 km between the stops. Add about 35 km each way from Mulki, or 55 km from Mangalore. Mulki is not on this map."
+    facts: [["Temple break", "Likely about 1:30 to 3 PM"], ["Dress", "Traditional clothes, all day"], ["Sunset", "About 6:05 PM in December, 6:40 PM in March"], ["Tickets", "None. Sea walk and parking extra"]]
+    carry: ["Clothes for the temple", "Two bottles of water", "Cash in small notes", "Towel for the beach"]
+    blanks: ["Bus or bike", "Last bus back"]
+    rows:
+      - ["12:15", "1 h", "Leave Mulki", "We had surfed twice, so we got ready slowly. Drink water on the way", []]
+      - ["13:15", "45 min", "Sri Krishna Matha", "You see Krishna through a small window with nine holes. Come earlier if you can: the doors may shut after 1:30 PM", [matha]]
+      - ["14:00", "45 min", "The old streets", "Wooden Tulunadu houses, pottery, flower sellers and the big temple chariots", []]
+      - ["14:45", "15 min", "Pani puri", "From a cart near the temple. Or sit down for a dosa at Mitra Samaj, shut on Wednesdays", [mitra]]
+      - ["15:15", "1 h 15", "Late lunch at Fisherman's Bay", "By the sand at Malpe. This is where we ate", [fisher]]
+      - ["16:45", "45 min", "Malpe Sea Walk", "A path over the rocks into the sea. The boats to the island go from the jetty beside it", [seawalk, jetty]]
+      - ["17:45", "1 h 15", "Malpe Beach for the sunset", "Wide and busy, with stalls and water sports. Swim only near the lifeguards", [malpe]]
+      - ["19:15", "1 h", "Back to Mulki", "Or stay for gadbad ice cream at Diana first", []]
+
+food_title: "Where to eat"
+food_note: "The first two are what we had. The others are popular ones from food guides that I have not tried yet. This is the town the Udupi hotels of every Indian city are named after."
+dishes: [[own-pani-puri.jpg, "Pani puri near the temple"], [udupi-buns.jpg, "Buns in Udupi"]]
+food:
+  - ["Fisherman's Bay", "Malpe Beach", "Seafood and snacks by the sand", "=Fisherman's Bay Beach Cafe, Malpe, Karnataka"]
+  - ["Pani puri carts", "Lanes by the Krishna Matha", "Pani puri", "Sri Krishna Matha Car Street"]
+  - ["Mitra Samaj", "Car Street", "Masala dosa, goli baje, buns. Shut Wednesday", "Mitra Samaj Car Street"]
+  - ["Woodlands", "Tenkpet, near the Matha", "Vegetarian meals. Breaks 3:15 to 5:30 PM", "Woodlands Restaurant Tenkpet"]
+  - ["Diana", "Diana Circle", "Gadbad ice cream, masala dosa", "Hotel Diana"]
+  - ["Thimmappa Fish Hotel", "Udupi", "Fish fry with a meal. Lunch", "Thimmappa Fish Hotel"]
+  - ["Alwyn Bakery", "Near the bus stand", "Biscuits and rusk for the road", "Alwyn Bakery"]
+shops_title: "Shops and what to buy"
+shop_photos: [[flowers.jpg, "A flower vendor by the temple"], [tulunadu.jpg, "Car Street"]]
+shops:
+  - ["Car Street stalls", "Around the Krishna Matha", "Brass lamps, idols, pottery, flowers", "Car Street Sri Krishna Matha"]
+  - ["Kalsanka Girija Silk", "Badagupet", "Silk and Udupi cotton sarees", "Kalsanka Girija Silk Badagupet"]
+  - ["New Diana Stores", "Diana Circle", "Packed coastal snacks and pickles", "New Diana Stores Diana Circle"]
+  - ["Sri Venkateshwara Sweets", "Sanskrit College Road", "Sweets and chaat", "Sri Venkateshwara Sweets Sanskrit College Road"]
+  - ["Malpe fish market", "Malpe harbour", "Not to buy, but to see. Early morning", "=Malpe Fish Market, Malpe, Karnataka"]
+
+extras_title: "More places to see"
+extras_note: "On my shortlist, and I have not been yet. There is a beach every 2 to 3 km here, so pick one or two. Prices were found online in December 2026 and differ between sites."
+extras:
+  - [st-marys.jpg, "St Mary's Island", "A boat ride from Malpe jetty", "Black rock columns made by lava, white sand and clear water.", "Boats about 9 AM to 5 PM, none June to September. ₹300 to ₹400 return listed", "The morning, before the temple", "=St Mary's Island, Malpe, Karnataka"]
+  - [extra-hasta-shilpa.jpg, "Hasta Shilpa Heritage Village", "Manipal, about 6 km east", "Old houses from all over the coast, moved here and rebuilt.", "About 10 AM to 5 PM. Shut Monday or Tuesday, so call. ₹300 listed", "Late morning, before the temple", "Hasta Shilpa Heritage Village Manipal"]
+  - [extra-kaup.jpg, "Kaup Beach and lighthouse", "About 17 km south", "Big rocks and a striped lighthouse from 1901 that you can climb.", "Lighthouse in the late afternoon, sites disagree on hours. ₹10 to ₹20 listed", "Sunset, on the way back to Mulki", "Kaup Beach Lighthouse"]
+  - [extra-maravanthe.jpg, "Maravanthe Beach", "About 52 km north", "The highway runs with the sea on one side and a river on the other.", "Daylight. No ticket. Do not swim, the sea is rough", "If you ride on to Murudeshwar", "Maravanthe Beach"]
+  - [extra-karkala.jpg, "Gomateshwara, Karkala", "About 38 km south-east", "A 42 feet stone statue of Bahubali from 1432, on a hill of bare rock.", "About 7 AM to 6 PM. No ticket", "Half a day with a bike", "Gomateshwara Statue Karkala"]
+
+prices:
+  - ["Sri Krishna Matha", "About 5 AM to 9 PM, afternoon break likely", "Open daily", "No entry fee"]
+  - ["Malpe Beach", "All day", "Rough sea June to September", "No entry fee"]
+  - ["Malpe Sea Walk", "Daylight", "Can shut in bad weather", "Ask at the gate"]
+  - ["St Mary's Island boat", "About 9 AM to 5 PM", "June to September", "₹300 to ₹400 return listed"]
+  - ["Hasta Shilpa museum", "About 10 AM to 5 PM", "Monday or Tuesday, call first", "₹300 listed"]
+  - ["Kaup lighthouse", "Late afternoon, sites disagree", "Can shut in rain", "₹10 to ₹20 listed"]
+prices_note: "I did not note any prices here. All of these come from travel sites in December 2026, and the sites do not all agree, so check at the gate."
+
+backup:
+  - ["You want the island", "Come in the morning. Malpe jetty by 9 AM, 2 to 3 hours for the trip, lunch at the beach, and the temple after 3 PM"]
+  - ["The temple is shut", "See the chariots and the old streets first, and go in when the doors open again"]
+  - ["Rain", "The temple, a long lunch, and the Hasta Shilpa museum in Manipal"]
+  - ["Too tired after surfing", "Do only the temple and the sunset. That is a good day too"]
+  - ["You have one more day", "Go south: Kaup lighthouse, then Mulki to surf, then Mangalore. Both have their own guides"]
+contacts:
+  - ["Emergency, all services", "112"]
+  - ["Ambulance", "108"]
+  - ["Railway enquiry", "139"]
+  - ["Island boat office, Malpe", ""]
+  - ["Your stay", ""]

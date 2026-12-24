@@ -15,6 +15,7 @@ cover_alt: "The golden gopuram and temple chariots of the Udupi Krishna Temple"
 cover_strip: true             # show the cover whole at full width
 card: /assets/images/udupi/card-home.jpg
 banner: /assets/images/udupi/banner.svg
+guide_pdf: /assets/maps/udupi-travel-guide.pdf
 gallery: []
 
 series: mulki-trip
@@ -55,13 +56,13 @@ details:
 # "route" opens in Google Maps with every stop in order.
 days:
   - title: Krishna Matha, Malpe and the coast
-    route: "https://www.google.com/maps/dir/?api=1&origin=13.0800,74.7850&destination=13.0800,74.7850&waypoints=13.3411,74.7517%7C13.3750,74.7060&travelmode=driving"
+    route: "https://www.google.com/maps/dir/?api=1&origin=13.0908,74.7874&destination=13.0908,74.7874&waypoints=13.3411,74.7517%7C13.3620,74.6975&travelmode=driving"
     stops:
       - name: Mulki
         type: home
         note: "Start, after two surf sessions"
-        lat: 13.0800
-        lng: 74.7850
+        lat: 13.09082
+        lng: 74.78742
       - name: Udupi Shri Krishna Matha
         type: temple
         note: "The temple and its chariot"
@@ -75,21 +76,46 @@ days:
       - name: Malpe Beach and Sea Walk
         type: beach
         note: "Evening"
-        lat: 13.3750
-        lng: 74.7060
+        lat: 13.36197
+        lng: 74.69753
       - name: St Mary's Island
         type: beach
         note: "By ferry from Malpe. Check the last boat at the jetty"
-        lat: 13.3830
-        lng: 74.6900
+        lat: 13.3792
+        lng: 74.67325
       - name: Mulki
         type: home
         note: "Back for the night"
-        lat: 13.0800
-        lng: 74.7850
+        lat: 13.09082
+        lng: 74.78742
         return: true
 
 credits:
+  - title: "Mangalore buns in Udupi"
+    author: "Sohom Datta"
+    license: "CC0"
+    license_url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    source: "https://commons.wikimedia.org/wiki/File:Mangalore_buns_in_Udupi.jpg"
+  - title: "Hasta shilpa"
+    author: "Vismaya U"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Hasta_shilpa.jpg"
+  - title: "Maravanthe Beach (8321045399)"
+    author: "Ashwin Kumar from Bangalore, India"
+    license: "CC BY-SA 2.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+    source: "https://commons.wikimedia.org/wiki/File:Maravanthe_Beach_(8321045399).jpg"
+  - title: "Bahubali Statue 2"
+    author: "Tejeshmavinamar"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Bahubali_Statue_2.jpg"
+  - title: "Kaup Beach 2"
+    author: "Rakshitha b kulal"
+    license: "CC0"
+    license_url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    source: "https://commons.wikimedia.org/wiki/File:Kaup_Beach_2.jpg"
   - title: "Udupi Krishna Temple gopuram from the west"
     author: "Starstuffseyyon"
     license: "CC BY-SA 4.0"
@@ -128,6 +154,17 @@ The Udupi Shri Krishna Temple is the centre of the town. The lanes around it hav
 {% include shot.html file="krishna-matha.webp" class="full" caption="Sri Krishna Matha" %}
 {% include shot.html file="chariot.webp" class="full" caption="The temple chariot" %}
 {% include shot.html file="tulunadu.webp" class="full" caption="Tulunadu architecture" %}
+</div>
+
+### More places to see
+
+I have not been to these yet, but they are the popular ones to add if you have time. Prices and hours are what I found online in December 2026, so check before you go.
+
+<div class="shots wide">
+{% include shot.html file="extra-hasta-shilpa.webp" caption="Hasta Shilpa Heritage Village, Manipal" %}
+{% include shot.html file="extra-kaup.webp" caption="Kaup Beach and its lighthouse" %}
+{% include shot.html file="extra-maravanthe.webp" caption="Maravanthe, a road between a river and the sea" %}
+{% include shot.html file="extra-karkala.webp" caption="Gomateshwara statue, Karkala" %}
 </div>
 
 ### Food

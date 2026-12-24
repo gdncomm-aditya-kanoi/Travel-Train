@@ -203,7 +203,7 @@ In town I used autos (₹200 each time, split between us). I hired a bike for �
 
 ### Day 1: Thanjavur and the Kallanai dam
 
-Start with the **Brihadeeswarar Temple**, called the Big Temple. Raja Raja Chola built it in the 10th century, and UNESCO lists it as a World Heritage Site. The tower over the sanctum is 64.8 m tall. Inside there is a huge lingam, and a Nandi cut from a single rock outside, the second largest in India. Look at the inner wall of the first floor: 108 dance poses are carved there. Most temples have a big gateway and a small tower, but here the tower is the big thing and the gateway is small.
+Start with the **Brihadeeswarar Temple**, called the Big Temple. Raja Raja Chola built it, finishing in about 1010, and UNESCO lists it as a World Heritage Site. The tower over the sanctum is 64.8 m tall. Inside there is a huge lingam, and a Nandi cut from a single rock outside, the second largest in India. Look at the inner wall of the first floor: 108 dance poses are carved there. Most temples have a big gateway and a small tower, but here the tower is the big thing and the gateway is small.
 
 Walk next door to **Sivaganga Park**, a large tank with long walls that is known for its sweet water. Then go on to the **Thanjavur Maratha Palace**, built partly by the Nayaks and partly by the Marathas. It is a big, airy complex with tall halls, painted ceilings and carved pillars, and several things to see in one place: the Durbar Hall, an art gallery of bronzes and stone sculptures, the Saraswathi Mahal Library and the Royal Museum. The palace tickets cost ₹20 and ₹100 for the two of us. Do not skip the Durbar Hall.
 
@@ -308,5 +308,5 @@ I picked up a Tamil Nadu tourism brochure (printed December 2020), so please che
 <li><strong>Visit in winter.</strong> The delta is hot and humid for most of the year, and Oct to Mar is the comfortable window.</li>
 <li><strong>Check the Wednesday closures.</strong> The museum and library close that day, so plan the palace around it.</li>
 <li><strong>Carry cash.</strong> Small shops, autos and parking mostly take cash.</li>
-<li><strong>Pace the bike day.</strong> Kumbakonam and Cholapuram are about 80 km apart, so start early. Darasuram fits in on the way.</li>
+<li><strong>Pace the bike day.</strong> Kumbakonam to Cholapuram is about 35 km, and the ride back to Thanjavur about 80 km, so start early. Darasuram fits in on the way.</li>
 </ul></div>
