@@ -16,6 +16,7 @@ cover_strip: true             # show the cover whole at full width
 card: /assets/images/kudremukh/card.jpg
 banner: /assets/images/kudremukh/banner.svg
 gallery: []
+guide_pdf: /assets/maps/kudremukh-travel-guide.pdf
 
 series: kudremukh-trip
 series_order: 1
@@ -96,52 +97,73 @@ details:
 # "route" opens in Google Maps with every stop in order.
 days:
   - title: Bengaluru to Belur to Samse
-    route: "https://www.google.com/maps/dir/?api=1&origin=12.9767,77.5713&destination=13.2330,75.2850&waypoints=13.1650,75.8650%7C13.2380,75.3590&travelmode=driving"
+    route: "https://www.google.com/maps/dir/?api=1&origin=12.9781,77.5724&destination=13.1851,75.3141&waypoints=13.1656,75.8664%7C13.2322,75.3582&travelmode=driving"
     stops:
       - name: Majestic bus stand, Bengaluru
         type: bus
         note: "Bus to Belur"
-        lat: 12.9767
-        lng: 77.5713
+        lat: 12.97815
+        lng: 77.57242
       - name: Belur
         type: temple
         note: "Chennakeshava temple and lunch. See the Belur page"
-        lat: 13.1650
-        lng: 75.8650
+        lat: 13.16565
+        lng: 75.86636
       - name: Kalasa
         type: bus
         note: "Belur to Kalasa bus at 3:15 PM, then coffee and masala puri"
-        lat: 13.2380
-        lng: 75.3590
+        lat: 13.23222
+        lng: 75.35824
       - name: Samse homestay
         type: home
         note: "Auto from Kalasa, about 15 minutes"
-        lat: 13.2330
-        lng: 75.2850
+        lat: 13.18514
+        lng: 75.31409
   - title: The Kudremukh trek
-    route: "https://www.google.com/maps/dir/?api=1&origin=13.2330,75.2850&destination=13.1250,75.2480&waypoints=13.2200,75.2600&travelmode=walking"
+    route: "https://www.google.com/maps/dir/?api=1&origin=13.1851,75.3141&destination=13.1256,75.2748&waypoints=13.1519,75.3046&travelmode=walking"
     stops:
       - name: Samse homestay
         type: home
         note: "Jeep to the base camp early in the morning"
-        lat: 13.2330
-        lng: 75.2850
+        lat: 13.18514
+        lng: 75.31409
       - name: Base camp and checkpost
         type: town
         note: "Permit and ID check, guide, plastic check"
-        lat: 13.2200
-        lng: 75.2600
+        lat: 13.15188
+        lng: 75.30456
       - name: Kudremukh Peak
         type: peak
         note: "About 4 hours up, lunch at the top"
-        lat: 13.1250
-        lng: 75.2480
+        lat: 13.12557
+        lng: 75.27482
       - name: Kalasa
         type: bus
         note: "About 4 hours down, auto to Kalasa, night bus to Bengaluru"
-        lat: 13.2380
-        lng: 75.3590
+        lat: 13.23222
+        lng: 75.35824
         return: true
+credits:
+  - title: "Sri Vidyashankara Temple, Sringeri, VRVTMRKOLLUR2015 (3)"
+    author: "Vinayaraj"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Sri_Vidyashankara_Temple,_Sringeri,_VRVTMRKOLLUR2015_(3).jpg"
+  - title: "Hanumangundi Falls during Monsoon"
+    author: "ACKSEN"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Hanumangundi_Falls_during_Monsoon.jpg"
+  - title: "Horanadu Temple Entrance (32965363862)"
+    author: "Hari K Patibanda"
+    license: "CC BY 2.0"
+    license_url: "https://creativecommons.org/licenses/by/2.0"
+    source: "https://commons.wikimedia.org/wiki/File:Horanadu_Temple_Entrance_(32965363862).jpg"
+  - title: "KalaswswaraMainTemple"
+    author: "Wind4wings"
+    license: "CC BY 3.0"
+    license_url: "https://creativecommons.org/licenses/by/3.0"
+    source: "https://commons.wikimedia.org/wiki/File:KalaswswaraMainTemple.jpg"
 ---
 
 Kudremukh is a peak in the Western Ghats, in Kudremukh National Park, Chikkamagaluru district. This page is the parent of a 2-day trip: a day on the road through [Belur]({{ '/trips/belur/' | relative_url }}) to a homestay in Samse, then the trek the next morning and the night bus home. I went with a friend, and all the costs below are per person.
@@ -215,6 +237,17 @@ The path starts in dense forest with streams, muddy roots and leeches, then open
 ### Going back
 
 We came down, took an auto from the homestay to the Kalasa bus stop, had a masala dosa and took the night bus to Bengaluru. I took a non-AC sleeper because I was exhausted, and a seater is cheaper.
+
+### More places to see
+
+I have not been to these yet, but they are the popular ones to add if you have time. Timings and prices are what I found online in December 2026, so check before you go.
+
+<div class="shots wide">
+{% include shot.html file="extra-kalasa.webp" caption="Kalaseshwara Temple in Kalasa, a short walk from the buses" %}
+{% include shot.html file="extra-horanadu.webp" caption="Annapoorneshwari Temple, Horanadu, about 7 km from Kalasa" %}
+{% include shot.html file="extra-hanumangundi.webp" caption="Hanumana Gundi Falls, inside the national park. ₹30 to ₹50 reported" %}
+{% include shot.html file="extra-sringeri.webp" caption="Vidyashankara Temple, Sringeri, about 70 km from Kalasa" %}
+</div>
 
 ### Questions I got asked
 

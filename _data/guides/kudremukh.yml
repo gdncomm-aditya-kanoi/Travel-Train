@@ -1,0 +1,163 @@
+# Content of the printable guide, assets/maps/kudremukh-travel-guide.pdf. Build it with: python3 tools/build_trip_guide.py kudremukh
+# Positions are from OpenStreetMap. Permit rules and prices were checked in December 2026. No shops section: there is little to buy on a trek.
+title: Kudremukh
+kicker: "2 days · 1 night · Karnataka"
+cover_word: [KUDRE, MUKH]
+cover_local: ಕುದುರೆಮುಖ
+cover_photo: card.jpg
+cover_crop: [330, 380, 1020, 1190]    # left, top, right, bottom in the photo
+cover_strip: "20 KM TREK · FOREST · GRASSLAND RIDGES"
+colors: {main: "#0E4A56", accent: "#BFE0D2", dark: "#22303A"}
+city: "Kalasa, Karnataka"
+intro: "This is the trip I did on 30 and 31 August 2026: a day on the road through Belur, a night in Samse, then the trek to Kudremukh Peak and the night bus home. Clock times are suggestions, except my 3:15 PM bus and the 6 to 11 AM entry slot."
+
+inside:
+  - "2-day plan with timings"
+  - "Trek map with the rest points"
+  - "How to book the forest pass, step by step"
+  - "Codes that open each place in Google Maps"
+  - "Buses there and back, with prices"
+  - "Leech, rain and packing checklist"
+  - "4 extra places, with photos"
+  - "What to do if the trek is shut"
+
+places:
+  majestic: {name: "Kempegowda bus station (Majestic)", short: Majestic, type: Bus, area: "Bengaluru", lat: 12.97815, lng: 77.57242, q: "=Kempegowda Bus Station, Majestic, Bengaluru"}
+  belur:    {name: "Belur", short: Belur, type: Bus, area: "Bus stand, and the temple 800 m away", lat: 13.16565, lng: 75.86636, q: "=Belur KSRTC Bus Stand, Belur, Karnataka"}
+  kalasa:   {name: "Kalasa", short: Kalasa, type: Bus, area: "Nearest town, for buses and food", lat: 13.23222, lng: 75.35824, q: "=Kalasa Bus Stand, Kalasa, Karnataka"}
+  stay:     {name: "River Edge homestay", short: Stay, type: Stay, area: "Samse, near Balgal", lat: 13.18514, lng: 75.31409, q: "=River Edge Homestay, Samse, Karnataka"}
+  jeep:     {name: "Jeep stand", short: Jeep, type: Trek, area: "Balgal, Samse", lat: 13.18439, lng: 75.31924, q: "=Kudremukha Jeep Stand, Samse, Karnataka"}
+  base:     {name: "Trek office and checkpost", short: Base, type: Trek, area: "Mullodi. Permit, ID and guide", lat: 13.15188, lng: 75.30456, q: "=Kudremukh Trek Forest Office, Mullodi, Karnataka"}
+  soma:     {name: "Somavathi Falls", short: Falls, type: Nature, area: "Close to the base", lat: 13.15339, lng: 75.30357, q: "=Somavathi Falls, Mullodi, Karnataka"}
+  lobo:     {name: "Lobo's House", short: Ruin, type: Trek, area: "An old ruin on the trail", lat: 13.13397, lng: 75.28981, q: "=Lobo's House, Kudremukh Trek, Karnataka"}
+  tree:     {name: "Ontimara, the lone tree", short: Tree, type: Trek, area: "Rest point on the grassland", lat: 13.13482, lng: 75.28443, q: "=Ontimara, Kudremukh Trek, Karnataka"}
+  peak:     {name: "Kudremukh Peak", short: Peak, type: Viewpoint, area: "About 6,214 ft", lat: 13.12557, lng: 75.27482, q: "=Kudremukh Peak, Karnataka"}
+
+overview_far: [jeep, soma, lobo, tree]
+
+route_table:
+  - ["Day 1", "River Edge homestay, Samse", "Bus to Belur, the Hoysala temple, bus to Kalasa, auto to Samse"]
+  - ["Day 2", "Night bus home", "Jeep to the base, about 9 km up to the peak and 9 km down, then Kalasa"]
+
+pick_days:
+  title: "Get the pass before anything else"
+  text: "Every trekker needs a pass from aranyavihaara.karnataka.gov.in. It opens up to 30 days ahead and closes the day before. In 2026 the trek was shut from 14 January for the fire season, opened again on 1 June, and was stopped for a time in August for heavy rain. Check the site for your date before you book a bus."
+
+before:
+  - ["Trek pass", "I paid ₹575 each for the 6 to 11 AM slot. Each person's name and ID number go on it", "Aranya Vihaara, up to 30 days ahead. Weekends go fast"]
+  - ["If you cancel the pass", "Rule since July 2026: half back at 8 days or more before, nothing after that", "On the same site"]
+  - ["Homestay in Samse", "₹1,200 each. Ask for a packed breakfast and lunch, and a jeep seat", "After the pass. I had River Edge"]
+  - ["Buses there", "Bengaluru to Belur ₹640, Belur to Kalasa ₹120", "KSRTC, a few days before"]
+  - ["Night bus home", "Kalasa to Bengaluru, non-AC sleeper, ₹835. A seat was ₹435", "KSRTC, once the pass is in hand"]
+  - ["Get fit", "Walk or climb stairs for two weeks. It is 20 km in one day", "From today"]
+  - ["Offline map", "Download Kalasa and Samse in Google Maps", "Signal drops past the checkpost"]
+carry:
+  - "Printed pass, and the same original ID you booked with"
+  - "Trekking shoes with grip, and extra socks"
+  - "Rain jacket or poncho, cap and sunscreen"
+  - "1 litre steel or hard bottle. No single-use plastic"
+  - "Salt, Dettol and a small first aid kit, for leeches"
+  - "Tiffin lunch, power bank, torch and a trash bag"
+stay:
+  name: "River Edge homestay, Samse"
+  q: "=River Edge Homestay, Samse, Karnataka"
+  text: "₹1,200 each for the night in August 2026, with a stream to look at from the stay. It is about 13 km by road from Kalasa and close to the jeep stand. Book ahead, and ask them to pack breakfast and a lunch."
+weather_title: "Typical weather on the Kudremukh hills"
+weather:       # month, high, low, share of days with 1 mm of rain or more. Open-Meteo, 2016 to 2025
+  - [Jan, 22, 10, 9]
+  - [Feb, 24, 11, 6]
+  - [Mar, 25, 13, 24]
+  - [Apr, 24, 15, 67]
+  - [May, 22, 15, 87]
+  - [Jun, 18, 14, 99]
+  - [Jul, 17, 14, 100]
+  - [Aug, 17, 13, 98]
+  - [Sep, 18, 13, 97]
+  - [Oct, 20, 13, 83]
+  - [Nov, 21, 12, 44]
+  - [Dec, 21, 11, 26]
+weather_note: "June to September is the greenest and the wettest, with leeches and mist. October to December is drier and clearer. Averages of 2016 to 2025 from Open-Meteo."
+
+days:
+  - title: "Bengaluru to Samse, through Belur"
+    tag: "The day I did"
+    map: [majestic, belur, kalasa, stay]
+    far: [majestic]
+    route: [majestic, belur, kalasa, stay]
+    photos: [[guide-river.jpg, "The stream by the stay"], [guide-plate.jpg, "A plate at the homestay"], [guide-ridges.jpg, "Kudremukh, the next day"]]
+    map_note: "Majestic (1) is off this map, 225 to 245 km east of Belur. Then 95 km to Kalasa and 13 km to Samse. My Belur guide has the temple in detail."
+    facts: [["Buses", "₹640 + ₹120"], ["Bus I took", "Belur 3:15 PM, for Horanadu"], ["Other times", "1:15, 2:15, 4, 5, 5:45 PM"], ["Sleep", "Early. You start at dawn"]]
+    carry: ["Printed pass and original ID", "Cash for buses and autos", "Slippers for the temple", "Snacks for the hill road"]
+    blanks: ["Bus time and seat", "Homestay phone", "Jeep time tomorrow"]
+    rows:
+      - ["06:15", "5 h", "Bus from Majestic to Belur", "₹640. No direct day bus suited us, so Belur is where you change", [majestic]]
+      - ["11:15", "2 h 30", "Chennakeshava Temple", "Sugarcane juice first, then the carvings. 800 m from the bus stand", [belur]]
+      - ["13:45", "45 min", "Lunch in Belur", "Ours was ₹138 each", []]
+      - ["15:15", "3 h", "Bus to Kalasa", "₹120. Take a Horanadu express bus, by Mudigere and Kottigehara", []]
+      - ["18:15", "30 min", "Coffee and masala puri in Kalasa", "₹52 each. Last place for cash and small things", [kalasa]]
+      - ["18:45", "30 min", "Auto to the homestay", "₹150 each for two of us", [stay]]
+      - ["19:30", "1 h 30", "Dinner and packing", "Soak the socks in Dettol and salt. Confirm the jeep and the packed lunch", []]
+  - title: "The Kudremukh trek"
+    tag: "The day I did"
+    map: [stay, jeep, base, soma, lobo, tree, peak, kalasa]
+    far: [kalasa]
+    lines: false
+    photos: [[guide-trail.jpg, "On the trail"], [guide-grass.jpg, "A rest on the grass"], [guide-lunch.jpg, "Lunch at the top"], [guide-ridges.jpg, "The ridges"]]
+    map_note: "Pins only, as the trail is not a road. Follow the marked path and your guide. Kalasa (8) is off this map."
+    facts: [["Distance", "About 20 km, 6 to 8 hours"], ["Entry slot", "6 to 11 AM on my pass"], ["Guide", "Compulsory, one for 10"], ["Camping", "Not allowed at the peak"]]
+    carry: ["Printed pass and original ID", "Water, lunch and snacks out of plastic", "Poncho, salt and Dettol", "Torch, and a bag for your trash"]
+    blanks: ["Guide's name", "Start time", "Night bus and seat"]
+    rows:
+      - ["05:30", "45 min", "Heavy breakfast", "Take the packed lunch. Puliyogare rice travels well", [stay]]
+      - ["06:15", "45 min", "Jeep to the base", "Shared. Jeep and guide came to ₹414 each for two of us", [jeep]]
+      - ["07:00", "30 min", "Checks at the trek office", "Pass, original ID, guide, and a search for plastic", [base]]
+      - ["07:30", "2 h", "Forest and streams", "Muddy roots and leeches. Refill water at the streams. Lobo's House (5) is an old ruin on the way", [soma]]
+      - ["09:30", "30 min", "The lone tree", "The forest ends and the grassland opens. A good place to rest", [tree]]
+      - ["10:00", "1 h 30", "The long climb", "Steady and steep, in and out of cloud. About 4 hours in all from the base", []]
+      - ["11:30", "45 min", "Kudremukh Peak", "Lunch at the top. If the cloud is thick, wait a few minutes", [peak]]
+      - ["12:15", "4 h", "Back down", "The mud is harder going down, so poles help. Be out before 5 PM", []]
+      - ["16:15", "2 h", "Jeep, wash and pack", "Check your legs for leeches before the jeep", []]
+      - ["18:15", "3 h", "Auto to Kalasa, night bus", "₹150. Masala dosa, then the bus. One is listed from Horanadu at 10 PM, through Kalasa", [kalasa]]
+
+food_title: "Where to eat"
+food_note: "We ate at the homestay, and had coffee, masala puri and a masala dosa in Kalasa; I do not remember the shop names. The places in Kalasa below are from the map, and I have not checked them myself."
+dishes: [[guide-plate.jpg, "Homestay plate"], [guide-lunch.jpg, "Lunch on the trek"]]
+food:
+  - ["Your homestay", "Samse", "Dinner and breakfast. Ask for a packed lunch", "=River Edge Homestay, Samse, Karnataka"]
+  - ["Hotel Srinivasa", "Kalasa, main road", "Quick meal or dosa near the buses", "Hotel Srinivasa"]
+  - ["Sagar Multi Cuisine Restaurant", "Kalasa", "Dinner before the night bus", "Sagar Multi Cuisine Restaurant"]
+  - ["Hotel Nagagiri", "Kalasa, Horanadu side", "Meals", "Hotel Nagagiri"]
+  - ["Goomankhan Tea House", "Samse road", "A tea stop between Kalasa and Samse", "=Goomankhan Tea House, Samse, Karnataka"]
+  - ["Sri Vishnu Bhavan", "Belur, main market", "Dosa and thali on the way in", "=Sri Vishnu Bhavan, Belur, Karnataka"]
+
+extras_title: "More places to see"
+extras_note: "Not in the 2-day plan, and I have not been yet. Add a day if you can. Timings were found online in December 2026 and differ between sites."
+extras:
+  - [extra-kalasa.jpg, "Kalaseshwara Temple, Kalasa", "In Kalasa town, a short walk from the buses", "An old Shiva temple up a flight of steps, with hills all around.", "About 7:30 AM to 1 PM and 3:30 to 8:30 PM. No ticket listed", "Before the night bus on Day 2", "Kalaseshwara Temple"]
+  - [extra-horanadu.jpg, "Annapoorneshwari Temple, Horanadu", "About 7 km from Kalasa", "A busy temple in the forest, known for feeding every visitor.", "About 6 AM to 9 PM, with breaks. No ticket listed", "The morning after the trek, if you stay one more night", "=Annapoorneshwari Temple, Horanadu, Karnataka"]
+  - [extra-hanumangundi.jpg, "Hanumana Gundi Falls", "Inside the national park, on the Karkala road", "A wide waterfall reached by steps down from the road.", "About 9 AM to 5 PM. ₹30 to ₹50 reported", "By cab or your own vehicle, on an extra day", "=Hanumana Gundi Falls, Kudremukh National Park, Karnataka"]
+  - [extra-sringeri.jpg, "Vidyashankara Temple, Sringeri", "About 70 km from Kalasa", "A stone temple by the Tunga river, with pillars for the twelve signs of the zodiac.", "About 6 AM to 2 PM and 4 to 9 PM. No ticket listed", "A day trip by bus or cab", "=Vidyashankara Temple, Sringeri, Karnataka"]
+
+prices:
+  - ["Trek pass", "My slot: 6 to 11 AM", "Fire season, heavy rain", "₹575 paid"]
+  - ["Jeep and guide", "Early morning", "-", "₹414 paid, two people"]
+  - ["Homestay in Samse", "-", "-", "₹1,200 paid"]
+  - ["Auto, Kalasa to Samse", "Day and evening", "-", "₹150 paid, each way"]
+  - ["Bengaluru to Belur bus", "Several a day", "-", "₹640 paid"]
+  - ["Belur to Kalasa bus", "1:15 to 5:45 PM, six buses", "-", "₹120 paid"]
+  - ["Kalasa to Bengaluru bus", "Night", "-", "₹835 sleeper, ₹435 seat"]
+prices_note: "Prices marked paid are from my own trip in August 2026. Pass prices change, so use the one on the Aranya Vihaara site. The number of trekkers allowed a day is reported as anything from 50 to 300. Forest helpline: 1926."
+
+backup:
+  - ["No passes left for your date", "Look at Kurinjal, Gangadikal or Netravati on the same site, or move to a weekday"]
+  - ["The trek is shut for rain or fire", "In August 2026 full refunds were announced. See Kalasa, Horanadu and Sringeri instead"]
+  - ["You miss the last Belur bus", "Sleep in Belur. You will miss the morning slot, so do not cut it fine"]
+  - ["You are slow by noon", "Turn back. Being down before dark matters more than the top"]
+  - ["Leeches", "Do not pull. Use salt or Dettol, then clean the bite"]
+contacts:
+  - ["Emergency, all services", "112"]
+  - ["Ambulance", "108"]
+  - ["Forest helpline", "1926"]
+  - ["Homestay", ""]
+  - ["Trek guide", ""]
+  - ["Auto driver, Kalasa", ""]

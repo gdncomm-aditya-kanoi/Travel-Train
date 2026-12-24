@@ -72,28 +72,28 @@ details:
 # "route" opens in Google Maps with every stop in order.
 days:
   - title: Belur on the way to Kalasa
-    route: "https://www.google.com/maps/dir/?api=1&origin=12.9767,77.5713&destination=13.2380,75.3590&waypoints=13.1650,75.8650&travelmode=driving"
+    route: "https://www.google.com/maps/dir/?api=1&origin=12.9781,77.5724&destination=13.2322,75.3582&waypoints=13.1629,75.8603&travelmode=driving"
     stops:
       - name: Majestic bus stand, Bengaluru
         type: bus
         note: "Bus to Belur"
-        lat: 12.9767
-        lng: 77.5713
+        lat: 12.97815
+        lng: 77.57242
       - name: Chennakeshava Temple, Belur
         type: temple
         note: "Hoysala carvings and lunch nearby"
-        lat: 13.1650
-        lng: 75.8650
+        lat: 13.16291
+        lng: 75.86028
       - name: Belur KSRTC bus stand
         type: bus
         note: "3:15 PM bus to Kalasa"
-        lat: 13.1620
-        lng: 75.8640
+        lat: 13.16565
+        lng: 75.86636
       - name: Kalasa
         type: town
         note: "Then an auto to the homestay in Samse"
-        lat: 13.2380
-        lng: 75.3590
+        lat: 13.23222
+        lng: 75.35824
 credits:
   - title: "Capture water sport"
     author: "Harijibhv"
