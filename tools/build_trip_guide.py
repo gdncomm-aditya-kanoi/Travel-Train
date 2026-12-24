@@ -122,8 +122,8 @@ def build(slug, out):
     o[-1] = o[-1].replace("SIZEpt", "%dpt" % fit)
 
     o.append('<section><h2>How to use this guide</h2><p>%s</p><div class="warn"><b>%s.</b> %s</div><div class="two"><div><h3>What is inside</h3><ol><li><b>The route.</b> One map with every place.</li><li><b>Before you go.</b> Bookings, packing, stay and weather.</li><li><b>Day by day.</b> Two pages a day: a map, then a timetable.</li><li><b>FOODLINE</b> by name.</li><li><b>Prices, closing days and backup plans.</b></li><li><b>Every place in a list,</b> what it cost, contacts and notes.</li></ol></div><div><h3>The codes</h3><ul><li>Point your phone camera at a code to open the place in Google Maps.</li><li>On a phone or computer, tap the code instead.</li><li>The big code on each day opens the whole route.</li><li>Codes need internet, so save the offline map before you go.</li></ul><h3>Printing</h3><ul><li>A4, 100 percent, one-sided if you want to write on the back.</li><li>Tick the box when a stop is done.</li></ul></div></div><h3>Read it online</h3><div class="qc">%s<span>The trip page has more photos and any later changes.</span></div></section>'
-    if "FOODLINE" in o[-1]: o[-1] = o[-1].replace("FOODLINE", "Food, shops and more places to see," if g.get("shops") else "Food and more places to see,")
              % (e(g["intro"]), e(g["pick_days"]["title"]), e(g["pick_days"]["text"]), qr(SITE % slug, 28)))
+    if "FOODLINE" in o[-1]: o[-1] = o[-1].replace("FOODLINE", "Food, shops and more places to see," if g.get("shops") else "Food and more places to see,")
 
     o.append('<section class="ov"><h2>The route</h2>%s%s%s<p class="small">Pins only. The days have their own maps with the roads.</p></section>' % (
         table([th("Day"), th("Night"), th("What we do")], [[td("<b>%s</b>" % e(a)), td(e(b)), td(e(c))] for a, b, c in g["route_table"]]),
