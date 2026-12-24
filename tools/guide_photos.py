@@ -9,13 +9,30 @@
 Only one search runs at a time on this computer, spaced out, because Commons blocks fast callers.
 """
 import fcntl, html, json, os, re, subprocess, sys, time
+from urllib.parse import urlsplit
 import yaml
 from PIL import Image, ImageDraw
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = os.path.join(ROOT, ".map-cache", "photos")
 UA = "travel-train-guide/1.0"
-FREE = re.compile(r"^(CC BY|CC0|Public domain)", re.I)
+FREE = re.compile(r"(CC BY(-SA)?( \d\.\d)?( [a-z]{2,5})?|CC0( 1\.0)?|Public domain)", re.I)
+HOSTS = ("creativecommons.org", "www.creativecommons.org", "commons.wikimedia.org")
+
+
+def plain(x):
+    """Text from Commons is written by strangers: decode it first, then drop tags and any bracket left over."""
+    for _ in range(3): x = html.unescape(x)
+    return re.sub(r"\s+", " ", re.sub(r"[<>]", "", re.sub(r"<[^>]*>", "", x))).strip()
+
+
+def link(u, other):
+    """Only a normal web link to a site we expect, else the photo's own page on Commons."""
+    for x in (u or "", other):
+        x = "https:" + x if x.startswith("//") else x
+        q = urlsplit(x)
+        if q.scheme in ("http", "https") and q.netloc in HOSTS and not re.search(r"[\s\"'<>]", x): return x
+    sys.exit("Unexpected link from Commons: %r" % other)
 
 
 def curl(*a):
@@ -37,10 +54,10 @@ def find(slug, key, q):
         else: sys.exit("Commons is busy: %s. Try again in a minute." % err)
         out = []
         for p in sorted(pages.values(), key=lambda p: p.get("index", 0)):
-            i = p["imageinfo"][0]; m = i.get("extmetadata", {})
-            t = lambda x: re.sub(r"\s+", " ", html.unescape(re.sub("<[^>]+>", "", m.get(x, {}).get("value", "")))).strip()
-            if not FREE.match(t("LicenseShortName")) or i["width"] < 700: continue
-            out.append({"title": re.sub(r"\.\w+$", "", p["title"][5:]), "author": (t("Artist") or "Unknown")[:60], "license": t("LicenseShortName"), "license_url": m.get("LicenseUrl", {}).get("value") or i["descriptionurl"], "source": i["descriptionurl"], "thumb": i.get("thumburl") or i["url"], "size": [i["width"], i["height"]]})
+            i = p["imageinfo"][0]; m = i.get("extmetadata", {}); page = link(i["descriptionurl"].replace("'", "%27").replace('"', "%22"), "")
+            t = lambda x: plain(str(m.get(x, {}).get("value", "")))
+            if not FREE.fullmatch(t("LicenseShortName")) or i["width"] < 700: continue
+            out.append({"title": plain(re.sub(r"\.\w+$", "", p["title"][5:])), "author": (t("Artist") or "Unknown")[:60], "license": t("LicenseShortName"), "license_url": link(m.get("LicenseUrl", {}).get("value"), page), "source": page, "thumb": i.get("thumburl") or i["url"], "size": [i["width"], i["height"]]})
         out = out[:8]
         for n, o in enumerate(out):
             open(os.path.join(d, "%s-%d.jpg" % (key, n)), "wb").write(curl(o["thumb"])); time.sleep(0.4)
@@ -65,7 +82,7 @@ def use(slug, key, n, name):
     _, fm, body = s.split("---", 2)
     if o["source"] not in fm:
         j = lambda x: json.dumps(x, ensure_ascii=False)
-        item = "  - title: %s\n    author: %s\n    license: %s\n    license_url: %s\n    source: %s\n" % (j(o["title"]), j(o["author"]), j(o["license"]), o["license_url"], o["source"])
+        item = "  - title: %s\n    author: %s\n    license: %s\n    license_url: %s\n    source: %s\n" % (j(plain(o["title"])), j(plain(o["author"])), j(plain(o["license"])), j(link(o["license_url"], o["source"])), j(link(o["source"], "")))
         m = re.search(r"^credits:[^\n]*\n", fm, re.M)
         fm = fm[:m.end()].replace(m.group(0), "credits:\n") + item + fm[m.end():] if m else fm.rstrip("\n") + "\ncredits:\n" + item
         yaml.safe_load(fm)

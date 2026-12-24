@@ -182,7 +182,7 @@ layout: default
   <section class="credits small no-print">
     <details class="credits-dd"><summary><h2 class="h3">Photo credits</h2></summary>
     <p>{{ page.credits_note | default: "The photos with me in them are mine. The rest are from Wikimedia Commons; tap a name for the original." }}</p>
-    <ul>{% for c in page.credits %}<li>{{ c.title }} — <a href="{{ c.source }}" target="_blank" rel="noopener">{{ c.author }}</a>, <a href="{{ c.license_url }}" target="_blank" rel="noopener">{{ c.license }}</a></li>{% endfor %}</ul>
+    <ul>{% for c in page.credits %}<li>{{ c.title | escape }} — <a href="{{ c.source | escape }}" target="_blank" rel="noopener">{{ c.author | escape }}</a>, <a href="{{ c.license_url | escape }}" target="_blank" rel="noopener">{{ c.license | escape }}</a></li>{% endfor %}</ul>
     </details>
   </section>
   {% endif %}
