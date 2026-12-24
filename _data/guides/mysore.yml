@@ -1,0 +1,188 @@
+# Content of the printable guide, assets/maps/mysore-travel-guide.pdf. Build it with: python3 tools/build_trip_guide.py mysore
+# Positions are from OpenStreetMap. Prices and timings were checked in December 2026.
+title: Mysore
+kicker: "3 days · 2 nights · Karnataka"
+cover_word: MYSORE
+cover_local: ಮೈಸೂರು
+cover_photo: palace-lights.jpg
+cover_crop: [50, 330, 1030, 1299]      # left, top, right, bottom in the photo
+cover_strip: "PALACE · ZOO · CHAMUNDI HILLS · SRIRANGAPATNA"
+colors: {main: "#7A1F2B", accent: "#F2B632", dark: "#10163A"}
+city: "Mysuru, Karnataka"
+intro: "Day 1 is the day I actually did, in August 2025. Days 2 and 3 are a plan I have not done yet. Clock times are suggestions."
+
+# every place once; the number on the overview map is its place in this list
+places:
+  bus:       {name: "Mysuru bus stand (KSRTC)", short: Bus, type: Bus, area: "Bengaluru–Nilgiri Road", lat: 12.3121, lng: 76.6588, q: "Mysuru KSRTC Suburban Bus Stand"}
+  station:   {name: "Mysuru Junction railway station", short: Station, type: Train, area: "City centre", lat: 12.3170, lng: 76.6453, q: "Mysuru Junction railway station"}
+  zostel:    {name: "Zostel Mysore", short: Zostel, type: Stay, area: "2639/1 Valmiki Road, V V Mohalla", lat: 12.32259, lng: 76.63449, q: "Zostel Mysore Valmiki Road"}
+  mylari:    {name: "Vinayaka Mylari", short: Mylari, type: Food, area: "79 Nazarbad Main Road", lat: 12.30856, lng: 76.66554, q: "Vinayaka Mylari Nazarbad"}
+  zoo:       {name: "Mysuru Zoo", short: Zoo, type: Sight, area: "Indiranagar, next to Karanji Lake", lat: 12.3020, lng: 76.6640, q: "Sri Chamarajendra Zoological Gardens Mysuru"}
+  palace:    {name: "Mysore Palace", short: Palace, type: Sight, area: "Sayyaji Rao Road", lat: 12.3052, lng: 76.6552, q: "Mysore Palace"}
+  church:    {name: "St. Philomena's Church", short: Church, type: Sight, area: "Lourdes Nagar, Ashoka Road", lat: 12.32104, lng: 76.6583, q: "St. Philomena's Cathedral"}
+  chamundi:  {name: "Chamundeshwari Temple", short: Temple, type: Temple, area: "Top of Chamundi Hills", lat: 12.27247, lng: 76.67073, q: "Sri Chamundeshwari Temple Chamundi Hills"}
+  nandi:     {name: "Nandi statue", short: Nandi, type: Temple, area: "Chamundi Hills, part way down", lat: 12.27947, lng: 76.6680, q: "Nandi Statue Chamundi Hills"}
+  sand:      {name: "Mysore Sand Sculpture Museum", short: Sand, type: Museum, area: "Chamundi Hill Road", lat: 12.29503, lng: 76.68202, q: "Mysore Sand Sculpture Museum"}
+  karanji:   {name: "Karanji Lake", short: Karanji, type: Nature, area: "Behind the zoo", lat: 12.29837, lng: 76.67229, q: "Karanji Lake Nature Park"}
+  devaraja:  {name: "Devaraja Market", short: Market, type: Market, area: "Sayyaji Rao Road", lat: 12.31086, lng: 76.65203, q: "Devaraja Market"}
+  guru:      {name: "Guru Sweet Mart", short: Guru, type: Shop, area: "Sayyaji Rao Road, by the market", lat: 12.30982, lng: 76.65259, q: "Guru Sweet Mart Sayyaji Rao Road"}
+  payana:    {name: "Payana Car Museum", short: Payana, type: Museum, area: "Bengaluru–Mysuru Expressway", lat: 12.38984, lng: 76.66801, q: "Payana Car Museum Srirangapatna"}
+  tipu:      {name: "Tipu Sultan's Summer Palace", short: Tipu, type: Sight, area: "Daria Daulat Bagh, Srirangapatna", lat: 12.41975, lng: 76.69680, q: "Daria Daulat Bagh Srirangapatna"}
+  ranga:     {name: "Sri Ranganathaswamy Temple", short: Temple, type: Temple, area: "Srirangapatna fort", lat: 12.42492, lng: 76.67929, q: "Sri Ranganathaswamy Temple Srirangapatna"}
+  rail:      {name: "Mysuru Rail Museum", short: Rail, type: Museum, area: "KRS Road, by the station", lat: 12.31607, lng: 76.64396, q: "Rail Museum Mysuru KRS Road"}
+
+route_table:
+  - ["Day 1", "Zostel Mysore", "Bus in, zoo, palace, St. Philomena's Church, palace night show"]
+  - ["Day 2", "Zostel Mysore", "Chamundi Hills, Nandi, Sand Museum, Karanji Lake, Devaraja Market"]
+  - ["Day 3", "Train home", "Payana Car Museum, Tipu's palace, Srirangapatna, Rail Museum"]
+
+pick_days:
+  title: "Pick your days first"
+  text: "The zoo and the Rail Museum are shut on Tuesdays. The sound and light show runs Monday to Saturday, and the palace is lit up on Sundays and public holidays. Start on a Thursday, Friday or Saturday and all three days miss Tuesday, with a show on Day 1."
+
+before:
+  - ["Bus or train, both ways", "I paid ₹190 for the bus from Satellite bus stand, and ₹151 for a train ticket", "KSRTC or IRCTC, before you go"]
+  - ["Zostel Mysore, 2 nights", "Check-in 1 PM, check-out 10 AM. Government ID needed", "Weekends and Dasara fill up"]
+  - ["Zoo tickets", "Sold online on mysuruzoo.info and at the gate", "The day before"]
+  - ["Palace and night show", "Two separate tickets", "At the gate, on the day"]
+  - ["Auto or cab for Day 3", "About 40 km in all, so agree one price for the round trip", "The evening before"]
+  - ["Offline map", "Download Mysuru and Srirangapatna in Google Maps", "Before you leave"]
+carry:
+  - "Government photo ID, for the train and the hostel"
+  - "Cash in small notes for autos, shoe stands and stalls"
+  - "Clothes that cover shoulders and knees, for the temples"
+  - "Water, cap, and a phone with a power bank"
+stay:
+  text: "2639/1 Valmiki Road, V V Mohalla, Mysuru 570002. Check-in 1 PM, check-out 10 AM. About 3 km from the station. I have not stayed here, so check the price and reviews first."
+weather_title: "Typical weather in Mysuru"
+weather:       # month, high, low, share of days with 1 mm of rain or more. Open-Meteo, 2016 to 2025
+  - [Jan, 29, 17, 7]
+  - [Feb, 32, 18, 2]
+  - [Mar, 34, 20, 10]
+  - [Apr, 35, 22, 20]
+  - [May, 32, 22, 61]
+  - [Jun, 29, 21, 66]
+  - [Jul, 28, 21, 72]
+  - [Aug, 28, 20, 65]
+  - [Sep, 29, 20, 65]
+  - [Oct, 29, 20, 60]
+  - [Nov, 28, 19, 39]
+  - [Dec, 28, 18, 19]
+weather_note: "December to February is the easiest time: dry, warm days and cool evenings. Averages of 2016 to 2025 from Open-Meteo."
+
+days:
+  - title: "Zoo, palace, church and the night show"
+    tag: "The day I did"
+    map: [bus, mylari, zoo, palace, church, station]
+    route: [bus, mylari, zoo, palace, church, palace, station]
+    photos: [[palace.jpg, "Mysore Palace"], [palace-hall.jpg, "Inside the palace"], [church.jpg, "St. Philomena's Church"], [street-food.jpg, "Outside the palace"]]
+    map_note: "Everything is inside the city, about 15 km by auto in all. After the church you go back to the palace (4) for the show, then on to the station (6)."
+    facts: [["Not on", "Tuesday: zoo closed"], ["Night show", "Mon to Wed in Kannada, Thu to Sat in English"], ["Sunday", "No show, but the palace is lit up"], ["Tickets", "About ₹360 per person"]]
+    carry: ["Bus and train tickets, and ID", "Cash for autos, bags and shoes", "Water and a cap for the zoo", "A light layer for the evening"]
+    blanks: ["Bus time and seat", "Return train", "Coach and seat"]
+    rows:
+      - ["08:30", "45 min", "Arrive at the bus stand", "Bus from Satellite in Bengaluru, ₹190, about 3 h. Leave big bags at Zostel. Auto to the zoo was ₹50", [bus]]
+      - ["09:15", "45 min", "Breakfast at Vinayaka Mylari", "Soft Mylari dosa and filter coffee. Our dosa and coffee was ₹90 each; this is the popular place on the way to the zoo", [mylari]]
+      - ["10:00", "3 h", "Mysuru Zoo", "8:30 AM to 5:30 PM. I paid ₹100, reported as ₹120 since August 2025. My bag ticket was ₹30", [zoo]]
+      - ["13:15", "45 min", "Local thali opposite the zoo", "We ate at a restaurant facing the zoo gate, about ₹130 to ₹140 each. Several there serve meals", [zoo]]
+      - ["14:15", "2 h", "Mysore Palace", "10 AM to 5:30 PM, last entry 5 PM, ₹120. Shoes come off, so keep ₹10 for the stand", [palace]]
+      - ["16:30", "1 h", "St. Philomena's Church", "Free. Auto from the palace was ₹70. We had coffee and masala puri near the church", [church]]
+      - ["18:15", "45 min", "Back to the palace", "Get the night show ticket and a place to sit. We paid ₹125 each", [palace]]
+      - ["19:00", "1 h", "Sound and light show", "7 to 8 PM. The palace lights up at the end, so keep the camera ready", []]
+      - ["20:15", "1 h", "Dinner, then the train or Zostel", "Auto to the station was ₹52. Our dinner at the station was ₹95 each", [station]]
+  - title: "Chamundi Hills, the lake and the market"
+    tag: "A plan, not done yet"
+    map: [zostel, chamundi, nandi, sand, karanji, devaraja, guru]
+    route: [zostel, chamundi, nandi, sand, karanji, devaraja, guru]
+    photos: [[nandi.jpg, "Nandi statue"], [sand-museum.jpg, "Sand Museum"], [chamundi.jpg, "Karanji Lake"], [devaraja-colours.jpg, "Devaraja Market"]]
+    map_note: "About 15 km up to the temple, then downhill all the way back to the city. Around 30 km in all."
+    facts: [["Not on", "Tuesday: check Karanji Lake first"], ["Temple closes", "About 2 PM to 3:30 PM"], ["Dress", "Cover shoulders and knees"], ["Distance", "About 30 km by auto or bike"]]
+    carry: ["Clothes for the temple", "Water, and good shoes if you take the steps", "Cash for the market", "A bag for sweets and silk"]
+    blanks: ["Auto or bike price", "Driver's phone"]
+    rows:
+      - ["07:00", "30 min", "Leave Zostel for the hill", "About 15 km, 20 to 30 min by road. City buses go up too", [zostel]]
+      - ["07:30", "1 h 30", "Chamundeshwari Temple", "Opens 7:30 AM. Free, with paid quick lines (₹30 and ₹100 listed). See the city from the viewpoint", [chamundi]]
+      - ["09:15", "30 min", "Nandi statue", "A huge bull cut from one rock, part way down. About 1,000 steps link the hill and the city side", [nandi]]
+      - ["10:00", "1 h", "Mysore Sand Sculpture Museum", "Listed 8:30 AM to 6:30 PM, about ₹60", [sand]]
+      - ["11:15", "1 h 30", "Karanji Lake", "Birds, a butterfly garden and a shaded walk. ₹60 reported", [karanji]]
+      - ["13:00", "1 h", "Lunch near the market", "Pick a place from the food page", []]
+      - ["14:30", "1 h 30", "Devaraja Market", "Flowers, spices, incense and fruit. Ask the price before you pick", [devaraja]]
+      - ["16:00", "30 min", "Guru Sweet Mart", "Mysore pak from the family linked to the first one. One old listing says shut on Tuesday", [guru]]
+      - ["16:45", "1 h 15", "Silk and sandalwood", "Cauvery Emporium and KSIC are on the shops page. Buy silk only with a bill", []]
+      - ["19:00", "1 h", "Palace lights again, or rest", "On a Sunday or holiday the palace is lit 7 to 8 PM", []]
+  - title: "Srirangapatna, vintage cars and trains"
+    tag: "A plan, not done yet"
+    map: [zostel, payana, tipu, ranga, rail, station]
+    route: [zostel, payana, tipu, ranga, rail, station]
+    photos: [[car-museum.jpg, "Payana Car Museum"], [tipu.jpg, "Tipu's Summer Palace"], [ranganathaswamy.jpg, "Ranganathaswamy Temple"], [rail-museum.jpg, "Rail Museum"]]
+    map_note: "Payana comes first, on the way out. Then Srirangapatna, and back to the Rail Museum beside the station. About 41 km in all."
+    facts: [["Not on", "Tuesday: Rail Museum closed"], ["Friday", "Some sites say Tipu's palace shuts, so call first"], ["Distance", "About 41 km, one cab or auto"], ["Tickets", "About ₹125 per person"]]
+    carry: ["All your bags, or leave them at Zostel", "Train ticket and ID", "Clothes for the temple", "Water and a cap"]
+    blanks: ["Cab price", "Train number", "Coach and seat"]
+    rows:
+      - ["08:30", "30 min", "Check out and leave Zostel", "Check-out is by 10 AM. Agree one price for the day", [zostel]]
+      - ["09:00", "1 h 30", "Payana Car Museum", "Old cars and trucks in a building shaped like a tyre. Opens about 9 AM, about ₹50", [payana]]
+      - ["10:50", "1 h", "Tipu Sultan's Summer Palace", "Painted walls in a garden, built in 1784. About 9 AM to 5 PM, about ₹25", [tipu]]
+      - ["12:00", "45 min", "Sri Ranganathaswamy Temple", "The old temple inside the fort. It may close at midday. To go inside, visit it before Tipu's palace", [ranga]]
+      - ["13:00", "1 h", "Lunch in Srirangapatna", "Or go back and eat in Mysuru", []]
+      - ["14:45", "1 h 30", "Mysuru Rail Museum", "Old engines and royal coaches. 10 AM to 5:30 PM, ₹50. The toy train is extra", [rail]]
+      - ["16:30", "30 min", "Mysuru Junction", "A short walk from the museum. Tea, then the train to Bengaluru", [station]]
+
+food_title: "Where to eat"
+food_note: "Our own lunch was a local thali at a restaurant opposite the zoo; I do not remember its name. The places below are popular ones from food guides that I have not tried yet."
+dishes: [[masala-dosa.jpg, "Mysore masala dosa"], [mysore-pak.jpg, "Mysore pak"], [filter-coffee.jpg, "Filter coffee"]]
+food:      # name, area, what to order, Google Maps search
+  - ["Vinayaka Mylari", "79 Nazarbad Main Road", "Mylari dosa, coffee. Breakfast", "Vinayaka Mylari Nazarbad"]
+  - ["Gayathri Tiffin Room (GTR)", "Chamundipuram", "Masala dosa, kesari bath. Breakfast", "Gayathri Tiffin Room GTR Chamundipuram"]
+  - ["Mahesh Prasad", "Ballal Circle", "Idli, vada, filter coffee. Vegetarian", "Hotel Mahesh Prasad Ballal Circle"]
+  - ["Hotel RRR", "Gandhi Square", "Andhra meals, biryani. Lunch", "Hotel RRR Gandhi Square"]
+  - ["Hanumanthu Original 1930", "Mandi Mohalla", "Mutton pulao. Lunch", "Hotel Hanumanthu Original 1930 Mandi Mohalla"]
+  - ["Indra Cafe's Paras", "Sayyaji Rao Road", "Vegetarian meals and chaat, by the market", "Indra Cafe Paras Sayyaji Rao Road"]
+  - ["SAPA Bakery", "Gokulam side, near Zostel", "Bread, cakes and coffee", "SAPA Bakery"]
+  - ["Rail Coach Café", "Beside the Rail Museum", "A break before the train", "Rail Coach Cafe Rail Museum"]
+shops_title: "Shops and what to buy"
+shop_photos: [[devaraja.jpg, "Devaraja Market"], [devaraja-colours.jpg, "Colours in the market"], [market.jpg, "Stalls outside the palace"]]
+shops:
+  - ["Guru Sweet Mart", "Sayyaji Rao Road", "Mysore pak", "Guru Sweet Mart Sayyaji Rao Road"]
+  - ["Mahalakshmi Sweets", "Several branches", "Mysore pak and other sweets", "Mahalakshmi Sweets"]
+  - ["Devaraja Market", "Sayyaji Rao Road", "Flowers, spices, incense, kumkum", "Devaraja Market"]
+  - ["Cauvery Arts and Crafts Emporium", "Sayyaji Rao Road", "Sandalwood and rosewood, state-run", "Cauvery Arts and Crafts Emporium Sayyaji Rao Road"]
+  - ["KSIC Mysore Silk factory shop", "Manandavadi Road", "Real Mysore silk. Sarees sell out early", "KSIC Mysore Silk Factory Manandavadi Road"]
+  - ["Mysore Sandal retail outlet", "Near the zoo", "Mysore Sandal soap and oil", "Mysore Sandal Soap retail outlet zoo"]
+  - ["Stalls outside the palace", "Palace south side", "Magnets and small gifts. I paid ₹100 for a magnet, so compare first", "Mysore Palace"]
+
+extras_title: "More places to see"
+extras_note: "Not in the 3-day plan, and I have not been yet. Add one if you have more time. Prices were found online in December 2026 and differ between sites."
+extras:    # photo, name, where, why go, hours and price, when it fits, Google Maps search
+  - [extra-brindavan.jpg, "Brindavan Gardens", "KRS Dam, about 20 km", "Terraced gardens below the dam, and a musical fountain after dark.", "Fountain about 6:30 to 7:30 PM, later on weekends. ₹100 reported", "Evening of Day 3, if you stay one more night", "Brindavan Gardens KRS Dam"]
+  - [extra-ranganathittu.jpg, "Ranganathittu Bird Sanctuary", "Near Srirangapatna", "A boat ride past river islands full of birds, and sometimes crocodiles.", "About 9 AM to 5:30 PM. About ₹80, and the boat is extra", "Morning of Day 3, before Tipu's palace", "Ranganathittu Bird Sanctuary"]
+  - [extra-somanathapura.jpg, "Keshava Temple, Somanathapura", "About 35 km east", "A small Hoysala temple covered in fine stone carving.", "9 AM to 5:30 PM. About ₹25", "A half day by cab", "Keshava Temple Somanathapura"]
+  - [extra-jaganmohan.jpg, "Jaganmohan Palace", "In the city, west of the palace", "An older palace with an art gallery.", "About 10 AM to 5 PM, maybe shut on Monday. ₹40 to ₹120 listed", "Day 2, before the market", "Jaganmohan Palace Art Gallery"]
+  - [extra-lalitha-mahal.jpg, "Lalitha Mahal", "Below Chamundi Hills", "A white palace built for royal guests, now a hotel. See it from outside or go in for tea.", "Ask at the gate about visitors", "Day 2, on the way down from the hill", "Lalitha Mahal Palace Hotel"]
+
+prices:    # place, hours, closed, price per person
+  - ["Mysuru Zoo", "8:30 AM to 5:30 PM", "Tuesday", "₹100 paid, ₹120 reported now"]
+  - ["Mysore Palace", "10 AM to 5:30 PM, last entry 5 PM", "Open daily", "₹120"]
+  - ["Sound and light show", "7 to 8 PM", "Sunday, holidays", "₹125 paid"]
+  - ["Palace lights", "7 to 8 PM", "Only Sunday, holidays", "Free in most guides"]
+  - ["St. Philomena's Church", "6 AM to 8 PM", "Open daily", "Free"]
+  - ["Chamundeshwari Temple", "7:30 AM to 2 PM, 3:30 to 6 PM, 7:30 to 9 PM", "Open daily", "Free"]
+  - ["Sand Sculpture Museum", "8:30 AM to 6:30 PM", "Open daily", "About ₹60"]
+  - ["Karanji Lake", "Check at the zoo", "Check for Tuesday", "₹60 reported"]
+  - ["Payana Car Museum", "About 9 AM to 8 PM", "Open daily", "About ₹50"]
+  - ["Tipu's Summer Palace", "About 9 AM to 5 PM", "Friday, on some sites", "About ₹25"]
+  - ["Mysuru Rail Museum", "10 AM to 5:30 PM", "Tuesday", "₹50"]
+prices_note: "Prices marked paid are from my own trip. The rest come from official and travel sites in December 2026 and can change, so check at the gate."
+
+backup:
+  - ["You land on a Tuesday", "Do Day 2 first, and move the zoo to another day"]
+  - ["No train seat", "Take a KSRTC bus from the Mysuru Road Satellite bus stand in Bengaluru"]
+  - ["No night show that day", "On Sundays and holidays, see the palace lit up from 7 to 8 PM instead"]
+  - ["Rain", "Swap in the Payana and Rail museums, and the palace. Leave the hill for a clear morning"]
+  - ["Only one day", "Do Day 1 as written. That is what I did, in by bus and home by train"]
+contacts:
+  - ["Emergency, all services", "112"]
+  - ["Ambulance", "108"]
+  - ["Railway enquiry", "139"]
+  - ["Zostel Mysore", ""]
+  - ["Auto or cab driver", ""]

@@ -314,7 +314,7 @@ def render(slug, di, day, size=None):
 
     # route
     ll = [(p[0], p[1]) for p in pts]
-    for a, b in zip(ll, ll[1:]):
+    for a, b in zip(ll, ll[1:]) if day.get("lines", True) else []:      # lines: false = pins only
         geom = road(a, b, size)
         if geom:
             line = [P(c[1], c[0]) for c in geom]
