@@ -1,0 +1,199 @@
+# Content of the printable guide, assets/maps/hampta-pass-travel-guide.pdf. Build it with: python3 tools/build_trip_guide.py hampta-pass
+# Positions are from OpenStreetMap. Shea Goru is placed on the mapped trail at the height of the camp. Facts and prices were checked in December 2026.
+title: Hampta Pass
+kicker: "5 days · 4 nights in tents · Himachal Pradesh"
+cover_word: [HAMPTA, PASS]
+cover_local: हम्प्टा पास
+cover_photo: camp-5.jpg
+cover_crop: [60, 40, 1050, 1228]      # left, top, right, bottom in the photo; leaves out the writing
+cover_strip: "JOBRA · CHIKA · THE PASS · CHATRU · CHANDRATAL"
+colors: {main: "#17395F", accent: "#FFA65C", dark: "#0E1D30"}
+city: "Himachal Pradesh"
+intro: "All of this is what I actually did, with a guided group, at the end of September 2025. Day 1 is the bus to Manali, so the trek pages start at Day 2, as on the website. Clock times are suggestions; your guide decides. The trek days have no big route code, because there is no road between the camps."
+
+inside:
+  - "Day-by-day trek plan with timings"
+  - "A map of the camps for every day"
+  - "Camp heights, distances and hours"
+  - "Codes that open the camps in Google Maps"
+  - "What to pack, rent and carry in cash"
+  - "Altitude and weather advice"
+  - "Prices, months and what to ask the operator"
+  - "4 extra places, with photos"
+
+places:
+  manali: {name: "Manali", short: Manali, type: Start, area: "Him Trek office. About 2,050 m", lat: 32.24411, lng: 77.18987, q: "Him Trek Tours and Travel, Manali"}
+  jobra:  {name: "Jobra", short: Jobra, type: Start, area: "End of the road. About 2,730 m (8,965 ft)", lat: 32.26769, lng: 77.24589, q: "=32.26769,77.24589"}
+  chika:  {name: "Chika camp", short: Chika, type: Camp, area: "By the river. About 3,000 m", lat: 32.28254, lng: 77.25625, q: "=32.28254,77.25625"}
+  balu:   {name: "Balu ka Ghera camp", short: Balu, type: Camp, area: "Valley floor. About 3,725 m (12,220 ft)", lat: 32.27626, lng: 77.31724, q: "=32.27626,77.31724"}
+  pass:   {name: "Hampta Pass", short: Pass, type: Pass, area: "About 4,270 m (14,065 ft)", lat: 32.26988, lng: 77.34736, q: "=32.26988,77.34736"}
+  shea:   {name: "Shea Goru camp", short: "Shea Goru", type: Camp, area: "About 3,870 m (12,695 ft). Pin is approximate", lat: 32.28700, lng: 77.36080, q: "=32.28700,77.36080"}
+  chatru: {name: "Chatru camp", short: Chatru, type: Camp, area: "On the Spiti road. About 3,290 m (10,785 ft)", lat: 32.31945, lng: 77.36534, q: "=Chhatru, Lahaul and Spiti, Himachal Pradesh"}
+  batal:  {name: "Batal", short: Batal, type: Stop, area: "Bridge and dhabas, before the lake road", lat: 32.35859, lng: 77.62012, q: "=Batal, Lahaul and Spiti, Himachal Pradesh"}
+  lake:   {name: "Chandratal Lake", short: Chandratal, type: Sight, area: "About 4,270 m (14,000 ft)", lat: 32.48251, lng: 77.61456, q: "=Chandratal Lake, Himachal Pradesh"}
+
+route_table:
+  - ["Day 1", "Old Manali", "Overnight bus from Delhi, an easy day. See the Manali guide"]
+  - ["Day 2", "Tent at Chika", "Drive to Jobra, walk about 4.5 km"]
+  - ["Day 3", "Tent at Balu ka Ghera", "Walk about 9 km up the valley"]
+  - ["Day 4", "Tent at Shea Goru", "Over the pass, about 9 km. The hard day"]
+  - ["Day 5", "Tent at Chatru", "Walk down about 7 km, then drive to Chandratal and back"]
+  - ["Day 6", "Manali", "Drive back through the Atal Tunnel, about 5 hours"]
+
+pick_days:
+  title: "Pick your month, and keep a spare day"
+  text: "The trail is usually walked from mid June to early October. June has snow, July and August are wet with high streams, September is the clearest. The forest office has stopped the trek at short notice, as reported in September 2025 after heavy rain, so ask the operator that week. Keep one spare day in Manali after the trek."
+
+before:
+  - ["Trek operator", "I booked Him Trek. ₹15,600 for four, ₹3,900 each. ₹8,000 to ₹13,500 a person reported by others", "A month before. We paid an advance online"]
+  - ["Ask what is included", "Tents, sleeping bags, meals, permits, first aid and oxygen, the Chandratal ride, guides per group", "Before you pay"]
+  - ["Permit papers", "ID proof and a medical certificate, uploaded and printed. Foreign visitors pay more", "Two weeks before"]
+  - ["Rental gear", "Shoes ₹1,000, jacket ₹1,000, poncho ₹250, pole ₹250 for the whole trek, in their brochure", "At the office on Day 2"]
+  - ["Get fit", "Brisk walks, stairs and a loaded pack. See a doctor first if you have heart, lung or blood pressure trouble", "A month or more before"]
+  - ["Travel cover", "Check that it covers trekking above 4,000 m and rescue", "Before you go"]
+carry:
+  - "Printed ID, small cash. No ATM or network"
+  - "50 L backpack, rain cover, dry bags"
+  - "Trek shoes with grip, already broken in"
+  - "Thermals, fleece and a padded jacket"
+  - "Rain jacket and trousers or a poncho"
+  - "Woollen cap, neck warmer, two pairs of gloves"
+  - "Dry socks and quick-dry clothes, no cotton"
+  - "Head lamp, poles, sunglasses, sunscreen"
+  - "Two 1 L bottles, tiffin box, spoon and mug"
+  - "Personal medicines, toilet paper, one power bank"
+stay:
+  title: "Where we slept"
+  name: "Tents on the trail"
+  q: "Him Trek Tours and Travel, Manali"
+  text: "Three to a tent, with dry toilets and no lights: Chika, Balu ka Ghera, Shea Goru and Chatru. Tents and sleeping bags came with the package."
+weather_title: "Typical weather on the high ground"
+weather:       # month, high, low, share of days with 1 mm of rain or more. Open-Meteo, 2016 to 2025
+  - [Jan, -13, -21, 47]
+  - [Feb, -11, -19, 48]
+  - [Mar, -7, -16, 44]
+  - [Apr, -3, -12, 34]
+  - [May, 1, -8, 40]
+  - [Jun, 6, -3, 62]
+  - [Jul, 9, 3, 91]
+  - [Aug, 9, 3, 90]
+  - [Sep, 7, -1, 63]
+  - [Oct, 1, -10, 25]
+  - [Nov, -5, -14, 26]
+  - [Dec, -10, -19, 24]
+weather_note: "This is an average for the high mountains around the pass, so it is much colder than the camps in season. At Chika the night was about 5°C at the end of September; higher camps are colder and can freeze. Averages of 2016 to 2025 from Open-Meteo."
+
+days:
+  - title: "Manali to Jobra to Chika"
+    tag: "The day I did"
+    map: [manali, jobra, chika]
+    lines: false
+    photos: [[camp-1.jpg, "My first camping experience"], [guide-stream.jpg, "Cold stream, white sneakers"], [trek-3.jpg, "The start, us and the top"]]
+    map_note: "By car to Jobra, about 1 hour of steep bends. From there it is on foot, along the river to Chika."
+    facts: [["Walk", "About 4.5 km, 4 to 5 hours"], ["Sleep at", "About 3,000 m, 10,100 ft"], ["Grade", "Easy"], ["Water", "Streams. Filter or treat it"]]
+    carry: ["Extra bag left at the office", "Rented shoes, poles and poncho, tried on", "Cash for tea and Maggi", "Rain cover on the pack"]
+    blanks: ["Trek leader", "Operator's phone"]
+    rows:
+      - ["08:00", "1 h", "Breakfast at the Him Trek office", "₹95 each. Leave the extra bag here and rent what you need", [manali]]
+      - ["09:30", "1 h", "Drive to Jobra", "A small car, ₹700 for the four of us", []]
+      - ["10:30", "45 min", "Maggi at Jobra", "₹25 each. The road ends here and the walk starts", [jobra]]
+      - ["11:15", "4 h", "Walk to Chika", "Forest, small wooden bridges and the river beside you. Keep a slow pace", []]
+      - ["15:30", "1 h", "Camp at Chika", "Three to a tent. Dry toilets and no lights, so keep the head lamp and toilet paper ready", [chika]]
+      - ["17:00", "1 h", "Tea and pasta", "Put on warm clothes before the sun goes", []]
+      - ["19:30", "1 h", "Dinner, then sleep", "About 5°C at night. You wash your own plate in the cold water", []]
+  - title: "Chika to Balu ka Ghera"
+    tag: "The day I did"
+    map: [chika, balu]
+    lines: false
+    photos: [[camp-4.jpg, "Rough terrain on the way up"], [guide-lunch.jpg, "Fuel for the journey"], [camp-6.jpg, "The view from the tent door"]]
+    map_note: "The trail follows the river up the valley all day, between the two camps. The thin line is the trail on OpenStreetMap; follow your guide."
+    facts: [["Walk", "About 9 km, 4 to 5 hours"], ["Sleep at", "About 3,725 m, 12,220 ft"], ["Grade", "Easy to moderate"], ["Height gain", "About 700 m, so go slowly"]]
+    carry: ["Packed lunch in the tiffin", "2 L of water", "Sun cap and sunscreen", "Rain jacket on top of the pack"]
+    blanks: ["How I feel, morning", "How I feel, night"]
+    rows:
+      - ["07:30", "1 h", "Breakfast and pack", "Fill both bottles", [chika]]
+      - ["08:30", "2 h", "Flat walk up the valley", "Past horses, with a Maggi shop on the way", []]
+      - ["10:30", "2 h", "The climb starts", "Steady, not tiring if you keep your own pace", []]
+      - ["12:30", "45 min", "Lunch on the trail", "We ate from the tiffin, near the river", []]
+      - ["14:00", "1 h", "Camp at Balu ka Ghera", "Walk a little higher and come back down. It helps the body get used to the height", [balu]]
+      - ["16:00", "2 h", "Tea and rest", "Tell the guide about any headache or sickness. Do not hide it", []]
+      - ["19:00", "1 h", "Dinner", "Pack for an early start. Cold and dark by now", []]
+      - ["20:30", "30 min", "Stars", "The best view of the Milky Way on the trek, if the sky is clear", []]
+  - title: "Over Hampta Pass to Shea Goru"
+    tag: "The day I did, the hardest"
+    map: [balu, pass, shea]
+    lines: false
+    photos: [[trek-5.jpg, "Summit, with incredible views"], [guide-climb.jpg, "On the way up"], [camp-10.jpg, "Campsite, with snow by the tent"]]
+    map_note: "Up to the pass from the green Kullu side, then down loose rock into dry Lahaul. The thin line is the trail on OpenStreetMap; follow your guide."
+    facts: [["Walk", "About 9 km, 7 to 9 hours"], ["Highest point", "4,270 m, 14,065 ft"], ["Grade", "Hard"], ["On top", "10 to 15 minutes, very windy"]]
+    carry: ["Cap, neck warmer and gloves in reach", "2 L of water and snacks", "Poles for the way down", "Rain jacket, even under a blue sky"]
+    blanks: ["Time at the pass", "Weather"]
+    rows:
+      - ["05:30", "45 min", "Early breakfast", "Start early: the weather turns after noon", [balu]]
+      - ["06:15", "4 h 30", "Climb to the pass", "Big stones and a cold wind. Small steps, short stops", []]
+      - ["10:45", "15 min", "Hampta Pass", "Ears and neck covered. A photo, then move on", [pass]]
+      - ["11:00", "2 h", "Down the loose rock", "The steep part. Keep space between people and use the poles", []]
+      - ["13:00", "45 min", "Lunch", "On the dry side, with no plants in sight", []]
+      - ["13:45", "1 h 30", "Walk on to camp", "The stream runs beside the trail", []]
+      - ["15:30", "2 h", "Camp at Shea Goru", "Dry socks first, then tea. Drink a lot of water", [shea]]
+      - ["19:00", "1 h", "Dinner and sleep", "The coldest night. Sleep in dry thermals", []]
+  - title: "Shea Goru to Chatru, then Chandratal"
+    tag: "The day I did"
+    map: [shea, chatru, batal, lake]
+    lines: false
+    photos: [[guide-dog.jpg, "Majestic dogs on the way down"], [guide-valley.jpg, "Happy, the hike is nearly over"], [camp-13.jpg, "Homeland, and the road out"]]
+    map_note: "On foot from 1 to 2. Then by bus or jeep on the Spiti road to Batal (3) and up to the lake (4), about 46 km each way. Back to Chatru for the night."
+    facts: [["Walk", "About 7 km, 4 to 5 hours"], ["Drive", "We took about 2 hours. Maps say nearer 3"], ["Lake entry", "About ₹150 a head, in cash"], ["Sleep at", "Chatru, 3,290 m"]]
+    carry: ["Sandals and a towel for the stream", "₹150 in small notes", "Warm jacket for the lake", "Water: nothing to buy on the lake road"]
+    blanks: ["Vehicle", "Time to be back"]
+    rows:
+      - ["06:30", "30 min", "River crossing", "Early, when the water is lowest. Cross only where the guide says, with your pack loosened", [shea]]
+      - ["07:00", "4 h", "Walk down to Chatru", "An easy walk, with the Spiti road in sight at the end", []]
+      - ["11:00", "1 h", "Lunch at Chatru", "A few shops and a stall. The path is over", [chatru]]
+      - ["12:00", "3 h", "Drive to Chandratal", "Batal is the last place with tea. The road is rough. If the height hurts, stay at Chatru", [batal]]
+      - ["15:00", "1 h 15", "Chandratal Lake", "Prayer flags and clear blue-green water. Walk in from the parking place, about 1.5 to 2 km. No swimming, no rubbish", [lake]]
+      - ["16:15", "3 h", "Drive back to Chatru", "Leave in time. The road is not safe in the dark", []]
+      - ["19:15", "1 h 30", "Dinner and a fire", "The stall sells coffee and egg omelettes", [chatru]]
+      - ["Day 6", "5 h", "8 AM drive to Manali", "By the Atal Tunnel. Return the gear, collect the bag, sleep in a real bed", []]
+
+food_title: "Where to eat"
+food_note: "On the trail the food came with the package, all vegetarian. The first five are from my trip page. The dhaba at Batal is a well known stop that I have not tried."
+dishes: [[guide-lunch.jpg, "Lunch from the tiffin"], [camp-8.jpg, "Brunch from the trek group"]]
+food:
+  - ["Him Trek office", "Manali", "Breakfast, ₹95 each", "Him Trek Tours and Travel, Manali"]
+  - ["Maggi shop", "Jobra", "Maggi, ₹25 each", "=32.26769,77.24589"]
+  - ["Camp kitchen, Chika", "Chika", "Tea and pasta, then dinner", "=32.28254,77.25625"]
+  - ["Maggi shop on the trail", "By Chika camp, on Day 3", "Maggi and tea, in season only", "=32.28146,77.25575"]
+  - ["Camp stall", "Chatru", "Coffee and egg omelette", "=Chhatru, Lahaul and Spiti, Himachal Pradesh"]
+  - ["Chandra Dhaba", "Batal", "Rice, dal, tea. Known as the chacha chachi dhaba", "=Chandra Dhaba, Batal, Himachal Pradesh"]
+
+extras_title: "More places to see"
+extras_note: "Not part of the trek, and I have not been yet. Good for the days before or after it. Details were found online in December 2026, so check with an operator or in Manali."
+extras:
+  - [extra-vashisht.jpg, "Vashisht hot springs", "About 3 km from Manali", "A carved village temple with hot spring baths. Good for tired legs.", "Baths about 7 AM to 1 PM and 2 to 9 PM. No ticket", "The evening or the day after the trek", "=Vashisht Temple, Manali, Himachal Pradesh"]
+  - [extra-jogini.jpg, "Jogini Falls", "Above Vashisht", "A forest walk to a tall waterfall. A good test for new shoes.", "Daylight only, no ticket. About 3 km from Vashisht", "The day before the trek", "=Jogini Waterfall, Manali, Himachal Pradesh"]
+  - [guide-sissu.jpg, "Sissu", "Lahaul, about 40 km from Manali", "A green village with a small lake and a waterfall across the river.", "No ticket for the valley. Reported shut to visitors for part of the winter", "On the drive back on Day 6, past Koksar", "=Sissu, Lahaul, Himachal Pradesh"]
+  - [extra-bhrigu.jpg, "Bhrigu Lake trek", "From Gulaba, above Manali. About 4,270 m", "Wide meadows and a round lake, often half frozen in early summer.", "About May to October, 3 to 4 days with an operator", "Another trip, or in place of Hampta Pass", "=Bhrigu Lake, Himachal Pradesh"]
+
+prices:
+  - ["Hampta Pass trek", "Mid June to early October", "Snow months, and after heavy rain", "₹3,900 paid. ₹8,000 to ₹13,500 reported"]
+  - ["Cab, Manali to Jobra", "Morning", "", "₹175 paid (₹700 for four)"]
+  - ["Trek shoes", "Whole trek", "", "₹1,000 to rent"]
+  - ["Jacket", "Whole trek", "", "₹1,000 to rent"]
+  - ["Poncho or pole", "Whole trek", "", "₹250 each to rent"]
+  - ["Chandratal entry", "Daylight, about June to October", "Snow months", "About ₹150. ₹500 for foreigners reported"]
+  - ["Porter or mule", "Ask the operator", "", "Not in our package"]
+prices_note: "Prices marked paid and the rental prices are from my own trip. The rest come from travel and trek sites in December 2026 and can change. Check the road and the trail with your operator that week."
+
+backup:
+  - ["Headache, sickness or no appetite", "Tell the guide. Do not go higher until it has gone. If it gets worse, go down"]
+  - ["Confused, stumbling, or breathless at rest", "This is an emergency. Go down at once, even at night, and get medical help"]
+  - ["Rain or snow on pass day", "Wait at Balu ka Ghera or turn back. This is what the spare day is for"]
+  - ["The road to Chandratal is shut", "Drive from Chatru to Manali and visit Sissu on the way"]
+  - ["The trek is stopped", "Do day walks from Manali: Jogini Falls, or Solang and Sissu by road"]
+contacts:
+  - ["Emergency, all services (no signal on the trail)", "112"]
+  - ["Ambulance", "108"]
+  - ["District disaster control room", "1077"]
+  - ["Trek operator", ""]
+  - ["Family contact at home", ""]

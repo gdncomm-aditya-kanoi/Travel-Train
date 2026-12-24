@@ -14,8 +14,11 @@ cover: /assets/images/hampta-pass/cover.jpg
 cover_alt: "Orange tents beside a river under a snow-dusted peak on the Hampta Pass trail"
 cover_strip: true             # show the cover whole at full width
 card: /assets/images/hampta-pass/card.jpg
+banner: /assets/images/hampta-pass/banner.svg
 gallery: []
 
+# Printable guide, made by tools/build_trip_guide.py from _data/guides/hampta-pass.yml
+guide_pdf: /assets/maps/hampta-pass-travel-guide.pdf
 series: himachal-trip
 series_order: 3
 series_title: "The Himachal trip"
@@ -209,6 +212,27 @@ days:
         lat: 32.4755
         lng: 77.6150
         return: true
+credits:
+  - title: "Boating in Sissu, Lahoul"
+    author: "Simrank0599"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Boating_in_Sissu,_Lahoul.jpg"
+  - title: "Paul Evans, Jogini Waterfall Manali (2)"
+    author: "Paul Evans"
+    license: "CC BY 4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Paul_Evans,_Jogini_Waterfall_Manali_(2).jpg"
+  - title: "Vashisht temple near manali"
+    author: "Sharvipul"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Vashisht_temple_near_manali.jpg"
+  - title: "Bhrigu Lake by Ahmad Faiz Mustafa (3)"
+    author: "In Transit"
+    license: "CC BY 4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Bhrigu_Lake_by_Ahmad_Faiz_Mustafa_(3).jpg"
 ---
 
 Hampta Pass is a guided camping trek from Manali that crosses a 14,065 ft pass between two valleys: the green, wet Kullu side where you start, and the dry, stony Lahaul side where you finish. It is the second half of the Himachal trip, after [Manali]({{ '/trips/manali/' | relative_url }}) and [Naggar and Jana]({{ '/trips/naggar-jana/' | relative_url }}). Four of us booked with Him Trek, and the costs below are per person, with every cost split 4 ways.
@@ -385,6 +409,17 @@ Here is the operator's original sheet:
 ### What others budget
 
 <div class="callout"><strong>From reading around, not from my own trip</strong>, so check current prices: a trek package runs about ₹8,000 to ₹13,500 from Manali, depending on the operator and what is included. Add ₹2,500 to ₹4,000 for the Delhi to Manali bus both ways, a hostel night or two in Manali, gear rental of ₹1,000 to ₹2,500 and a buffer of ₹2,000 to ₹3,000. Most people land between ₹15,000 and ₹23,000 from Delhi. Ours came to about ₹3,900 each for the package, as the costs above show.</div>
+
+### More places to see
+
+I have not been to these yet, but they fit before or after the trek. Details are what I found online in December 2026, so check before you go.
+
+<div class="shots wide">
+{% include shot.html file="extra-vashisht.webp" caption="Vashisht, about 3 km from Manali: a carved temple and hot spring baths for tired legs" %}
+{% include shot.html file="extra-jogini.webp" caption="Jogini Falls, a short forest walk to do the day before the trek" %}
+{% include shot.html file="extra-sissu.webp" caption="The lake at Sissu in Lahaul, on the way back to Manali" %}
+{% include shot.html file="extra-bhrigu.webp" caption="Bhrigu Lake, about 4,270 m, a different trek of 3 to 4 days from Gulaba" %}
+</div>
 
 ### What I'd add to this plan
 
