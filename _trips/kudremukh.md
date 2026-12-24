@@ -68,7 +68,7 @@ things_to_do:
 things_to_skip:
   - "Racing to the top: it is not a race, so spend time on the trail"
   - "Regular sneakers: the trail is slippery and I saw one sole come off"
-  - "Booking before your dates are locked: the pass is non-refundable"
+  - "Booking before your dates are locked: you get half back only if you cancel 8 or more days before, and nothing after that"
   - "Plastic bottles and wafer packets: no single-use plastic is allowed"
 
 eat:
@@ -177,7 +177,7 @@ Kudremukh is a peak in the Western Ghats, in Kudremukh National Park, Chikkamaga
 
 ### The permit, first
 
-The trek only runs through the Aranya Vihaara portal (aranyavihaara.karnataka.gov.in). Daily numbers are capped, weekend slots go fast, every trekker needs a government ID on the booking, and it is non-refundable. My slot was 6 AM to 11 AM on 31 August, so I had to be at the checkpost early. Do not rely on any blog for the exact fee, because it changes every year. Check the portal.
+The trek only runs through the Aranya Vihaara portal (aranyavihaara.karnataka.gov.in). Daily numbers are capped, weekend slots go fast, every trekker needs a government ID on the booking. Since July 2026 you get half back if you cancel 8 or more days before, and nothing after that. My slot was 6 AM to 11 AM on 31 August, so I had to be at the checkpost early. Do not rely on any blog for the exact fee, because it changes every year. Check the portal.
 
 <div class="shots one">
 {% include shot.html file="permit-ticket.webp" class="full" caption="My Aranya Vihaara trekking ticket (ticket number, order ID, names, ID numbers and QR code hidden)" %}

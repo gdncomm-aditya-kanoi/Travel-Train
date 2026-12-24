@@ -93,13 +93,13 @@ details:
 # "route" opens in Google Maps with every stop in order.
 days:
   - title: Temples and the stone chariot
-    route: "https://www.google.com/maps/dir/?api=1&origin=15.3325,76.4520&destination=15.3325,76.4520&waypoints=15.3352,76.4587%7C15.3302,76.4604%7C15.3423,76.4755&travelmode=bicycling"
+    route: "https://www.google.com/maps/dir/?api=1&origin=15.3122,76.4504&destination=15.3122,76.4504&waypoints=15.3352,76.4587%7C15.3302,76.4604%7C15.3423,76.4755&travelmode=bicycling"
     stops:
       - name: Kadirampura
         type: home
         note: Start. Hire the cycle here
-        lat: 15.3325
-        lng: 76.4520
+        lat: 15.3122
+        lng: 76.4504
       - name: Virupaksha Temple
         asi: 1
         type: temple
@@ -120,17 +120,17 @@ days:
       - name: Kadirampura
         type: home
         note: Back for the night
-        lat: 15.3325
-        lng: 76.4520
+        lat: 15.3122
+        lng: 76.4504
         return: true
   - title: Royal enclosure and Matanga Hill
-    route: "https://www.google.com/maps/dir/?api=1&origin=15.3325,76.4520&destination=15.3325,76.4520&waypoints=15.3178,76.4689%7C15.3203,76.4714%7C15.3211,76.4728%7C15.3134,76.4728%7C15.3316,76.4684&travelmode=bicycling"
+    route: "https://www.google.com/maps/dir/?api=1&origin=15.3122,76.4504&destination=15.3122,76.4504&waypoints=15.3178,76.4689%7C15.3203,76.4714%7C15.3211,76.4728%7C15.3134,76.4728%7C15.3316,76.4684&travelmode=bicycling"
     stops:
       - name: Kadirampura
         type: home
         note: Start
-        lat: 15.3325
-        lng: 76.4520
+        lat: 15.3122
+        lng: 76.4504
       - name: Hazara Rama Temple
         asi: 52
         type: temple
@@ -160,17 +160,17 @@ days:
       - name: Kadirampura
         type: home
         note: Back for the night
-        lat: 15.3325
-        lng: 76.4520
+        lat: 15.3122
+        lng: 76.4504
         return: true
   - title: Bus to Badami and Pattadakal
-    route: "https://www.google.com/maps/dir/?api=1&origin=15.3325,76.4520&destination=15.9484,75.8160&waypoints=15.2752,76.3893%7C15.9598,76.1156%7C15.9184,75.6844&travelmode=driving"
+    route: "https://www.google.com/maps/dir/?api=1&origin=15.3122,76.4504&destination=15.9484,75.8160&waypoints=15.2752,76.3893%7C15.9598,76.1156%7C15.9184,75.6844&travelmode=driving"
     stops:
       - name: Kadirampura
         type: home
         note: "Bus to Hospet, ₹15"
-        lat: 15.3325
-        lng: 76.4520
+        lat: 15.3122
+        lng: 76.4504
       - name: Hospet bus stand
         type: bus
         note: "Bus to Ilkal, ₹140, about 2.5 hours"

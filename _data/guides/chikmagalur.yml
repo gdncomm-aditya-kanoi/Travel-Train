@@ -1,0 +1,188 @@
+# Content of the printable guide, assets/maps/chikmagalur-travel-guide.pdf. Build it with: python3 tools/build_trip_guide.py chikmagalur
+# Positions are from OpenStreetMap; the park pin is Ratnagiri Bore, the hill it stands on. Prices and timings were checked in December 2026.
+title: Chikmagalur
+kicker: "3 days · 2 nights · Karnataka"
+cover_word: [CHIK, MAGALUR]
+cover_local: ಚಿಕ್ಕಮಗಳೂರು
+cover_photo: photo-14.jpg
+cover_crop: [0, 530, 1080, 1800]      # left, top, right, bottom in the photo
+cover_strip: "PEAKS · WATERFALLS · COFFEE · BIKE ROADS"
+colors: {main: "#1F5130", accent: "#D3E3A4", dark: "#3A2416"}
+city: "Chikkamagaluru, Karnataka"
+intro: "This is the trip I did in August 2024, by train, bus and rented bike, in the monsoon. The places and the order are mine. Clock times are suggestions."
+
+inside:
+  - "3-day plan with timings"
+  - "A road map for every day"
+  - "Codes that open each place in Google Maps"
+  - "Jeep, bike and entry prices"
+  - "The online pass for Mullayangiri"
+  - "Where to eat, and coffee shops by name"
+  - "4 extra places, with photos"
+  - "Booking and rain packing checklists"
+
+places:
+  kadur:   {name: "Kadur Junction", short: Kadur, type: Train, area: "About 40 km from Chikmagalur", lat: 13.55025, lng: 76.0087, q: "=Kadur Junction railway station, Karnataka"}
+  bus:     {name: "Chikmagalur bus stand (KSRTC)", short: Town, type: Bus, area: "In the town", lat: 13.318, lng: 75.77166, q: "KSRTC Bus Stand"}
+  mulla:   {name: "Mullayangiri Peak", short: Mullayangiri, type: Viewpoint, area: "About 21 km from town", lat: 13.39092, lng: 75.7214, q: "Mullayanagiri Peak"}
+  hire:    {name: "Hirekolale Lake", short: Lake, type: Nature, area: "About 9 km from town", lat: 13.35863, lng: 75.70841, q: "Hirekolale Lake"}
+  park:    {name: "Mahatma Gandhi Park", short: Park, type: Nature, area: "Ratnagiri Bore, north end of town", lat: 13.34178, lng: 75.77193, q: "Mahatma Gandhi Park"}
+  canteen: {name: "Town Canteen", short: Canteen, type: Food, area: "On the way to the park", lat: 13.33372, lng: 75.77347, q: "Town Canteen"}
+  zpoint:  {name: "Z Point", short: Z Point, type: Viewpoint, area: "Kemmangundi, about 57 km from town", lat: 13.55406, lng: 75.76354, q: "=Z Point, Kemmangundi, Karnataka"}
+  garden:  {name: "Krishnarajendra Botanical Park", short: Garden, type: Nature, area: "Kemmangundi, the rose garden", lat: 13.54691, lng: 75.75805, q: "=Sri Krishna Rajendra Botanical Garden, Kemmangundi, Karnataka"}
+  hebbe:   {name: "Hebbe Falls", short: Hebbe, type: Nature, area: "By jeep from Kemmangundi", lat: 13.5414, lng: 75.72537, q: "=Hebbe Falls, Kemmangundi, Karnataka"}
+  jhari:   {name: "Jhari Falls", short: Jhari, type: Nature, area: "Near Attigundi, by jeep", lat: 13.42363, lng: 75.74098, q: "Jhari Falls"}
+  baba:    {name: "Baba Budan Giri", short: Baba Budan, type: Sight, area: "The cave shrine, above Attigundi", lat: 13.43208, lng: 75.75495, q: "Sri Guru Dattatreya Bababudan Swamy Dargah"}
+  devi:    {name: "Shri Deviramma Temple", short: Temple, type: Temple, area: "Foot of the hill, near Mallenahalli", lat: 13.41785, lng: 75.79381, q: "Deviramma Temple Mallenahalli"}
+  panduranga: {name: "Panduranga Coffee Works", short: Coffee, type: Shop, area: "M.G. Road", lat: 13.31695, lng: 75.77438, q: "Panduranga Coffee Works MG Road"}
+
+route_table:
+  - ["Day 1", "Manu Homestay", "Train to Kadur, bus up, Mullayangiri, Hirekolale Lake, coffee, Mahatma Gandhi Park"]
+  - ["Day 2", "Manu Homestay", "Z Point, the botanical park and Hebbe Falls by jeep"]
+  - ["Day 3", "Train home", "Jhari Falls by jeep, Baba Budan Giri, Deviramma Temple, bus to Kadur"]
+
+pick_days:
+  title: "Pick weekdays if you can"
+  text: "From September 2025 an online vehicle pass was announced for Mullayangiri and Baba Budan Giri, in two slots: 6 AM to 12 noon, and 1 to 6 PM. Check the district site for the rule now. Weekends fill up. The waterfalls are strongest from July to October, and the hills are clearest from November to February. In heavy rain, some roads and jeep rides are stopped for the day."
+
+before:
+  - ["Train, both ways", "Bengaluru to Kadur. I paid about ₹330 for two, each way. The bus from Kadur is ₹45 each", "IRCTC. Book once your dates are fixed: I paid to cancel twice"]
+  - ["Mullayangiri vehicle pass", "₹50 reported for a bike and ₹100 for a car, with a code you show at the check post", "District website, chikkamagaluru.nic.in. Check the rule first"]
+  - ["Manu Homestay, 2 nights", "I paid ₹3,600 for two of us", "Weekends fill up"]
+  - ["Bike", "Royal Brothers, about ₹1,390 for my trip, plus ₹700 of petrol", "Read the cancellation terms: I lost a booking fee"]
+  - ["Hebbe and Jhari jeeps", "Shared jeeps, paid in cash", "On the spot, early in the day"]
+  - ["Offline map", "Download Chikmagalur and Kemmangundi in Google Maps", "Before you leave. Signal is poor on the hills"]
+carry:
+  - "Government photo ID and driving licence"
+  - "Raincoat, and a cover for the bag and phone"
+  - "Shoes with grip, for the wet walk to the falls"
+  - "Cash for jeeps and stalls, and a warm layer"
+stay:
+  name: "Manu Homestay"
+  q: "Manu Homestay"
+  text: "₹3,600 for two of us for two nights in August 2024 (₹900 each a night). Tea and snacks in the courtyard, and a friendly street dog called Chimpu. Check the current price and reviews before you book."
+weather_title: "Typical weather in Chikmagalur"
+weather:       # month, high, low, share of days with 1 mm of rain or more. Open-Meteo, 2016 to 2025
+  - [Jan, 27, 15, 6]
+  - [Feb, 29, 16, 4]
+  - [Mar, 32, 19, 9]
+  - [Apr, 32, 20, 22]
+  - [May, 29, 20, 63]
+  - [Jun, 25, 20, 90]
+  - [Jul, 24, 19, 96]
+  - [Aug, 24, 19, 91]
+  - [Sep, 25, 19, 84]
+  - [Oct, 26, 18, 67]
+  - [Nov, 26, 17, 27]
+  - [Dec, 26, 16, 15]
+weather_note: "June to September is green, misty and wet almost every day. November to February is dry and clear. It is colder and windier on the peaks. Averages of 2016 to 2025 from Open-Meteo."
+
+days:
+  - title: "Mullayangiri, the lake and the park"
+    tag: "The day I did"
+    map: [bus, mulla, hire, park, canteen, kadur]
+    far: [kadur]
+    route: [bus, mulla, hire, park, canteen]
+    photos: [[photo-03.jpg, "The green ridge"], [guide-hirekolale.jpg, "Hirekolale Lake"], [guide-corn.jpg, "Corn, with a view"], [guide-ducks.jpg, "Ducks by the pond"]]
+    map_note: "About 45 km by bike from the town and back. Kadur (6) is about 40 km north-east, off this map: you come up from there by bus."
+    facts: [["Mullayangiri slot", "6 AM to 12, or 1 to 6 PM"], ["Riding", "About 45 km, narrow hill road"], ["Weather", "Clouds close in fast"], ["Tickets", "Park ₹40"]]
+    carry: ["Train ticket, ID and licence", "Raincoat and a warm layer", "The vehicle pass on your phone", "Cash for Maggi and the park"]
+    blanks: ["Train coach and seat", "Bike number", "Pass slot"]
+    rows:
+      - ["09:30", "1 h 30", "Kadur, then the bus up", "Take an early train. The bus to Chikmagalur is ₹45", [kadur]]
+      - ["11:00", "1 h", "Bags and bike", "Leave the bags at the homestay, pick up the bike and fill the tank in town", [bus]]
+      - ["12:00", "1 h", "Ride to Mullayangiri", "About 21 km. The last part is steep and narrow, so go slow", []]
+      - ["13:00", "2 h", "Mullayangiri Peak", "The tallest peak in Karnataka, with a temple and a cave on top. Maggi and coffee was ₹130 for two", [mulla]]
+      - ["15:30", "1 h", "Hirekolale Lake", "A quiet lake with hills and coffee estates around it", [hire]]
+      - ["17:00", "30 min", "Coffee stop", "We stopped at 1952 Coffee on the way back", []]
+      - ["17:45", "1 h 15", "Mahatma Gandhi Park", "₹40 each. Hill view, toy train and a musical fountain after dark. Listed 9 AM to 8 PM", [park]]
+      - ["19:15", "1 h", "Dinner", "Town Canteen for butter masala dosa and jamoon", [canteen]]
+  - title: "Z Point, the garden and Hebbe Falls"
+    tag: "The day I did"
+    map: [bus, zpoint, garden, hebbe]
+    route: [bus, zpoint, garden, bus]
+    photos: [[photo-08.jpg, "A waterfall in the monsoon"], [photo-09.jpg, "At the falls"], [photo-12.jpg, "A monkey on the car roof"], [photo-15.jpg, "The road through the forest"]]
+    map_note: "About 57 km each way by road. Hebbe Falls (4) has no road for your own bike: the jeep leaves from Kemmangundi."
+    facts: [["Start", "By 7:30 AM"], ["Riding", "About 120 km in all"], ["Hebbe jeep", "I paid ₹500, about ₹700 reported"], ["Last jeep", "Ask on arrival, go before 2 PM"]]
+    carry: ["Raincoat and dry clothes", "Shoes that can get wet", "Full tank before you leave", "Cash for the jeep"]
+    blanks: ["Jeep price and time", "Bike fuel"]
+    rows:
+      - ["07:30", "2 h 15", "Ride to Kemmangundi", "About 57 km of hill road. Stop for bhajji and coffee on the way", [bus]]
+      - ["10:00", "1 h 30", "Z Point", "Entry was ₹50 and security ₹160 for the group. Go first, before the clouds. The path is narrow and slippery in rain", [zpoint]]
+      - ["11:45", "45 min", "Botanical park", "The rose garden, with a view over the hills", [garden]]
+      - ["12:45", "3 h", "Hebbe Falls", "Jeep ₹500 each and ₹20 security on my trip, then a walk to the falls. Check for leeches after", [hebbe]]
+      - ["16:00", "30 min", "Tea and snacks", "Get warm and dry before the ride", []]
+      - ["16:30", "2 h 15", "Ride back to town", "Be off the hill road before dark", [bus]]
+      - ["19:30", "1 h", "Dinner in town", "Pick a place from the food page", []]
+  - title: "Jhari Falls, Baba Budan Giri and the train"
+    tag: "The day I did"
+    map: [bus, jhari, baba, devi, panduranga, kadur]
+    far: [kadur]
+    route: [bus, jhari, baba, devi, panduranga, kadur]
+    photos: [[photo-01.jpg, "The Western Ghats"], [photo-11.jpg, "Peace and quiet, at the temple"], [photo-17.jpg, "Sunset over the water"], [photo-19.jpg, "A campfire"]]
+    map_note: "About 85 km by bike. The dashed line is not a road: from Baba Budan Giri (3) ride back down through Kaimara to the temple (4). Then a bus to Kadur (6), about 40 km away and off this map."
+    facts: [["Start", "By 8 AM"], ["Jhari jeep", "I paid ₹165, up to ₹400 reported"], ["Pass", "For Baba Budan Giri too"], ["Train", "Be at Kadur 30 min early"]]
+    carry: ["Bags packed, left at the homestay", "Train ticket and ID", "Raincoat", "Clothes for the shrine and temple"]
+    blanks: ["Jeep price", "Train number", "Coach and seat"]
+    rows:
+      - ["08:00", "1 h", "Breakfast, then ride out", "We had a bread omelette. About 23 km to the Jhari turn", [bus]]
+      - ["09:00", "2 h", "Jhari Falls", "The jeep was ₹165 each, shared. Rough track, and a cold shower at the end", [jhari]]
+      - ["11:15", "1 h", "Baba Budan Giri", "A cave shrine near the top, in wind and mist. Maggi, corn and coffee at the stalls", [baba]]
+      - ["13:00", "45 min", "Shri Deviramma Temple", "The temple at the foot is open all year. The one on the hilltop is reported to open only at Deepavali", [devi]]
+      - ["14:30", "1 h", "Return the bike, buy coffee", "Panduranga on M.G. Road has coffee, tea, pepper and cardamom", [panduranga]]
+      - ["16:00", "1 h 15", "Bus to Kadur", "₹45. About 40 km", []]
+      - ["17:30", "1 h", "Kadur station", "We had dinner and chai here. Trains to Bengaluru are listed at about 6:25 and 6:30 PM; check yours", [kadur]]
+
+food_title: "Where to eat"
+food_note: "The first four are from my own trip list. The rest are popular places from food guides that I have not tried yet. On the hills, look for Maggi, corn and hot bhajji at the viewpoints."
+dishes: [[photo-05.jpg, "Tea and snacks"], [guide-corn.jpg, "Corn on the hills"]]
+food:
+  - ["Town Canteen", "Near the park", "Butter masala dosa and jamoon", "Town Canteen"]
+  - ["H2B", "Chikmagalur", "We had lunch here", "H2B"]
+  - ["Hanchihull Coffeehut", "Near the bypass road", "Filter coffee", "Hanchihull Coffeehut"]
+  - ["Cafe Coffee Barn", "On the road to Kemmangundi", "Coffee stop on Day 2", "Cafe Coffee Barn"]
+  - ["Navayuga Family Restaurant", "Near the KSRTC stand", "Seafood and non-veg. Not tried", "Navayuga Family Restaurant"]
+  - ["Khansamma", "Indira Gandhi Road", "Biryani and kebabs. Not tried", "Khansamma Indira Gandhi Road"]
+  - ["Mysore Foodz", "Chikmagalur", "Mysore masala dosa, bonda. Not tried", "Mysore Foodz"]
+shops_title: "Shops and what to buy"
+shop_photos: [[guide-coffee.jpg, "Coffee on the plant"], [card.jpg, "View from Mullayangiri"]]
+shops:
+  - ["Panduranga Coffee Works", "M.G. Road", "Coffee powder, tea, pepper, cardamom. Listed 9 AM to 9 PM", "Panduranga Coffee Works MG Road"]
+  - ["Kelagoor Gold Coffee", "Near Town Canteen", "Estate coffee powder", "Kelagur Coffee"]
+  - ["The Spice Hub", "Indira Gandhi Road, Jyothinagar", "Spices, chocolates, dry fruit. Listed 10 AM to 10 PM", "The Spice Hub Indira Gandhi Road"]
+  - ["Market Road", "In the town", "Coffee beans, spices, everyday things", "Market Road"]
+  - ["Nature Craft", "Mallandur Road, about 8 km out", "Sandalwood idols, perfumes", "Nature Craft Mallandur Road"]
+
+extras_title: "More places to see"
+extras_note: "Not in the 3-day plan. I have been to Belur on another trip, but not to the others. Add one if you have more time. Prices were found online in December 2026 and differ between sites."
+extras:
+  - [extra-ayyanakere.jpg, "Ayyanakere Lake", "About 28 km north-east of town", "A very big old lake with a pointed hill behind it. Quiet, and good at sunset.", "Daylight. No ticket listed", "An extra afternoon", "=Ayyanakere Lake, Karnataka"]
+  - [extra-bhadra.jpg, "Bhadra Tiger Reserve", "Muthodi gate, about 31 km west", "A jeep safari in thick forest. You may see deer, gaur and birds, and a tiger if you are very lucky.", "Early morning and about 3:30 to 6 PM. ₹400 reported, cash only", "An extra morning", "=Muthodi Nature Camp, Bhadra Tiger Reserve, Karnataka"]
+  - [extra-kallathigiri.jpg, "Kallathigiri Falls", "About 10 km below Kemmangundi", "A fall that drops right beside a small temple. The photo shows the stream near it.", "About 6 AM to 6 PM. No ticket listed", "Day 2, on the way to Kemmangundi or back", "=Kallathigiri Falls, Karnataka"]
+  - [extra-belur.jpg, "Chennakeshava Temple, Belur", "About 25 to 30 km south", "A Hoysala temple covered in stone carving. I have been here on another trip, and it has its own guide.", "About 7:30 AM to 6:30 PM. No ticket", "A half day by bus or bike", "=Chennakeshava Temple, Belur, Karnataka"]
+
+prices:
+  - ["Mullayangiri, Baba Budan Giri", "6 AM to 12, 1 to 6 PM", "Shut in red alerts", "Pass ₹50 a bike, ₹100 a car"]
+  - ["Hirekolale Lake", "Daylight", "Open daily", "No ticket listed"]
+  - ["Mahatma Gandhi Park", "About 9 AM to 8 PM", "Open daily", "₹40 paid"]
+  - ["Z Point", "Daylight", "Open daily", "₹50 paid, ₹160 security for the group"]
+  - ["Botanical park, Kemmangundi", "Daylight", "Open daily", "Ask at the gate"]
+  - ["Hebbe Falls jeep", "About 8 AM to 5 PM", "Heavy rain", "₹500 paid, ₹20 security. About ₹700 reported"]
+  - ["Jhari Falls jeep", "About 8 AM to 5 PM", "Heavy rain", "₹165 paid, up to ₹400 reported"]
+  - ["Bike, whole trip", "Shop hours", "-", "About ₹690 each paid"]
+  - ["Petrol, whole trip", "-", "-", "₹350 each paid"]
+  - ["Bus, Kadur to Chikmagalur", "Day time", "-", "₹45 paid"]
+prices_note: "Prices marked paid are from my own trip in August 2024. The rest come from news and travel sites in December 2026 and can change, so check at the gate."
+
+backup:
+  - ["No Mullayangiri pass left", "Do Hirekolale Lake and the park on Day 1, and try the other slot on Day 3"]
+  - ["Red alert or heavy rain", "Stay in town: coffee shops, the market and the park. Jeeps and hill roads may be stopped"]
+  - ["You do not ride", "Hire a cab for the day. Agree on Mullayangiri or Kemmangundi, not both"]
+  - ["No train seat from Kadur", "Take a KSRTC bus from Chikmagalur straight to Bengaluru, about 245 km"]
+  - ["Only two days", "Do Days 1 and 3. They are both on the near side of the hills"]
+contacts:
+  - ["Emergency, all services", "112"]
+  - ["Ambulance", "108"]
+  - ["Railway enquiry", "139"]
+  - ["Homestay", ""]
+  - ["Bike rental", ""]

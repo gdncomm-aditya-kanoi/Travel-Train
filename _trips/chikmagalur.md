@@ -15,6 +15,7 @@ cover_alt: "Five photos from the Chikmagalur trip: a valley, a green ridge, a wa
 card: /assets/images/chikmagalur/card.jpg
 banner: /assets/images/chikmagalur/banner.svg
 gallery: []
+guide_pdf: /assets/maps/chikmagalur-travel-guide.pdf
 
 instagram:
   - https://www.instagram.com/p/DAKhBxJzlCq/?img_index=1
@@ -96,8 +97,8 @@ days:
       - name: Hirekolale Lake
         type: beach
         note: "A scenic lake among green hills and coffee estates, about 9 km out"
-        lat: 13.3330
-        lng: 75.6880
+        lat: 13.35863
+        lng: 75.70841
       - name: 1952 Coffee
         type: town
         note: "A coffee stop"
@@ -106,50 +107,75 @@ days:
       - name: Mahatma Gandhi Park
         type: hill
         note: "Entry ₹40. Hill view, toy train and a musical fountain"
-        lat: 13.3245
-        lng: 75.7750
+        lat: 13.34178
+        lng: 75.77193
   - title: Z Point, Botanical Park and Hebbe Falls
     route: "https://maps.app.goo.gl/rkwLHASZwx2tSuRE6"
     stops:
       - name: Z Point, Kemmangundi
         type: hill
         note: "Entry ₹50, security ₹160 for the group"
-        lat: 13.5497
-        lng: 75.7421
+        lat: 13.55406
+        lng: 75.76354
       - name: Sri Krishna Rajendra Botanical Park
         type: town
         note: "A rose garden in Kemmangundi"
-        lat: 13.5490
-        lng: 75.7430
+        lat: 13.54691
+        lng: 75.75805
       - name: Hebbe Falls
         type: waterfall
         note: "Jeep ₹500 each, security ₹20, then a walk"
-        lat: 13.5833
-        lng: 75.7500
+        lat: 13.5414
+        lng: 75.72537
   - title: Jhari Falls, Baba Budan Giri and the temple
     route: "https://maps.app.goo.gl/MQayjVbqWCvovTBR9"
     stops:
       - name: Jhari Falls
         type: waterfall
         note: "Jeep ₹165 each"
-        lat: 13.4150
-        lng: 75.7200
+        lat: 13.42363
+        lng: 75.74098
       - name: Baba Budan Giri
         type: hill
         note: "Hill-top peak with a cave shrine"
-        lat: 13.4000
-        lng: 75.7300
+        lat: 13.43208
+        lng: 75.75495
       - name: Shri Deviramma Bettada Temple
         type: temple
         note: "A hill-top temple with a scenic backdrop."
-        lat: 13.4047
-        lng: 75.7442
+        lat: 13.41785
+        lng: 75.79381
       - name: Kadur railway station
         type: train
         note: "Train back to Bengaluru"
-        lat: 13.5530
-        lng: 76.0100
+        lat: 13.55025
+        lng: 76.0087
 credits:
+  - title: "Near Kallathigiri falls (27622708343)"
+    author: "Venkat Mangudi"
+    license: "CC0"
+    license_url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    source: "https://commons.wikimedia.org/wiki/File:Near_Kallathigiri_falls_(27622708343).jpg"
+  - title: "COFFEE"
+    author: "Bharat Yadav"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:COFFEE.jpg"
+  - title: "Hirekolale Lake1"
+    author: "Kashishsehgal"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Hirekolale_Lake1.jpg"
+  - title: "Backwaters of Bhadra (51102232185)"
+    author: "Kandukuru Nagarjun from Bangalore, India"
+    license: "CC BY 2.0"
+    license_url: "https://creativecommons.org/licenses/by/2.0"
+    source: "https://commons.wikimedia.org/wiki/File:Backwaters_of_Bhadra_(51102232185).jpg"
+  - title: "Ayyankere"
+    author: "Shyamal"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Ayyankere.jpg"
   - title: "Mullayangiri peak (home page card)"
     author: "Avinash Kumar singh"
     license: "CC BY-SA 4.0"
@@ -220,6 +246,16 @@ Take the jeep to Jhari Falls (₹330 for two). Baba Budan Giri and the Shri Devi
 {% include shot.html file="photo-17.webp" class="full" caption="Sunset over the water" %}
 {% include shot.html file="photo-18.webp" class="full" caption="Shadows on a night road" %}
 {% include shot.html file="photo-19.webp" class="full" caption="A campfire to end the night" %}
+</div>
+
+### More places to see
+
+I have not been to these yet, but they are the popular ones to add if you have time. Timings and prices are what I found online in December 2026, so check before you go.
+
+<div class="shots wide">
+{% include shot.html file="extra-ayyanakere.webp" caption="Ayyanakere Lake, about 28 km from town, good at sunset" %}
+{% include shot.html file="extra-bhadra.webp" caption="Bhadra Tiger Reserve. Jeep safaris start from Muthodi, about 31 km from town, ₹400 reported" %}
+{% include shot.html file="extra-kallathigiri.webp" caption="The stream near Kallathigiri Falls, about 10 km below Kemmangundi" %}
 </div>
 
 ### Prices I paid
