@@ -13,7 +13,10 @@ stay_short: "None: back to our tent camp at Chatru for the night"
 cover: /assets/images/chandratal/cover.jpg
 cover_alt: "Chandratal Lake in the valley below brown Lahaul mountains and a deep blue sky"
 card: /assets/images/chandratal/card.jpg
+banner: /assets/images/chandratal/banner.svg
 
+# Printable guide, made by tools/build_trip_guide.py from _data/guides/chandratal.yml
+guide_pdf: /assets/maps/chandratal-travel-guide.pdf
 series: himachal-trip
 series_order: 4
 series_title: "The Himachal trip"
@@ -53,6 +56,27 @@ details:
     value: "We went in the morning and were back at our camp in Chatru at night"
   - label: Budget level
     value: "Backpacker"
+credits:
+  - title: "Ghepan Monastery Stupa Sissu Lahaul Oct20 D72 18646"
+    author: "Timothy A. Gonsalves"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Ghepan_Monastery_Stupa_Sissu_Lahaul_Oct20_D72_18646.jpg"
+  - title: "Chicham Bridge East Spiti Jun18 D72 7453"
+    author: "Timothy A. Gonsalves"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Chicham_Bridge_East_Spiti_Jun18_D72_7453.jpg"
+  - title: "1000 Year loop"
+    author: "Pranav perspective"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:1000_Year_loop.jpg"
+  - title: "Kunzum La-11b-ascending from Spiti-buddhistischer Schrein-2016-gje"
+    author: "Gerd Eichmann"
+    license: "CC BY 4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Kunzum_La-11b-ascending_from_Spiti-buddhistischer_Schrein-2016-gje.jpg"
 ---
 
 This is the **Chandratal page of the [Himachal trip]({{ '/trips/manali/' | relative_url }})**. It is the last day of the [Hampta Pass trek]({{ '/trips/hampta-pass/' | relative_url }}): we walked down to Chatru, and from there Chandratal was a day trip.
@@ -91,5 +115,16 @@ Near the lake there is a painted holy stone, with a cairn on top and a sign aski
 ### Back to Chatru
 
 We did not camp at the lake. After the day there we went back down to the camp at Chatru for dinner and a fire, which is where the trek ends. The vehicle ride, the camp and the meals were all part of the Him Trek package; the details of the package and the cost are on the [Hampta Pass]({{ '/trips/hampta-pass/' | relative_url }}) page.
+
+### More places to see
+
+I have not been to these yet. Three are further on in Spiti and need extra days, so check the road first. Details are what I found online in December 2026.
+
+<div class="shots wide">
+{% include shot.html file="extra-kunzum.webp" caption="Kunzum Pass, about 4,550 m, past Batal on the road to Spiti" %}
+{% include shot.html file="extra-chicham.webp" caption="Chicham Bridge, over a deep gorge in Spiti" %}
+{% include shot.html file="extra-key.webp" caption="Key Monastery, about 12 to 14 km from Kaza" %}
+{% include shot.html file="extra-sissu.webp" caption="A stupa at Sissu, near the Atal Tunnel, on the way from Manali" %}
+</div>
 
 **Back to the main trip:** the [Himachal trip]({{ '/trips/manali/' | relative_url }}).

@@ -1,0 +1,136 @@
+# Content of the printable guide, assets/maps/chandratal-travel-guide.pdf. Build it with: python3 tools/build_trip_guide.py chandratal
+# Positions are from OpenStreetMap. The page has no planner, so the day comes from its text. Facts and prices were checked in December 2026.
+title: Chandratal
+kicker: "1 day from Chatru camp · Lahaul · Himachal Pradesh"
+cover_word: [CHANDRA, TAL]
+cover_local: चंद्रताल
+cover_photo: lake-flags.jpg
+cover_crop: [0, 300, 1080, 1596]      # left, top, right, bottom in the photo; leaves out the writing
+cover_strip: "THE MOON LAKE · 4,270 M · LAHAUL"
+colors: {main: "#0C4A60", accent: "#A6DDE3", dark: "#3B2A1C"}
+city: "Lahaul and Spiti, Himachal Pradesh"
+intro: "This is the day I actually did, at the end of September 2025, from our trek camp at Chatru. The page has no clock times, so the times here are suggestions with room for a slow road."
+
+inside:
+  - "1-day plan from Chatru with timings"
+  - "A map of the road to the lake"
+  - "Codes that open each place in Google Maps"
+  - "When the road opens and shuts"
+  - "Entry pass, fee and cash notes"
+  - "Altitude and cold weather advice"
+  - "4 extra places, with photos"
+  - "Booking and packing checklists"
+
+places:
+  chatru:  {name: "Chatru", short: Chatru, type: Camp, area: "Tent camps on the Spiti road, 3,290 m", lat: 32.31945, lng: 77.36534, q: "=Chhatru, Lahaul and Spiti, Himachal Pradesh"}
+  dara:    {name: "Chota Dara", short: "Chota Dara", type: Stop, area: "Rest house on the road", lat: 32.29404, lng: 77.52593, q: "=Chota Dara, Lahaul and Spiti, Himachal Pradesh"}
+  batal:   {name: "Batal", short: Batal, type: Stop, area: "Bridge and dhabas. The lake road starts here", lat: 32.35859, lng: 77.62012, q: "=Batal, Lahaul and Spiti, Himachal Pradesh"}
+  camps:   {name: "Chandratal camps", short: Camps, type: Stay, area: "Tent camps, a few km before the lake", lat: 32.44354, lng: 77.61264, q: "=32.44354,77.61264"}
+  parking: {name: "Chandratal parking", short: Parking, type: Stop, area: "Vehicles stop here", lat: 32.46715, lng: 77.61570, q: "=32.46715,77.61570"}
+  lake:    {name: "Chandratal Lake", short: Lake, type: Sight, area: "About 4,270 m (14,000 ft)", lat: 32.48251, lng: 77.61456, q: "=Chandratal Lake, Himachal Pradesh"}
+
+route_table:
+  - ["Day 1", "Tent at Chatru", "Chatru to Batal, up to the lake, a slow walk by the water, and back"]
+
+pick_days:
+  title: "Pick your month first"
+  text: "The road usually opens in June and shuts with the snow, some time from mid October to November. The dates move every year, so ask that week. September has the clearest sky. In the rains the streams across the road run high in the afternoon, so go early. Do not come straight from the plains: sleep a night or two in Manali and one near 3,300 m first."
+
+before:
+  - ["Vehicle from Chatru or Manali", "A bus or jeep with high clearance. Ours came with the Hampta Pass trek package", "Before you go. None to hire on the road"]
+  - ["Entry pass", "An online pass is reported on eaagman.hp.gov.in. Rules change, and foreign visitors should ask about permits", "A few days before, while you have network"]
+  - ["Entry fee", "About ₹150 a head for us, taken in the vehicle. ₹500 for foreigners reported", "Cash, on the day"]
+  - ["Road check", "Ask your operator or a dhaba about snow, streams and slides", "The evening before"]
+  - ["Fuel", "None is sold on this road. Fill up in Manali", "Before you leave Manali"]
+  - ["Offline map", "Download Lahaul and Spiti in Google Maps. No signal after about Gramphu", "In Manali"]
+carry:
+  - "ID, and the entry pass printed or saved"
+  - "Cash in small notes, no ATM on the way"
+  - "Down jacket, cap and gloves, even in the sun"
+  - "Sunglasses, sunscreen and lip balm"
+  - "2 L of water and food for the day"
+  - "Shoes for a stony path of 1.5 to 2 km"
+  - "Personal medicines"
+  - "A bag to take all your rubbish back"
+stay:
+  title: "If you stay a night"
+  name: "Tent camps before the lake"
+  q: "=32.44354,77.61264"
+  text: "I did not stay at the lake: we went back to our camp at Chatru, which came with the trek. Camping on the shore is banned. The paid tent camps are a few kilometres before it, at about 4,200 m, so only sleep there once you are used to the height. Ask the price and what is included before you go."
+weather_title: "Typical weather on the high ground"
+weather:       # month, high, low, share of days with 1 mm of rain or more. Open-Meteo, 2016 to 2025
+  - [Jan, -12, -20, 45]
+  - [Feb, -11, -19, 42]
+  - [Mar, -7, -17, 39]
+  - [Apr, -3, -13, 25]
+  - [May, 2, -9, 22]
+  - [Jun, 7, -3, 18]
+  - [Jul, 13, 3, 38]
+  - [Aug, 13, 3, 31]
+  - [Sep, 10, -1, 21]
+  - [Oct, 2, -10, 8]
+  - [Nov, -4, -15, 22]
+  - [Dec, -10, -19, 24]
+weather_note: "This is an average for the high mountains around the lake, colder than the lake itself in season. Expect sun, strong wind and nights below zero by late September. Averages of 2016 to 2025 from Open-Meteo."
+
+days:
+  - title: "Chatru to Chandratal and back"
+    tag: "The day I did"
+    map: [chatru, dara, batal, camps, parking, lake]
+    route: [chatru, batal, lake]
+    lines: false
+    photos: [[guide-river.jpg, "The river valley on the way"], [lake-flags.jpg, "The lake and the prayer flags"], [guide-stone.jpg, "The holy stone. Do not sit on it"], [clear-water.jpg, "Clear water at the edge"]]
+    map_note: "About 32 km from Chatru to Batal, then about 14 km up to the parking place. The last 1.5 to 2 km to the water is on foot. The lake road is too small to show here: it leaves the main road just past Batal. The code shows the way there."
+    facts: [["Distance", "About 46 km each way"], ["Drive", "We took about 2 hours. Maps say nearer 3"], ["Height", "About 4,270 m, 14,000 ft"], ["Entry", "About ₹150 a head, cash"]]
+    carry: ["Down jacket and gloves", "Cash and ID", "Food and 2 L of water", "Rubbish bag"]
+    blanks: ["Vehicle and driver", "Time to be back"]
+    rows:
+      - ["07:00", "1 h", "Breakfast at the Chatru camp", "Start early, while the streams on the road are low", [chatru]]
+      - ["08:00", "2 h", "The road to Batal", "Rough, slow and almost empty, beside a wide turquoise river", [dara]]
+      - ["10:00", "30 min", "Tea at Batal", "The last dhabas before the lake. Ask about the road ahead", [batal]]
+      - ["10:30", "1 h", "Up to the parking place", "A narrow track. Let vehicles coming down pass at the wide spots", [parking]]
+      - ["11:30", "30 min", "Walk to the water", "Slowly. The air is thin and there is no shade", []]
+      - ["12:00", "2 h", "Chandratal Lake", "Prayer flags, the painted holy stone, and stones you can count under the water. It is a sacred place. No swimming", [lake]]
+      - ["14:00", "30 min", "Snacks, then the walk back", "We spent ₹600 on snacks for four, ₹150 each. Take the wrappers with you", []]
+      - ["14:30", "3 h", "Drive back to Chatru", "Be off the lake road before dark", []]
+      - ["17:30", "2 h", "Dinner and a fire at camp", "Our night was in tents at Chatru, not at the lake", [chatru]]
+
+food_title: "Where to eat"
+food_note: "We had snacks near the lake, and dinner at the Chatru camp. I have not tried the others. Every place on this road is open only in the season."
+dishes: [[guide-peak.jpg, "A snow peak on the way"], [guide-moon.jpg, "The half moon by day"]]
+food:
+  - ["Snack stall", "Near the lake", "Snacks and tea. ₹150 each for us", "=32.46715,77.61570"]
+  - ["Camp kitchen", "Chatru", "Dinner, part of our package. The stall has coffee and omelettes", "=Chhatru, Lahaul and Spiti, Himachal Pradesh"]
+  - ["Chandra Dhaba", "Batal", "Rice, dal and tea. Known as the chacha chachi dhaba", "=Chandra Dhaba, Batal, Himachal Pradesh"]
+  - ["Punjabi Dhaba", "Koksar", "Hot meals, on the way from Manali", "=Punjabi Dhaba, Koksar, Himachal Pradesh"]
+  - ["Tent camps", "Before the lake", "Meals for guests. Ask before you count on it", "=32.44354,77.61264"]
+
+extras_title: "More places to see"
+extras_note: "Not part of my day, and I have not been yet. Most lie further on, in Spiti, and need extra days. Details were found online in December 2026, so check the road first."
+extras:
+  - [extra-kunzum.jpg, "Kunzum Pass", "Past Batal, about 4,550 m", "The high pass into Spiti, with a small temple, prayer flags and snow peaks.", "About June to October. No ticket reported", "Same day if you start early, or on the way to Kaza", "=Kunzum Pass, Himachal Pradesh"]
+  - [extra-chicham.jpg, "Chicham Bridge", "Spiti, between Losar and Kibber", "A high suspension bridge over a very deep, narrow gorge.", "Daylight, no ticket reported", "The day after, on the way to Kaza", "=Chicham Bridge, Himachal Pradesh"]
+  - [extra-key.jpg, "Key Monastery", "About 12 to 14 km from Kaza", "White houses piled up on a hill, with a prayer hall on top and the Spiti river below.", "About 6 AM to 6 PM. No ticket to ₹30 reported", "Two more days, with a night in Kaza", "=Key Monastery, Himachal Pradesh"]
+  - [extra-sissu.jpg, "Sissu", "Lahaul, near the Atal Tunnel", "A green village with a stupa, a small lake and a waterfall across the river.", "No ticket for the valley. Reported shut to visitors for part of the winter", "On the way from Manali or back", "=Sissu, Lahaul, Himachal Pradesh"]
+
+prices:
+  - ["Chandratal Lake", "Daylight, about June to October", "Snow months", "About ₹150 for us. ₹500 for foreigners reported"]
+  - ["Vehicle from Chatru", "By plan with the operator", "", "In our trek package"]
+  - ["Snacks near the lake", "Season only", "", "₹150 paid"]
+  - ["Road, Koksar to Batal", "About June to mid November", "Winter, and after slides", "No toll that we paid"]
+  - ["Kunzum Pass", "About June to October", "Winter", "No ticket reported"]
+  - ["Key Monastery", "About 6 AM to 6 PM", "Open daily", "No ticket to ₹30 reported"]
+prices_note: "Prices marked paid are from my own trip. The rest come from travel and news sites in December 2026 and can change. Road dates change every year, so check with the Lahaul and Spiti police or a local operator."
+
+backup:
+  - ["Headache, sickness or dizziness", "Do not go higher. Rest lower down, and go down if it gets worse"]
+  - ["Confused, stumbling, or breathless at rest", "This is an emergency. Go down at once and get medical help"]
+  - ["The road is shut", "Stay on the Manali side: Sissu is close to the Atal Tunnel"]
+  - ["Fresh snow or a cloudy morning", "Wait a day. The track is slippery and the lake loses its colour"]
+  - ["A stream is too high to cross", "Turn back or wait at Batal. It is lowest early in the morning"]
+contacts:
+  - ["Emergency, all services (no signal near the lake)", "112"]
+  - ["Ambulance", "108"]
+  - ["District disaster control room", "1077"]
+  - ["Driver or trek operator", ""]
+  - ["Family contact at home", ""]
