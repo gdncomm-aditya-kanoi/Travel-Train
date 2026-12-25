@@ -1,0 +1,24 @@
+_data/guide_info/kashmir.json
+  s_0ed0e360bbcd8f::t_416a34d82472b1 2-3,11
+_trips/kashmir.md
+  s_0ed0e360bbcd8f::t_3175ca02b1ba29 518
+  s_0ed0e360bbcd8f::t_416a34d82472b1 224-268,483-492,495-498,500-515
+_data/guides/kashmir.yml
+  s_0ed0e360bbcd8f::t_416a34d82472b1 20,195,197-200,202-203,205-206,209
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "e56ac1910ccf5ea5391ef10131c0dac8b6649f42",
+  "prompts": {},
+  "sessions": {
+    "s_0ed0e360bbcd8f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5b96e5b9-1d57-41c4-94d9-391a383f6440",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
