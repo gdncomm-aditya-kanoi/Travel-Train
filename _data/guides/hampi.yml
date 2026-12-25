@@ -62,7 +62,7 @@ before:
   - ["Train home from Badami", "I paid ₹357 to Bengaluru. 16536 Gol Gumbaz is listed at about 8:17 PM", "IRCTC. Check the time again"]
   - ["Stay in Kadirampura, 2 nights", "I paid ₹1,756 for a room for two, both nights", "Goibibo gave me a discount"]
   - ["Cycle", "₹100 plain, ₹200 basket, ₹300 geared, for a day", "At the shop in the morning. Return it at night"]
-  - ["Vittala Temple ticket", "₹35 on my trip, ₹40 reported now", "At the gate. Keep it for the Lotus Mahal the same day"]
+  - ["Vittala Temple ticket", "₹35 each, ₹40 reported now", "At the gate. Keep it for the Lotus Mahal the same day"]
   - ["Offline maps", "Download Hampi, Ilkal and Badami in Google Maps", "Before you leave"]
 carry:
   - "Government photo ID, for the train and the stay"
@@ -98,7 +98,7 @@ days:
     mode: bicycling
     photos: [[u-virupaksha-tank.jpg, "Virupaksha Temple"], [u-ganesha-shrine.jpg, "Sasivekalu Ganesha"], [u-kadalekalu.jpg, "The giant Ganesha"], [guide-vittala.jpg, "Vittala Temple"]]
     map_note: "The line to Vittala Temple (8) is the river path, which is partly for walking. By cycle, take the main road through Kamalapura, about 8 km. The station (1) is in Hospet, about 10 km from Kadirampura, off this map."
-    facts: [["Get around", "Cycle, ₹100 a day"], ["Ticket", "Vittala only. ₹35 on my trip"], ["Sunset", "6 PM in winter, 7 in July"], ["Dress", "Cover shoulders and knees"]]
+    facts: [["Get around", "Cycle, ₹100 a day"], ["Ticket", "Vittala only. ₹35 each"], ["Sunset", "6 PM in winter, 7 in July"], ["Dress", "Cover shoulders and knees"]]
     carry: ["Train ticket and ID", "Water and a hat", "Cash in small notes", "A torch for the ride back"]
     blanks: ["Train coach and seat", "Cycle number", "Cycle shop phone"]
     rows:

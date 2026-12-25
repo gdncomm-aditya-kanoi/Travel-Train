@@ -9,7 +9,7 @@ cover_crop: [0, 530, 1080, 1800]      # left, top, right, bottom in the photo
 cover_strip: "PEAKS · WATERFALLS · COFFEE · BIKE ROADS"
 colors: {main: "#1F5130", accent: "#D3E3A4", dark: "#3A2416"}
 city: "Chikkamagaluru, Karnataka"
-intro: "This is the trip I did in August 2024, by train, bus and rented bike, in the monsoon. The places and the order are mine. Clock times are suggestions."
+intro: "This is the trip I did in September 2024, by train, bus and rented bike, in the monsoon. The places and the order are mine. Clock times are suggestions."
 
 inside:
   - "3-day plan with timings"
@@ -60,7 +60,7 @@ carry:
 stay:
   name: "Manu Homestay"
   q: "Manu Homestay"
-  text: "₹3,600 for two of us for two nights in August 2024 (₹900 each a night). Tea and snacks in the courtyard, and a friendly street dog called Chimpu. Check the current price and reviews before you book."
+  text: "₹3,600 for two of us for two nights in September 2024 (₹900 each a night). Tea and snacks in the courtyard, and a friendly street dog called Chimpu. Check the current price and reviews before you book."
 weather_title: "Typical weather in Chikmagalur"
 weather:       # month, high, low, share of days with 1 mm of rain or more. Open-Meteo, 2016 to 2025
   - [Jan, 27, 15, 6]
@@ -172,7 +172,7 @@ prices:
   - ["Bike, whole trip", "Shop hours", "-", "About ₹690 each paid"]
   - ["Petrol, whole trip", "-", "-", "₹350 each paid"]
   - ["Bus, Kadur to Chikmagalur", "Day time", "-", "₹45 paid"]
-prices_note: "Prices marked paid are from my own trip in August 2024. The rest come from news and travel sites in December 2026 and can change, so check at the gate."
+prices_note: "Prices marked paid are from my own trip in September 2024. The rest come from news and travel sites in December 2026 and can change, so check at the gate."
 
 backup:
   - ["No Mullayangiri pass left", "Do Hirekolale Lake and the park on Day 1, and try the other slot on Day 3"]

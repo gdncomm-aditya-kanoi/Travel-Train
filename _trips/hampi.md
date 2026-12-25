@@ -39,8 +39,8 @@ expenses:                   # rupees per person (the trip was for 2, split in ha
     note: "Cycles, local buses, a few autos"
     amount: 338
   - category: Entry
-    note: "Vittala Temple chariot ticket"
-    amount: 18
+    note: "Vittala Temple chariot ticket, ₹35 each"
+    amount: 35
 
 things_to_do:
   - "Rent a plain ₹100 cycle in the morning and return it at night"
@@ -296,7 +296,7 @@ Unless you have your own vehicle, skip it.
 
 ### The days
 
-**Day 1: temples and the chariot.** Start with a dosa breakfast at Virupaksha, then do the Krishna Temple, the Ganesha statues, Ugra Narasimha and the Shivling. Finish at Vittala Temple for the stone chariot (₹35 ticket), the one on the ₹50 note.
+**Day 1: temples and the chariot.** Start with a dosa breakfast at Virupaksha, then do the Krishna Temple, the Ganesha statues, Ugra Narasimha and the Shivling. Finish at Vittala Temple for the stone chariot (₹35 a person), the one on the ₹50 note.
 
 
 

@@ -83,7 +83,7 @@ days:
         lng: 74.78156
       - name: Mangalore
         type: bus
-        note: "Bus to Mangalore, rent a bike, explore, back to Mulki late at night"
+        note: "Bus to Mangalore, rent bikes, explore, ride back to Mulki late at night"
         lat: 12.86317
         lng: 74.83735
   - title: Two surf sessions, then Udupi
@@ -146,7 +146,7 @@ Mulki is a tiny, laid-back surf village near Mangalore, where mornings start wit
 
 <div class="table-scroll"><table class="timetable"><thead><tr><th>Day</th><th>Where</th><th>What we did</th></tr></thead><tbody>
 <tr><td>Day 0 · 6 March</td><td>Bengaluru to Mulki</td><td>Night train</td></tr>
-<tr><td>Day 1 · 7 March</td><td><a href="{{ '/trips/mangalore/' | relative_url }}">Mangalore</a></td><td>Reach Mulki in the morning, freshen up, brunch, bus to Mangalore, rent a bike, explore, back to Mulki late at night</td></tr>
+<tr><td>Day 1 · 7 March</td><td><a href="{{ '/trips/mangalore/' | relative_url }}">Mangalore</a></td><td>Reach Mulki in the morning, freshen up, brunch, bus to Mangalore, rent bikes, explore, ride back to Mulki late at night</td></tr>
 <tr><td>Day 2 · 8 March</td><td>Mulki, then <a href="{{ '/trips/udupi/' | relative_url }}">Udupi</a></td><td>Two surf sessions, get ready, then the afternoon and evening in Udupi</td></tr>
 <tr><td>Day 3 · 9 March</td><td>Mulki, then Mangalore</td><td>Last surf session, checkout, wander around Mulki, leave by 4 PM, return the bike by 6 PM, auto to the station and the train home</td></tr>
 <tr><td>Day 4</td><td>Bengaluru</td><td>Reach Bengaluru, cab home</td></tr>
@@ -195,7 +195,7 @@ After the session, breakfast was a bread omelette and filter coffee, and then an
 
 ### The days
 
-**Day 1: Mangalore.** We reached in the morning, freshened up, had brunch and took the bus to Mangalore to rent a bike and explore. Everything for that day is on the [Mangalore page]({{ '/trips/mangalore/' | relative_url }}). We came back to Mulki late at night.
+**Day 1: Mangalore.** We reached in the morning, freshened up, had brunch and took the bus to Mangalore to collect our rented bikes and explore. Everything for that day is on the [Mangalore page]({{ '/trips/mangalore/' | relative_url }}). We rode back to Mulki late at night.
 
 **Day 2: two sessions, then Udupi.** Two sessions in the morning, then we got ready and went to Udupi. The places and the shortlist are on the [Udupi page]({{ '/trips/udupi/' | relative_url }}).
 

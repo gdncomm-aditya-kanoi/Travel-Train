@@ -26,7 +26,7 @@ instagram:
 
 expenses:                   # rupees per person, for the one day I did (the sheet's shared items split in half; the souvenir magnet is left out)
   - category: Getting there
-    note: "Bus from Satellite to Mysore, train tickets, the ride from Majestic to Satellite and the KR Puram to Majestic cab"
+    note: "Bus from Satellite to Mysore, train tickets (one was for a train we missed), the ride from Majestic to Satellite and the KR Puram to Majestic cab"
     amount: 642
   - category: Local autos and parking
     note: "Autos to the zoo, from the palace to the church and to the station, plus bike parking"
@@ -52,8 +52,8 @@ things_to_skip:
 eat:
   - name: Dosa and coffee
     note: "Our breakfast on the way in, ₹180 for two"
-  - name: Thali opposite the zoo
-    note: "Our lunch, a local thali at a restaurant facing the zoo, about ₹130 to ₹140 each"
+  - name: Annapurna, opposite the zoo
+    note: "Our lunch, a local thali, about ₹130 to ₹140 each"
   - name: Masala puri
     note: "A snack near the church, ₹70 for two"
   - name: Railway station dinner
@@ -88,7 +88,7 @@ days:
         lng: 76.6588
       - name: Mysore Zoo
         type: town
-        note: "8:30 AM to 5:30 PM, closed on Tuesday. ₹100 when I went. Lunch was a thali opposite the gate"
+        note: "8:30 AM to 5:30 PM, closed on Tuesday. ₹100 when I went. Lunch was a thali at Annapurna, opposite the gate"
         lat: 12.3020
         lng: 76.6640
       - name: Mysore Palace
@@ -251,7 +251,7 @@ Mysore is Karnataka's palace city, and it is close enough to Bengaluru to do in 
 
 ### Getting there
 
-I took the bus from the Satellite bus stand in Bengaluru to Mysore (₹380 for two, so ₹190 each). Train tickets were ₹302 for two each way, so ₹151 each. On the way home, the KR Puram to Majestic cab cost ₹280, so it is worth planning the last stretch before you leave.
+I took the bus from the Satellite bus stand in Bengaluru to Mysore (₹380 for two, so ₹190 each). Train tickets were ₹302 for two each way, so ₹151 each. We missed the train going there, which is why we took the bus. On the way home, the KR Puram to Majestic cab cost ₹280, so it is worth planning the last stretch before you leave.
 
 ### Getting around
 
@@ -263,7 +263,7 @@ For the 3-day version, stay at **Zostel Mysore**. I did not stay there on my one
 
 ### The days
 
-**Day 1: zoo, palace, church and the night show.** This is the day I actually did. Breakfast was dosa and coffee (₹180 for two), then an auto from the bus stop to the zoo (₹50). The zoo is open 8:30 AM to 5:30 PM and shut on Tuesday. I paid ₹100, and it is reported as ₹120 now, plus ₹30 for a bag ticket. Lunch was a local thali at a restaurant opposite the zoo (₹260 for two on the bill), and then we went to the palace (10 AM to 5:30 PM, ₹120 per person, ₹10 for shoe keeping). An auto took us to St. Philomena's Church (free, ₹30 to keep bags and shoes), where we had coffee and masala puri. Then back to the palace for the Light and Sound show, 7 to 8 PM.
+**Day 1: zoo, palace, church and the night show.** This is the day I actually did. Breakfast was dosa and coffee (₹180 for two), then an auto from the bus stop to the zoo (₹50). The zoo is open 8:30 AM to 5:30 PM and shut on Tuesday. I paid ₹100, and it is reported as ₹120 now, plus ₹30 for a bag ticket. Lunch was a local thali at Annapurna, opposite the zoo (₹260 for two on the bill), and then we went to the palace (10 AM to 5:30 PM, ₹120 per person, ₹10 for shoe keeping). An auto took us to St. Philomena's Church (no ticket, ₹30 to keep bags and shoes), where we had coffee and masala puri. Then back to the palace for the Light and Sound show, 7 to 8 PM.
 
 <div class="shots">
 {% include shot.html file="palace.webp" class="tall" caption="Mysore Palace, from the garden" %}
@@ -301,7 +301,7 @@ I have not been to these yet, but they are the popular ones to add if you have t
 
 ### Food
 
-Dosa and coffee for breakfast, a local thali opposite the zoo, masala puri at the church and dinner at the railway station: nothing fancy, and about ₹430 a head for the whole day. Street stalls outside the palace sell cut fruit and snacks, and the souvenir stalls are where I bought the ₹100 magnet.
+Dosa and coffee for breakfast, a local thali at Annapurna opposite the zoo, masala puri at the church and dinner at the railway station: nothing fancy, and about ₹430 a head for the whole day. Street stalls outside the palace sell cut fruit and snacks, and the souvenir stalls are where I bought the ₹100 magnet.
 
 <div class="shots">
 {% include shot.html file="street-food.webp" class="tall" caption="Street food outside the palace" %}

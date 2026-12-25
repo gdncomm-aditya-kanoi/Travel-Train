@@ -177,7 +177,7 @@ days:
         lng: 74.4855
       - name: Murudeshwar station
         type: train
-        note: "Overnight train to Bengaluru"
+        note: "Overnight train to Bengaluru, at around 8 PM"
         lat: 14.1008
         lng: 74.5054
 credits:
@@ -263,7 +263,7 @@ This is where the scooty pays off. Go to Mirjan Fort, then Vibhuti Falls, then Y
 
 ### Day 3: Murudeshwar
 
-I took a local bus from Gokarna to Honnavar (₹74) and another to Murudeshwar (₹30). You can keep your luggage in the temple clock room or the baggage counter (₹40), which is very handy if you are heading back the same day. Murudeshwar is a temple town, famous for the giant Shiva statue, the gopuram and the beach. A lift takes you up the gopuram for ₹20, and there is a cave (₹20) and a shoe-keeping counter at the temple. I took an auto to the railway station (₹25) for the night train.
+I took a local bus from Gokarna to Honnavar (₹74) and another to Murudeshwar (₹30). You can keep your luggage in the temple clock room or the baggage counter (₹40), which is very handy if you are heading back the same day. Murudeshwar is a temple town, famous for the giant Shiva statue, the gopuram and the beach. A lift takes you up the gopuram for ₹20, and there is a cave (₹20) and a shoe-keeping counter at the temple. I took an auto to the railway station (₹25) for the night train, which left at around 8 PM.
 
 <div class="shots">
 {% include shot.html file="slide-murudeshwar.webp" class="slide" caption="Day 3 at Murudeshwar" %}

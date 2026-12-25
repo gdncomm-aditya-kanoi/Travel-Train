@@ -2,9 +2,9 @@
 title: Chikmagalur
 seo_title: "Chikmagalur 3-Day Itinerary, Cost, Waterfalls"   # shown in Google and the browser tab
 state: Karnataka
-date: 2024-08-08            # used to sort trips, newest first (the trip ran 8 to 10 August 2024)
+date: 2024-09-08            # used to sort trips, newest first (September 2024 is confirmed, the day is approximate)
 summary: "Mullayangiri's grassy ridges, Hebbe and Jhari waterfalls, Z Point and a homestay in the monsoon Western Ghats, all by train, bus and bike."
-month: "August 2024"
+month: "September 2024"
 days_count: 3
 best_season: "Sep – Mar"
 cost_note: "per person"
@@ -183,7 +183,7 @@ credits:
     source: https://commons.wikimedia.org/wiki/File:Mullayangiri_peak_chikkmaglur_karnataka.jpg
 ---
 
-Chikmagalur is Karnataka's coffee country: hills the colour of freshly cut grass, clouds that sit right on the ridges, and waterfalls that only really run in the monsoon. I went for 3 days in August 2024 with a friend, took the train to Kadur and a bus up, stayed two nights at Manu Homestay and covered the peaks and waterfalls on a rented bike. I kept an itinerary and a price list for it, so I put them here.
+Chikmagalur is Karnataka's coffee country: hills the colour of freshly cut grass, clouds that sit right on the ridges, and waterfalls that only really run in the monsoon. I went for 3 days in September 2024 with a friend, took the train to Kadur and a bus up, stayed two nights at Manu Homestay and covered the peaks and waterfalls on a rented bike. I kept an itinerary and a price list for it, so I put them here.
 
 <div class="callout"><strong>The short version.</strong> Train from Bengaluru to Kadur, two nights at Manu Homestay, Mullayangiri and Hirekolale Lake on Day 1, Z Point and Hebbe Falls on Day 2, and Jhari Falls and Baba Budan Giri on Day 3 before the train home.</div>
 

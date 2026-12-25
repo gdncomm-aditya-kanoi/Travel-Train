@@ -34,7 +34,7 @@ expenses:                   # rupees per person
     amount: 150
 
 things_to_do:
-  - "Go in the morning from Chatru and be back at camp by night"
+  - "Drop your bags in the tent at Chatru, go straight to the lake and be back at camp by night"
   - "Walk to the prayer flags and sit by the water"
   - "Look into the clear water at the edge, where you can see the stones underneath"
   - "Look back at the snow peaks on the way in and out"
@@ -53,7 +53,7 @@ details:
   - label: Entry
     value: "About ₹150 a head, collected by the vehicle. Carry small cash"
   - label: We did not stay
-    value: "We went in the morning and were back at our camp in Chatru at night"
+    value: "We dropped our bags in the tents at Chatru, went to the lake the same day and were back at camp at night"
   - label: Budget level
     value: "Backpacker"
 credits:
@@ -79,9 +79,9 @@ credits:
     source: "https://commons.wikimedia.org/wiki/File:Kunzum_La-11b-ascending_from_Spiti-buddhistischer_Schrein-2016-gje.jpg"
 ---
 
-This is the **Chandratal page of the [Himachal trip]({{ '/trips/manali/' | relative_url }})**. It is the last day of the [Hampta Pass trek]({{ '/trips/hampta-pass/' | relative_url }}): we walked down to Chatru, and from there Chandratal was a day trip.
+This is the **Chandratal page of the [Himachal trip]({{ '/trips/manali/' | relative_url }})**. It is the last day of the [Hampta Pass trek]({{ '/trips/hampta-pass/' | relative_url }}): we walked down to Chatru, dropped our bags in the tents and went to Chandratal the same day.
 
-<div class="callout"><strong>The short version.</strong> Chandratal means Moon Lake. We never stayed there. We went in the morning, spent the day at the lake and came back to our camp at Chatru at night. It is far from everything, and that is what makes it quiet.</div>
+<div class="callout"><strong>The short version.</strong> Chandratal means Moon Lake. We never stayed there. We walked down to Chatru, dropped our bags in the tents, drove to the lake and came back to camp at night. It is far from everything, and that is what makes it quiet.</div>
 
 ### The road in
 
@@ -114,7 +114,7 @@ Near the lake there is a painted holy stone, with a cairn on top and a sign aski
 
 ### Back to Chatru
 
-We did not camp at the lake. After the day there we went back down to the camp at Chatru for dinner and a fire, which is where the trek ends. The vehicle ride, the camp and the meals were all part of the Him Trek package; the details of the package and the cost are on the [Hampta Pass]({{ '/trips/hampta-pass/' | relative_url }}) page.
+We did not camp at the lake. After the lake we went back down to the camp at Chatru for dinner and a fire, which is where the trek ends. The vehicle ride, the camp and the meals were all part of the Him Trek package; the details of the package and the cost are on the [Hampta Pass]({{ '/trips/hampta-pass/' | relative_url }}) page.
 
 ### More places to see
 

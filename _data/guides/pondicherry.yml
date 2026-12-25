@@ -104,12 +104,12 @@ days:
     route: [zostel, boat, eden, rock, zostel]
     photos: [[own-sea.jpg, "By the sea"], [own-boats.jpg, "Boats at dusk"], [own-sunset.jpg, "The sun over the water"]]
     map_note: "About 37 km of riding in all. Paradise Beach (3) is by boat from the boat house (2). The line there only shows the way: you do not ride it."
-    facts: [["Boat", "₹354 up and down, paid"], ["Last boat out", "About 4 PM, so go early"], ["Changing room", "At Eden, not at Paradise"], ["Riding", "About 37 km"]]
+    facts: [["Boat", "₹354 a person, up and down"], ["Last boat out", "About 4 PM, so go early"], ["Changing room", "At Eden, not at Paradise"], ["Riding", "About 37 km"]]
     carry: ["Swimwear and a towel", "Dry clothes for the ride", "Sunscreen, hat and water", "Cash for the boat and lunch"]
     blanks: ["Boat time", "Last boat back"]
     rows:
       - ["08:30", "45 min", "Leave Zostel", "About 15 km through town", [zostel]]
-      - ["09:15", "45 min", "Chunnambar Boat House", "About 9 AM to 5 PM. Parking and entry were ₹84, and the boat ₹354. Prices online run from ₹200 to ₹350", [boat]]
+      - ["09:15", "45 min", "Chunnambar Boat House", "About 9 AM to 5 PM. Parking and entry were ₹84, and the boat ₹354 a person. Prices online run from ₹200 to ₹350", [boat]]
       - ["10:00", "3 h 30", "Paradise Beach", "The best beach: white sand and blue water. Lunch and drinks here. Currents can be strong, so do not swim far", [paradise]]
       - ["13:30", "45 min", "Boat back", "Ask for the last boat when you land", [boat]]
       - ["14:30", "2 h 30", "Eden Beach", "A clean Blue Flag beach with a changing room and a bathing area. Go before 6 PM, when the staff leave", [eden]]
@@ -169,7 +169,7 @@ extras:
 prices:
   - ["Matrimandir viewing point", "Mon to Sat 9 AM to 4 PM, Sun to 1 PM", "Check first", "No ticket, pass needed"]
   - ["Auroville parking", "Daytime", "Ask", "₹50 paid"]
-  - ["Chunnambar boat", "About 9 AM to 4 PM", "Rough sea", "₹354 paid"]
+  - ["Chunnambar boat", "About 9 AM to 4 PM", "Rough sea", "₹354 a person, paid"]
   - ["Boat house parking, entry", "9 AM to 5 PM", "Ask", "₹84 paid"]
   - ["Eden Beach", "About 6 AM to 6 PM", "Open daily", "No ticket, parking extra"]
   - ["Our Lady of Angels", "5:30 AM to noon, 4 to 8 PM", "Midday", "No ticket"]

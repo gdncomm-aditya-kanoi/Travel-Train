@@ -9,7 +9,7 @@ cover_crop: [0, 300, 1080, 1596]      # left, top, right, bottom in the photo; l
 cover_strip: "THE MOON LAKE · 4,270 M · LAHAUL"
 colors: {main: "#0C4A60", accent: "#A6DDE3", dark: "#3B2A1C"}
 city: "Lahaul and Spiti, Himachal Pradesh"
-intro: "This is the day I actually did, at the end of September 2025, from our trek camp at Chatru. The page has no clock times, so the times here are suggestions with room for a slow road."
+intro: "This is the day I actually did, at the end of September 2025: down from the trek to our camp at Chatru, bags in the tents, then the lake. Clock times are suggestions. If the lake is your whole day, leave Chatru at 8 AM instead."
 
 inside:
   - "1-day plan from Chatru with timings"
@@ -85,15 +85,15 @@ days:
     carry: ["Down jacket and gloves", "Cash and ID", "Food and 2 L of water", "Rubbish bag"]
     blanks: ["Vehicle and driver", "Time to be back"]
     rows:
-      - ["07:00", "1 h", "Breakfast at the Chatru camp", "Start early, while the streams on the road are low", [chatru]]
-      - ["08:00", "2 h", "The road to Batal", "Rough, slow and almost empty, beside a wide turquoise river", [dara]]
-      - ["10:00", "30 min", "Tea at Batal", "The last dhabas before the lake. Ask about the road ahead", [batal]]
-      - ["10:30", "1 h", "Up to the parking place", "A narrow track. Let vehicles coming down pass at the wide spots", [parking]]
-      - ["11:30", "30 min", "Walk to the water", "Slowly. The air is thin and there is no shade", []]
-      - ["12:00", "2 h", "Chandratal Lake", "Prayer flags, the painted holy stone, and stones you can count under the water. It is a sacred place. No swimming", [lake]]
-      - ["14:00", "30 min", "Snacks, then the walk back", "We spent ₹600 on snacks for four, ₹150 each. Take the wrappers with you", []]
-      - ["14:30", "3 h", "Drive back to Chatru", "Be off the lake road before dark", []]
-      - ["17:30", "2 h", "Dinner and a fire at camp", "Our night was in tents at Chatru, not at the lake", [chatru]]
+      - ["11:00", "1 h", "Reach the Chatru camp", "We came down from the trek, dropped our bags in the tents and ate", [chatru]]
+      - ["12:00", "1 h 30", "The road to Batal", "Rough, slow and almost empty, beside a wide turquoise river", [dara]]
+      - ["13:30", "15 min", "Tea at Batal", "The last dhabas before the lake. Ask about the road ahead", [batal]]
+      - ["13:45", "45 min", "Up to the parking place", "A narrow track. Let vehicles coming down pass at the wide spots", [parking]]
+      - ["14:30", "30 min", "Walk to the water", "Slowly. The air is thin and there is no shade", []]
+      - ["15:00", "1 h", "Chandratal Lake", "Prayer flags, the painted holy stone, and stones you can count under the water. It is a sacred place. No swimming", [lake]]
+      - ["16:00", "30 min", "Snacks, then the walk back", "We spent ₹600 on snacks for four, ₹150 each. Take the wrappers with you", []]
+      - ["16:30", "3 h", "Drive back to Chatru", "Be off the narrow lake road before dark. We reached camp at night", []]
+      - ["19:30", "1 h 30", "Dinner and a fire at camp", "Our night was in tents at Chatru, not at the lake", [chatru]]
 
 food_title: "Where to eat"
 food_note: "We had snacks near the lake, and dinner at the Chatru camp. I have not tried the others. Every place on this road is open only in the season."

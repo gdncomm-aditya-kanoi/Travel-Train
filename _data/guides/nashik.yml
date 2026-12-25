@@ -25,7 +25,7 @@ places:
   ltt:       {name: "Lokmanya Tilak Terminus (LTT)", short: LTT, type: Train, area: "Kurla, Mumbai", lat: 19.06947, lng: 72.89198, q: "=Lokmanya Tilak Terminus, Mumbai"}
   kasara:    {name: "Kasara ghat", short: Ghat, type: Views, area: "Between Kasara and Igatpuri, seen from the train", lat: 19.67329, lng: 73.51892, q: "=Kasara Ghat, Maharashtra"}
   nroad:     {name: "Nashik Road station", short: Station, type: Train, area: "About 10 km from the city", lat: 19.94806, lng: 73.84208, q: "Nashik Road railway station"}
-  hotel:     {name: "Hotel Panchvati Inn", short: Hotel, type: Stay, area: "In the city, on the Trimbak Road side", lat: 19.9947, lng: 73.7632, q: "Hotel Panchavati Inn"}
+  hotel:     {name: "Hotel Panchvati Inn", short: Hotel, type: Stay, area: "In the city, on Trimbak Road", lat: 19.9947, lng: 73.7632, q: "Hotel Panchavati Inn"}
   h712:      {name: "Hotel 7/12", short: "7/12", type: Food, area: "On the road to the vineyards", lat: 20.0319, lng: 73.6982, q: "Hotel 7/12"}
   sula:      {name: "Sula Vineyards", short: Sula, type: Sight, area: "Gangapur-Savargaon Road", lat: 20.00660, lng: 73.68778, q: "Sula Vineyards"}
   trimbak:   {name: "Trimbakeshwar Temple", short: Temple, type: Temple, area: "Trimbak, about 28 km from Nashik", lat: 19.93213, lng: 73.53075, q: "=Trimbakeshwar Temple, Trimbak"}
@@ -59,7 +59,7 @@ carry:
 stay:
   name: "Hotel Panchvati Inn"
   q: "Hotel Panchavati Inn"
-  text: "We had one night here, ₹3,500 for three. Staying in the city works well, because Sula, Trimbakeshwar and Ram Kund are in different directions. More than one hotel has Panchavati in its name, so check the address when you book."
+  text: "We had one night here, on Trimbak Road, ₹3,500 for three. Staying in the city works well, because Sula, Trimbakeshwar and Ram Kund are in different directions. More than one hotel has Panchavati in its name, so check that yours says Trimbak Road."
 weather_title: "Typical weather in Nashik"
 weather:       # month, high, low, share of days with 1 mm of rain or more. Open-Meteo, 2016 to 2025
   - [Jan, 28, 14, 3]

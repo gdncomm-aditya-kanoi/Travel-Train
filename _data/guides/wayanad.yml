@@ -80,16 +80,16 @@ days:
     map: [zostel, dam, meen, pookode, enooru]
     route: [zostel, dam, meen, enooru, zostel]
     photos: [[own-dam.jpg, "By the water at the dam"], [own-tea.jpg, "Tea estates"], [own-road.jpg, "On the road through the tea"]]
-    map_note: "About 90 km as a loop: 39 km up to the dam, 3 km to the falls, 29 km down to Pookode, 20 km home. The zip line is not on the map because the listings disagree on where it is."
+    map_note: "About 90 km as a loop: 39 km up to the dam, 3 km to the falls, 29 km down to Pookode, 20 km home. The zip line is on the way to the dam, but it is not on the map because the listings disagree on the exact spot."
     facts: [["Riding", "About 90 km, 2 h 30 or more"], ["Last entry", "En Ooru about 4:30 PM"], ["Tickets", "About ₹535 with the zip line"], ["Rain", "The zip line and the falls stop"]]
     carry: ["Raincoat and dry socks", "Cash for five small tickets", "Water and snacks", "Full tank before the dam"]
     blanks: ["Zip line booked for", "Km at the start"]
     rows:
       - ["08:00", "45 min", "Leave Zostel", "Breakfast first. Fill petrol in Meppadi or Kalpetta", [zostel]]
-      - ["09:00", "1 h", "Muddy Boots zip line", "I paid ₹350. Call for the exact place and time: one listing says it is shut on Sunday. Its code is on the shops page", []]
+      - ["09:00", "1 h", "Muddy Boots zip line", "On the way to the dam. I paid ₹350. Call for the exact place and time: one listing says it is shut on Sunday. Its code is on the shops page", []]
       - ["11:15", "2 h", "Banasura Sagar Dam", "9 AM to 5:30 PM, ₹40, parking ₹10. The van to the top is ₹25 both ways, good on a wet day", [dam]]
       - ["13:15", "45 min", "Lunch near the dam", "Lunch Box has Kerala meals", []]
-      - ["14:00", "1 h", "Meenmutty Waterfalls", "Only if it is open: 10 AM to 5 PM, ₹100. It often closes in heavy rain. If shut, go on to Pookode Lake", [meen]]
+      - ["14:00", "1 h", "Meenmutty Waterfalls", "It was closed when I went. Listed 10 AM to 5 PM, ₹100. It often shuts in heavy rain. If so, go on to Pookode Lake", [meen]]
       - ["16:00", "1 h 15", "En Ooru Heritage Village", "Thatched huts on a hill. ₹50, and the shared jeep was ₹30, now listed at ₹40. Last entry about 4:30 PM", [enooru]]
       - ["17:15", "30 min", "Pookode Lake, if there is time", "9 AM to 6 PM, ₹40", [pookode]]
       - ["18:00", "1 h", "Back to Zostel", "Be home before dark: wet hill roads have no lights", [zostel]]
@@ -141,7 +141,7 @@ food:
 shops_title: "Bookings and shops"
 shop_photos: [[own-huts.jpg, "Thatched huts on the hills"], [own-tea.jpg, "Tea estates"]]
 shops:
-  - ["Muddy Boots zip line", "Kalpetta or Vythiri side, call first", "₹350 when I went. About 9 AM to 6 PM", "Muddy Boots Zip Line"]
+  - ["Muddy Boots zip line", "On the way to Banasura Dam, call first", "₹350 when I went. About 9 AM to 6 PM", "Muddy Boots Zip Line"]
   - ["Royal Brothers bike rental", "Wayanad", "About ₹1,300 for the trip", "Royal Brothers Bike Rental"]
   - ["Kalpetta market", "Kalpetta town", "Pepper, cardamom, coffee, vegetables", "=Kalpetta Market, Kalpetta, Kerala"]
   - ["Uravu", "Thrikkaipetta, about 10 km from Kalpetta", "Bamboo lamps, baskets and masks", "=Uravu Bamboo, Thrikkaipetta, Wayanad"]

@@ -90,7 +90,7 @@ days:
     carry: ["Printed pass and original ID", "Cash for buses and autos", "Slippers for the temple", "Snacks for the hill road"]
     blanks: ["Bus time and seat", "Homestay phone", "Jeep time tomorrow"]
     rows:
-      - ["06:15", "5 h", "Bus from Majestic to Belur", "₹640. No direct day bus suited us, so Belur is where you change", [majestic]]
+      - ["06:15", "5 h", "Bus from Majestic to Belur", "₹640. You change at Belur. I left my bike at the bus stand, ₹200 for the parking", [majestic]]
       - ["11:15", "2 h 30", "Chennakeshava Temple", "Sugarcane juice first, then the carvings. 800 m from the bus stand", [belur]]
       - ["13:45", "45 min", "Lunch in Belur", "Ours was ₹138 each", []]
       - ["15:15", "3 h", "Bus to Kalasa", "₹120. Take a Horanadu express bus, by Mudigere and Kottigehara", []]

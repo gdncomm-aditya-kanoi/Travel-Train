@@ -99,7 +99,7 @@ days:
         lng: 74.83138
       - name: Mulki
         type: home
-        note: "Dinner at Vanas, then the bus back, late at night"
+        note: "Dinner at Vanas, then the ride back, late at night"
         lat: 13.0800
         lng: 74.7850
         return: true
@@ -148,7 +148,7 @@ This is **Day 1 of the [Mulki trip]({{ '/trips/mulki/' | relative_url }})**. We 
 
 ### Getting there
 
-We reached Mulki by the morning of 7 March, freshened up and had brunch at the stay. From there we took the bus to Mangalore and rented a bike in the city, so we could cover several places in one day. We kept it until the last evening of the trip, when we returned it before the train home (Day 3). You need a driving licence for it, so keep it in your bag.
+We reached Mulki by the morning of 7 March, freshened up and had brunch at the stay. From there we took the bus to Mangalore and collected our rented bikes in the city, so we could cover several places in one day. We kept them until the last evening of the trip, when we returned them before the train home (Day 3). You need a driving licence to rent one, so keep it in your bag.
 
 <div class="shots stories">
 {% include shot.html file="route.webp" class="full" caption="The route: Suratkal, Mangalore, Mulki, Udupi" %}
@@ -193,7 +193,7 @@ I have not been to these yet, but they are the popular ones to add if you have t
 
 ### Food
 
-Giri Manji for breakfast or lunch, depending on timings, then Pabba's ice cream and Natural Sundae in the evening. For dinner we went to Vanas for seafood, then took the bus back to Mulki.
+Giri Manji for breakfast or lunch, depending on timings, then Pabba's ice cream and Natural Sundae in the evening. For dinner we went to Vanas for seafood, then rode back to Mulki.
 
 <div class="shots stories">
 {% include shot.html file="vanas.webp" class="full" caption="Seafood at Vanas" %}
@@ -210,7 +210,7 @@ I saved every place for this day on one Google map, with all the pins marked: [o
 <li><strong>Start early.</strong> The bus from Mulki and the rented bike eat a lot of the day, so leave right after brunch.</li>
 <li><strong>Fill the tank before the beaches.</strong> The coast roads have fewer petrol pumps than the city.</li>
 <li><strong>Check the chapel and temple timings.</strong> Both can close for part of the afternoon.</li>
-<li><strong>Plan the last bus to Mulki</strong> before you start the evening, because we came back late.</li>
+<li><strong>Plan the way back to Mulki</strong> before you start the evening. We rode back late. Without a bike, ask for the last bus.</li>
 </ul></div>
 
 **Next:** Day 2, two surf sessions in [Mulki]({{ '/trips/mulki/' | relative_url }}) and then [Udupi]({{ '/trips/udupi/' | relative_url }}).

@@ -51,7 +51,7 @@ pick_days:
   text: "The zoo and the Rail Museum are shut on Tuesdays. The sound and light show runs Monday to Saturday, and the palace is lit up on Sundays and public holidays. Start on a Thursday, Friday or Saturday and all three days miss Tuesday, with a show on Day 1."
 
 before:
-  - ["Bus or train, both ways", "I paid ₹190 for the bus from Satellite bus stand, and ₹151 for a train ticket", "KSRTC or IRCTC, before you go"]
+  - ["Bus or train, both ways", "I paid ₹190 for the bus from Satellite bus stand, and ₹151 for a train ticket. We missed our train there, so be early", "KSRTC or IRCTC, before you go"]
   - ["Zostel Mysore, 2 nights", "Check-in 1 PM, check-out 10 AM. Government ID needed", "Weekends and Dasara fill up"]
   - ["Zoo tickets", "Sold online on mysuruzoo.info and at the gate", "The day before"]
   - ["Palace and night show", "Two separate tickets", "At the gate, on the day"]
@@ -94,7 +94,7 @@ days:
       - ["08:30", "45 min", "Arrive at the bus stand", "Bus from Satellite in Bengaluru, ₹190, about 3 h. Leave big bags at Zostel. Auto to the zoo was ₹50", [bus]]
       - ["09:15", "45 min", "Breakfast at Vinayaka Mylari", "Soft Mylari dosa and filter coffee. Our dosa and coffee was ₹90 each; this is the popular place on the way to the zoo", [mylari]]
       - ["10:00", "3 h", "Mysuru Zoo", "8:30 AM to 5:30 PM. I paid ₹100, reported as ₹120 since August 2025. My bag ticket was ₹30", [zoo]]
-      - ["13:15", "45 min", "Local thali opposite the zoo", "We ate at a restaurant facing the zoo gate, about ₹130 to ₹140 each. Several there serve meals", [zoo]]
+      - ["13:15", "45 min", "Local thali at Annapurna", "Where we ate, facing the zoo gate, about ₹130 to ₹140 each. Several there serve meals", [zoo]]
       - ["14:15", "2 h", "Mysore Palace", "10 AM to 5:30 PM, last entry 5 PM, ₹120. Shoes come off, so keep ₹10 for the stand", [palace]]
       - ["16:30", "1 h", "St. Philomena's Church", "No ticket. Auto from the palace was ₹70. We had coffee and masala puri near the church", [church]]
       - ["18:15", "45 min", "Back to the palace", "Get the night show ticket and a place to sit. We paid ₹125 each", [palace]]
@@ -139,9 +139,10 @@ days:
       - ["16:30", "30 min", "Mysuru Junction", "A short walk from the museum. Tea, then the train to Bengaluru", [station]]
 
 food_title: "Where to eat"
-food_note: "Our own lunch was a local thali at a restaurant opposite the zoo; I do not remember its name. The places below are popular ones from food guides that I have not tried yet."
+food_note: "Our own lunch was at Annapurna, the first one here. The others are popular ones from food guides that I have not tried yet."
 dishes: [[masala-dosa.jpg, "Mysore masala dosa"], [mysore-pak.jpg, "Mysore pak"], [filter-coffee.jpg, "Filter coffee"]]
 food:      # name, area, what to order, Google Maps search
+  - ["Annapurna", "Opposite the zoo", "Local thali, ₹130 to ₹140. Our lunch", "Annapurna Restaurant opposite Mysore Zoo"]
   - ["Vinayaka Mylari", "79 Nazarbad Main Road", "Mylari dosa, coffee. Breakfast", "Vinayaka Mylari Nazarbad"]
   - ["Gayathri Tiffin Room (GTR)", "Chamundipuram", "Masala dosa, kesari bath. Breakfast", "Gayathri Tiffin Room GTR Chamundipuram"]
   - ["Mahesh Prasad", "Ballal Circle", "Idli, vada, filter coffee. Vegetarian", "Hotel Mahesh Prasad Ballal Circle"]

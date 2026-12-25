@@ -49,7 +49,7 @@ expenses:                   # rupees per person (2 of us, split evenly, from my 
     note: "Homestay to Kalasa bus stop (a bus is cheaper)"
     amount: 150
   - category: Bike parking
-    note: "₹200 for two"
+    note: "Left my bike at the bus stand in Bengaluru before the bus, ₹200 for two"
     amount: 100
   - category: Bus home
     note: "Kalasa to Bengaluru, non-AC sleeper, ₹1,670 for two. A non-AC seater was ₹435 each"

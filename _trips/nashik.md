@@ -228,7 +228,7 @@ This is a very pretty train ride, and it cost ₹151. The line climbs from Mumba
 
 ### Where to stay
 
-We had one night at **Hotel Panchvati Inn** in Nashik, ₹3,500, which I have split between the three of us. Staying in the city works well, because Sula, Trimbakeshwar and Ram Kund are in different directions.
+We had one night at **Hotel Panchvati Inn** on Trimbak Road in Nashik, ₹3,500, which I have split between the three of us. Staying in the city works well, because Sula, Trimbakeshwar and Ram Kund are in different directions.
 
 ### Getting around, and what we paid
 

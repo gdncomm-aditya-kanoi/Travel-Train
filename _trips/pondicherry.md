@@ -48,7 +48,7 @@ expenses:                   # rupees per person (my own share, worked out from t
 
 things_to_do:
   - "Walk White Town in the morning for snacks, and again in the evening and at night"
-  - "Take the boat from Chunnambar to Paradise Beach and Eden Beach (₹354 up and down)"
+  - "Take the boat from Chunnambar to Paradise Beach and Eden Beach (₹354 a person, up and down)"
   - "Watch the Matrimandir at Auroville from a distance: it is a one-time thing"
   - "See Our Lady of Angels Church, best at Easter, and the Sacred Heart Basilica"
   - "Go to Serenity Beach for sunrise and Rock Beach on the Promenade at night"
@@ -144,7 +144,7 @@ days:
         lng: 79.83225
       - name: Chunnambar Boat House
         type: beach
-        note: "Parking and entry ₹84. The boat to both beaches is ₹354 up and down"
+        note: "Parking and entry ₹84. The boat to both beaches is ₹354 a person, up and down"
         lat: 11.88543
         lng: 79.79983
       - name: Paradise Beach
@@ -241,7 +241,7 @@ Pondicherry is about 6 hours from Bengaluru. The best way is by road through Vel
 
 ### Where to stay
 
-I stayed at Zostel Pondicherry, ₹3,580 for two of us for 2 nights. Do the web check-in before you go. If you are searching for a homestay or hotel, look outside White Town or near Auroville village: you will find breathtaking views, beach views and cheaper prices there. Zostel is a good option too.
+I stayed at Zostel Pondicherry on Auroville Main Road, ₹3,580 for two of us for 2 nights. Do the web check-in before you go. If you are searching for a homestay or hotel, look outside White Town or near Auroville village: you will find breathtaking views, beach views and cheaper prices there. Zostel is a good option too.
 
 <div class="shots">
 {% include shot.html file="stay.jpg" class="full" caption="Hotels and homestays" %}
@@ -266,7 +266,7 @@ I picked up the bike, had a coffee at KBS Coffee Bar and croissants at Hot Bread
 
 ### Day 2: boat to Paradise and Eden beaches
 
-Go to the Chunnambar Boat House (parking and entry ₹84). The boat to Paradise Beach and Eden Beach costs ₹354 up and down. Paradise Beach is the best one, with blue water, but it has no changing room, so it is good for lunch and drinks. Eden Beach has a changing room and a bathing area and is one of the best-kept beaches. We had lunch at Escape In and ended the day with a waffle and a biryani dinner.
+Go to the Chunnambar Boat House (parking and entry ₹84). The boat to Paradise Beach and Eden Beach costs ₹354 a person, up and down. Paradise Beach is the best one, with blue water, but it has no changing room, so it is good for lunch and drinks. Eden Beach has a changing room and a bathing area and is one of the best-kept beaches. We had lunch at Escape In and ended the day with a waffle and a biryani dinner.
 
 <div class="shots">
 {% include shot.html file="beaches.jpg" class="full" caption="Beaches to visit" %}
@@ -312,7 +312,7 @@ These were not part of my three days, but they are worth a stop if you have more
 <div class="table-scroll"><table class="timetable"><thead><tr><th>Place</th><th>Best time</th><th>Notes</th><th>Map</th></tr></thead><tbody>
 <tr><td>White Town (city centre)</td><td>Morning for snacks, evening and night for roaming</td><td>Many places to cover, plus the craft bazaar</td><td><a href="https://maps.app.goo.gl/xvvZdBXFA4Ya6pk9A" target="_blank" rel="noopener">Open</a></td></tr>
 <tr><td>White Town (French colony)</td><td>Morning</td><td>Coloured houses, a museum and a park</td><td><a href="https://maps.app.goo.gl/oykfxVq42UAnhWf9A" target="_blank" rel="noopener">Open</a></td></tr>
-<tr><td>Chunnambar Boat House</td><td>Any time</td><td>Boat to Paradise and Eden beaches, ₹354 up and down, plus parking</td><td><a href="https://maps.app.goo.gl/dCyt8HLncwdsjdPb7" target="_blank" rel="noopener">Open</a></td></tr>
+<tr><td>Chunnambar Boat House</td><td>Any time</td><td>Boat to Paradise and Eden beaches, ₹354 a person up and down, plus parking</td><td><a href="https://maps.app.goo.gl/dCyt8HLncwdsjdPb7" target="_blank" rel="noopener">Open</a></td></tr>
 <tr><td>Paradise Beach</td><td>Afternoon</td><td>The best beach. No changing room, good for lunch and drinks</td><td><a href="https://maps.app.goo.gl/C8dSrK9yZgYa4KuN6" target="_blank" rel="noopener">Open</a></td></tr>
 <tr><td>Eden Beach</td><td>Afternoon and evening</td><td>Changing room and bathing area, very well kept</td><td><a href="https://maps.app.goo.gl/eEPwSbzW3ydZZT9SA" target="_blank" rel="noopener">Open</a></td></tr>
 <tr><td>Rock Beach</td><td>Night</td><td>The Marine Drive, the main part of Pondicherry</td><td><a href="https://maps.app.goo.gl/qqzuvvGKozUyR7cC9" target="_blank" rel="noopener">Open</a></td></tr>

@@ -101,7 +101,7 @@ days:
         lng: 76.10457
       - name: Muddy Boots Zip Line
         type: hill
-        note: "Priority 1. ₹350"
+        note: "Priority 1. ₹350. On the way to the dam"
       - name: Banasura Sagar Dam
         type: hill
         note: "Priority 1. Parking ₹10, entry ₹40, van ₹25"
@@ -109,7 +109,7 @@ days:
         lng: 75.95647
       - name: Meenmutty Waterfalls
         type: waterfall
-        note: "Priority 1. If closed, go back to Pookode Lake"
+        note: "It was closed when I went. If it is shut, go back to Pookode Lake"
         lat: 11.6755
         lng: 75.93883
       - name: Zostel Plus Wayanad
@@ -233,7 +233,7 @@ Rent a bike. Royal Brothers charged about ₹1,300 for the trip, and petrol came
 
 ### Day 1: zip line, Banasura Dam and Meenmutty
 
-Start at the Muddy Boots zip line (₹350). Banasura Sagar Dam is next: parking ₹10, entry ₹40, and a van to the top for ₹25 if you want it. Meenmutty Waterfalls is the third stop. If it is closed, go back to Pookode Lake instead. With time to spare in the afternoon, go to En Ooru Village (₹50 entry plus ₹30 for the jeep, both ways) and then back to the hostel. If you are short on time, skip Meenmutty and go to Kurumbalakotta Mala and back.
+Start at the Muddy Boots zip line (₹350), which is on the way to the dam. Banasura Sagar Dam is next: parking ₹10, entry ₹40, and a van to the top for ₹25 if you want it. Meenmutty Waterfalls is the third stop, but it was closed when I went, so ask before you ride there. If it is shut, go back to Pookode Lake instead. With time to spare in the afternoon, go to En Ooru Village (₹50 entry plus ₹30 for the jeep, both ways) and then back to the hostel. If you are short on time, skip Meenmutty and go to Kurumbalakotta Mala and back.
 
 ### Day 2: glass bridge and Edakkal Caves
 
