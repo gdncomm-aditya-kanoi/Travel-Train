@@ -265,7 +265,7 @@ Hampi doesn't feel like a town. It feels like a giant open-air museum dropped be
 
 ### Getting there
 
-I took the overnight Hampi Express (Golgumbaz Express) from Bengaluru. It leaves around 10 PM and drops you at Hospet Junction by about 7 AM, which is the nearest station. I booked it about six weeks ahead: 16592, Bengaluru to Hosapete, 397 km, sleeper. The ticket worked out to about ₹254 a head with fees. Hospet is a big city and has everything you need.
+I took the overnight Hampi Express from Bengaluru. It leaves around 10 PM and drops you at Hospet Junction by about 7 AM, which is the nearest station. I booked it about six weeks ahead: 16592, Bengaluru to Hosapete, 397 km, sleeper. The ticket worked out to about ₹254 a head with fees. Hospet is a big city and has everything you need.
 
 <div class="callout warn"><strong>The auto trap.</strong> Right outside the station, autos quote ₹600–1,000 for Hampi. Ignore them. Walk 600 m to JSW bus stop, the biggest in the district, and take a bus to Hampi or Kadirampura for ₹15.</div>
 
