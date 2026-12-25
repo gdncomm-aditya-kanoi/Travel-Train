@@ -20,7 +20,7 @@ gallery: []
 # Printable guide, made by tools/build_trip_guide.py from _data/guides/amritsar.yml
 guide_pdf: /assets/maps/amritsar-travel-guide.pdf
 
-# The pages of this trip link to each other at the top of the page. Kashmir will be number 3.
+# The pages of this trip link to each other at the top of the page.
 series: north-winter-trip
 series_order: 1
 series_title: "The winter trip north"
@@ -155,6 +155,7 @@ days:
         note: "Night train to Katra at 11:45 PM"
         lat: 31.63321
         lng: 74.86714
+credits_note: "The photos of the trip are mine. These, in “More places to see”, are from Wikimedia Commons; tap a name for the original."
 credits:
   - title: "Imposing entrance arch to the Town Hall- Partition Museum in Amritsar (24074291387)"
     author: "shankar s. from Dubai, united arab emirates"

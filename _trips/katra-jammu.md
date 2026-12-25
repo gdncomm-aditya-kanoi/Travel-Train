@@ -20,7 +20,7 @@ gallery: []
 # Printable guide, made by tools/build_trip_guide.py from _data/guides/katra-jammu.yml
 guide_pdf: /assets/maps/katra-jammu-travel-guide.pdf
 
-# The pages of this trip link to each other at the top of the page. Kashmir will be number 3.
+# The pages of this trip link to each other at the top of the page.
 series: north-winter-trip
 series_order: 2
 series_title: "The winter trip north"
@@ -138,6 +138,7 @@ days:
         note: "Reached by about 10 AM. The flight to Srinagar was at 12:40 PM"
         lat: 32.68108
         lng: 74.8423
+credits_note: "The photos of the trip are mine. These, in “More places to see”, are from Wikimedia Commons; tap a name for the original."
 credits:
   - title: "Patnitop Park"
     author: "My Lord"
@@ -284,7 +285,7 @@ We came down in the dark, partly by pony, and were in Katra market a little befo
 
 We left at about 7 AM. A few kilometres down the road there was a tea stall under a tree, with the sun coming up over the hills. Chai in a glass, and something hot and fried on a leaf plate. Then the tunnels, and Jammu airport by 10 AM.
 
-We did not stop in Jammu city. If your flight is later, there are a few good places in the next section. On the flight to Srinagar, look out for the snow peaks. It takes only an hour.
+We did not stop in Jammu city. If your flight is later, there are a few good places in the next section. On the flight to Srinagar, look out for the snow peaks. It takes only an hour. The trip goes on in [Kashmir]({{ '/trips/kashmir/' | relative_url }}).
 
 <div class="shots stories">
 {% include shot.html file="me-hotel.webp" class="full" caption="Me, 7 AM, ready to go" %}

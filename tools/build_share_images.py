@@ -7,7 +7,7 @@ from PIL import Image, ImageOps
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # trip: (front matter key, crop position left to right, top to bottom), when the middle of the card is not the best part
-PICK = {"amritsar": ("card", .5, 0), "barot": ("cover", .5, .5), "chandratal": ("cover", 1, .5), "hampta-pass": ("cover", .5, .5),
+PICK = {"amritsar": ("card", .5, 0), "barot": ("cover", .5, .5), "chandratal": ("cover", 1, .5), "hampta-pass": ("cover", .5, .5), "kashmir": ("card", .5, 0),
         "gokarna-murudeshwar": ("cover", .5, .5), "udupi": ("cover", .5, .5), "mangalore": ("cover", 0, .5),
         "mulki": ("cover", 0, .5), "naggar-jana": ("card", .5, 0)}
 

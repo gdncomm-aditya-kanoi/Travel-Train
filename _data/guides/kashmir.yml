@@ -1,0 +1,225 @@
+# Content of the printable guide, assets/maps/kashmir-travel-guide.pdf. Build it with: python3 tools/build_trip_guide.py kashmir
+# Positions and times are from my own photos, 25 to 30 December 2024. Taxi rates are from the board at the Yanner stand on 29 December 2024.
+title: Kashmir
+kicker: "6 days · Srinagar · Gulmarg · Pahalgam road"
+cover_word: [KASHMIR]
+cover_local: کشمیر
+cover_photo: snow-arms.jpg
+cover_strip: "DAL LAKE · GULMARG · LAL CHOWK"
+colors: {main: "#1F4E6B", accent: "#F4C95D", dark: "#17324A"}
+city: "Srinagar, Jammu and Kashmir"
+intro: "All six days are ones I did, in December 2024, with times from my photos. Two things are changed. On Day 3 the plan comes down from Gulmarg by 3 PM; I stayed until evening, and spent the night in the car. The afternoon of Day 4 is a suggestion."
+
+inside:
+  - "6-day winter plan with timings"
+  - "A map for every day"
+  - "Codes that open each place in Google Maps"
+  - "Snow rules for the Gulmarg road"
+  - "Taxi rates from the Pahalgam board"
+  - "Where to eat by Dal Lake"
+  - "4 extra places, with photos"
+  - "Booking and packing checklists"
+
+# every place once; the number on the overview map is its place in this list
+places:
+  airport:  {name: "Srinagar airport", short: Airport, type: Travel, area: "South of the city", lat: 34.0018, lng: 74.7631, q: "=Srinagar International Airport"}
+  boulevard: {name: "Boulevard Road", short: Boulevard, type: Walk, area: "Along Dal Lake", lat: 34.0823, lng: 74.8328, q: "=Boulevard Road, Dal Lake, Srinagar"}
+  dal:      {name: "Dal Lake ghat", short: Dal Lake, type: Views, area: "Shikaras start here", lat: 34.0897, lng: 74.8452, q: "=34.0897,74.8452"}
+  green:    {name: "Green Rooms", short: Hotel, type: Stay, area: "Bishember Nagar", lat: 34.0826, lng: 74.8221, q: "Green Rooms Bishember Nagar Srinagar"}
+  lal:      {name: "Lal Chowk", short: Lal Chowk, type: Views, area: "The clock tower, Ghanta Ghar", lat: 34.0713, lng: 74.8106, q: "=Ghanta Ghar, Lal Chowk, Srinagar"}
+  delice:   {name: "Le Délice", short: Le Délice, type: Food, area: "Boulevard Road", lat: 34.0850, lng: 74.8374, q: "Le Delice Bakery Boulevard Road Srinagar"}
+  tangmarg: {name: "Tangmarg", short: Tangmarg, type: Views, area: "Below Gulmarg", lat: 34.0609, lng: 74.4320, q: "=Tangmarg, Jammu and Kashmir"}
+  gondola:  {name: "Gulmarg gondola", short: Gondola, type: Views, area: "Gulmarg, 2,650 m", lat: 34.0457, lng: 74.3853, q: "=Gulmarg Gondola"}
+  kongdori: {name: "Kongdori", short: Kongdori, type: Views, area: "First stage, 3,050 m", lat: 34.0326, lng: 74.3674, q: "=34.0326,74.3674"}
+  lethpora: {name: "Dry fruit shops, Lethpora", short: Lethpora, type: Food, area: "On the highway south", lat: 33.9601, lng: 74.9703, q: "Dry fruit shop Lethpora Pampore"}
+  yanner:   {name: "Yanner taxi stand", short: Yanner, type: Travel, area: "Pahalgam road, by the Lidder", lat: 33.9122, lng: 75.2847, q: "=33.9122,75.2847"}
+  ganesh:   {name: "Ganeshpura snow valley", short: Ganeshpura, type: Views, area: "By pony from the road", lat: 33.9028, lng: 75.2909, q: "=33.9028,75.2909"}
+
+route_table:
+  - ["Day 1", "Srinagar", "Fly in, evening walk by Dal Lake"]
+  - ["Day 2", "Srinagar", "Shikara on Dal Lake, then Lal Chowk"]
+  - ["Day 3", "Srinagar", "Gulmarg and the gondola, down by 3 PM"]
+  - ["Day 4", "Srinagar", "Easy day, the lake road and Le Délice"]
+  - ["Day 5", "Srinagar", "Pahalgam road and a pony at Ganeshpura"]
+  - ["Day 6", "Home", "Morning flight over the snow mountains"]
+
+pick_days:
+  title: "If it is snowing in Gulmarg, come down early"
+  text: "On 27 December 2024 the road down filled with snow and cars, and we spent the night in ours. The Army helped 68 other tourists out of Gulmarg after the same snowfall. Start down by 3 PM, or book a room in Gulmarg."
+
+before:
+  - ["Flight to Srinagar", "From Jammu it is one hour. I paid ₹2,344 in 2024", "Book early for the last week of December"]
+  - ["Hotel in Srinagar", "Near Dal Lake, so you can walk in the evening", "Ask if the room has heating"]
+  - ["Gondola ticket", "Guides report about ₹810 for the first stage", "Only on the J&K Cable Car Corporation site"]
+  - ["Cab for Gulmarg", "Ask about snow chains before you pay", "The evening before"]
+  - ["Mobile phone", "Guides say prepaid SIMs from other states do not work here", "Take a postpaid number, or ask your company"]
+  - ["Flight home", "Leave a long gap in Delhi. Snow and fog cause delays", "With the first booking"]
+carry:
+  - "Thick jacket, gloves, a warm cap and extra socks"
+  - "Rubber or snow boots for Gulmarg"
+  - "Power bank, water and snacks in the car, every day"
+  - "Photo ID, and cash for boats, ponies and tea"
+stay:
+  name: "Srinagar, near Dal Lake"
+  q: "Hotels near Dal Lake Boulevard Road Srinagar"
+  text: "We stayed in Srinagar all the time: one night in a hotel near the lake, then at Green Rooms in Bishember Nagar. For more snow, add one night in Gulmarg. You then see the mountain without a race to get down."
+weather_title: "Typical weather in Srinagar"
+weather:       # month, high, low, share of days with 1 mm of rain or more. Open-Meteo, 2016 to 2025
+  - [Jan, 2, -6, 37]
+  - [Feb, 5, -4, 39]
+  - [Mar, 11, 0, 42]
+  - [Apr, 18, 5, 46]
+  - [May, 23, 9, 45]
+  - [Jun, 26, 14, 33]
+  - [Jul, 28, 18, 52]
+  - [Aug, 28, 17, 42]
+  - [Sep, 27, 14, 26]
+  - [Oct, 21, 7, 21]
+  - [Nov, 13, 1, 26]
+  - [Dec, 6, -4, 22]
+weather_note: "Gulmarg is much colder: about 3 °C by day and -5 °C at night in December, -1 °C and -8 °C in January. Averages of 2016 to 2025 from Open-Meteo."
+
+days:
+  - title: "Srinagar at night, by Dal Lake"
+    tag: "The day I did"
+    map: [airport, boulevard]
+    route: [airport, boulevard]
+    photos: [[boats-night.jpg, "Dal Lake at night"], [fire.jpg, "A fire on the footpath"], [punjabi-hutti.jpg, "Veg. Punjabi Hutti"], [kahwa-seller.jpg, "Kahwa from the samovar"]]
+    map_note: "The airport is about 14 km from Dal Lake. The evening is all on foot."
+    facts: [["Best at", "After dark, when the boats have lights"], ["Cold", "1 °C at 8 PM, -2 °C before midnight"], ["Walk", "Flat, along the lake road"], ["Flight from Jammu", "One hour"]]
+    carry: ["Gloves and a warm cap", "Cash for kahwa", "Photo ID for the hotel", "Power bank"]
+    blanks: ["Hotel", "Airport cab", "Flight"]
+    rows:
+      - ["13:40", "1 h", "Land in Srinagar", "Collect bags and take a cab to the hotel", [airport]]
+      - ["15:00", "4 h", "Hotel and rest", "Get warm first. The evening is cold", []]
+      - ["20:00", "1 h 30", "Walk by the lake", "Shikaras tied up for the night, houseboats with lights, small fires on the footpath", [boulevard]]
+      - ["21:45", "45 min", "Dinner", "Veg. Punjabi Hutti has open-air tables under strings of bulbs", []]
+      - ["22:30", "15 min", "Kahwa", "From a street seller with a big metal samovar", []]
+  - title: "Dal Lake by shikara, and Lal Chowk"
+    tag: "The day I did"
+    map: [green, dal, boulevard, lal]
+    route: [green, boulevard, dal, boulevard, lal]
+    photos: [[houseboats.jpg, "Houseboats"], [kahwa-boat.jpg, "The kahwa boat"], [lake-sun.jpg, "Late afternoon"], [clock-me.jpg, "Lal Chowk, 7 PM"]]
+    map_note: "The ghat and Lal Chowk are both a short cab ride from the hotel."
+    facts: [["Best at", "The last two hours of light"], ["Shikara", "Reported about ₹770 an hour per boat in 2026"], ["Lal Chowk", "Once by day, once lit up"], ["Sunset", "About 5:30 PM in December"]]
+    carry: ["Cash for the boat and snacks", "Sunglasses", "Gloves", "Camera"]
+    blanks: ["Shikara price", "Boatman", "Hotel"]
+    rows:
+      - ["11:45", "1 h", "Walk by the lake", "See the houseboats by day", [boulevard]]
+      - ["13:00", "1 h", "Hotel and kahwa", "We changed hotels here, to Green Rooms", [green]]
+      - ["14:40", "1 h 30", "Shikara on Dal Lake", "Agree on the full price first. Floating shops, kahwa boats, and thin ice when it is cold", [dal]]
+      - ["16:20", "20 min", "Boiled eggs by the lake", "A hot snack after the boat", []]
+      - ["17:30", "1 h 30", "Lal Chowk", "The clock tower, dry fruit at Jain Store, a hot snack. Wait for the lights", [lal]]
+      - ["21:15", "1 h", "Dinner at the hotel", "0 °C outside", [green]]
+  - title: "Gulmarg and the gondola"
+    tag: "My day, with an earlier start and an earlier way down"
+    map: [green, tangmarg, gondola, kongdori]
+    route: [green, tangmarg, gondola]
+    photos: [[guide-gulmarg-me.jpg, "Me in Gulmarg"], [gondola-cable.jpg, "On the way up"], [kongdori.jpg, "Kongdori"], [snow-me.jpg, "After ten minutes"]]
+    map_note: "About 50 km each way. The bends above Tangmarg are the part that closes in snow."
+    facts: [["Gondola", "About ₹810 for the first stage, reported"], ["Height", "2,650 m, up to 3,050 m"], ["Ride", "About ten minutes each way"], ["Start down by", "3 PM if it is snowing"]]
+    carry: ["Rubber boots and gloves", "Snacks and water for a long wait", "Power bank and a blanket", "Gondola ticket and photo ID"]
+    blanks: ["Driver", "Gondola slot", "Cab price"]
+    rows:
+      - ["08:00", "1 h 30", "Leave Srinagar", "With a full tank. Ask the driver to show you the snow chains", [green]]
+      - ["09:30", "30 min", "Tangmarg", "A last look at the weather. In heavy snow, stop here", [tangmarg]]
+      - ["10:30", "1 h", "Gulmarg", "Rent boots, have tea, walk to the gondola station", [gondola]]
+      - ["11:30", "2 h", "Gondola to Kongdori", "First stage, 3,050 m. It was snowing hard when I was there, and it was wonderful", [kongdori]]
+      - ["13:30", "1 h", "Lunch in Gulmarg", "Something hot. Keep an eye on the road", []]
+      - ["14:30", "2 h 30", "Start down", "I was still up at 8:50 PM and reached Srinagar at 9 AM. Do not repeat that", [tangmarg]]
+  - title: "A slow day, and Le Délice"
+    tag: "My rest day, with ideas for the afternoon"
+    map: [green, boulevard, delice]
+    route: [green, boulevard, delice]
+    mode: walking
+    photos: [[srinagar-snow.jpg, "Srinagar, white"], [cafe.jpg, "The cafe at Green Rooms"], [carpets.jpg, "Carpets and shawls"], [cafe-garden.jpg, "The garden room"]]
+    map_note: "All in the city. This is also your spare day, if the snow changes the plan."
+    facts: [["Le Délice tarts", "₹70 to ₹160 in 2024"], ["Walk", "About 2 km to the bakery"], ["Best at", "Evening, when the shops are lit"], ["Use it for", "Rest, or a day lost to snow"]]
+    carry: ["Shoes with grip, for ice", "Cash", "A bag for shawls and dry fruit", "Gloves"]
+    blanks: ["Spare plan", "Shop", "Budget"]
+    rows:
+      - ["10:00", "4 h", "Sleep late", "After Gulmarg you will want this", [green]]
+      - ["14:00", "2 h", "Snow in the city", "A short walk near the hotel", []]
+      - ["17:30", "1 h 15", "The lake road", "Shikaras, shops and the evening lights", [boulevard]]
+      - ["19:00", "40 min", "Le Délice", "Cheesecake, or a tart. A small, warm bakery", [delice]]
+      - ["19:45", "45 min", "Carpet and shawl shops", "On the walk back. Look at a few before you buy", []]
+      - ["21:00", "1 h", "Dinner", "Ask about the Pahalgam road for tomorrow", [green]]
+  - title: "The Pahalgam road and a pony at Ganeshpura"
+    tag: "The day I did. Pahalgam was closed"
+    map: [green, lethpora, yanner, ganesh]
+    route: [green, lethpora, yanner]
+    photos: [[tree-road.jpg, "The road"], [pony.jpg, "My ride"], [snow-valley.jpg, "Ganeshpura"], [lidder.jpg, "The Lidder river"]]
+    map_note: "About 80 km each way. Ask in the morning which places near Pahalgam are open."
+    facts: [["Drive", "About 3 hours with stops"], ["Pony", "About 1 h 30, agree on the price first"], ["Taxi from Yanner", "Rates on the prices page"], ["Leave by", "4:30 PM"]]
+    carry: ["Boots and gloves for the pony ride", "Photo ID for checks on the road", "Water and snacks", "Cash for the pony"]
+    blanks: ["Pony price", "Driver", "Open places"]
+    rows:
+      - ["10:45", "30 min", "Leave Srinagar", "On the highway south", [green]]
+      - ["11:10", "30 min", "Dry fruit at Lethpora", "Walnuts, berries and more", [lethpora]]
+      - ["12:40", "1 h 30", "Fields and snowmen", "The road runs through white fields and rows of bare trees", []]
+      - ["14:15", "30 min", "Yanner taxi stand", "By the Lidder river. Local taxis for Aru, Betaab and Chandanwari start here", [yanner]]
+      - ["14:45", "1 h 30", "Pony to Ganeshpura", "Up to a quiet valley with pine trees and deep snow", [ganesh]]
+      - ["16:30", "2 h 30", "Drive back", "Sunset on the way. We were in Srinagar at 7 PM", [green]]
+  - title: "Fly home over the snow"
+    tag: "The day I did"
+    map: [green, airport]
+    route: [green, airport]
+    photos: [[airport-snow.jpg, "Srinagar airport"], [fields-snow.jpg, "The valley under snow"]]
+    map_note: "About 12 km. Leave extra time after snow."
+    facts: [["Be there", "Two to three hours before"], ["Seat", "A window"], ["Change in", "Delhi, for Bengaluru"], ["Drive", "About 12 km"]]
+    carry: ["Photo ID and ticket", "A jacket for the wait", "Dry fruit in the bag", "Charged phone for photos"]
+    blanks: ["Flight", "Cab", "Change in Delhi"]
+    rows:
+      - ["10:00", "45 min", "Cab to the airport", "I was there at 10:45 AM", [airport]]
+      - ["10:45", "2 h", "Airport", "Allow time for the checks", []]
+      - ["13:00", "1 h 30", "Fly to Delhi", "Snow mountains below, soon after take-off", []]
+      - ["16:00", "2 h 45", "Fly to Bengaluru", "I saw the sunset from the window", []]
+
+food_title: "Where to eat"
+food_note: "Places from my trip. The street sellers move, so look along Boulevard Road."
+dishes: [[punjabi-hutti.jpg, "Veg. Punjabi Hutti"], [kahwa-boat.jpg, "Kahwa on the lake"], [guide-eggs.jpg, "Boiled eggs by the lake"]]
+food:      # name, area, what to order, Google Maps search
+  - ["Le Délice", "Boulevard Road", "Cheesecake, and tarts from ₹70 to ₹160 in 2024", "Le Delice Bakery Boulevard Road Srinagar"]
+  - ["Veg. Punjabi Hutti", "Near Dal Lake", "Vegetarian food at open-air tables", "Punjabi Hutti Boulevard Road Srinagar"]
+  - ["Kahwa sellers", "Boulevard Road", "Hot kahwa from a metal samovar", "=Boulevard Road, Dal Lake, Srinagar"]
+  - ["Green Rooms", "Bishember Nagar", "The cafe at our hotel", "Green Rooms Bishember Nagar Srinagar"]
+  - ["Snack shops", "Lal Chowk", "Hot fried snacks and coffee", "=Lal Chowk, Srinagar"]
+shops_title: "What to buy"
+shop_photos: [[dry-fruit.jpg, "Dry fruit at Lethpora"], [jain-store.jpg, "Jain Store"]]
+shops:
+  - ["Jain Store", "Near Lal Chowk", "Dry fruit", "Jain Store dry fruit Lal Chowk Srinagar"]
+  - ["Dry fruit shops", "Lethpora, on the highway", "Walnuts, berries, dried fruit", "Dry fruit shop Lethpora Pampore"]
+  - ["Carpet and shawl shops", "Boulevard Road", "Shawls and carpets. Compare a few", "Carpet and shawl shop Boulevard Road Srinagar"]
+
+extras_title: "More places to see"
+extras_note: "Not in the 6-day plan, and I have not been yet. Timings were found online in December 2026 and differ between sites, so check before you go."
+extras:    # photo, name, where, why go, hours and price, when it fits, Google Maps search
+  - [extra-nishat.jpg, "Nishat Bagh", "Srinagar, on the east side of Dal Lake", "A Mughal garden in steps, with water down the middle and the lake in front.", "About 9 AM to 7 PM, shorter in winter. Small ticket, ₹20 to ₹30 reported", "Day 2 before the shikara, or Day 4", "=Nishat Bagh, Srinagar"]
+  - [extra-tulip.jpg, "Tulip Garden", "Srinagar, below the Zabarwan hills", "Rows and rows of tulips, for a few weeks only.", "Mid March to mid April. In 2026 it opened on 16 March, about ₹75 reported", "Any Srinagar day in spring", "=Indira Gandhi Memorial Tulip Garden, Srinagar"]
+  - [extra-sonamarg.jpg, "Sonamarg", "About 80 km from Srinagar", "A high valley with meadows and snow peaks.", "Best from May to October. Ask about the road in winter", "An extra day, by cab", "=Sonamarg, Jammu and Kashmir"]
+  - [extra-betaab.jpg, "Betaab Valley", "Near Pahalgam", "A green valley with the river in the middle. Guides say it opened again in June 2025.", "By day. Local taxi from Pahalgam, ₹2,000 to ₹2,300 in 2024", "Day 5, if it is open", "=Betaab Valley, Pahalgam"]
+
+prices:    # place, hours, closed, price per person
+  - ["Gondola, first stage", "By day", "In bad weather", "About ₹810, reported"]
+  - ["Gondola, second stage", "With the first stage", "In bad weather", "About ₹1,010, reported"]
+  - ["Shikara, whole boat", "By day", "", "About ₹770 an hour, reported"]
+  - ["Taxi: Aru, Chandanwari, Betaab", "From Yanner", "", "₹3,000 to ₹3,600 a car"]
+  - ["Taxi: Aru and Betaab", "From Yanner", "", "₹2,600 to ₹2,900 a car"]
+  - ["Taxi: Betaab only", "From Yanner", "", "₹2,000 to ₹2,300 a car"]
+  - ["Taxi: Aru only", "From Yanner", "", "₹2,100 to ₹2,400 a car"]
+  - ["Taxi: Pahalgam market, one way", "From Yanner", "", "₹800 to ₹1,000 a car"]
+  - ["Snow chains fitted at Tangmarg", "When it snows", "", "₹600 a pair at most, reported"]
+prices_note: "Taxi rates are from the board at Yanner in December 2024: Swift Dzire first, Innova second, one hour at each place, AC 30% extra. The ones marked reported were found online in December 2026."
+
+backup:
+  - ["Gulmarg road is closed", "Do the shikara or the Mughal gardens, and try again on Day 4"]
+  - ["Stuck in the snow", "Stay in the car, keep the exhaust pipe clear of snow, open a window a little, and call 112"]
+  - ["Pahalgam is closed", "Stop before it, as we did, or stay in Srinagar"]
+  - ["Your flight is cancelled", "Keep one spare day before work, and keep the hotel's number"]
+  - ["Gondola is not running", "Walk or take a pony in the Gulmarg meadow, and start down early"]
+contacts:
+  - ["Emergency, all services", "112"]
+  - ["Ambulance", "108"]
+  - ["Hotel in Srinagar", ""]
+  - ["Cab driver", ""]
+  - ["Airline", ""]
