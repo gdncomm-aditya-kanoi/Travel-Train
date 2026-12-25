@@ -5,7 +5,7 @@
 # "place" is the group, from the caption or location tag; leave it out if unsure.
 # "plays: false" means Instagram lets that reel play only on Instagram.
 # Add "embed: false" if Instagram does not show that post on other sites.
-# Collected 2026-12-25; two non-Sri-Lanka saves (Rwanda, Thailand) left out.
+# Collected 2026-12-25; three non-Sri-Lanka saves (Rwanda, Thailand, Jakarta) left out.
 
 - author: "@haz_and_loz"
   note: "Sri Lanka itinerary"
@@ -253,10 +253,6 @@
   url: https://www.instagram.com/oliakshita/reel/DfvHPAlSFJR/
   place: more
   plays: false
-- author: "@dinaspertemanankota"
-  note: "Dinas Pertemanan Kota carousel"
-  url: https://www.instagram.com/dinaspertemanankota/p/DghKX-Lkz3T/
-  place: more
 - author: "@ruchiiijainn"
   note: "Ruchi with elephant"
   url: https://www.instagram.com/ruchiiijainn/p/DgE92uMI5UH/
