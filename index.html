@@ -50,7 +50,10 @@ layout: default
 
 <section id="journeys" class="wrap section">
   <div class="section-head">
-    <h2>Latest journeys</h2>
+    <div>
+      <h2>Latest journeys</h2>
+      <p class="cmp-link"><a href="{{ '/compare/' | relative_url }}">Compare all trips by days, cost and best months</a></p>
+    </div>
   </div>
   {% if trips.size > 0 %}
   <div class="trip-grid" id="trip-grid">

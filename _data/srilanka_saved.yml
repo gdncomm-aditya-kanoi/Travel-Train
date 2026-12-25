@@ -1,264 +1,372 @@
 # Instagram posts and reels Aditya saved in his "SriLanka" collection (@adi_crayon)
 # while planning this trip. Shown in full on /plans/sri-lanka/saved/
-# (reels first, then photo posts; the link decides which).
+# (grouped by place, in the order set at the top of plans/sri-lanka-saved.html).
 # To sync new saves: append entries here (author, note, url) and push.
+# "place" is the group, from the caption or location tag; leave it out if unsure.
+# "plays: false" means Instagram lets that reel play only on Instagram.
 # Add "embed: false" if Instagram does not show that post on other sites.
 # Collected 2026-12-25; two non-Sri-Lanka saves (Rwanda, Thailand) left out.
 
 - author: "@haz_and_loz"
   note: "Sri Lanka itinerary"
   url: https://www.instagram.com/haz_and_loz/reel/DWlHTMUE2tW/
+  place: plan
+  plays: false
 - author: "@danieltremsky"
   note: "tuk-tuk trip"
   url: https://www.instagram.com/danieltremsky/reel/DYXcm-xvgU3/
+  place: tuktuk
+  plays: false
 - author: "@shubhh300"
   note: "café/location tip"
   url: https://www.instagram.com/shubhh300/reel/DdODcBFOmKe/
+  place: more
 - author: "@tandjeela"
   note: "Sri Lanka 2026"
   url: https://www.instagram.com/tandjeela/reel/DgazQ_Iqsjd/
+  place: more
+  plays: false
 - author: "@iamnandinii_"
   note: "Kandy in half a day"
   url: https://www.instagram.com/iamnandinii_/reel/DgdNsHrPp2V/
+  place: kandy
+  plays: false
 - author: "@oliviawentwhere"
   note: "best places in Sri Lanka"
   url: https://www.instagram.com/oliviawentwhere/reel/DPMZBzTiHYU/
+  place: plan
+  plays: false
 - author: "@sherinfranklin_"
   note: "ETA/visa tip"
   url: https://www.instagram.com/sherinfranklin_/reel/DcsZUhspbkb/
+  place: plan
+  plays: false
 - author: "@kejallalala"
   note: "Sri Lanka post, May 23"
   url: https://www.instagram.com/kejallalala/p/DYr2bp8Eqk7/
+  place: plan
 - author: "@ishqandluggage"
   note: "affordable luxury stay"
   url: https://www.instagram.com/ishqandluggage/reel/DEUfkfJBjz7/
+  place: plan
 - author: "@kejallalala"
   note: "Sri Lanka post, July 11"
   url: https://www.instagram.com/kejallalala/p/Dap_dgjIPoy/
+  place: plan
 - author: "@rhythm_sonii"
   note: "Sri Lanka post"
   url: https://www.instagram.com/rhythm_sonii/p/DWo0_N0COf5/
+  place: more
 - author: "@piyushhhh2018"
   note: "UGA Jungle Beach"
   url: https://www.instagram.com/piyushhhh2018/reel/DdRfGKpqanG/
+  place: trincomalee
+  plays: false
 - author: "@radhika.rikhi7"
   note: "Sri Lanka travel reel"
   url: https://www.instagram.com/radhika.rikhi7/reel/DZtyM5VR6Yg/
+  place: more
 - author: "@singleseattt"
   note: "Galle–Mirissa road trip"
   url: https://www.instagram.com/singleseattt/reel/DYeMIaSoBm9/
+  place: south-coast
 - author: "@tobiasmantaray"
   note: "Sri Lanka photo post"
   url: https://www.instagram.com/tobiasmantaray/p/DbYCbwXoIo5/
+  place: nuwara-eliya
 - author: "@tootripsy"
   note: "\"Postcards from Sri Lanka\""
   url: https://www.instagram.com/tootripsy/p/DhWXfRMn6RR/
+  place: more
 - author: "@vijanisjournal"
   note: "sunset/sky spot"
   url: https://www.instagram.com/vijanisjournal/reel/DhK2BwXsnWo/
+  place: galle
+  plays: false
 - author: "@amandine.brisbois"
   note: "Amy, Sri Lanka carousel"
   url: https://www.instagram.com/amandine.brisbois/p/DhDoRPAjXmj/
+  place: more
 - author: "@anuxsdew"
   note: "little moments from the South Coast"
   url: https://www.instagram.com/anuxsdew/reel/DhDPpK8BXJG/
+  place: south-coast
 - author: "@somewhattravellers"
   note: "Blue Beach Island, Nilwella"
   url: https://www.instagram.com/somewhattravellers/reel/DgZhHoCJXc2/
   embed: false
+  place: hiriketiya
 - author: "@byaakriti"
   note: "Galle guide"
   url: https://www.instagram.com/byaakriti/reel/DhDGUxfpkYL/
+  place: galle
 - author: "@ujjwaldhir"
   note: "Sri Lanka carousel"
   url: https://www.instagram.com/ujjwaldhir/p/DhAukivIbqi/
   embed: false
+  place: more
 - author: "@discovertheunordinary_"
   note: "Charlotte, Sri Lanka carousel"
   url: https://www.instagram.com/discovertheunordinary_/p/DgEinAplDty/
+  place: ella
 - author: "@rithika.miskin"
   note: "everywhere she stayed on an 8-day trip"
   url: https://www.instagram.com/rithika.miskin/reel/Dg99Ab-pviB/
+  place: plan
+  plays: false
 - author: "@karolina__litwin"
   note: "warm and sunny Sri Lanka"
   url: https://www.instagram.com/karolina__litwin/reel/Dg2TtnVCNbB/
+  place: hiriketiya
 - author: "@chamod_jayasundara"
   note: "Nuwara Eliya"
   url: https://www.instagram.com/chamod_jayasundara/reel/DfUk7gwTanK/
+  place: nuwara-eliya
 - author: "@neharathiii"
   note: "South of Sri Lanka vlog"
   url: https://www.instagram.com/neharathiii/reel/Dg9dqULRp_V/
+  place: south-coast
 - author: "@simranharjaii"
   note: "Simran Harjai carousel"
   url: https://www.instagram.com/simranharjaii/p/DgpVkmcksg9/
+  place: galle
 - author: "@wiktoriaczwojdrak"
   note: "wild elephants"
   url: https://www.instagram.com/wiktoriaczwojdrak/reel/Dg7XmLQR4sC/
+  place: more
+  plays: false
 - author: "@the_time_travellerr"
   note: "Vipul Bhimani, Dec 9"
   url: https://www.instagram.com/the_time_travellerr/p/Dg0AF2UCHSc/
+  place: ella
 - author: "@95gasgas"
   note: "Francesco Gazzola, Dec 10"
   url: https://www.instagram.com/95gasgas/p/DgyMY17EXr5/
+  place: more
 - author: "@sofisaintp"
   note: "Sonya's travel blog intro"
   url: https://www.instagram.com/sofisaintp/reel/DfriO1TSqG8/
+  place: more
 - author: "@the_time_travellerr"
   note: "Vipul Bhimani, Dec 13"
   url: https://www.instagram.com/the_time_travellerr/p/Dg6a6Hkkw5m/
+  place: colombo
 - author: "@qendab.poladova"
   note: "Sri Lanka carousel"
   url: https://www.instagram.com/qendab.poladova/p/Dg0YNgRDXf6/
+  place: plan
 - author: "@rithika.miskin"
   note: "don't skip Colombo"
   url: https://www.instagram.com/rithika.miskin/reel/Dg5JTPkpbLg/
+  place: colombo
+  plays: false
 - author: "@baldmove_"
   note: "postcards from Ahangama"
   url: https://www.instagram.com/baldmove_/p/Dg48UQCF_Ji/
+  place: ahangama
 - author: "@traveltothefridge"
   note: "add Sri Lanka to your 2027 bucket list"
   url: https://www.instagram.com/traveltothefridge/reel/Dgnq3NQskx3/
+  place: more
 - author: "@tim_dixon_"
   note: "train photo carousel"
   url: https://www.instagram.com/tim_dixon_/p/DgrIymcAGbH/
+  place: more
 - author: "@fra_sercia"
   note: "Turtle Beach, Hiriketiya"
   url: https://www.instagram.com/fra_sercia/reel/DgmkAhmsim8/
+  place: hiriketiya
 - author: "@tylerwayneglass"
   note: "cinematic travel/company"
   url: https://www.instagram.com/tylerwayneglass/reel/Dgxj9P8Rseq/
+  place: more
 - author: "@fraancesborg"
   note: "harvesting season"
   url: https://www.instagram.com/fraancesborg/p/DgjwdbskdYh/
+  place: more
 - author: "@gulcelina"
   note: "alone somewhere south"
   url: https://www.instagram.com/gulcelina/p/DgNLfO3EWH7/
+  place: south-coast
 - author: "@eviegoldiee"
   note: "colourful despite the rain"
   url: https://www.instagram.com/eviegoldiee/reel/Dgp1H2mqgTB/
+  place: ahangama
+  plays: false
 - author: "@cntravellerindia"
   note: "cable car/train carousel"
   url: https://www.instagram.com/cntravellerindia/p/Dgg2nrNkW4a/
+  place: more
 - author: "@leabrenn"
   note: "Hiriketiya surf town"
   url: https://www.instagram.com/leabrenn/reel/DgsnnasNO0x/
+  place: hiriketiya
+  plays: false
 - author: "@leabrenn"
   note: "book that ticket to Sri Lanka"
   url: https://www.instagram.com/leabrenn/reel/DgnZQGgR2Rd/
+  place: more
 - author: "@jade_crawfordd"
   note: "train carousel"
   url: https://www.instagram.com/jade_crawfordd/p/DguZ51IE_Fp/
+  place: ella
 - author: "@ddiana.filip"
   note: "The Kip Sri Lanka café"
   url: https://www.instagram.com/ddiana.filip/p/DgGMSUiCLnL/
+  place: ahangama
 - author: "@_martell_"
   note: "UNU Boutique Hotel, Ahangama"
   url: https://www.instagram.com/_martell_/reel/Db7WynZC2HM/
+  place: ahangama
+  plays: false
 - author: "@inesatravels_"
   note: "Inesa Taroyan carousel"
   url: https://www.instagram.com/inesatravels_/p/DX3iDuyFZNA/
+  place: kandy
 - author: "@pariii_020_"
   note: "Pari carousel"
   url: https://www.instagram.com/pariii_020_/p/DakfD11iIxx/
+  place: kandy
 - author: "@kyle_hunter"
   note: "Jetstar direct flight to Colombo"
   url: https://www.instagram.com/kyle_hunter/reel/Dgo5y_0Nm9h/
+  place: plan
 - author: "@dropinnhostels"
   note: "Drop Inn Hostels, Colombo (Nov 12)"
   url: https://www.instagram.com/dropinnhostels/p/Dfym_tJmL6w/
+  place: colombo
 - author: "@travel_life.lk"
   note: "Travel Life carousel"
   url: https://www.instagram.com/travel_life.lk/p/DgjowGECJde/
+  place: more
 - author: "@leabrenn"
   note: "solo travel memories"
   url: https://www.instagram.com/leabrenn/reel/Dgh3uOyN2FK/
+  place: more
+  plays: false
 - author: "@serenenidhi"
   note: "Sri Lanka cost split-up"
   url: https://www.instagram.com/serenenidhi/reel/De4TOfDBykX/
+  place: plan
 - author: "@oliakshita"
   note: "property entry for 1,000 rupees"
   url: https://www.instagram.com/oliakshita/reel/DfvHPAlSFJR/
+  place: more
+  plays: false
 - author: "@dinaspertemanankota"
   note: "Dinas Pertemanan Kota carousel"
   url: https://www.instagram.com/dinaspertemanankota/p/DghKX-Lkz3T/
+  place: more
 - author: "@ruchiiijainn"
   note: "Ruchi with elephant"
   url: https://www.instagram.com/ruchiiijainn/p/DgE92uMI5UH/
+  place: plan
 - author: "@dropinnhostels"
   note: "Drop Inn Hostels (Oct 29)"
   url: https://www.instagram.com/dropinnhostels/p/DfG1cstCI3a/
+  place: plan
 - author: "@almahostel.lk"
   note: "Alma Hostel"
   url: https://www.instagram.com/almahostel.lk/p/DJONLpftJCe/
+  place: colombo
 - author: "@aasiir.__"
   note: "dreamlike Sri Lanka"
   url: https://www.instagram.com/aasiir.__/reel/DgSZZY5oEPt/
+  place: nuwara-eliya
 - author: "@rah.ceylon"
   note: "RAH king coconut water"
   url: https://www.instagram.com/rah.ceylon/p/DgKq1j_k6LF/
+  place: south-coast
 - author: "@gulcelina"
   note: "Lina Elüstü carousel"
   url: https://www.instagram.com/gulcelina/p/DgfiTEkgplS/
+  place: south-coast
 - author: "@parisdelromano"
   note: "ocean carousel"
   url: https://www.instagram.com/parisdelromano/p/DgW9yBdj0Qx/
+  place: mirissa
 - author: "@embemw"
   note: "Hiriketiya, south coast"
   url: https://www.instagram.com/embemw/reel/DgNjPZ2IdyP/
+  place: hiriketiya
+  plays: false
 - author: "@shinchana__k"
   note: "\"Lanka\" trip details/budget"
   url: https://www.instagram.com/shinchana__k/reel/DeW6NcqJ9yI/
+  place: plan
+  plays: false
 - author: "@soumyagahlot"
   note: "Soumya Gahlot carousel"
   url: https://www.instagram.com/soumyagahlot/p/DaFVF_uEYRI/
+  place: yala
 - author: "@tobiasmantaray"
   note: "Tobias Mant, July 23"
   url: https://www.instagram.com/tobiasmantaray/p/DbIgajqINmg/
+  place: yala
 - author: "@dianadelgiudice"
   note: "Diana, train carousel"
   url: https://www.instagram.com/dianadelgiudice/p/Df7JA3PmFA2/
+  place: more
 - author: "@rithika.miskin"
   note: "moving postcards"
   url: https://www.instagram.com/rithika.miskin/p/DgTtvrLCJL_/
+  place: more
 - author: "@hannahsoofi"
   note: "Hannah carousel"
   url: https://www.instagram.com/hannahsoofi/p/DgYG1wgiNEH/
+  place: hiriketiya
 - author: "@vrutipatel_04"
   note: "Vruti carousel"
   url: https://www.instagram.com/vrutipatel_04/p/DgXa9O3iFkI/
+  place: south-coast
 - author: "@vanshikashuklaa"
   note: "Vanshika carousel"
   url: https://www.instagram.com/vanshikashuklaa/p/DX9Q2rVCBpa/
+  place: south-coast
 - author: "@dzivetropos"
   note: "Grieta carousel"
   url: https://www.instagram.com/dzivetropos/p/DgMbuQgDNni/
+  place: more
 - author: "@neharathiii"
   note: "Neha Rathi carousel"
   url: https://www.instagram.com/neharathiii/p/DgFTwsMEXQR/
+  place: ahangama
 - author: "@thomas_ludwigsimon"
   note: "Sri Lanka postcards"
   url: https://www.instagram.com/thomas_ludwigsimon/p/DfxNAPFE3Wo/
+  place: more
 - author: "@me.aftabb"
   note: "3 must-visit places"
   url: https://www.instagram.com/me.aftabb/reel/Dftl1qAqcmK/
+  place: plan
 - author: "@m.cfenton"
   note: "Sri Lanka moments"
   url: https://www.instagram.com/m.cfenton/reel/DfnbLpOSnYH/
+  place: more
+  plays: false
 - author: "@_narcqo"
   note: "Sri Lanka flag reel"
   url: https://www.instagram.com/_narcqo/reel/DZk7ieZssvu/
+  place: more
 - author: "@gokuldas.ks"
   note: "Sri Lanka reel"
   url: https://www.instagram.com/gokuldas.ks/reel/DTftVliE4B-/
+  place: more
+  plays: false
 - author: "@puneet_gehlot_"
   note: "Puneet, ocean carousel"
   url: https://www.instagram.com/puneet_gehlot_/p/DejQwKLmdDi/
+  place: more
 - author: "@charliepaulides"
   note: "tuk-tuk itinerary"
   url: https://www.instagram.com/charliepaulides/reel/DeZEZsdOtDY/
+  place: tuktuk
+  plays: false
 - author: "@olliestern"
   note: "Ollie carousel"
   url: https://www.instagram.com/olliestern/p/DdrFgBWCPp-/
+  place: more
 - author: "@yancyxgabriel"
   note: "road-tripping by tuk-tuk"
   url: https://www.instagram.com/yancyxgabriel/reel/DHbSO-sPbPP/
+  place: tuktuk

@@ -3,9 +3,22 @@ layout: default
 title: "Sri Lanka: saved from Instagram"
 summary: "Every Instagram reel and post I saved while planning Sri Lanka, to watch and read on one page."
 permalink: /plans/sri-lanka/saved/
+places:                  # groups on the page, in this order. Each save names its group in _data/srilanka_saved.yml
+  - { id: plan, name: "Plans, budgets, stays and food" }
+  - { id: tuktuk, name: "By tuk-tuk" }
+  - { id: colombo, name: "Colombo" }
+  - { id: kandy, name: "Kandy" }
+  - { id: nuwara-eliya, name: "Nuwara Eliya and tea country" }
+  - { id: ella, name: "Ella" }
+  - { id: yala, name: "Yala" }
+  - { id: hiriketiya, name: "Hiriketiya" }
+  - { id: mirissa, name: "Mirissa" }
+  - { id: ahangama, name: "Ahangama" }
+  - { id: galle, name: "Galle" }
+  - { id: south-coast, name: "South coast, several towns" }
+  - { id: trincomalee, name: "Trincomalee, not on our route" }
+  - { id: more, name: "Around Sri Lanka" }
 ---
-{% assign reels = site.data.srilanka_saved | where_exp: "i", "i.url contains '/reel/'" %}
-{% assign posts = site.data.srilanka_saved | where_exp: "i", "i.url contains '/p/'" %}
 <article class="trip wrap plan rest-page cb saved-page">
 
 <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/#planned' | relative_url }}">Planned for 2027</a> / <a href="{{ '/plans/sri-lanka/' | relative_url }}">Sri Lanka</a> / <span aria-current="page">Saved from Instagram</span></nav>
@@ -13,21 +26,22 @@ permalink: /plans/sri-lanka/saved/
 <header class="cb-head">
 <div class="cb-art saved-art" aria-hidden="true"><img src="{{ '/assets/images/sri-lanka/rest-phone.png' | relative_url }}" alt=""></div>
 <h1>SAVED</h1>
-<p>The Instagram reels and posts I saved while planning this trip, {{ site.data.srilanka_saved | size }} of them. Play a reel, swipe through the photos and read the caption right here. If a reel says &ldquo;Watch on Instagram&rdquo;, Instagram lets it play only in its own app or site, mostly because of the music.</p>
+<p>The Instagram reels and posts I saved while planning this trip, {{ site.data.srilanka_saved | size }} of them. Play a reel, swipe through the photos and read the caption right here. They are grouped by place, along our route. In each group the reels that play here come first, then the photos, then the reels that Instagram plays only on Instagram, mostly because of the music.</p>
 </header>
 
-<nav class="cb-jump" aria-label="Sections"><a href="#reels">REELS ({{ reels | size }})</a> <a href="#posts">PHOTO POSTS ({{ posts | size }})</a></nav>
+<nav class="cb-jump" aria-label="Places">{% for g in page.places %}{% assign n = 0 %}{% for item in site.data.srilanka_saved %}{% assign pl = item.place | default: 'more' %}{% if pl == g.id %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}<a href="#{{ g.id }}">{{ g.name | split: ',' | first | upcase }} ({{ n }})</a> {% endfor %}</nav>
 
-{% for part in (1..2) %}{% if part == 1 %}{% assign list = reels %}{% else %}{% assign list = posts %}{% endif %}
-<section id="{% if part == 1 %}reels{% else %}posts{% endif %}" class="cb-city">
-<h2>{% if part == 1 %}REELS{% else %}PHOTO POSTS{% endif %}</h2>
+{% comment %} kind of card: 1 plays here, 2 photos, 3 plays only on Instagram, 4 not shown on other sites {% endcomment %}
+{% for g in page.places %}
+<section id="{{ g.id }}" class="cb-city">
+<h2>{{ g.name | upcase }}</h2>
 <div class="rc-grid sv-grid">
-{% for item in list %}{% assign bits = item.url | split: '/' %}{% assign code = bits[5] %}{% assign kind = bits[4] %}{% assign link = 'https://www.instagram.com/' | append: kind | append: '/' | append: code | append: '/' %}<article class="rc">
-<header class="rc-head"><h3>{{ item.note | escape }}</h3></header>
+{% for rank in (1..4) %}{% for item in site.data.srilanka_saved %}{% assign pl = item.place | default: 'more' %}{% if pl == g.id %}{% assign bits = item.url | split: '/' %}{% assign kind = bits[4] %}{% assign r = 1 %}{% if item.embed == false %}{% assign r = 4 %}{% elsif kind == 'p' %}{% assign r = 2 %}{% elsif item.plays == false %}{% assign r = 3 %}{% endif %}{% if r == rank %}{% assign link = 'https://www.instagram.com/' | append: kind | append: '/' | append: bits[5] | append: '/' %}<article class="rc">
+<header class="rc-head"><h3>{{ item.note | escape }}</h3><span class="rc-day{% if r > 2 %} rc-sug{% endif %}">{% case r %}{% when 1 %}PLAYS HERE{% when 2 %}PHOTOS{% else %}ON INSTAGRAM{% endcase %}</span></header>
 {% if item.embed == false %}<div class="sv-none"><p>Instagram does not show this one on other sites.</p><a class="rc-btn" href="{{ link }}" target="_blank" rel="noopener">WATCH IT ON INSTAGRAM</a></div>{% else %}<div class="sv-box"><iframe src="{{ link }}embed/captioned/?cr=1&amp;v=14&amp;rd={{ site.url | url_encode }}" title="{{ item.note | escape }}, by {{ item.author | escape }}, on Instagram" loading="lazy" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe></div>{% endif %}
 <div class="rc-actions"><span class="sv-by">{{ item.author }}</span><a class="rc-map" href="{{ link }}" target="_blank" rel="noopener">OPEN IN INSTAGRAM</a></div>
 </article>
-{% endfor %}</div>
+{% endif %}{% endif %}{% endfor %}{% endfor %}</div>
 </section>
 {% endfor %}
 
