@@ -2,6 +2,7 @@
 # trip is the file name in _trips/ without .md, so the title, state and link come from the trip itself.
 frames:
   - { file: delhi-qutub.jpg, trip: delhi, line: "Qutub Minar in the evening light" }
+  - { file: amritsar-collage.jpg, trip: amritsar, line: "Two days in Amritsar" }
   - { file: amritsar-temple.jpg, trip: amritsar, line: "By the pool at the Golden Temple" }
   - { file: mumbai-csmt.jpg, trip: mumbai, line: "CSMT lit up at night" }
   - { file: ooty-train.jpg, trip: ooty, line: "The toy train over the terraces" }

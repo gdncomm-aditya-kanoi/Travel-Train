@@ -12,7 +12,7 @@ share_cost: false           # the cost covers only a part of the trip, so link p
 stay_short: "A hotel near the Golden Temple"
 
 cover: /assets/images/amritsar/cover.jpg
-cover_alt: "A collage: sitting by the pool at the Golden Temple, the Lahore 22 km stone at the Attari border, the statue of Maharaja Ranjit Singh, and the temple lit up at night"
+cover_alt: "Four pictures: an Amritsar collage, sitting by the pool at the Golden Temple, the Lahore 22 km stone at the Attari border, and the temple lit up at night"
 cover_strip: true             # show the cover whole at full width
 card: /assets/images/amritsar/card.jpg
 banner: /assets/images/amritsar/banner.svg
@@ -65,6 +65,9 @@ eat:
   - name: "Heritage Street and the lanes behind it"
     note: "Paneer and mushroom tikka, aloo tikki, roasted pahadi aloo, hot milk and kesar lassi"
     map: "https://www.google.com/maps/search/?api=1&query=Heritage+Street+Amritsar"
+  - name: "Pehalwan Lassi"
+    note: "Kesar lassi in a clay cup"
+    map: "https://www.google.com/maps/search/?api=1&query=Pehalwan+Lassi+Amritsar"
   - name: "Stalls at the Attari border"
     note: "Boiled eggs with onion and masala, ₹60 for four"
     map: "https://www.google.com/maps/search/?api=1&query=Attari+Wagah+Border"
@@ -179,7 +182,7 @@ Two days in Amritsar in December, on the way to [Katra and Vaishno Devi]({{ '/tr
 
 <div class="callout"><strong>Learn from my mistake: leave for the border early.</strong> We were still in the city at 3:45 PM, and reached the Attari gate around 5:30 PM. The ceremony was over. <a href="https://suzutravels.com/wagah-border-ceremony/" target="_blank" rel="noopener">It is reported to start at 4:30 PM from 16 November 2026</a>, and the time changes with the season, so ask your hotel on the day. In winter, leave Amritsar by 2 PM.</div>
 
-{% include postcards.html label="Postcards from Amritsar" items="temple-sit.webp|By the pool;;temple-night.webp|The temple at night;;jallianwala-wall.webp|Jallianwala Bagh;;kulcha.webp|Amritsari kulcha;;ranjit-singh.webp|Maharaja Ranjit Singh;;lahore-stone.webp|Lahore, 22 km;;jutti.webp|Punjabi juttis;;lassi.webp|Kesar lassi;;border-gate.webp|The gate at Attari" %}
+{% include postcards.html label="Postcards from Amritsar" items="collage.webp|Amritsar;;temple-sit.webp|By the pool;;temple-night.webp|The temple at night;;jallianwala-wall.webp|Jallianwala Bagh;;kulcha.webp|Amritsari kulcha;;ranjit-singh.webp|Maharaja Ranjit Singh;;lahore-stone.webp|Lahore, 22 km;;jutti.webp|Punjabi juttis;;lassi.webp|Kesar lassi;;temple-boat.webp|A boat on the pool;;tikka.webp|Mushroom tikka" %}
 
 ### Weather and when to go
 
@@ -216,12 +219,12 @@ This is a small garden with a heavy history. On 13 April 1919 British troops fir
 - **Time:** we took about 45 minutes. No ticket. <a href="https://trawell.in/punjab/amritsar/jallianwala-bagh" target="_blank" rel="noopener">Travel sites say about 6:30 AM to 7:30 PM</a>.
 
 <div class="shots stories">
-{% include shot.html file="jallianwala-sign.webp" class="full" caption="The entrance" %}
+{% include shot.html file="jallianwala-wall.webp" class="full" caption="Bullet marks, ringed in white" %}
+{% include shot.html file="jallianwala-statue.webp" class="full" caption="The memorial on Heritage Street" %}
 {% include shot.html file="jallianwala-museum.webp" class="full" caption="The gallery building" %}
 {% include shot.html file="jallianwala-gallery.webp" class="full" caption="The Ghadar gallery" %}
-{% include shot.html file="jallianwala-wall.webp" class="full" caption="Bullet marks, ringed in white" %}
 {% include shot.html file="jallianwala-bullets.webp" class="full" caption="Another wall" %}
-{% include shot.html file="jallianwala-memorial.webp" class="full" caption="The memorial" %}
+{% include shot.html file="jallianwala-memorial.webp" class="full" caption="The garden and the red memorial" %}
 </div>
 
 ### Heritage Street and the bazaar
@@ -231,14 +234,14 @@ The road from the Town Hall to the Golden Temple is closed to most cars, with re
 The lanes off it are for shopping: Punjabi juttis, phulkari dupattas, shawls and suits. The signs said ₹300 for juttis on sale. Ask the price in two or three shops before you buy.
 
 <div class="shots stories">
-{% include shot.html file="heritage-street.webp" class="full" caption="Heritage Street at dusk" %}
-{% include shot.html file="ranjit-singh.webp" class="full" caption="Maharaja Ranjit Singh" %}
+{% include shot.html file="ranjit-singh.webp" class="full" caption="Maharaja Ranjit Singh at dusk" %}
+{% include shot.html file="ranjit-day.webp" class="full" caption="The same statue by day" %}
 {% include shot.html file="ranjit-me.webp" class="full" caption="Me, before the food" %}
-{% include shot.html file="ranjit-day.webp" class="full" caption="The same place by day" %}
+{% include shot.html file="heritage-street.webp" class="full" caption="Heritage Street at dusk" %}
 {% include shot.html file="jutti.webp" class="full" caption="A wall of juttis" %}
-{% include shot.html file="jutti-shop.webp" class="full" caption="Juttis and suits" %}
-{% include shot.html file="shawls.webp" class="full" caption="Shawls" %}
-{% include shot.html file="shops-night.webp" class="full" caption="Phulkari, late in the evening" %}
+{% include shot.html file="jutti-shop.webp" class="full" caption="Suits on Golden Temple Road" %}
+{% include shot.html file="shops-night.webp" class="full" caption="Phulkari shawls, Sita Ram Gali" %}
+{% include shot.html file="shawls.webp" class="full" caption="More shawls" %}
 </div>
 
 ### Street food and kulcha
@@ -246,14 +249,15 @@ The lanes off it are for shopping: Punjabi juttis, phulkari dupattas, shawls and
 Come hungry. On the first night we walked past stall after stall between 8 and 9:30 PM. The next day started with **Amritsari kulcha**, crisp and stuffed, with butter on top and chole on the side, about ₹90.
 
 <div class="shots stories">
-{% include shot.html file="kulcha.webp" class="full" caption="Amritsari kulcha" %}
-{% include shot.html file="lassi.webp" class="full" caption="Kesar lassi in a clay cup" %}
+{% include shot.html file="kulcha.webp" class="full" caption="Amritsari kulcha, Heritage Street" %}
+{% include shot.html file="temple-boat.webp" class="full" caption="The food of the golden city" %}
+{% include shot.html file="lassi.webp" class="full" caption="Kesar lassi, Pehalwan Lassi" %}
 {% include shot.html file="tikka.webp" class="full" caption="Paneer and mushroom tikka" %}
+{% include shot.html file="pahadi-aloo.webp" class="full" caption="Pahadi aloo, Ram Bagh" %}
+{% include shot.html file="milk-stall.webp" class="full" caption="Rabdi kulfi ₹30, hot milk ₹50" %}
+{% include shot.html file="khajoor.webp" class="full" caption="Khajoor, a fried sweet, Ghanta Ghar Chowk" %}
 {% include shot.html file="tikki.webp" class="full" caption="Tikki on the tawa" %}
-{% include shot.html file="pahadi-aloo.webp" class="full" caption="Pahadi aloo, roasted" %}
 {% include shot.html file="hot-milk.webp" class="full" caption="Hot milk on a cold night" %}
-{% include shot.html file="milk-stall.webp" class="full" caption="Hot milk ₹50, kulfi ₹30" %}
-{% include shot.html file="sweets.webp" class="full" caption="Sweets to take home" %}
 </div>
 
 ### The Golden Temple by day
@@ -269,11 +273,11 @@ Sri Harmandir Sahib stands in the middle of a square pool, with a white marble w
 - **Ticket:** none, for the temple or for langar. You can leave a donation.
 
 <div class="shots stories">
+{% include shot.html file="temple-sit.webp" class="full" caption="Sit for a while" %}
 {% include shot.html file="temple-outside.webp" class="full" caption="Outside the gate" %}
 {% include shot.html file="temple-first.webp" class="full" caption="The first look" %}
 {% include shot.html file="temple-day.webp" class="full" caption="The pool" %}
 {% include shot.html file="temple-me.webp" class="full" caption="Me, head covered" %}
-{% include shot.html file="temple-sit.webp" class="full" caption="Sit for a while" %}
 {% include shot.html file="temple-lamp.webp" class="full" caption="From the causeway" %}
 {% include shot.html file="temple-fish.webp" class="full" caption="Fish in the pool" %}
 {% include shot.html file="akal-takht.webp" class="full" caption="Akal Takht" %}
@@ -310,11 +314,11 @@ To see the ceremony, which is the whole point:
 If you do only one thing here, do this. We went back at 8 PM before the train. The shrine is lit up and the gold is all over the water. There were a lot of people even then, so give it an hour.
 
 <div class="shots stories">
+{% include shot.html file="temple-night.webp" class="full" caption="Gold on the water" %}
 {% include shot.html file="street-night.webp" class="full" caption="The street to the temple" %}
 {% include shot.html file="temple-night-crowd.webp" class="full" caption="The first look at night" %}
-{% include shot.html file="temple-night.webp" class="full" caption="Gold on the water" %}
 {% include shot.html file="temple-night-arch.webp" class="full" caption="From the arches" %}
-{% include shot.html file="temple-night-walk.webp" class="full" caption="The marble outside" %}
+{% include shot.html file="temple-night-walk.webp" class="full" caption="The marble outside, by the Sikh Museum" %}
 </div>
 {% include shot.html file="temple-night-wide.webp" class="map" caption="The temple from across the pool" %}
 

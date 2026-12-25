@@ -81,7 +81,7 @@ days:
     far: [airport]
     route: [hotel, bagh, bazaar, statue, stalls]
     mode: walking
-    photos: [[jallianwala-wall.jpg, "Bullet marks, ringed in white"], [jutti.jpg, "A wall of juttis"], [ranjit-singh.jpg, "Maharaja Ranjit Singh"], [lassi.jpg, "Kesar lassi"]]
+    photos: [[jallianwala-wall.jpg, "Bullet marks, ringed in white"], [jutti.jpg, "A wall of juttis"], [guide-ranjit-singh.jpg, "Maharaja Ranjit Singh"], [guide-lassi.jpg, "Kesar lassi"]]
     map_note: "All of this is on foot from a hotel near the temple. The airport is outside the map, about 11 km to the north-west."
     facts: [["Best at", "Dusk, on Heritage Street"], ["Jallianwala Bagh", "No ticket, about 45 minutes"], ["Getting around", "On foot"], ["Dinner", "Street food, from about 8 PM"]]
     carry: ["A warm layer for the evening", "Small notes for the stalls", "Comfortable shoes", "A bag for the shopping"]
@@ -117,7 +117,7 @@ days:
 
 food_title: "Where to eat"
 food_note: "I ate at the ones marked so. The others are well known places from food guides that I have not tried yet."
-dishes: [[tikka.jpg, "Tikka on the grill"], [pahadi-aloo.jpg, "Pahadi aloo"], [hot-milk.jpg, "Hot milk at night"]]
+dishes: [[tikka.jpg, "Tikka on the grill"], [pahadi-aloo.jpg, "Pahadi aloo"], [khajoor.jpg, "Khajoor, a fried sweet"]]
 food:      # name, area, what to order, Google Maps search
   - ["Langar, Golden Temple", "Inside the temple complex", "The community meal, all day. I ate here", "Guru Ka Langar Golden Temple"]
   - ["Heritage Street stalls", "Old city", "Tikki, tikka, lassi, hot milk. I walked these", "Heritage Street"]
@@ -125,9 +125,9 @@ food:      # name, area, what to order, Google Maps search
   - ["Kesar Da Dhaba", "Chowk Passian, old city", "Dal makhani and parantha. Running since 1916", "Kesar Da Dhaba"]
   - ["Bharawan Da Dhaba", "Near the Town Hall", "Kulcha and Punjabi thali", "Bharawan Da Dhaba Town Hall"]
   - ["Kulcha Land", "Ranjit Avenue", "Masala kulcha. About 9:30 AM to 5:30 PM", "Kulcha Land Ranjit Avenue"]
-  - ["Ahuja Milk Bhandar", "Ask for directions", "Lassi", "Ahuja Milk Bhandar"]
+  - ["Pehalwan Lassi", "Old city", "Kesar lassi in a clay cup. I drank here", "Pehalwan Lassi"]
 shops_title: "Shops and what to buy"
-shop_photos: [[jutti-shop.jpg, "Juttis and suits"], [shawls.jpg, "Shawls"], [shops-night.jpg, "Phulkari in the evening"]]
+shop_photos: [[jutti-shop.jpg, "Juttis and suits"], [jutti.jpg, "Punjabi juttis"], [shops-night.jpg, "Phulkari shawls"]]
 shops:
   - ["Lanes by Jallianwala Bagh", "Old city", "Punjabi juttis. I saw sale signs for ₹300", "Punjabi jutti shop Jallianwala Bagh"]
   - ["Heritage Street", "Town Hall to the temple", "Phulkari dupattas and small gifts", "Heritage Street"]
