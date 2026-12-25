@@ -1,0 +1,38 @@
+_data/similar.yml
+  s_0ed0e360bbcd8f::t_9732910338562e 4
+_data/map_pins.yml
+  s_0ed0e360bbcd8f::t_9732910338562e 4
+_data/guide_info/amritsar.json
+  s_0ed0e360bbcd8f::t_d801a57a76e179 1-14
+_data/reel.yml
+  s_0ed0e360bbcd8f::t_9732910338562e 5,16,30
+_data/map_sizes.json
+  s_0ed0e360bbcd8f::t_d801a57a76e179 3
+_trips/amritsar.md
+  s_0ed0e360bbcd8f::t_9732910338562e 149-169,315-325
+  s_0ed0e360bbcd8f::t_62dc5e4f7b50bc 116,124,186
+  s_0ed0e360bbcd8f::t_3d7afc04555c75 238,240,282,304
+  s_0ed0e360bbcd8f::t_22d5084d09e4db 1-115,117-123,125-148,170-185,187-237,239,241-281,283-303,305-314,326-343
+_data/guides/amritsar.yml
+  s_0ed0e360bbcd8f::t_9732910338562e 1-10,12-97,99-167
+  s_0ed0e360bbcd8f::t_7c677d9b2c0131 11,98
+assets/images/amritsar/banner.svg
+  s_0ed0e360bbcd8f::t_142537ebafe81e 1-8,11-127,135-230
+  s_0ed0e360bbcd8f::t_22d5084d09e4db 9-10,128-134
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "d0b13062c5ff641d59db18f338874e2680f1dd15",
+  "prompts": {},
+  "sessions": {
+    "s_0ed0e360bbcd8f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5b96e5b9-1d57-41c4-94d9-391a383f6440",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
