@@ -8,6 +8,7 @@ month: "August 2025"
 days_count: 3
 best_season: "Oct – Mar"
 cost_note: "per person, for the 1 day I did"
+share_cost: false           # the cost covers only a part of the trip, so link previews leave it out
 stay_short: "Zostel Mysore"
 
 cover: /assets/images/mysore/cover.jpg

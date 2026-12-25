@@ -1,0 +1,5 @@
+{%- comment -%} "3 days · ₹2,324 per person". The cost is left out when share_cost is false in the trip, because it covers only a part of the trip. {%- endcomment -%}
+{%- include trip-total.html trip=include.trip -%}
+{%- assign t = include.trip -%}
+{{ t.days_count }} {% if t.days_count == 1 %}day{% else %}days{% endif %}
+{%- if total > 0 and t.share_cost != false %} · ₹{% if total > 999 %}{{ total | divided_by: 1000 }},{{ total | modulo: 1000 | prepend: '000' | slice: -3, 3 }}{% else %}{{ total }}{% endif %} per person{% endif -%}

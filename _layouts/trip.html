@@ -27,6 +27,7 @@ layout: default
       {% assign season_end = page.best_season | slice: -1 %}{% assign season = page.best_season | split: " (" %}
       <div><dt>Best season</dt>{% if season_end == ")" and season.size == 2 %}<dd>{{ season[0] }}</dd><dd class="stat-note">{{ season[1] | remove: ")" }}</dd>{% else %}<dd>{{ page.best_season }}</dd>{% endif %}</div>
     </dl>
+    {% include share-button.html %}
   </header>
 
   {% assign show_gallery = false %}{% if page.cover and page.cover != "" %}{% assign show_gallery = true %}{% endif %}{% if page.gallery.size > 0 %}{% assign show_gallery = true %}{% endif %}

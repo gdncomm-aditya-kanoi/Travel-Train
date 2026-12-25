@@ -8,6 +8,7 @@ month: "September 2025"
 days_count: 1
 best_season: "Sep – Nov (apple season) and Mar – Jun"
 cost_note: "per person, entry tickets only (bike, fuel and food not logged)"
+share_cost: false           # the cost covers only a part of the trip, so link previews leave it out
 stay_short: "None, back in Manali by evening"
 
 cover: /assets/images/naggar-jana/cover.jpg

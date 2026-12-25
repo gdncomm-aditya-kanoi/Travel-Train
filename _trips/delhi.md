@@ -8,6 +8,7 @@ month: "October 2025"
 days_count: 5
 best_season: "Oct – Mar"
 cost_note: "per person, with flights both ways from Bengaluru (food and Metro not noted)"
+share_cost: false           # the cost covers only a part of the trip, so link previews leave it out
 stay_short: "Zostel Delhi, Paharganj"
 
 cover: /assets/images/delhi/cover.jpg

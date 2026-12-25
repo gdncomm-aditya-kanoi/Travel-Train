@@ -8,6 +8,7 @@ month: "March 2025"
 days_count: 1
 best_season: "Oct – Mar"
 cost_note: "per person"
+share_cost: false           # the cost covers only a part of the trip, so link previews leave it out
 stay_short: "Mulki surf stay"
 
 cover: /assets/images/mangalore/cover.jpg

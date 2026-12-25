@@ -8,6 +8,7 @@ month: "September 2025"
 days_count: 2
 best_season: "Sep – Nov (autumn, clear skies) and Mar – Jun"
 cost_note: "per person, the hostel and the Delhi bus only (food and bike not logged)"
+share_cost: false           # the cost covers only a part of the trip, so link previews leave it out
 stay_short: "Social Stays, Old Manali"
 
 cover: /assets/images/manali/cover.jpg

@@ -8,6 +8,7 @@ month: "End of September 2025"
 days_count: 1
 best_season: "Jun – Oct (I went at the end of September, clear sky and cold wind)"
 cost_note: "per person, snacks only (the ride was part of our trek package)"
+share_cost: false           # the cost covers only a part of the trip, so link previews leave it out
 stay_short: "None: back to our tent camp at Chatru for the night"
 
 cover: /assets/images/chandratal/cover.jpg

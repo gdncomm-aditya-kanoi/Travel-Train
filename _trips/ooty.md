@@ -8,6 +8,7 @@ month: "September 2026"
 days_count: 3
 best_season: "Oct – Jun (I went in September: cloudy, with some rain)"
 cost_note: "per person, 3 of us splitting evenly (without the Zostel bed and the Bengaluru to Coimbatore train)"
+share_cost: false           # the cost covers only a part of the trip, so link previews leave it out
 stay_short: "Zostel Ooty, Pudumund (dorm)"
 
 cover: /assets/images/ooty/cover.jpg

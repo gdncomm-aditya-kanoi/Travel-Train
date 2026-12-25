@@ -8,6 +8,7 @@ month: "October 2025"
 days_count: 2
 best_season: "Oct – Mar"
 cost_note: "per person, 2 of us, for the 1 day I did (food not counted)"
+share_cost: false           # the cost covers only a part of the trip, so link previews leave it out
 stay_short: "Zostel Agra (for the 2-day plan)"
 
 cover: /assets/images/agra/cover.jpg

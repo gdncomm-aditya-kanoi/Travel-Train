@@ -5,20 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.seo_title %}{{ page.seo_title | escape }} | Travel Train{% else %}{% if page.title %}{{ page.title }} — {% endif %}Travel Train by Aditya Kanoi{% endif %}</title>
   <meta name="description" content="{{ page.summary | default: site.description | strip_html | escape }}">
-  <meta property="og:title" content="{% if page.title %}{{ page.title }} — {% endif %}Travel Train">
-  <meta property="og:description" content="{{ page.summary | default: site.description | strip_html | escape }}">
+  {% capture share_text %}{% if page.collection == "trips" %}{% include share-line.html trip=page %}. {% endif %}{{ page.summary | default: site.description | strip_html }}{% endcapture %}{% assign share_text = share_text | strip | escape %}
+  <meta property="og:title" content="{% if page.title %}{{ page.title | escape }} — {% endif %}Travel Train">
+  <meta property="og:description" content="{{ share_text }}">
   {% unless page.collection == "trips" or page.url == "/" %}{% if page.cover and page.cover != "" %}<meta property="og:image" content="{{ page.cover | absolute_url }}">{% endif %}{% endunless %}
   {% if page.collection == "trips" or page.url == "/" %}
-  {% assign share_img = page.cover | default: page.card | default: "/assets/images/site/footer.jpg" %}
+  {% assign share_img = "/assets/images/site/footer.jpg" %}{% if page.collection == "trips" %}{% assign share_img = "/assets/images/" | append: page.slug | append: "/share.jpg" %}{% endif %}
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <meta property="og:type" content="{% if page.collection == 'trips' %}article{% else %}website{% endif %}">
   <meta property="og:site_name" content="Travel Train">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <meta property="og:image" content="{{ share_img | absolute_url }}">
+  {% if page.collection == "trips" %}<meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">{% endif %}
   <meta property="og:image:alt" content="{{ page.cover_alt | default: page.title | default: site.title | escape }}">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{% if page.title %}{{ page.title }} — {% endif %}Travel Train">
-  <meta name="twitter:description" content="{{ page.summary | default: site.description | strip_html | escape }}">
+  <meta name="twitter:title" content="{% if page.title %}{{ page.title | escape }} — {% endif %}Travel Train">
+  <meta name="twitter:description" content="{{ share_text }}">
   <meta name="twitter:image" content="{{ share_img | absolute_url }}">
   {% endif %}
   <link rel="icon" href="{{ '/assets/images/favicon.svg' | relative_url }}" type="image/svg+xml">

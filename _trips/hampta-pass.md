@@ -8,6 +8,7 @@ month: "End of September to early October 2025"
 days_count: 5
 best_season: "Jun – Oct (I went at the end of September, with snow already on the peaks)"
 cost_note: "per person, the trek itself (the Manali stay and the Delhi bus are on the Manali page)"
+share_cost: false           # the cost covers only a part of the trip, so link previews leave it out
 stay_short: "Tents on the trail (Chika, Balu ka Ghera, Shea Goru, Chatru)"
 
 cover: /assets/images/hampta-pass/cover.jpg

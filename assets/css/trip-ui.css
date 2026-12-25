@@ -89,3 +89,8 @@
   .guide-btn { width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) { .guide-pages img { transition: none; } }
+
+/* Share on WhatsApp, under the trip numbers */
+.share-row { margin-top: 24px; }
+.wa-btn { display: inline-flex; align-items: center; gap: 10px; background: #0B6B4F; color: #fff; }
+.wa-btn:hover { background: #084F3A; color: #fff; }
