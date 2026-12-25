@@ -1,0 +1,29 @@
+_data/srilanka_saved.yml
+  s_0ed0e360bbcd8f::t_e9ecceab8c4226 2-3
+  s_0ed0e360bbcd8f::t_75903e4a2ea12d 5,68,75
+plans/sri-lanka.html
+  s_0ed0e360bbcd8f::t_e9ecceab8c4226 41
+plans/sri-lanka-saved.html
+  s_0ed0e360bbcd8f::t_e9ecceab8c4226 1-26,28-48
+  s_0ed0e360bbcd8f::t_75903e4a2ea12d 27
+assets/css/style.css
+  s_0ed0e360bbcd8f::t_75903e4a2ea12d 1591-1593
+  s_0ed0e360bbcd8f::t_e9ecceab8c4226 1583-1585,1587-1588,1590,1594-1598
+  s_0ed0e360bbcd8f::t_b8bcdfd1f243f0 1586,1589
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "97935eee69fb3485fee6d625d0f328f80f79c598",
+  "prompts": {},
+  "sessions": {
+    "s_0ed0e360bbcd8f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5b96e5b9-1d57-41c4-94d9-391a383f6440",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
