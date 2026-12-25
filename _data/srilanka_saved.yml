@@ -1,6 +1,8 @@
 # Instagram posts and reels Aditya saved in his "SriLanka" collection (@adi_crayon)
-# while planning this trip. Shown on the Sri Lanka plan page as link cards.
+# while planning this trip. Shown in full on /plans/sri-lanka/saved/
+# (reels first, then photo posts; the link decides which).
 # To sync new saves: append entries here (author, note, url) and push.
+# Add "embed: false" if Instagram does not show that post on other sites.
 # Collected 2026-12-25; two non-Sri-Lanka saves (Rwanda, Thailand) left out.
 
 - author: "@haz_and_loz"
@@ -63,12 +65,14 @@
 - author: "@somewhattravellers"
   note: "Blue Beach Island, Nilwella"
   url: https://www.instagram.com/somewhattravellers/reel/DgZhHoCJXc2/
+  embed: false
 - author: "@byaakriti"
   note: "Galle guide"
   url: https://www.instagram.com/byaakriti/reel/DhDGUxfpkYL/
 - author: "@ujjwaldhir"
   note: "Sri Lanka carousel"
   url: https://www.instagram.com/ujjwaldhir/p/DhAukivIbqi/
+  embed: false
 - author: "@discovertheunordinary_"
   note: "Charlotte, Sri Lanka carousel"
   url: https://www.instagram.com/discovertheunordinary_/p/DgEinAplDty/

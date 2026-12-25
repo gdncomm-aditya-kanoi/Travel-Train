@@ -1,0 +1,48 @@
+---
+layout: default
+title: "Sri Lanka: saved from Instagram"
+summary: "Every Instagram reel and post I saved while planning Sri Lanka, to watch and read on one page."
+permalink: /plans/sri-lanka/saved/
+---
+{% assign reels = site.data.srilanka_saved | where_exp: "i", "i.url contains '/reel/'" %}
+{% assign posts = site.data.srilanka_saved | where_exp: "i", "i.url contains '/p/'" %}
+<article class="trip wrap plan rest-page cb saved-page">
+
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/#planned' | relative_url }}">Planned for 2027</a> / <a href="{{ '/plans/sri-lanka/' | relative_url }}">Sri Lanka</a> / <span aria-current="page">Saved from Instagram</span></nav>
+
+<header class="cb-head">
+<div class="cb-art saved-art" aria-hidden="true"><img src="{{ '/assets/images/sri-lanka/rest-phone.png' | relative_url }}" alt=""></div>
+<h1>SAVED</h1>
+<p>The Instagram reels and posts I saved while planning this trip, {{ site.data.srilanka_saved | size }} of them. Play a reel, swipe through the photos and read the caption right here. If a reel says &ldquo;Watch on Instagram&rdquo;, Instagram lets it play only in its own app or site, mostly because of the music.</p>
+</header>
+
+<nav class="cb-jump" aria-label="Sections"><a href="#reels">REELS ({{ reels | size }})</a> <a href="#posts">PHOTO POSTS ({{ posts | size }})</a></nav>
+
+{% for part in (1..2) %}{% if part == 1 %}{% assign list = reels %}{% else %}{% assign list = posts %}{% endif %}
+<section id="{% if part == 1 %}reels{% else %}posts{% endif %}" class="cb-city">
+<h2>{% if part == 1 %}REELS{% else %}PHOTO POSTS{% endif %}</h2>
+<div class="rc-grid sv-grid">
+{% for item in list %}{% assign bits = item.url | split: '/' %}{% assign code = bits[5] %}{% assign kind = bits[4] %}{% assign link = 'https://www.instagram.com/' | append: kind | append: '/' | append: code | append: '/' %}<article class="rc">
+<header class="rc-head"><h3>{{ item.note | escape }}</h3></header>
+{% if item.embed == false %}<div class="sv-none"><p>Instagram does not show this one on other sites.</p><a class="rc-btn" href="{{ link }}" target="_blank" rel="noopener">WATCH IT ON INSTAGRAM</a></div>{% else %}<div class="sv-box"><iframe src="{{ link }}embed/captioned/?cr=1&amp;v=14&amp;rd={{ site.url | url_encode }}" title="{{ item.note | escape }}, by {{ item.author | escape }}, on Instagram" loading="lazy" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe></div>{% endif %}
+<div class="rc-actions"><span class="sv-by">{{ item.author }}</span><a class="rc-map" href="{{ link }}" target="_blank" rel="noopener">OPEN IN INSTAGRAM</a></div>
+</article>
+{% endfor %}</div>
+</section>
+{% endfor %}
+
+<p class="planned-note"><a href="{{ '/plans/sri-lanka/' | relative_url }}">Back to the Sri Lanka plan</a></p>
+
+<script>
+/* Each Instagram frame reports its own height, so the whole post shows */
+addEventListener('message', function (e) {
+  if (e.origin !== 'https://www.instagram.com') return;
+  var d; try { d = typeof e.data === 'string' ? JSON.parse(e.data) : e.data; } catch (x) { return; }
+  var h = d && d.type === 'MEASURE' && d.details && +d.details.height;
+  if (!h) return;
+  document.querySelectorAll('.sv-box iframe').forEach(function (f) {
+    if (f.contentWindow === e.source) f.style.height = Math.ceil(h) + 'px';
+  });
+});
+</script>
+</article>

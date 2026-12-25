@@ -1580,11 +1580,19 @@ article.trip:not(.plan) .shots.wide:has(.shot + .shot) .shot.full img { aspect-r
   .ab-parts { gap: 28px 20px; }
 }
 
-/* Saved inspiration (Sri Lanka plan): lightweight Instagram link cards */
-.saved-h svg { vertical-align: -0.12em; margin-right: 0.42em; color: var(--navy); }
-.saved-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; margin: 16px 0 6px; }
-.saved-card { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); text-decoration: none; transition: transform .15s, box-shadow .15s, border-color .15s; }
-.saved-card:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(20, 32, 79, .14); border-color: var(--ink); text-decoration: none; }
-.saved-note { font-family: var(--serif); font-size: 17px; font-weight: 500; line-height: 1.25; color: var(--navy); }
-.saved-author { font-size: 13px; color: var(--muted); }
-@media (prefers-reduced-motion: reduce) { .saved-card { transition: none; } .saved-card:hover { transform: none; } }
+/* Saved from Instagram (Sri Lanka plan): whole posts in restaurant cards */
+.sv-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.sv-grid .rc-head { align-items: center; }
+.sv-grid .rc-head h3::first-letter { text-transform: uppercase; }
+.rest-page.cb .sv-grid .rc-head h3 { font-size: 16px; line-height: 1.3; }
+.sv-box { max-height: 960px; overflow-y: auto; background: #fff; }
+.sv-box iframe { display: block; width: 100%; height: 780px; margin-top: -54px; border: 0; }  /* hides Instagram's header row: long song and co-author names overflow it */
+.sv-grid .rc-actions { flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; }
+.sv-none { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; flex: 1; min-height: 300px; padding: 24px; text-align: center; background: #f4f1ea; }
+.sv-none p { margin: 0; }
+.sv-none .rc-btn { text-decoration: none; }
+.sv-by { font-size: 14px; color: #6d6d6d; overflow-wrap: anywhere; }
+.saved-art { grid-template-columns: 1fr; width: min(24vw, 230px); }
+@media (max-width: 1080px) { .sv-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 720px) { .sv-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 900px) { .saved-page .cb-head p { max-width: none; } }

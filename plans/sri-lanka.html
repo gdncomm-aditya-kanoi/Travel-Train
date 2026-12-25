@@ -38,7 +38,7 @@ permalink: /plans/sri-lanka/
 <a href="{{ '/plans/sri-lanka/activities/' | relative_url }}"><svg class="ic" aria-hidden="true"><use href="#i-waves"/></svg><span>Activities</span></a>
 <a href="{{ '/plans/sri-lanka/scams/' | relative_url }}"><svg class="ic" aria-hidden="true"><use href="#i-lifebuoy"/></svg><span>Scams</span></a>
 <a href="{{ '/plans/sri-lanka/routes/' | relative_url }}"><svg class="ic" aria-hidden="true"><use href="#i-route"/></svg><span>Routes</span></a>
-<a href="#saved">{% include icon-instagram.html size=18 %}<span>Saved</span></a>
+<a href="{{ '/plans/sri-lanka/saved/' | relative_url }}">{% include icon-instagram.html size=18 %}<span>Saved</span></a>
 </nav>
 
 <div class="story plan-story">
@@ -334,14 +334,6 @@ permalink: /plans/sri-lanka/
 <li><strong>The DJI Neo 2.</strong> Sri Lanka needs permission to fly a drone and bans it in national parks. Start the permission 4 to 6 weeks ahead, see the drone checklist.</li>
 <li><strong>Rooms.</strong> No price on the room list is for March 2027, so check each one for your dates.</li>
 </ul></div>
-</section>
-
-<section id="saved" class="plan-section">
-<h2 class="saved-h">{% include icon-instagram.html size=28 %}Saved inspiration from Instagram</h2>
-<p class="small">Posts and reels I saved on Instagram while planning this trip ({{ site.data.srilanka_saved | size }} of them). Tap one to open it in Instagram.</p>
-<div class="saved-grid">
-{% for item in site.data.srilanka_saved %}<a class="saved-card" href="{{ item.url }}" target="_blank" rel="noopener"><span class="saved-note">{{ item.note }}</span><span class="saved-author">{{ item.author }}</span></a>
-{% endfor %}</div>
 </section>
 
 <section id="poster" class="plan-section poster-cover"><figure><img src="{{ '/assets/images/sri-lanka/guide-cover.webp' | relative_url }}" alt="ADI 4 LANKA, Sri Lanka travel itinerary, 13 to 21 March 2027, with Sigiriya Rock at night" width="896" height="1120" loading="lazy"></figure></section>
