@@ -14,6 +14,7 @@ frames:
   - { file: manali-valley.jpg, trip: manali, line: "The valley, from the stay" }
   - { file: hampi-lotus.jpg,        trip: hampi,               line: "Lotus Mahal" }
   - { file: amritsar-night.jpg, trip: amritsar, line: "The Golden Temple at night" }
+  - { file: katra-bhawan.jpg, trip: katra-jammu, line: "The first view of the Bhawan" }
   - { file: chandratal-lake.jpg, trip: chandratal, line: "The Moon Lake, under the prayer flags" }
   - { file: mumbai-marine.jpg, trip: mumbai, line: "Marine Drive in June" }
   - { file: mysore-lights.jpg, trip: mysore, line: "The palace lit up at night" }
@@ -26,6 +27,7 @@ frames:
   - { file: thanjavur-temple.jpg,   trip: thanjavur,           line: "The Big Temple at dusk" }
   - { file: hampta-river.jpg, trip: hampta-pass, line: "Happy, the hike is nearly over" }
   - { file: mulki-sunset.jpg, trip: mulki, line: "Sunsets by the tents" }
+  - { file: katra-milk.jpg, trip: katra-jammu, line: "Hot milk in Katra at 10 PM" }
   - { file: manali-hidimba.jpg, trip: manali, line: "Hidimba Devi, in the cedars" }
   - { file: amritsar-lahore.jpg, trip: amritsar, line: "Lahore, 22 km" }
   - { file: gokarna-gopuram.jpg,    trip: gokarna-murudeshwar, line: "Murudeshwar gopuram at night" }

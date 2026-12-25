@@ -20,6 +20,12 @@ gallery: []
 # Printable guide, made by tools/build_trip_guide.py from _data/guides/amritsar.yml
 guide_pdf: /assets/maps/amritsar-travel-guide.pdf
 
+# The pages of this trip link to each other at the top of the page. Kashmir will be number 3.
+series: north-winter-trip
+series_order: 1
+series_title: "The winter trip north"
+series_label: "Amritsar"
+
 expenses:                   # rupees, per person
   - category: Flight, Bengaluru to Amritsar
     note: "IndiGo, non-stop, ₹30,901 for four"
@@ -169,7 +175,7 @@ credits:
     source: "https://commons.wikimedia.org/wiki/File:Durgiana_Temple,_Amritsar.jpg"
 ---
 
-Two days in Amritsar in December, on the way to Katra. The Golden Temple is the reason to come, and it is worth seeing twice: once in daylight, and once after dark, when it glows in the water. The [day-wise plan with maps](#day-planner) is further down.
+Two days in Amritsar in December, on the way to [Katra and Vaishno Devi]({{ '/trips/katra-jammu/' | relative_url }}). The Golden Temple is the reason to come, and it is worth seeing twice: once in daylight, and once after dark, when it glows in the water. The [day-wise plan with maps](#day-planner) is further down.
 
 <div class="callout"><strong>Learn from my mistake: leave for the border early.</strong> We were still in the city at 3:45 PM, and reached the Attari gate around 5:30 PM. The ceremony was over. <a href="https://suzutravels.com/wagah-border-ceremony/" target="_blank" rel="noopener">It is reported to start at 4:30 PM from 16 November 2026</a>, and the time changes with the season, so ask your hotel on the day. In winter, leave Amritsar by 2 PM.</div>
 

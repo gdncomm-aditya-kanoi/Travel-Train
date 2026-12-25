@@ -1,0 +1,165 @@
+# Content of the printable guide, assets/maps/katra-jammu-travel-guide.pdf. Build it with: python3 tools/build_trip_guide.py katra-jammu
+# Positions are from OpenStreetMap, or from my own photos where the map has no entry. Pony, palki, battery car, ropeway, helicopter and
+# dormitory prices are from the Shrine Board's rate list, 26 December 2026.
+title: Katra and Jammu
+kicker: "2 days · Vaishno Devi · Jammu and Kashmir"
+cover_word: [KATRA, JAMMU]
+cover_local: कटरा
+cover_photo: bhawan-close.jpg
+cover_strip: "VAISHNO DEVI · KATRA MARKET · THE JAMMU ROAD"
+colors: {main: "#8E1B2E", accent: "#F7D9B0", dark: "#1F3A36"}
+city: "Katra, Jammu and Kashmir"
+intro: "Both days are ones I did, in December 2024. The train, taxi and flight times are real. On Day 1 the plan starts at 9 AM; I started at 11:30 AM and was back at 10 PM."
+
+inside:
+  - "2-day plan with timings"
+  - "A map for every day"
+  - "Codes that open each place in Google Maps"
+  - "Official pony, palki and ropeway rates"
+  - "RFID card rules, step by step"
+  - "What to carry up, and what to leave"
+  - "4 extra places, with photos"
+  - "Booking and packing checklists"
+
+# every place once; the number on the overview map is its place in this list
+places:
+  station:  {name: "Katra station", short: Station, type: Train, area: "Shri Mata Vaishno Devi Katra", lat: 32.98304, lng: 74.93500, q: "=Shri Mata Vaishno Devi Katra railway station"}
+  market:   {name: "Katra market", short: Market, type: Food, area: "Near the bus stand", lat: 32.9917, lng: 74.9315, q: "Katra Main Market"}
+  start:    {name: "Start of the climb", short: Start, type: Walk, area: "Shops, gate and pony stand", lat: 32.99823, lng: 74.93978, q: "=Vaishno Devi Trek Start Point, Katra"}
+  half:     {name: "Halfway, near Adhkuwari", short: Halfway, type: Walk, area: "About 6 km up", lat: 33.0108, lng: 74.9422, q: "=Ardhkuwari, Vaishno Devi, Katra"}
+  view:     {name: "First view of the Bhawan", short: View, type: Views, area: "Across the valley", lat: 33.0272, lng: 74.9447, q: "=33.0272,74.9447"}
+  bhawan:   {name: "The Bhawan", short: Bhawan, type: Temple, area: "Vaishno Devi, 12 to 13 km up", lat: 33.03008, lng: 74.94809, q: "=Vaishno Devi Temple, Katra"}
+  bhairon:  {name: "Bhairon temple", short: Bhairon, type: Temple, area: "On the hill above the Bhawan", lat: 33.02492, lng: 74.94477, q: "=Bhairon Temple, Vaishno Devi, Katra"}
+  stall:    {name: "Tea stall on the Jammu road", short: Tea stall, type: Food, area: "About 7 km south of Katra", lat: 32.939, lng: 74.9252, q: "=32.939,74.9252"}
+  tunnel:   {name: "Nandini tunnels", short: Tunnels, type: Views, area: "On the highway", lat: 32.8759, lng: 74.9566, q: "=Nandini Tunnel, Jammu"}
+  airport:  {name: "Jammu airport", short: Airport, type: Travel, area: "In Jammu city", lat: 32.68108, lng: 74.8423, q: "=Jammu Airport"}
+
+route_table:
+  - ["Day 1", "Katra", "Register, climb to the Bhawan, darshan, down to Katra market"]
+  - ["Day 2", "Srinagar, or Jammu", "Taxi to Jammu with a tea stop, then the flight"]
+
+pick_days:
+  title: "Going around New Year or Navratri? Check first"
+  text: "The Shrine Board has stopped registration for a while in past New Year rushes, and the yatra can stop for snow or heavy rain. Look at maavaishnodevi.org before you travel. On 24 December 2024 it was quite empty and our darshan was quick."
+
+before:
+  - ["Yatra registration", "Needed for everyone, no charge. Take a photo ID", "Online first, or at the counters in Katra"]
+  - ["RFID card", "Guides say: cross Banganga within six hours of getting it", "Just before you walk"]
+  - ["Train to Katra", "19415 from Amritsar, 11:45 PM to 6:15 AM. ₹719 each in second AC", "IRCTC. I booked four months ahead"]
+  - ["Ropeway to Bhairon", "₹100 both ways. We booked, and still missed it because of the line", "On maavaishnodevi.org"]
+  - ["Taxi to Jammu", "₹1,700 for the car to the airport, tolls extra", "The evening before, at the taxi association"]
+  - ["Flight to Srinagar", "Jammu to Srinagar in one hour. ₹2,344 each", "I booked in early November"]
+carry:
+  - "Warm layers for the top, a cap and gloves in winter"
+  - "Shoes you have already walked in"
+  - "Photo ID and the RFID card, all day"
+  - "Cash for ponies, tea and food. No leather belt or wallet"
+stay:
+  name: "Katra town"
+  q: "Budget hotels in Katra near bus stand"
+  text: "We took a simple hotel, about ₹2,000 for four people for one night. You only need it for a bath before the walk and sleep after it. The Shrine Board has dormitory beds for ₹150, or ₹200 with AC."
+weather_title: "Typical weather in Katra"
+weather:       # month, high, low, share of days with 1 mm of rain or more. Open-Meteo, 2016 to 2025
+  - [Jan, 15, 5, 28]
+  - [Feb, 18, 7, 27]
+  - [Mar, 22, 11, 35]
+  - [Apr, 28, 16, 30]
+  - [May, 31, 20, 27]
+  - [Jun, 33, 23, 39]
+  - [Jul, 29, 23, 87]
+  - [Aug, 28, 23, 87]
+  - [Sep, 28, 21, 56]
+  - [Oct, 26, 16, 15]
+  - [Nov, 21, 11, 15]
+  - [Dec, 17, 7, 9]
+weather_note: "This is Katra town. The Bhawan is much higher and colder, and can get snow in winter. Averages of 2016 to 2025 from Open-Meteo."
+
+days:
+  - title: "Vaishno Devi, up and down in a day"
+    tag: "The day I did, with an earlier start"
+    map: [station, start, half, view, bhawan, bhairon, market]
+    route: [start, half, bhawan, market]
+    mode: walking
+    photos: [[pony-path.jpg, "The covered path"], [bhawan.jpg, "The first view"], [bhawan-night.jpg, "After dark"], [milk.jpg, "Hot milk in the market"]]
+    map_note: "About 12 to 13 km each way, on a paved path. The line on the map is a guide; follow the signs on the path."
+    facts: [["Distance", "About 12 to 13 km each way"], ["Registration", "Needed, no charge"], ["Pony, Katra to the Bhawan", "₹1,500, official rate"], ["Battery car", "₹450 up, ₹300 down"]]
+    carry: ["RFID card and photo ID", "A warm layer for the top", "Water and something to eat", "Cash in small notes"]
+    blanks: ["RFID time", "Pony price", "Locker number"]
+    rows:
+      - ["06:15", "1 h", "Train reaches Katra", "Then a hotel for a bath and breakfast", [station]]
+      - ["08:15", "45 min", "Registration and RFID card", "At the counters in Katra. Show your photo ID", []]
+      - ["09:00", "2 h 30", "Start the climb", "Walk, or take a pony at the official rate. I started at 11:30 AM", [start]]
+      - ["11:30", "45 min", "Halfway stop", "Tea under the pine trees. The battery car starts from Adhkuwari", [half]]
+      - ["13:15", "15 min", "First view of the Bhawan", "Stop here for photos. None are allowed inside", [view]]
+      - ["13:45", "2 h", "Darshan at the Bhawan", "Bags, cameras and leather go in the lockers. It was quick for us, and can take hours on holidays", [bhawan]]
+      - ["16:00", "1 h", "Bhairon temple", "By ropeway, ₹100, or about 2 km on foot. I missed it because of the line", [bhairon]]
+      - ["17:15", "4 h", "Walk or ride down", "The path has lights. Look back at the Bhawan after dark", []]
+      - ["21:30", "1 h", "Dinner and hot milk", "Thick milk from a very wide pan, in a clay cup. Book the taxi for tomorrow", [market]]
+  - title: "Katra to Jammu airport"
+    tag: "The day I did"
+    map: [market, stall, tunnel, airport]
+    route: [market, stall, airport]
+    photos: [[chai-sunrise.jpg, "Chai at sunrise"], [leaf-plate.jpg, "A snack on a leaf plate"], [tunnel.jpg, "Through the tunnels"], [mountains-2.jpg, "On the way to Srinagar"]]
+    map_note: "About 50 km by road. We took three hours with a long tea stop."
+    facts: [["Best at", "Sunrise, for the tea stop"], ["Taxi", "₹1,700 for the car, tolls extra"], ["Flight", "One hour to Srinagar"], ["Drive", "About 50 km"]]
+    carry: ["Taxi slip and the balance", "Photo ID for the flight", "A jacket for the morning", "Cash for tea and tolls"]
+    blanks: ["Taxi number", "Driver", "Flight"]
+    rows:
+      - ["07:00", "1 h", "Leave Katra by taxi", "We paid ₹1,000 in advance the evening before, and ₹700 later", [market]]
+      - ["08:00", "30 min", "Tea stall on the road", "Chai in a glass and a hot fried snack on a leaf plate, as the sun came up", [stall]]
+      - ["08:40", "20 min", "Nandini tunnels", "The road goes through the hills", [tunnel]]
+      - ["10:00", "2 h", "Jammu airport", "Early for the flight. With more time, see one of the extra places in Jammu", [airport]]
+      - ["12:40", "1 h", "Fly to Srinagar", "Look out for the snow peaks. We landed at 1:40 PM", []]
+      - ["13:40", "1 h", "Srinagar", "The next part of the trip begins", []]
+
+food_title: "Where to eat"
+food_note: "I ate at small shops and did not note their names, so these are the places to look for."
+dishes: [[milk-shop.jpg, "The milk shop, Katra"], [leaf-plate.jpg, "On a leaf plate"], [chai-stop.jpg, "The tea stall"]]
+food:      # name, area, what to order, Google Maps search
+  - ["Hot milk shops", "Katra market", "Thick milk in a clay cup, at night. I had this", "Katra Main Market"]
+  - ["Small shops in Katra", "Near the bus stand", "Simple vegetarian meals. I ate here", "Vegetarian restaurant near Katra bus stand"]
+  - ["Tea stall on the Jammu road", "About 7 km from Katra", "Chai and a fried snack. I ate here", "=32.939,74.9252"]
+  - ["Shrine Board bhojnalayas", "Along the path", "Plain meals and tea. I have not tried them", "=Bhojnalaya Vaishno Devi, Katra"]
+  - ["Stalls on the climb", "All the way up", "Tea, snacks and water", "=Vaishno Devi Trek, Katra"]
+shops_title: "What to buy"
+shop_photos: [[start-shops.jpg, "Shops at the start"], [market-pony.jpg, "Through the market, by pony"]]
+shops:
+  - ["Dry fruit shops", "At the start of the climb", "Walnuts and almonds. Taste first, then buy", "=Vaishno Devi Trek Start Point, Katra"]
+  - ["Prasad shops", "Katra market", "Prasad, chunri and bells", "Katra Main Market"]
+  - ["Winter things", "Katra market", "Caps, gloves and shawls, if you came without", "Katra Main Market"]
+  - ["Raghunath Bazaar", "Jammu city", "Dry fruit and shawls. I have not been", "=Raghunath Bazar, Jammu"]
+
+extras_title: "More places to see"
+extras_note: "Not in the 2-day plan, and I have not been yet. Timings were found online in December 2026 and differ between sites. In Jammu city, Raghunath Temple is worth adding too, about 6 AM to 8 PM."
+extras:    # photo, name, where, why go, hours and price, when it fits, Google Maps search
+  - [extra-bahu.jpg, "Bahu Fort and Bagh-e-Bahu", "Jammu city, above the Tawi river", "An old fort with a Kali temple inside, and a big garden with water below it.", "Garden about 6 AM to 8 PM. Ask at the gate for the ticket", "Day 2, if your flight is in the evening", "=Bahu Fort, Jammu"]
+  - [extra-mandi.jpg, "Mubarak Mandi Palace", "Old Jammu", "The old palace of the Dogra kings, part ruin and part repaired, with a museum.", "By day. Check the museum's closing day first", "Day 2, with Bahu Fort", "=Mubarak Mandi Palace, Jammu"]
+  - [extra-shivkhori.jpg, "Shiv Khori", "Reasi district, a day trip from Katra", "A cave temple of Shiva in a narrow gorge, with a walk of a few kilometres to reach it.", "By day. Ask in Katra for the shared cabs and buses", "An extra day in Katra", "=Shiv Khori, Reasi"]
+  - [extra-patnitop.jpg, "Patnitop", "On the hills towards Srinagar", "Meadows and tall deodar trees, with snow in winter.", "Open all day. Check the road after snow", "An extra day, by cab", "=Patnitop, Jammu and Kashmir"]
+
+prices:    # place, hours, closed, price per person
+  - ["Yatra registration", "Counters in Katra", "Can stop in a rush", "No charge"]
+  - ["Pony, Katra to Adhkuwari", "Ask at the pony stand", "", "₹750"]
+  - ["Pony, Katra to the Bhawan", "Via Sanjichhat", "", "₹1,500"]
+  - ["Pony, Bhawan to Katra", "Via Bhairon", "", "₹2,000"]
+  - ["Palki, Katra to the Bhawan", "Up to 100 kg", "", "₹4,630"]
+  - ["Pithoo, Katra to the Bhawan", "Up to 25 kg", "", "₹750"]
+  - ["Battery car, from Adhkuwari", "Ask at the counter", "In bad weather", "₹450 up, ₹300 down"]
+  - ["Ropeway to Bhairon and back", "About 9 AM to 5 PM", "In bad weather", "₹100"]
+  - ["Helicopter to Sanjichhat", "By day", "In bad weather", "₹2,700 one way"]
+  - ["Dormitory bed", "Shrine Board", "", "₹150, or ₹200 with AC"]
+  - ["Taxi to Jammu airport", "Any time", "", "₹425 each, paid"]
+prices_note: "Pony, palki, pithoo, car, ropeway, helicopter and dormitory prices are the Shrine Board's official rates on 26 December 2026. The one marked paid is from my trip in December 2024. Check maavaishnodevi.org before you go."
+
+backup:
+  - ["The line for the ropeway is too long", "Walk up to Bhairon, about 2 km, or leave it for next time, as we did"]
+  - ["You are too tired to walk down", "Take the battery car to Adhkuwari, or a pony at the official rate"]
+  - ["Registration is closed", "Wait in Katra and check maavaishnodevi.org. Do not pay anyone for a card"]
+  - ["Snow or heavy rain", "Do not start late. Ask at the counter if the path, the car and the ropeway are open"]
+  - ["A spare day in Jammu", "See the extra places page"]
+contacts:
+  - ["Emergency, all services", "112"]
+  - ["Ambulance", "108"]
+  - ["Railway enquiry", "139"]
+  - ["Hotel in Katra", ""]
+  - ["Taxi driver", ""]
