@@ -221,6 +221,51 @@ days:
         lng: 74.7631
 credits_note: "The photos of the trip are mine. These, in “More places to see”, are from Wikimedia Commons; tap a name for the original."
 credits:
+  - title: "Kashmir. Temple of Jyeshteswara -Shankaracharya-, on the Takht-i-Suliman Hill, near Srinagar. Probable date 220 B.C. 1"
+    author: "John Burke"
+    license: "Public domain"
+    license_url: "https://commons.wikimedia.org/wiki/File:Kashmir._Temple_of_Jyeshteswara_-Shankaracharya-,_on_the_Takht-i-Suliman_Hill,_near_Srinagar._Probable_date_220_B.C._1.jpg"
+    source: "https://commons.wikimedia.org/wiki/File:Kashmir._Temple_of_Jyeshteswara_-Shankaracharya-,_on_the_Takht-i-Suliman_Hill,_near_Srinagar._Probable_date_220_B.C._1.jpg"
+  - title: "Aru Valley Pehalgam Jammu and Kashmir"
+    author: "TheAutumnal"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Aru_Valley_Pehalgam_Jammu_and_Kashmir.jpg"
+  - title: "Yousmarg"
+    author: "Suhail Skindar Sofi"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Yousmarg.jpg"
+  - title: "Shalimar Bagh, Srinagar"
+    author: "Pradeepkjoshi"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Shalimar_Bagh,_Srinagar.jpg"
+  - title: "Pari Mahal, Srinagar, Jammu and Kashmir"
+    author: "Tamjeed Ahmed"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Pari_Mahal,_Srinagar,_Jammu_and_Kashmir.jpg"
+  - title: "Courtyard of Jamia Masjid, Srinagar"
+    author: "Tamjeed Ahmed"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Courtyard_of_Jamia_Masjid,_Srinagar.jpg"
+  - title: "Dargah Hazratbal (front view)"
+    author: "ThePoeticFrame"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Dargah_Hazratbal_(front_view).jpg"
+  - title: "Doodhpathri southwest Jammu Kashmir India (4)"
+    author: "Ankur P from Pune, India"
+    license: "CC BY-SA 2.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/2.0"
+    source: "https://commons.wikimedia.org/wiki/File:Doodhpathri_southwest_Jammu_Kashmir_India_(4).jpg"
+  - title: "Apharwat Peak Gulmarg"
+    author: "Malikjavid"
+    license: "CC BY-SA 4.0"
+    license_url: "https://creativecommons.org/licenses/by-sa/4.0"
+    source: "https://commons.wikimedia.org/wiki/File:Apharwat_Peak_Gulmarg.jpg"
   - title: "Betaab Valley FromTop"
     author: "CuriousZil"
     license: "CC BY-SA 4.0"
@@ -435,14 +480,42 @@ Take a window seat. A little after take-off the clouds opened, and there were sn
 
 ### More places to see
 
-I have not been to these yet. They are the famous ones, and most of them are better from spring to autumn. These photos are from Wikimedia Commons.
+I missed these, so they are on my list for next time. The notes come from travel sites and news in December 2026, and the photos are from Wikimedia Commons. Timings differ from site to site, so ask before you go.
+
+**In Srinagar, and higher up in Gulmarg**
+
+- **Gulmarg gondola, Phase 2:** the second cable car goes from Kongdori up to Apharwat, at nearly 4,000 m. We stopped at Phase 1. It costs <a href="https://travelcoffee.in/blog/gulmarg-gondola-guide" target="_blank" rel="noopener">about ₹1,010 more</a>, you need the Phase 1 ticket for the same day, and it closes often in wind and snow.
+- **Hazratbal:** the white marble mosque on the west side of Dal Lake. Cover your shoulders and legs, women cover the head, and take off your shoes. <a href="https://travelcoffee.in/places-to-visit/hazratbal-shrine-srinagar" target="_blank" rel="noopener">Fridays are very busy</a>.
+- **Shankaracharya Temple:** an old Shiva temple on the hill above the lake, about 243 steps from the car park. <a href="https://travelcoffee.in/places-to-visit/shankaracharya-temple-srinagar" target="_blank" rel="noopener">Phones and cameras are not allowed</a>, and cars can go up only until 5 PM.
+- **Jamia Masjid:** the big mosque of the old city, with a garden in the middle and tall wooden pillars. Avoid prayer times.
+- **Nishat Bagh, Shalimar Bagh and Pari Mahal:** three gardens on the east side of the lake. Together they fill half a day.
+- **Tulip Garden:** open for a few weeks only, from the middle of March to the middle of April.
 
 <div class="shots wide">
+{% include shot.html file="extra-apharwat.webp" caption="Apharwat, at the top of Gondola Phase 2" %}
+{% include shot.html file="extra-hazratbal.webp" caption="Hazratbal, by Dal Lake" %}
+{% include shot.html file="extra-shankaracharya.webp" caption="Shankaracharya Temple, in a photo from the 1860s" %}
+{% include shot.html file="extra-jamia.webp" caption="Jamia Masjid, in the old city" %}
 {% include shot.html file="extra-nishat.webp" caption="Nishat Bagh, a Mughal garden above Dal Lake" %}
-{% include shot.html file="extra-tulip.webp" caption="The tulip garden in Srinagar, for a few weeks in spring" %}
-{% include shot.html file="extra-sonamarg.webp" caption="Sonamarg, a day trip from Srinagar" %}
+{% include shot.html file="extra-shalimar.webp" caption="Shalimar Bagh" %}
+{% include shot.html file="extra-parimahal.webp" caption="Pari Mahal, on the hill above the lake" %}
+{% include shot.html file="extra-tulip.webp" caption="The tulip garden, for a few weeks in spring" %}
+</div>
+
+**Day trips from Srinagar**
+
+- **Doodhpathri:** green meadows, pine forest and a cold stream, about 45 km away. It <a href="https://www.etvbharat.com/en/state/yousmarg-doodhpathri-among-tourist-destinations-reopened-in-kashmir-lg-manoj-sinha-enn26021604667" target="_blank" rel="noopener">opened again in February 2026</a>, and can close for a few days in bad weather.
+- **Yusmarg:** a quiet meadow with pine trees around it, about 50 km away. It opened again at the same time.
+- **Aru and Betaab Valley:** both start from Pahalgam. The taxi rates are in the table above.
+- **Sonamarg:** a high valley with snow peaks, about 80 km away.
+
+<div class="shots wide">
+{% include shot.html file="extra-doodhpathri.webp" caption="Doodhpathri" %}
+{% include shot.html file="extra-yusmarg.webp" caption="Yusmarg" %}
+{% include shot.html file="extra-aru.webp" caption="Aru Valley, near Pahalgam" %}
 {% include shot.html file="extra-betaab.webp" caption="Betaab Valley, near Pahalgam" %}
 </div>
+{% include shot.html file="extra-sonamarg.webp" class="map" caption="Sonamarg" %}
 
 ### My advice
 

@@ -17,7 +17,7 @@ inside:
   - "Snow rules for the Gulmarg road"
   - "Taxi rates from the Pahalgam board"
   - "Where to eat by Dal Lake"
-  - "4 extra places, with photos"
+  - "13 extra places, with photos"
   - "Booking and packing checklists"
 
 # every place once; the number on the overview map is its place in this list
@@ -192,12 +192,21 @@ shops:
   - ["Carpet and shawl shops", "Boulevard Road", "Shawls and carpets. Compare a few", "Carpet and shawl shop Boulevard Road Srinagar"]
 
 extras_title: "More places to see"
-extras_note: "Not in the 6-day plan, and I have not been yet. Timings were found online in December 2026 and differ between sites, so check before you go."
+extras_note: "Not in the 6-day plan. I missed these, so they are for next time. Timings were found online in December 2026 and differ between sites, so check before you go."
 extras:    # photo, name, where, why go, hours and price, when it fits, Google Maps search
+  - [extra-apharwat.jpg, "Gulmarg gondola, Phase 2", "Kongdori to Apharwat, nearly 4,000 m", "The second cable car, above the trees, with snow peaks all around.", "About ₹1,010 more, with a Phase 1 ticket for the same day. Closes often in wind and snow", "Day 3, on a clear day", "=Apharwat Peak, Gulmarg"]
+  - [extra-hazratbal.jpg, "Hazratbal", "Srinagar, on the west side of Dal Lake", "A white marble mosque with one big dome, right by the water.", "By day, no ticket. Cover shoulders, legs and head. Fridays are very busy", "Day 2 or Day 4", "=Hazratbal Shrine, Srinagar"]
+  - [extra-shankaracharya.jpg, "Shankaracharya Temple", "Srinagar, on the hill above Dal Lake", "An old Shiva temple, about 243 steps up from the car park. The photo is from the 1860s.", "Cars go up until 5 PM. No phones or cameras inside", "Day 2, in the morning", "=Shankaracharya Temple, Srinagar"]
+  - [extra-jamia.jpg, "Jamia Masjid", "Nowhatta, old Srinagar", "The big mosque of the old city, with a garden in the middle and tall wooden pillars.", "By day, no ticket. Avoid prayer times and Fridays", "Day 4", "=Jamia Masjid, Nowhatta, Srinagar"]
   - [extra-nishat.jpg, "Nishat Bagh", "Srinagar, on the east side of Dal Lake", "A Mughal garden in steps, with water down the middle and the lake in front.", "About 9 AM to 7 PM, shorter in winter. Small ticket, ₹20 to ₹30 reported", "Day 2 before the shikara, or Day 4", "=Nishat Bagh, Srinagar"]
+  - [extra-shalimar.jpg, "Shalimar Bagh", "Srinagar, north of Nishat Bagh", "Another Mughal garden, with fountains and very old chinar trees.", "About 9 AM to 7 PM, shorter in winter. Small ticket", "With Nishat Bagh", "=Shalimar Bagh, Srinagar"]
+  - [extra-parimahal.jpg, "Pari Mahal", "Srinagar, on the hill above the lake", "Stone arches and garden terraces, with a wide view of Dal Lake.", "From about 9:30 AM. ₹10 to ₹25 reported. One site says closed on Fridays", "With Nishat Bagh", "=Pari Mahal, Srinagar"]
   - [extra-tulip.jpg, "Tulip Garden", "Srinagar, below the Zabarwan hills", "Rows and rows of tulips, for a few weeks only.", "Mid March to mid April. In 2026 it opened on 16 March, about ₹75 reported", "Any Srinagar day in spring", "=Indira Gandhi Memorial Tulip Garden, Srinagar"]
+  - [extra-doodhpathri.jpg, "Doodhpathri", "Budgam district, about 45 km from Srinagar", "Green meadows, pine forest and a cold stream.", "By day. Opened again in February 2026, closes at times in bad weather", "An extra day, by cab. Best from May to October", "=Doodhpathri, Jammu and Kashmir"]
+  - [extra-yusmarg.jpg, "Yusmarg", "Budgam district, about 50 km from Srinagar", "A quiet meadow with pine trees around it.", "By day. Opened again in February 2026", "An extra day, by cab. Best from May to October", "=Yusmarg, Jammu and Kashmir"]
   - [extra-sonamarg.jpg, "Sonamarg", "About 80 km from Srinagar", "A high valley with meadows and snow peaks.", "Best from May to October. Ask about the road in winter", "An extra day, by cab", "=Sonamarg, Jammu and Kashmir"]
   - [extra-betaab.jpg, "Betaab Valley", "Near Pahalgam", "A green valley with the river in the middle. Guides say it opened again in June 2025.", "By day. Local taxi from Pahalgam, ₹2,000 to ₹2,300 in 2024", "Day 5, if it is open", "=Betaab Valley, Pahalgam"]
+  - [extra-aru.jpg, "Aru Valley", "Above Pahalgam", "A small village with a river, pine forest and high peaks.", "By day. Local taxi from Pahalgam, ₹2,100 to ₹2,400 in 2024. Ask if it is open", "Day 5, with Betaab Valley", "=Aru Valley, Pahalgam"]
 
 prices:    # place, hours, closed, price per person
   - ["Gondola, first stage", "By day", "In bad weather", "About ₹810, reported"]
