@@ -28,8 +28,8 @@ expenses:                   # rupees, per person
     note: "Overnight in second AC, ₹2,877 for four"
     amount: 719
   - category: Auto to the Attari border
-    note: "₹30 each in an auto"
-    amount: 30
+    note: "About ₹50 to ₹60 each, both ways"
+    amount: 60
   - category: Food
     note: "Amritsari kulcha, about ₹90, and a boiled egg at the border, ₹15. I did not note the other meals"
     amount: 105
@@ -69,7 +69,7 @@ details:
   - label: Where I stayed
     value: "A hotel near the Golden Temple, one night"
   - label: Getting around
-    value: "On foot in the old city. Auto to the border, ₹30 each"
+    value: "On foot in the old city. Auto to the border, about ₹60 each both ways"
   - label: Leaving
     value: "Night train to Katra, 11:45 PM to 6:15 AM. ₹719 each in second AC"
   - label: Weather
@@ -277,7 +277,7 @@ Sri Harmandir Sahib stands in the middle of a square pool, with a white marble w
 
 ### The Attari border
 
-The border is about 30 km from the city, past flat green fields. We went by auto, ₹30 each. Every evening Indian and Pakistani soldiers lower their flags together here, with a lot of marching and shouting from the stands.
+The border is about 30 km from the city, past flat green fields. We went by auto, about ₹60 each for both ways. Every evening Indian and Pakistani soldiers lower their flags together here, with a lot of marching and shouting from the stands.
 
 **We missed it.** By the time we reached, the ceremony was over. We still walked around: the big INDIA gate, the very tall flag, the stone that says Lahore is 22 km away, and a small hall with a model of the border post. Then we had boiled eggs with onion and masala at a stall, ₹60 for four.
 
