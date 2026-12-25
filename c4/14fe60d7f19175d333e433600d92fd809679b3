@@ -1,0 +1,47 @@
+_trips/ooty.md
+  s_0ed0e360bbcd8f::t_3a5c92e65405ee 11
+_trips/mangalore.md
+  s_0ed0e360bbcd8f::t_3a5c92e65405ee 11
+_includes/share-line.html
+  s_0ed0e360bbcd8f::t_3a5c92e65405ee 1-5
+_trips/mysore.md
+  s_0ed0e360bbcd8f::t_3a5c92e65405ee 11
+_trips/naggar-jana.md
+  s_0ed0e360bbcd8f::t_3a5c92e65405ee 11
+_trips/agra.md
+  s_0ed0e360bbcd8f::t_3a5c92e65405ee 11
+_trips/delhi.md
+  s_0ed0e360bbcd8f::t_3a5c92e65405ee 11
+_layouts/trip.html
+  s_0ed0e360bbcd8f::t_3a5c92e65405ee 30
+_layouts/default.html
+  s_0ed0e360bbcd8f::t_3a5c92e65405ee 8-10,13,19-21,24-25
+_trips/chandratal.md
+  s_0ed0e360bbcd8f::t_3a5c92e65405ee 11
+_trips/hampta-pass.md
+  s_0ed0e360bbcd8f::t_3a5c92e65405ee 11
+_trips/manali.md
+  s_0ed0e360bbcd8f::t_3a5c92e65405ee 11
+assets/css/trip-ui.css
+  s_0ed0e360bbcd8f::t_3a5c92e65405ee 92-96
+tools/build_share_images.py
+  s_0ed0e360bbcd8f::t_3a5c92e65405ee 1-26
+_includes/share-button.html
+  s_0ed0e360bbcd8f::t_3a5c92e65405ee 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "c414fe60d7f19175d333e433600d92fd809679b3",
+  "prompts": {},
+  "sessions": {
+    "s_0ed0e360bbcd8f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5b96e5b9-1d57-41c4-94d9-391a383f6440",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Aditya Kanoi <aditya.kanoi@gdn-commerce.com>"
+    }
+  }
+}
