@@ -1,6 +1,7 @@
 # Where each trip's pin sits on the /map/ page: latitude, longitude.
 # A trip that is not listed here is pinned at the first stop of its day planner.
 agra: [27.175, 78.042]
+amritsar: [31.620, 74.877]
 barot: [32.036, 76.846]
 belur: [13.163, 75.860]
 chandratal: [32.478, 77.616]

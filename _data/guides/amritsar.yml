@@ -1,0 +1,167 @@
+# Content of the printable guide, assets/maps/amritsar-travel-guide.pdf. Build it with: python3 tools/build_trip_guide.py amritsar
+# Positions are from OpenStreetMap, or from my own photos where the map has no entry. Prices and timings were checked in December 2026.
+title: Amritsar
+kicker: "2 days · in winter · Punjab"
+cover_word: AMRITSAR
+cover_local: ਅੰਮ੍ਰਿਤਸਰ
+cover_photo: temple-sit.jpg
+cover_strip: "GOLDEN TEMPLE · JALLIANWALA BAGH · ATTARI BORDER"
+colors: {main: "#8A3B12", accent: "#F6DFA0", dark: "#2B2A4A"}
+city: "Amritsar, Punjab"
+intro: "Both days are ones I did, in December 2024. The flight and train times are real, and Day 1 is close to my photos. On Day 2 I moved the temple to the morning, so that you reach the border in time. I did not."
+
+inside:
+  - "2-day plan with timings"
+  - "A map for every day"
+  - "Codes that open each place in Google Maps"
+  - "When to leave for the border ceremony"
+  - "What to eat, and where"
+  - "Rules at the Golden Temple"
+  - "4 extra places, with photos"
+  - "Booking and packing checklists"
+
+# every place once; the number on the overview map is its place in this list
+places:
+  airport:  {name: "Amritsar airport", short: Airport, type: Travel, area: "About 11 km from the old city", lat: 31.70867, lng: 74.79745, q: "Sri Guru Ram Dass Jee International Airport"}
+  hotel:    {name: "Hotel area", short: Hotel, type: Stay, area: "Near the Golden Temple", lat: 31.6163, lng: 74.8782, q: "Hotels near Golden Temple"}
+  bagh:     {name: "Jallianwala Bagh", short: Bagh, type: Sight, area: "Old city, by Heritage Street", lat: 31.6203, lng: 74.8803, q: "Jallianwala Bagh"}
+  bazaar:   {name: "Jutti and dupatta shops", short: Bazaar, type: Shops, area: "Lanes by Jallianwala Bagh", lat: 31.6216, lng: 74.8794, q: "Katra Jaimal Singh Market"}
+  statue:   {name: "Maharaja Ranjit Singh statue", short: Statue, type: Sight, area: "Heritage Street", lat: 31.62385, lng: 74.87957, q: "Maharaja Ranjit Singh Statue Heritage Street"}
+  stalls:   {name: "Street food stalls", short: Food, type: Food, area: "Lanes south of the bazaar", lat: 31.6196, lng: 74.8788, q: "Street food near Golden Temple"}
+  kulcha:   {name: "Kulcha breakfast", short: Kulcha, type: Food, area: "Near Jallianwala Bagh", lat: 31.6219, lng: 74.8801, q: "Amritsari kulcha near Jallianwala Bagh"}
+  temple:   {name: "Golden Temple", short: Temple, type: Temple, area: "Sri Harmandir Sahib, old city", lat: 31.61998, lng: 74.87653, q: "Golden Temple"}
+  border:   {name: "Attari border", short: Border, type: Sight, area: "About 30 km west of the city", lat: 31.60497, lng: 74.57647, q: "=Attari Wagah Border, Punjab, India"}
+  station:  {name: "Amritsar Junction", short: Station, type: Train, area: "About 2 km from the temple", lat: 31.63321, lng: 74.86714, q: "Amritsar Junction railway station"}
+
+overview_far: [border]
+
+route_table:
+  - ["Day 1", "Near the Golden Temple", "Flight in, Jallianwala Bagh, the bazaar, Heritage Street, street food"]
+  - ["Day 2", "Night train to Katra", "Kulcha, the Golden Temple and langar, the Attari border, the temple at night"]
+
+pick_days:
+  title: "The border ceremony: leave early"
+  text: "I reached the gate around 5:30 PM in December and the ceremony was over. It is reported to start at 4:30 PM from 16 November 2026, and the time moves with the season. Ask your hotel on the day. In winter, leave Amritsar by 2 PM. Dress for cold nights from December to February, and leave extra time for fog."
+
+before:
+  - ["Flight", "Bengaluru to Amritsar non-stop, ₹7,725 each. 9:40 AM to 1:00 PM", "As early as you can for December"]
+  - ["Night train to Katra", "19415 express, 11:45 PM to 6:15 AM. ₹719 each in second AC", "IRCTC. I booked four months ahead"]
+  - ["Hotel", "Pick one you can walk to the Golden Temple from", "Early for weekends and holidays"]
+  - ["Border ceremony", "Ask the start time. No ticket is needed", "The same morning, at your hotel"]
+  - ["Offline map", "Download Amritsar and Attari in Google Maps", "Before you leave"]
+carry:
+  - "A scarf to cover your head"
+  - "A warm jacket, a cap and socks from December to February"
+  - "Government photo ID, for the train and the border"
+  - "Small notes for autos and stalls"
+stay:
+  name: "Near the Golden Temple"
+  q: "Hotels near Golden Temple"
+  text: "We had one night in a hotel near the temple. Stay in this area if you can: Jallianwala Bagh, Heritage Street and most of the food are a short walk away, and you can go back to the temple at night without a cab."
+weather_title: "Typical weather in Amritsar"
+weather:       # month, high, low, share of days with 1 mm of rain or more. Open-Meteo, 2016 to 2025
+  - [Jan, 17, 6, 18]
+  - [Feb, 21, 9, 16]
+  - [Mar, 26, 13, 19]
+  - [Apr, 34, 19, 15]
+  - [May, 38, 23, 17]
+  - [Jun, 38, 26, 24]
+  - [Jul, 34, 26, 62]
+  - [Aug, 33, 26, 58]
+  - [Sep, 33, 24, 28]
+  - [Oct, 31, 18, 8]
+  - [Nov, 25, 12, 10]
+  - [Dec, 20, 7, 5]
+weather_note: "October to March is the best time. December and January are cold, with fog on some mornings. Averages of 2016 to 2025 from Open-Meteo."
+
+days:
+  - title: "Jallianwala Bagh, the bazaar and street food"
+    tag: "The day I did"
+    map: [airport, hotel, bagh, bazaar, statue, stalls]
+    far: [airport]
+    route: [hotel, bagh, bazaar, statue, stalls]
+    mode: walking
+    photos: [[jallianwala-wall.jpg, "Bullet marks, ringed in white"], [jutti.jpg, "A wall of juttis"], [ranjit-singh.jpg, "Maharaja Ranjit Singh"], [lassi.jpg, "Kesar lassi"]]
+    map_note: "All of this is on foot from a hotel near the temple. The airport is outside the map, about 11 km to the north-west."
+    facts: [["Best at", "Dusk, on Heritage Street"], ["Jallianwala Bagh", "No ticket, about 45 minutes"], ["Getting around", "On foot"], ["Dinner", "Street food, from about 8 PM"]]
+    carry: ["A warm layer for the evening", "Small notes for the stalls", "Comfortable shoes", "A bag for the shopping"]
+    blanks: ["Hotel", "Airport cab price", "Shops I liked"]
+    rows:
+      - ["13:00", "45 min", "Land in Amritsar", "My flight left Bengaluru at 9:40 AM. We took a cab to the hotel", [airport]]
+      - ["14:00", "1 h 15", "Hotel and lunch", "Drop the bags and eat near the temple", [hotel]]
+      - ["15:45", "45 min", "Jallianwala Bagh", "The narrow lane with statues, the galleries, the bullet marks and the memorial", [bagh]]
+      - ["16:30", "1 h", "The bazaar", "Juttis, phulkari dupattas, shawls and suits. Ask the price in two or three shops", [bazaar]]
+      - ["17:45", "45 min", "Heritage Street", "The statue of Maharaja Ranjit Singh, just as the lights come on", [statue]]
+      - ["18:30", "1 h 30", "Rest at the hotel", "And put on something warm", [hotel]]
+      - ["20:15", "1 h 15", "Street food", "Tikki, paneer and mushroom tikka, hot milk, and a kesar lassi in a clay cup", [stalls]]
+  - title: "Golden Temple, the border and the night train"
+    tag: "My day, in a better order"
+    map: [kulcha, temple, border, station]
+    far: [border]
+    route: [kulcha, temple, border, temple, station]
+    photos: [[temple-me.jpg, "At the Golden Temple"], [kulcha.jpg, "Amritsari kulcha"], [lahore-stone.jpg, "Lahore, 22 km"], [temple-night.jpg, "The temple at night"]]
+    map_note: "The border is outside the map, about 30 km to the west. The big code opens the whole route, there and back."
+    facts: [["Best at", "The temple after dark"], ["Border", "Leave by 2 PM in winter"], ["Auto to the border", "₹30 each, paid"], ["Tickets", "None, at the temple or the border"]]
+    carry: ["A scarf for your head", "Photo ID for the border", "No big bag at the border", "Train ticket and ID"]
+    blanks: ["Ceremony time today", "Auto price", "Coach and seat"]
+    rows:
+      - ["08:00", "3 h", "The Golden Temple", "The walk round the pool, the main shrine and Akal Takht. I came at 1 PM, which is what made us late for the border", [temple]]
+      - ["11:00", "1 h", "Langar", "Everyone sits on the floor in rows and eats the same meal. Take only what you can finish", [temple]]
+      - ["12:30", "1 h", "Amritsari kulcha", "Stuffed, with butter and chole. About ₹90. Have it for breakfast if you eat langar", [kulcha]]
+      - ["14:00", "1 h", "Auto to the Attari border", "Flat green fields all the way. ₹30 each. I left after 3:45 PM, too late", []]
+      - ["15:00", "2 h 15", "The border ceremony", "Find a seat, then the parade and the lowering of the flags. I missed it. See the INDIA gate and the Lahore 22 km stone too", [border]]
+      - ["17:15", "1 h 30", "Eggs, then back to the city", "Boiled eggs with onion and masala at a stall, ₹60 for four", []]
+      - ["20:00", "1 h", "The Golden Temple at night", "Do not skip this. The gold is all over the water", [temple]]
+      - ["21:00", "1 h 30", "Dinner and bags", "Sweets for the train, then pick up the bags from the hotel", []]
+      - ["22:45", "1 h", "Amritsar Junction", "The night train to Katra left at 11:45 PM and reached at 6:15 AM", [station]]
+
+food_title: "Where to eat"
+food_note: "I ate at the ones marked so. The others are well known places from food guides that I have not tried yet."
+dishes: [[tikka.jpg, "Tikka on the grill"], [pahadi-aloo.jpg, "Pahadi aloo"], [hot-milk.jpg, "Hot milk at night"]]
+food:      # name, area, what to order, Google Maps search
+  - ["Langar, Golden Temple", "Inside the temple complex", "The community meal, all day. I ate here", "Guru Ka Langar Golden Temple"]
+  - ["Heritage Street stalls", "Old city", "Tikki, tikka, lassi, hot milk. I walked these", "Heritage Street"]
+  - ["Eggs at the border", "Attari", "Boiled eggs with masala, ₹15 each. I ate here", "=Attari Wagah Border, Punjab, India"]
+  - ["Kesar Da Dhaba", "Chowk Passian, old city", "Dal makhani and parantha. Running since 1916", "Kesar Da Dhaba"]
+  - ["Bharawan Da Dhaba", "Near the Town Hall", "Kulcha and Punjabi thali", "Bharawan Da Dhaba Town Hall"]
+  - ["Kulcha Land", "Ranjit Avenue", "Masala kulcha. About 9:30 AM to 5:30 PM", "Kulcha Land Ranjit Avenue"]
+  - ["Ahuja Milk Bhandar", "Ask for directions", "Lassi", "Ahuja Milk Bhandar"]
+shops_title: "Shops and what to buy"
+shop_photos: [[jutti-shop.jpg, "Juttis and suits"], [shawls.jpg, "Shawls"], [shops-night.jpg, "Phulkari in the evening"]]
+shops:
+  - ["Lanes by Jallianwala Bagh", "Old city", "Punjabi juttis. I saw sale signs for ₹300", "Punjabi jutti shop Jallianwala Bagh"]
+  - ["Heritage Street", "Town Hall to the temple", "Phulkari dupattas and small gifts", "Heritage Street"]
+  - ["Katra Jaimal Singh", "Old city", "Suits, shawls and cloth", "Katra Jaimal Singh Market"]
+  - ["Hall Bazaar", "Inside Hall Gate", "Almost everything", "Hall Bazaar"]
+
+extras_title: "More places to see"
+extras_note: "Not in the 2-day plan, and I have not been yet. Add one if you have more time. Timings were found online in December 2026 and differ between sites."
+extras:    # photo, name, where, why go, hours and price, when it fits, Google Maps search
+  - [extra-partition.jpg, "Partition Museum", "Town Hall, Heritage Street", "Letters, clothes and voices of the families who crossed in 1947.", "About 10 AM to 6 PM. Closed on Mondays and public holidays. ₹10 or ₹20 reported", "The morning of Day 1, if you land early", "Partition Museum"]
+  - [extra-durgiana.jpg, "Durgiana Temple", "Near the station", "A Hindu temple in the middle of a pool, built in the style of the Golden Temple.", "Morning to night. Ask for the afternoon break", "Day 2, on the way to the train", "Durgiana Temple"]
+  - [extra-gobindgarh.jpg, "Gobindgarh Fort", "West of the old city", "The fort of Maharaja Ranjit Singh, with museums and evening shows.", "About 10 AM to 10 PM. Prices differ, so check first", "An evening on a third day", "Gobindgarh Fort"]
+  - [extra-khalsa.jpg, "Khalsa College", "On the Attari road", "A grand red building from the 1890s with domes and a big lawn.", "It is a working college. Ask at the gate before you go in", "On the way to the border", "Khalsa College"]
+
+prices:    # place, hours, closed, price per person
+  - ["Golden Temple", "Open almost all day and night", "Open daily", "No ticket"]
+  - ["Langar", "All day", "Open daily", "No price. You can donate"]
+  - ["Jallianwala Bagh", "About 6:30 AM to 7:30 PM", "Open daily", "No ticket"]
+  - ["Attari border ceremony", "From about 4:30 PM in winter", "Ask on the day", "No ticket. Take an ID"]
+  - ["Auto to the border", "By day", "", "₹30, paid"]
+  - ["Amritsari kulcha", "Best before 3 PM", "", "About ₹90, paid"]
+  - ["Flight from Bengaluru", "9:40 AM to 1:00 PM", "", "₹7,725, paid"]
+  - ["Train to Katra", "11:45 PM, 19415", "Check IRCTC", "₹719 in second AC, paid"]
+prices_note: "Prices marked paid are from my own trip in December 2024. The rest come from official and travel sites in December 2026 and can change, so check first."
+
+backup:
+  - ["You miss the ceremony", "Walk to the INDIA gate, the flag and the Lahore stone. Then be back for the temple at night, as we were"]
+  - ["Thick fog", "Do the temple and the museums first. Check the flight or train before you leave the hotel"]
+  - ["A long line at the main shrine", "Walk round the pool and eat langar first, and try again after 8 PM"]
+  - ["Only one day", "Temple in the morning, border by 3 PM, temple again at night. Jallianwala Bagh is five minutes away"]
+  - ["A third day", "Partition Museum, Gobindgarh Fort and Durgiana Temple"]
+contacts:
+  - ["Emergency, all services", "112"]
+  - ["Ambulance", "108"]
+  - ["Railway enquiry", "139"]
+  - ["Hotel in Amritsar", ""]
+  - ["Auto driver", ""]
