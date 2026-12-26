@@ -2,9 +2,9 @@
 title: Gokarna & Murudeshwar
 seo_title: "Gokarna & Murudeshwar 3-Day Itinerary, Cost"   # shown in Google and the browser tab
 state: Karnataka
-date: 2024-01-01            # used to sort trips, newest first (approximate: only the year, 2024, is known)
+date: 2024-05-01            # used to sort trips, newest first (train on 30 April, there from 1 to 3 May 2024)
 summary: "Beaches and a cliff trek in Gokarna, a fort, a waterfall and caves by scooty, then the giant Shiva of Murudeshwar."
-month: ""                   # real dates not known, so none are shown
+month: "May 2024"
 days_count: 3
 best_season: "Oct – May"
 cost_note: "per person"
@@ -30,7 +30,7 @@ expenses:                   # rupees per person (the trip was for 2, split in ha
     note: "Overnight train both ways, RAC: Bengaluru to Gokarna, Murudeshwar to Bengaluru"
     amount: 905
   - category: Stay
-    note: "Zostel Gokarna, 2 nights"
+    note: "Zostel Gokarna, 2 nights, a bed in a 6-bed dorm with a sea view"
     amount: 2462
   - category: Food
     note: "Cafés, local breakfasts, train dinner, and chai, soda and snacks on the way"
@@ -208,7 +208,7 @@ credits:
     source: "https://commons.wikimedia.org/wiki/File:Main_entry_to_the_Mahabaleshwar_Temple_at_Gokaran.jpg"
 ---
 
-Gokarna is a pilgrim town with some of Karnataka's best beaches a short walk (or scooty ride) away, and Murudeshwar is a day trip down the coast to one of the tallest Shiva statues in the world. I did both in 3 days with a friend, using two nights in Gokarna and one long day in Murudeshwar. I found the information scattered all over the place, so I put it here.
+Gokarna is a pilgrim town with some of Karnataka's best beaches a short walk (or scooty ride) away, and Murudeshwar is a day trip down the coast to one of the tallest Shiva statues in the world. I did both in 3 days with a friend, from 1 to 3 May 2024, using two nights in Gokarna and one long day in Murudeshwar. I found the information scattered all over the place, so I put it here.
 
 <div class="callout"><strong>The short version.</strong> Overnight train from Bengaluru, two nights at Zostel Gokarna, the beach trek on Day 1, a scooty for the fort, falls and caves on Day 2, and a bus to Murudeshwar on Day 3 before the night train home.</div>
 
@@ -219,11 +219,11 @@ Gokarna is a pilgrim town with some of Karnataka's best beaches a short walk (or
 
 ### Getting there
 
-I took the overnight train from Bengaluru to Gokarna. Both ways cost me about ₹900 (RAC tickets, so book early or check the chart). Bengaluru is about 480 km by road. The nearest station to Gokarna is Gokarna Road, and from there I took a ₹17 bus into town. I came back on the night train from Murudeshwar.
+I took the overnight train from Bengaluru to Gokarna on 30 April: 16595, the Panchaganga Express, in sleeper class. It was timed to leave KSR Bengaluru at 6:50 PM and reach Gokarna Road at 6:57 AM. Both ways cost me about ₹900 (RAC tickets, so book early or check the chart). Bengaluru is about 480 km by road. The nearest station to Gokarna is Gokarna Road, and from there I took a ₹17 bus into town. I came back on the night train from Murudeshwar.
 
 ### Where to stay
 
-Zostel Gokarna. Honestly one of the prettiest Zostels I have stayed at, and one of the cheapest options around. You get the beach and the sea from the window, a pool table and a lovely common area. Mantra Cafe is inside it, but it is the pricey one.
+Zostel Gokarna. Honestly one of the prettiest Zostels I have stayed at, and one of the cheapest options around. A bed in the 6-bed mixed dorm with a sea view was ₹2,462 for two nights, tax included. You get the beach and the sea from the window, a pool table and a lovely common area. Mantra Cafe is inside it, but it is the pricey one.
 
 ### Getting around
 

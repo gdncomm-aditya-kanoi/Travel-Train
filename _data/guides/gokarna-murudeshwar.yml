@@ -9,7 +9,7 @@ cover_crop: [430, 130, 1330, 1190]
 cover_strip: "BEACH TREK · FORT · CAVES · GIANT SHIVA"
 colors: {main: "#0F4C81", accent: "#F6DDB0", dark: "#5A2A1B"}
 city: "Gokarna, Karnataka"
-intro: "This is the trip I did with a friend in 2024: two nights in Gokarna, then one long day in Murudeshwar. Prices marked paid are from then. Clock times are suggestions."
+intro: "This is the trip I did with a friend from 1 to 3 May 2024: two nights in Gokarna, then one long day in Murudeshwar. Prices marked paid are from then. Clock times are suggestions."
 
 inside:
   - "3-day plan with timings"
@@ -49,7 +49,7 @@ pick_days:
 
 before:
   - ["Night train, both ways", "About ₹900 in all, on RAC tickets, where two people share a berth", "Bengaluru to Gokarna Road, and Murudeshwar to Bengaluru"]
-  - ["Zostel Gokarna, 2 nights", "I paid about ₹2,460 for two nights. Check-in about 1 PM, check-out 10 AM", "Weekends fill up"]
+  - ["Zostel Gokarna, 2 nights", "I paid ₹2,462 for a bed in a 6-bed sea-view dorm. Check-in about 1 PM, check-out 10 AM", "Weekends fill up"]
   - ["Scooty for Day 2", "About ₹350 a day when I went. Ask the price first", "The evening of Day 1"]
   - ["Cash", "Phones and cards often fail here, and there is no signal at Yana", "Take it out before you go"]
   - ["Offline map", "Download Gokarna, Kumta and Murudeshwar in Google Maps", "Before you leave"]
@@ -176,7 +176,7 @@ prices:
   - ["Tower lift, Murudeshwar", "Ask, sites differ", "Ask", "₹20 paid"]
   - ["Cave under the statue", "Ask", "Ask", "₹20 paid"]
   - ["Bag counter, Murudeshwar", "Daytime", "Ask", "₹40 paid"]
-prices_note: "Prices marked paid are from my own trip in 2024. The rest come from Karnataka Tourism and travel sites in December 2026 and can change, so check at the gate."
+prices_note: "Prices marked paid are from my own trip in May 2024. The rest come from Karnataka Tourism and travel sites in December 2026 and can change, so check at the gate."
 
 backup:
   - ["Your legs give up on the trek", "Take a shared boat from Paradise or Half Moon to Om Beach. ₹150 to ₹200 reported. Agree the price first"]
