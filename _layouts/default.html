@@ -26,6 +26,7 @@
   <meta name="twitter:description" content="{{ share_text }}">
   <meta name="twitter:image" content="{{ share_img | absolute_url }}">
   {% endif %}
+  {% if page.collection == "trips" %}{% include trip-schema.html %}{% endif %}
   <link rel="icon" href="{{ '/assets/images/favicon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
