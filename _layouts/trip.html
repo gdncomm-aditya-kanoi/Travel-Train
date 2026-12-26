@@ -175,7 +175,9 @@ layout: default
   </section>
   {% endif %}
 
-  {% include end-banner.html %}
+  {% if page.banner and page.banner != "" %}
+  <img class="mid-banner" src="{{ page.banner | relative_url }}" alt="" role="presentation">
+  {% endif %}
 
   {% if page.credits.size > 0 %}
   <section class="credits small no-print">
