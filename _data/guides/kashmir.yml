@@ -17,7 +17,7 @@ inside:
   - "Snow rules for the Gulmarg road"
   - "Taxi rates from the Pahalgam board"
   - "Where to eat by Dal Lake"
-  - "13 extra places, with photos"
+  - "14 extra places, with photos"
   - "Booking and packing checklists"
 
 # every place once; the number on the overview map is its place in this list
@@ -202,6 +202,7 @@ extras:    # photo, name, where, why go, hours and price, when it fits, Google M
   - [extra-shalimar.jpg, "Shalimar Bagh", "Srinagar, north of Nishat Bagh", "Another Mughal garden, with fountains and very old chinar trees.", "About 9 AM to 7 PM, shorter in winter. Small ticket", "With Nishat Bagh", "=Shalimar Bagh, Srinagar"]
   - [extra-parimahal.jpg, "Pari Mahal", "Srinagar, on the hill above the lake", "Stone arches and garden terraces, with a wide view of Dal Lake.", "From about 9:30 AM. ₹10 to ₹25 reported. One site says closed on Fridays", "With Nishat Bagh", "=Pari Mahal, Srinagar"]
   - [extra-tulip.jpg, "Tulip Garden", "Srinagar, below the Zabarwan hills", "Rows and rows of tulips, for a few weeks only.", "Mid March to mid April. In 2026 it opened on 16 March, about ₹75 reported", "Any Srinagar day in spring", "=Indira Gandhi Memorial Tulip Garden, Srinagar"]
+  - [extra-martand.jpg, "Martand Sun Temple", "Near Mattan, about 65 km from Srinagar", "The stone ruins of an 8th-century temple to the sun god, built by King Lalitaditya.", "By day, about 7 AM to 5 PM to be safe. Most sites say no ticket, some say about ₹25", "Day 5, on the way to Pahalgam", "=Martand Sun Temple, Mattan"]
   - [extra-doodhpathri.jpg, "Doodhpathri", "Budgam district, about 45 km from Srinagar", "Green meadows, pine forest and a cold stream.", "By day. Opened again in February 2026, closes at times in bad weather", "An extra day, by cab. Best from May to October", "=Doodhpathri, Jammu and Kashmir"]
   - [extra-yusmarg.jpg, "Yusmarg", "Budgam district, about 50 km from Srinagar", "A quiet meadow with pine trees around it.", "By day. Opened again in February 2026", "An extra day, by cab. Best from May to October", "=Yusmarg, Jammu and Kashmir"]
   - [extra-sonamarg.jpg, "Sonamarg", "About 80 km from Srinagar", "A high valley with meadows and snow peaks.", "Best from May to October. Ask about the road in winter", "An extra day, by cab", "=Sonamarg, Jammu and Kashmir"]

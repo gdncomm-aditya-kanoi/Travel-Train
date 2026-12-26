@@ -221,6 +221,11 @@ days:
         lng: 74.7631
 credits_note: "The photos of the trip are mine. These, in “More places to see”, are from Wikimedia Commons; tap a name for the original."
 credits:
+  - title: "Martand Sun Temple Central shrine (6133772365)"
+    author: "Varun Shiv Kapur from New Delhi, India"
+    license: "CC BY 2.0"
+    license_url: "https://creativecommons.org/licenses/by/2.0"
+    source: "https://commons.wikimedia.org/wiki/File:Martand_Sun_Temple_Central_shrine_(6133772365).jpg"
   - title: "Kashmir. Temple of Jyeshteswara -Shankaracharya-, on the Takht-i-Suliman Hill, near Srinagar. Probable date 220 B.C. 1"
     author: "John Burke"
     license: "Public domain"
@@ -441,7 +446,7 @@ We wanted to see Pahalgam. The road is lovely after snow: white fields, the Lidd
 
 - **Pony:** agree on the price, the place and the time before you get on.
 - **On the way:** the highway at Lethpora has dry fruit shops.
-- **Before you go now:** ask which places are open. Guides say <a href="https://suzutravels.com/pahalgam/" target="_blank" rel="noopener">Betaab Valley and Aru Valley are open again</a>, and that <a href="https://everythingkashmir.com/pahalgam/baisaran-valley" target="_blank" rel="noopener">Baisaran is still closed</a> in December 2026.
+- **Before you go now:** ask which places are open. Guides say <a href="https://suzutravels.com/pahalgam/" target="_blank" rel="noopener">Betaab Valley and Aru Valley are open again</a>, but reports about Aru differ. They also say that <a href="https://everythingkashmir.com/pahalgam/baisaran-valley" target="_blank" rel="noopener">Baisaran is still closed</a> in December 2026.
 
 <div class="shots stories">
 {% include shot.html file="river.webp" class="full" caption="The Lidder river" %}
@@ -504,18 +509,20 @@ I missed these, so they are on my list for next time. The notes come from travel
 
 **Day trips from Srinagar**
 
+- **Martand Sun Temple:** the stone ruins of a very old temple to the sun god, on a high plain near Mattan. King Lalitaditya <a href="https://en.wikipedia.org/wiki/Martand_Sun_Temple" target="_blank" rel="noopener">built it in the 8th century</a>. It is about 65 km from Srinagar and close to the Pahalgam road, so it fits the same day as Pahalgam.
 - **Doodhpathri:** green meadows, pine forest and a cold stream, about 45 km away. It <a href="https://www.etvbharat.com/en/state/yousmarg-doodhpathri-among-tourist-destinations-reopened-in-kashmir-lg-manoj-sinha-enn26021604667" target="_blank" rel="noopener">opened again in February 2026</a>, and can close for a few days in bad weather.
 - **Yusmarg:** a quiet meadow with pine trees around it, about 50 km away. It opened again at the same time.
 - **Aru and Betaab Valley:** both start from Pahalgam. The taxi rates are in the table above.
 - **Sonamarg:** a high valley with snow peaks, about 80 km away.
 
 <div class="shots wide">
+{% include shot.html file="extra-martand.webp" caption="Martand Sun Temple, near Mattan" %}
+{% include shot.html file="extra-sonamarg.webp" caption="Sonamarg" %}
 {% include shot.html file="extra-doodhpathri.webp" caption="Doodhpathri" %}
 {% include shot.html file="extra-yusmarg.webp" caption="Yusmarg" %}
 {% include shot.html file="extra-aru.webp" caption="Aru Valley, near Pahalgam" %}
 {% include shot.html file="extra-betaab.webp" caption="Betaab Valley, near Pahalgam" %}
 </div>
-{% include shot.html file="extra-sonamarg.webp" class="map" caption="Sonamarg" %}
 
 ### My advice
 
