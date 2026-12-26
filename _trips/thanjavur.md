@@ -2,9 +2,9 @@
 title: Tanjore, Kumbakonam & Cholapuram
 seo_title: "Thanjavur 2-Day Itinerary, Temples and Cost"   # shown in Google and the browser tab
 state: Tamil Nadu
-date: 2026-01-15            # used to sort trips, newest first (approximate: only "winter 2026" is known)
+date: 2026-01-03            # used to sort trips, newest first (train on 2 January, there on 3 and 4 January 2026)
 summary: "Chola temples, a Maratha palace and an ancient dam, in two days around Thanjavur."
-month: ""                   # real dates not known, so none are shown
+month: "January 2026"
 days_count: 2
 best_season: "Oct – Mar"
 cost_note: "per person"
@@ -30,13 +30,13 @@ instagram:
 expenses:                   # rupees per person (the trip was for 2, split in half, from the expense sheet)
   - category: Getting there
     note: "Bengaluru to Thanjavur train and the bus back, plus the metro and bus legs at home"
-    amount: 1393
+    amount: 1416
   - category: Stay
     note: "ABM Guest House"
     amount: 750
   - category: Food
     note: "Coffee Palace breakfasts, two dinners, tea, snacks, juice, coconut water and water"
-    amount: 809
+    amount: 909
   - category: Bike and petrol
     note: "Bike hire for the trip, two fill-ups, and two autos in Thanjavur"
     amount: 980
@@ -44,8 +44,8 @@ expenses:                   # rupees per person (the trip was for 2, split in ha
     note: "Palace tickets, washrooms and shoe keeping"
     amount: 80
   - category: Souvenirs and odds
-    note: "Dancing dolls and a fridge magnet, a bag deposit, glue"
-    amount: 278
+    note: "Wooden dolls and a fridge magnet, a postcard, a bag deposit, glue"
+    amount: 388
 
 things_to_do:
   - "See the Big Temple twice if you can: in the day and lit up at night"
@@ -77,7 +77,7 @@ eat:
 
 details:
   - label: Getting to Thanjavur
-    value: "Overnight train from Bengaluru, and a night bus back"
+    value: "Overnight train 16232 from Bengaluru, and a 9:20 PM KSRTC bus back"
   - label: Nearest station
     value: "Thanjavur Junction, in the middle of the city"
   - label: Nearest airport
@@ -172,7 +172,7 @@ credits:
     source: "https://commons.wikimedia.org/wiki/File:Darasuram,_Airavatesvara_Temple,_Dusk,_India.jpg"
 ---
 
-Thanjavur (Tanjore to most of us) is where the Cholas put their best stone work, and it sits in the middle of the Cauvery delta, so a bike can reach a lot in a day. I went with a friend for two days: the first around Thanjavur and out to the Kallanai dam, the second on a bike to Kumbakonam and Gangaikonda Cholapuram. I had few notes, so I filled the gaps from a tourist brochure, and I say so where I did.
+Thanjavur (Tanjore to most of us) is where the Cholas put their best stone work, and it sits in the middle of the Cauvery delta, so a bike can reach a lot in a day. I went with a friend for two days, 3 and 4 January 2026: the first around Thanjavur and out to the Kallanai dam, the second on a bike to Kumbakonam and Gangaikonda Cholapuram. I had few notes, so I filled the gaps from a tourist brochure, and I say so where I did.
 
 <div class="callout"><strong>The short version.</strong> Overnight train in, a guest house, the Big Temple, the palace and the Kallanai dam on Day 1, a rented bike on Day 2 for Kumbakonam and Gangaikonda Cholapuram, then a night bus home.</div>
 
@@ -183,7 +183,7 @@ Thanjavur (Tanjore to most of us) is where the Cholas put their best stone work,
 
 ### Getting there
 
-I took the overnight train from Bengaluru to Thanjavur (₹780 for two, so ₹390 each) and the bus back (₹1,838 for two, ₹919 each). Thanjavur Junction is right in the city, and Tiruchirappalli is the nearest airport, about 61 km away. Getting to the Bengaluru station and back home on the metro and buses added a little more.
+I took the overnight train from Bengaluru to Thanjavur on 2 January: 16232, the Mysuru to Cuddalore Port express, in sleeper class (₹780 for two, so ₹390 each). For the way back I took a KSRTC non-AC sleeper bus on 4 January, 9:20 PM from the New Bus Stand to Majestic (₹1,838 for two, ₹919 each). Thanjavur Junction is right in the city, and Tiruchirappalli is the nearest airport, about 61 km away. Getting to the Bengaluru station and back home on the metro and buses added a little more.
 
 ### Where to stay
 
@@ -218,7 +218,7 @@ Save the night for the Big Temple again. Lit up, it is a different place.
 
 ### The dancing dolls
 
-Thanjavur is famous for its dancing dolls, clay figures that nod and sway on a round base, and for its gold-leaf paintings. I bought a doll and a fridge magnet (₹650 for both) at one of the shops near the palace. Look around before you buy, since the prices and the quality swing a lot.
+Thanjavur is famous for its dancing dolls, clay figures that nod and sway on a round base, and for its gold-leaf paintings. We bought wooden dolls and a fridge magnet (₹650 in all) at one of the shops near the palace. Look around before you buy, since the prices and the quality swing a lot.
 
 <div class="shots">
 {% include shot.html file="slide-palace.webp" class="slide" caption="The Maratha palace" %}

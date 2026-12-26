@@ -9,7 +9,7 @@ cover_crop: [375, 0, 1021, 775]
 cover_strip: "BIG TEMPLE · KALLANAI · KUMBAKONAM · CHOLAPURAM"
 colors: {main: "#0F4C5C", accent: "#F2BC83", dark: "#2E1A12"}
 city: "Thanjavur, Tamil Nadu"
-intro: "These are the two days I did, with a friend, in the winter of 2026: the city and the Kallanai dam, then a bike day to Kumbakonam and Gangaikonda Cholapuram. The order is ours. Clock times are suggestions, built around when the temples open."
+intro: "These are the two days I did, with a friend, on 3 and 4 January 2026: the city and the Kallanai dam, then a bike day to Kumbakonam and Gangaikonda Cholapuram. The order is ours. Clock times are suggestions, built around when the temples open."
 
 inside:
   - "2-day plan with timings"
@@ -47,8 +47,8 @@ pick_days:
   text: "The palace library and the Royal Museum shut on Wednesdays. The temples close their inner shrines from about noon or 12:30 to 4 PM, so see them early or late and keep lunch, the palace and the long rides for the middle. October to March is the comfortable time."
 
 before:
-  - ["Bengaluru to Thanjavur, train", "Overnight. I paid ₹390", "IRCTC, before you go"]
-  - ["Thanjavur to Bengaluru, bus", "Overnight. I paid ₹919", "Online. Pick a departure after 9 PM"]
+  - ["Bengaluru to Thanjavur, train", "Overnight, train 16232, sleeper class. I paid ₹390", "IRCTC, before you go"]
+  - ["Thanjavur to Bengaluru, bus", "Overnight. I paid ₹919 for a KSRTC non-AC sleeper", "Online. Mine left at 9:20 PM"]
   - ["A room for one night", "I paid ₹750 each for a double at ABM Guest House", "A few days before"]
   - ["Bike for Day 2", "₹800 for the trip, and about ₹760 of petrol. Bring your driving licence", "Fix it on Day 1, for an early start"]
   - ["Cab or bike to Kallanai", "About 42 km each way, so agree the return trip too", "On the morning of Day 1"]
@@ -96,7 +96,7 @@ days:
       - ["09:00", "2 h", "Brihadeeswarar Temple", "Go to the Nandi, then around the tower. No entry fee. Shoes come off", [temple]]
       - ["11:00", "45 min", "Sivaganga Park", "A walled old tank beside the temple. Ask at the gate for the fee", [park]]
       - ["12:00", "1 h", "Lunch in clay pots", "The buffet at Chellammal's. About ₹200 to ₹400 a person listed", [lunch]]
-      - ["13:15", "2 h 30", "Maratha Palace, then the doll shops", "Durbar Hall first. The gallery breaks from 1 to 2 PM. I paid ₹650 for a dancing doll and a magnet nearby", [palace]]
+      - ["13:15", "2 h 30", "Maratha Palace, then the doll shops", "Durbar Hall first. The gallery breaks from 1 to 2 PM. We paid ₹650 for wooden dolls and a magnet nearby", [palace]]
       - ["16:00", "2 h 30", "Kallanai dam for dusk", "An hour's ride each way. Karikala Chola's dam, and it still works. Stay well back from the edge", [kallanai]]
       - ["19:30", "1 h", "The Big Temple again, lit up", "Usually open until 8:30 PM. A different place at night", [temple]]
       - ["20:30", "45 min", "Dinner at Sri Krishna Bhavan", "Order the dosa. Listed 8 AM to 10:30 PM", [krishna]]
@@ -118,7 +118,7 @@ days:
       - ["12:15", "3 h", "Lunch, a rest, and the ride north", "A banana-leaf meal in Kumbakonam, then about 35 km to Cholapuram. Quiet stretches, so carry water", []]
       - ["15:30", "2 h", "Gangaikonda Cholapuram", "Rajendra Chola's temple, from about 1035. Walk the lawns first. The shrine opens again about 4 PM", [gkc]]
       - ["17:30", "2 h 30", "Ride back to Thanjavur", "About 80 km, and the last part is in the dark. Leave earlier if you do not like that", []]
-      - ["20:15", "1 h", "Return the bike, eat, night bus", "Eggs and Kerala parotta at the small shops by the New Bus Stand", [newbus]]
+      - ["20:15", "1 h", "Return the bike, eat, night bus", "Eggs and Kerala parotta at the small shops by the New Bus Stand. My bus left at 9:20 PM", [newbus]]
 
 food_title: "Where to eat"
 food_note: "The first four are from my own list for the trip. The rest are popular ones from food guides that I have not tried yet."
@@ -135,7 +135,7 @@ food:
 shops_title: "Shops and what to buy"
 shop_photos: [[slide-dolls.jpg, "Tanjore dancing dolls"], [slide-flowers.jpg, "Flowers over water"]]
 shops:
-  - ["Stalls near the palace", "East Main Street", "Dancing dolls and magnets. I paid ₹650 for one of each", "Thanjavur Maratha Palace"]
+  - ["Stalls near the palace", "East Main Street", "Dancing dolls and magnets. We paid ₹650 for wooden dolls and a magnet", "Thanjavur Maratha Palace"]
   - ["Poompuhar", "Gandhiji Road", "Dolls, art plates and bronzes, state-run and fixed price", "Poompuhar Handicrafts Emporium Gandhiji Road"]
   - ["Kandiya Heritage", "East Main Street", "Old bronzes, paintings, antiques", "Kandiya Heritage East Main Street"]
   - ["Chola Art Galerie", "78/799 East Main Street", "Bronzes and wood carving. 10 AM to 7 PM", "Chola Art Galerie East Main Street"]
