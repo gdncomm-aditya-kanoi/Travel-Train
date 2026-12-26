@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% if page.url == "/" %}<meta name="google-site-verification" content="DntMcR8ERH8Y5eWT29ZaJ45drMhxxMOgiyzXOOPAf5I" />{% endif %}
   <title>{% if page.seo_title %}{{ page.seo_title | escape }} | Travel Train{% else %}{% if page.title %}{{ page.title }} — {% endif %}Travel Train by Aditya Kanoi{% endif %}</title>
   <meta name="description" content="{{ page.summary | default: site.description | strip_html | escape }}">
   {% capture share_text %}{% if page.collection == "trips" %}{% include share-line.html trip=page %}. {% endif %}{{ page.summary | default: site.description | strip_html }}{% endcapture %}{% assign share_text = share_text | strip | escape %}
