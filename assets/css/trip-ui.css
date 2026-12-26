@@ -94,3 +94,179 @@
 .share-row { margin-top: 24px; }
 .wa-btn { display: inline-flex; align-items: center; gap: 10px; background: #0B6B4F; color: #fff; }
 .wa-btn:hover { background: #084F3A; color: #fff; }
+
+/* End-of-the-line banner (replaces the old flat line-art banner.svg).
+   Same footprint as before: full width, 3:1, 72px above it. Layered
+   photo + ridges + pines, a running train, and a glass plaque; the
+   whole scene tilts and the layers parallax with the pointer. */
+.end-banner {
+  --mx: 0; --my: 0;
+  margin-top: 72px;
+  aspect-ratio: 3 / 1;
+  perspective: 1400px;
+}
+.eb-scene {
+  position: relative; height: 100%; overflow: hidden;
+  border-radius: 18px; isolation: isolate;
+  background:
+    radial-gradient(560px 300px at 82% 8%, rgba(246,196,83,.55), rgba(246,196,83,0) 62%),
+    linear-gradient(115deg, #0C1B4D 0%, #1D45CB 52%, #0E6E6B 100%);
+  box-shadow: 0 24px 48px -18px rgba(12,18,44,.55), inset 0 0 0 1px rgba(247,241,228,.28);
+  transform: rotateX(calc(var(--my) * -4deg)) rotateY(calc(var(--mx) * 5deg));
+  transition: transform .45s cubic-bezier(.2,.7,.2,1);
+  will-change: transform;
+}
+.eb-photo {
+  position: absolute; inset: -6%; width: 112%; height: 112%; max-width: none;
+  object-fit: cover; z-index: 0;
+  filter: saturate(1.18) contrast(1.06);
+  transform: translate3d(calc(var(--mx) * -14px), calc(var(--my) * -9px), 0) scale(1.04);
+  transition: transform .45s cubic-bezier(.2,.7,.2,1);
+}
+.eb-shade {
+  position: absolute; inset: 0; z-index: 1;
+  background:
+    linear-gradient(90deg, rgba(9,16,46,.86) 0%, rgba(9,16,46,.55) 46%, rgba(9,16,46,.12) 78%),
+    linear-gradient(0deg, rgba(6,11,34,.72) 0%, rgba(6,11,34,0) 42%),
+    linear-gradient(180deg, rgba(6,11,34,.30) 0%, rgba(6,11,34,0) 30%);
+}
+.eb-sun {
+  position: absolute; z-index: 1; right: 9%; top: 7%;
+  width: 74px; height: 74px; border-radius: 50%;
+  background: radial-gradient(circle at 38% 34%, #FFF3C4, #F6C453 58%, #E79A22);
+  box-shadow: 0 0 0 14px rgba(246,196,83,.20), 0 0 64px 26px rgba(246,196,83,.42);
+  transform: translate3d(calc(var(--mx) * 10px), calc(var(--my) * 7px), 0);
+  transition: transform .45s cubic-bezier(.2,.7,.2,1);
+  animation: eb-float 6s ease-in-out infinite alternate;
+}
+@keyframes eb-float { from { margin-top: 0; } to { margin-top: -9px; } }
+.eb-mountains, .eb-route, .eb-pines {
+  position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none;
+}
+.eb-mountains {
+  z-index: 2;
+  transform: translate3d(calc(var(--mx) * -7px), calc(var(--my) * -4px), 0) scale(1.03);
+  transition: transform .45s cubic-bezier(.2,.7,.2,1);
+}
+.eb-route { z-index: 2; opacity: .9; }
+.eb-pin-pulse { transform-box: fill-box; transform-origin: center; animation: eb-ping 2.4s ease-out infinite; }
+@keyframes eb-ping {
+  0% { transform: scale(.55); opacity: 1; }
+  80%, 100% { transform: scale(2.5); opacity: 0; }
+}
+.eb-badge {
+  position: absolute; z-index: 6; right: 26px; top: 22px;
+  width: 96px; height: 96px; border-radius: 50%;
+  background: rgba(10,18,48,.42); border: 1px solid rgba(247,241,228,.45);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 16px 32px -12px rgba(4,8,28,.65);
+  transform: translate3d(calc(var(--mx) * 16px), calc(var(--my) * 11px), 0);
+  transition: transform .45s cubic-bezier(.2,.7,.2,1);
+}
+.eb-badge svg { width: 100%; height: 100%; display: block; }
+.eb-badge text { font: 700 10px var(--sans); letter-spacing: 2.6px; fill: #F7F1E4; }
+.eb-badge-ring { transform-box: fill-box; transform-origin: center; animation: eb-spin 18s linear infinite; }
+@keyframes eb-spin { to { transform: rotate(360deg); } }
+.eb-copy {
+  position: absolute; z-index: 6; left: 30px; top: 50%;
+  max-width: min(500px, 52%);
+  padding: 24px 28px 26px; border-radius: 16px;
+  background: linear-gradient(140deg, rgba(247,241,228,.20), rgba(247,241,228,.07));
+  border: 1px solid rgba(247,241,228,.42);
+  backdrop-filter: blur(12px) saturate(1.3); -webkit-backdrop-filter: blur(12px) saturate(1.3);
+  box-shadow: 0 26px 44px -18px rgba(4,8,28,.72);
+  transform: translateY(-54%) translate3d(calc(var(--mx) * 12px), calc(var(--my) * 8px), 0);
+  transition: transform .45s cubic-bezier(.2,.7,.2,1), opacity .7s ease;
+}
+.eb-kicker {
+  display: inline-flex; align-items: center; gap: 9px;
+  font: 700 12px/1 var(--sans); letter-spacing: .22em; text-transform: uppercase; color: #F6C453;
+}
+.eb-kicker::before { content: ""; width: 26px; height: 2px; background: #F6C453; border-radius: 2px; }
+.eb-title {
+  margin-top: 10px; font-family: var(--serif); font-weight: 500;
+  font-size: clamp(34px, 4.6vw, 56px); line-height: 1.02; letter-spacing: -.015em; color: #FFF9EA;
+  text-shadow: 0 3px 22px rgba(4,8,28,.5);
+}
+.eb-meta { margin-top: 10px; font-size: 15px; font-weight: 600; letter-spacing: .04em; color: rgba(247,241,228,.92); }
+.eb-btn {
+  display: inline-flex; align-items: center; gap: 9px; margin-top: 18px;
+  min-height: 44px; padding: 0 20px; border-radius: 999px;
+  background: #F2B632; color: #14204F; font-weight: 700; font-size: 15px; text-decoration: none;
+  box-shadow: 0 12px 24px -10px rgba(0,0,0,.55);
+  transition: background .2s ease, transform .2s ease;
+}
+.eb-btn span { transition: transform .2s ease; }
+.eb-btn:hover { background: #FFCB57; color: #14204F; transform: translateY(-2px); }
+.eb-btn:hover span { transform: translateX(4px); }
+.eb-btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.eb-track {
+  position: absolute; z-index: 3; left: -2%; right: -2%; bottom: 24px; height: 14px;
+  background:
+    linear-gradient(180deg, transparent 0 2px, rgba(247,241,228,.95) 2px 4px, transparent 4px 10px, rgba(247,241,228,.95) 10px 12px, transparent 12px),
+    repeating-linear-gradient(90deg, rgba(6,11,34,.92) 0 9px, transparent 9px 34px);
+  filter: drop-shadow(0 5px 6px rgba(4,8,28,.5));
+}
+.eb-train {
+  position: absolute; z-index: 4; bottom: 30px; left: 57%;
+  width: clamp(250px, 36%, 392px);
+  filter: drop-shadow(0 16px 14px rgba(4,8,28,.55));
+  animation: eb-run 18s cubic-bezier(.45,.05,.35,1) infinite;
+  pointer-events: none;
+}
+.eb-train svg { display: block; width: 100%; height: auto; overflow: visible; }
+/* Runs in, pauses at the platform on the right, then rolls off and loops. */
+@keyframes eb-run {
+  0% { left: -40%; }
+  34% { left: 56%; }
+  58% { left: 59%; }
+  86%, 100% { left: 108%; }
+}
+.eb-wheel { transform-box: fill-box; transform-origin: center; animation: eb-spin 1.1s linear infinite; }
+.eb-puff { transform-box: fill-box; transform-origin: center; animation: eb-puff 2.6s ease-out infinite; }
+.eb-puff-2 { animation-delay: .85s; }
+.eb-puff-3 { animation-delay: 1.7s; }
+@keyframes eb-puff {
+  0% { transform: translate(0, 4px) scale(.65); opacity: 0; }
+  30% { opacity: .95; }
+  100% { transform: translate(-20px, -16px) scale(1.35); opacity: 0; }
+}
+.eb-pines {
+  z-index: 7; filter: blur(1.1px); opacity: .96;
+  transform: translate3d(calc(var(--mx) * 18px), 0, 0) scale(1.04);
+  transition: transform .45s cubic-bezier(.2,.7,.2,1);
+}
+.eb-shine {
+  position: absolute; inset: 0; z-index: 8; pointer-events: none;
+  background: linear-gradient(105deg, transparent 42%, rgba(255,249,234,.20) 50%, transparent 58%);
+  transform: translateX(-120%);
+}
+.end-banner:hover .eb-shine { transform: translateX(120%); transition: transform 1.1s ease; }
+/* Reveal once it scrolls into view (armed by the inline script only). */
+.end-banner.eb-armed:not(.is-in) .eb-copy { opacity: 0; }
+.end-banner.eb-armed:not(.is-in) .eb-badge { opacity: 0; }
+.eb-badge { transition: transform .45s cubic-bezier(.2,.7,.2,1), opacity .7s ease .15s; }
+@media (max-width: 760px) {
+  /* Same width; a little taller on phones so the plaque and train fit. */
+  .end-banner { aspect-ratio: auto; height: 340px; margin-top: 56px; }
+  .eb-copy { left: 18px; right: 18px; max-width: none; top: 18px; padding: 20px 22px 22px; transform: translate3d(calc(var(--mx) * 12px), calc(var(--my) * 8px), 0); }
+  .eb-title { font-size: clamp(32px, 9vw, 44px); }
+  .eb-badge { width: 68px; height: 68px; right: 16px; top: auto; bottom: 58px; }
+  .eb-sun { width: 52px; height: 52px; right: 7%; top: 5%; }
+  .eb-route { display: none; }
+  .eb-train { width: 62%; bottom: 28px; }
+  @keyframes eb-run {
+    0% { left: -68%; }
+    34% { left: 34%; }
+    58% { left: 38%; }
+    86%, 100% { left: 108%; }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .eb-scene, .eb-photo, .eb-sun, .eb-mountains, .eb-badge, .eb-copy, .eb-pines { transition: none; }
+  .eb-scene { transform: none; }
+  .eb-sun, .eb-badge-ring, .eb-wheel, .eb-puff, .eb-pin-pulse { animation: none; }
+  .eb-train { animation: none; left: auto; right: 5%; }
+  .end-banner:hover .eb-shine { transition: none; transform: translateX(-120%); }
+}
+@media print { .end-banner { display: none; } }

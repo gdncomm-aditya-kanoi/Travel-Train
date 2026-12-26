@@ -1,0 +1,150 @@
+<!-- End-of-the-line banner: replaces the old flat line-art banner.svg on
+     every trip page. Same footprint (full width, 3:1), but layered and
+     alive: the trip's own cover photo, parallax ridges, a running train
+     and a glass plaque. Styles live at the end of assets/css/trip-ui.css. -->
+<section class="end-banner no-print" data-end-banner aria-label="End of the {{ page.title | escape }} journey">
+  <div class="eb-scene">
+    {% assign eb_img = page.cover | default: page.card %}
+    {% if eb_img and eb_img != "" %}<img class="eb-photo" src="{{ eb_img | relative_url }}" alt="" loading="lazy">{% endif %}
+    <div class="eb-shade" aria-hidden="true"></div>
+    <div class="eb-sun" aria-hidden="true"></div>
+
+    <svg class="eb-mountains" viewBox="0 0 1260 420" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <path d="M0,300 L140,190 L260,262 L400,150 L540,252 L680,170 L820,262 L960,160 L1100,252 L1260,182 L1260,420 L0,420 Z" fill="rgba(247,241,228,.20)"/>
+      <path d="M400,150 L428,178 L412,184 L400,172 L388,184 L372,178 Z M960,160 L986,186 L972,192 L960,180 L948,192 L934,186 Z M680,170 L704,194 L692,200 L680,190 L668,200 L656,194 Z" fill="rgba(255,255,255,.8)"/>
+      <path d="M0,342 L180,242 L340,322 L520,232 L700,332 L880,242 L1060,332 L1260,262 L1260,420 L0,420 Z" fill="rgba(20,32,79,.38)"/>
+      <path d="M0,420 L0,372 Q230,322 470,366 T930,362 T1260,352 L1260,420 Z" fill="rgba(8,15,42,.62)"/>
+    </svg>
+
+    <svg class="eb-route" viewBox="0 0 1260 420" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <path d="M590,132 Q800,42 1005,104 T1206,72" fill="none" stroke="rgba(247,241,228,.85)" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 13"/>
+      <circle class="eb-pin-pulse" cx="1206" cy="72" r="10" fill="none" stroke="#F2B632" stroke-width="3"/>
+      <circle cx="1206" cy="72" r="6" fill="#F2B632"/>
+    </svg>
+
+    <div class="eb-badge" aria-hidden="true">
+      <svg viewBox="0 0 100 100" focusable="false">
+        <defs><path id="eb-badge-circle" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0"/></defs>
+        <g class="eb-badge-ring">
+          <text><textPath href="#eb-badge-circle">TRAVEL TRAIN &#8226; END OF THE LINE &#8226;&#160;</textPath></text>
+        </g>
+        <path d="M50,32 L55.5,50 L50,68 L44.5,50 Z M32,50 L50,44.5 L68,50 L50,55.5 Z" fill="#F2B632"/>
+        <circle cx="50" cy="50" r="3.4" fill="#F7F1E4"/>
+      </svg>
+    </div>
+
+    <div class="eb-copy">
+      <span class="eb-kicker">End of the line</span>
+      <p class="eb-title">{{ page.title | escape }}</p>
+      <p class="eb-meta">{{ page.state | escape }}{% if page.month and page.month != "" %} &#183; {{ page.month | escape }}{% endif %}{% if page.days_count %} &#183; {{ page.days_count }} {% if page.days_count == 1 %}day{% else %}days{% endif %}{% endif %}</p>
+      <a class="eb-btn" href="{{ '/#journeys' | relative_url }}">More journeys <span aria-hidden="true">&#8594;</span></a>
+    </div>
+
+    <div class="eb-track" aria-hidden="true"></div>
+
+    <div class="eb-train" aria-hidden="true">
+      <svg viewBox="0 -36 380 136" focusable="false">
+        <defs>
+          <linearGradient id="eb-coach" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#2B5CFF"/><stop offset="1" stop-color="#142E7E"/>
+          </linearGradient>
+          <linearGradient id="eb-loco" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#F6C453"/><stop offset="1" stop-color="#D98E1B"/>
+          </linearGradient>
+        </defs>
+        <circle class="eb-puff eb-puff-1" cx="320" cy="-6" r="7" fill="rgba(247,241,228,.9)"/>
+        <circle class="eb-puff eb-puff-2" cx="326" cy="-16" r="10" fill="rgba(247,241,228,.75)"/>
+        <circle class="eb-puff eb-puff-3" cx="336" cy="-27" r="13" fill="rgba(247,241,228,.55)"/>
+        <!-- coaches -->
+        <g>
+          <rect x="2" y="27" width="100" height="9" rx="4.5" fill="#0E1B45"/>
+          <rect x="6" y="34" width="92" height="38" rx="8" fill="url(#eb-coach)"/>
+          <rect x="16" y="43" width="15" height="16" rx="2" fill="#FFE0A1"/>
+          <rect x="39" y="43" width="15" height="16" rx="2" fill="#FFE0A1"/>
+          <rect x="62" y="43" width="15" height="16" rx="2" fill="#FFE0A1"/>
+          <rect x="6" y="64" width="92" height="4" fill="#F2B632"/>
+          <rect x="102" y="27" width="100" height="9" rx="4.5" fill="#0E1B45"/>
+          <rect x="106" y="34" width="92" height="38" rx="8" fill="url(#eb-coach)"/>
+          <rect x="116" y="43" width="15" height="16" rx="2" fill="#FFE0A1"/>
+          <rect x="139" y="43" width="15" height="16" rx="2" fill="#FFE0A1"/>
+          <rect x="162" y="43" width="15" height="16" rx="2" fill="#FFE0A1"/>
+          <rect x="106" y="64" width="92" height="4" fill="#F2B632"/>
+          <rect x="196" y="62" width="14" height="5" fill="#0E1B45"/>
+        </g>
+        <!-- locomotive -->
+        <g>
+          <rect x="206" y="20" width="44" height="52" rx="7" fill="url(#eb-coach)"/>
+          <rect x="200" y="13" width="56" height="9" rx="4.5" fill="#0E1B45"/>
+          <rect x="216" y="29" width="24" height="20" rx="3" fill="#FFE0A1"/>
+          <rect x="246" y="36" width="88" height="31" rx="15" fill="url(#eb-loco)"/>
+          <circle cx="284" cy="36" r="10" fill="#B96F12"/>
+          <rect x="310" y="12" width="15" height="26" rx="3" fill="#0E1B45"/>
+          <rect x="305" y="6" width="25" height="9" rx="4" fill="#0E1B45"/>
+          <circle cx="338" cy="49" r="8" fill="#FFF3C4"/>
+          <circle cx="338" cy="49" r="13" fill="rgba(255,224,161,.35)"/>
+          <path d="M330,70 L364,90 L328,90 Z" fill="#0E1B45"/>
+          <rect x="202" y="68" width="138" height="8" rx="3" fill="#0E1B45"/>
+        </g>
+        <!-- wheels -->
+        <g fill="#0A1433">
+          <g class="eb-wheel"><circle cx="30" cy="83" r="10"/><path d="M30,75 L30,91 M22,83 L38,83" stroke="#F7F1E4" stroke-width="2.4"/></g>
+          <g class="eb-wheel"><circle cx="78" cy="83" r="10"/><path d="M78,75 L78,91 M70,83 L86,83" stroke="#F7F1E4" stroke-width="2.4"/></g>
+          <g class="eb-wheel"><circle cx="130" cy="83" r="10"/><path d="M130,75 L130,91 M122,83 L138,83" stroke="#F7F1E4" stroke-width="2.4"/></g>
+          <g class="eb-wheel"><circle cx="178" cy="83" r="10"/><path d="M178,75 L178,91 M170,83 L186,83" stroke="#F7F1E4" stroke-width="2.4"/></g>
+          <g class="eb-wheel"><circle cx="228" cy="82" r="12"/><path d="M228,72 L228,92 M218,82 L238,82" stroke="#F7F1E4" stroke-width="2.6"/></g>
+          <g class="eb-wheel"><circle cx="272" cy="83" r="10"/><path d="M272,75 L272,91 M264,83 L280,83" stroke="#F7F1E4" stroke-width="2.4"/></g>
+          <g class="eb-wheel"><circle cx="314" cy="83" r="10"/><path d="M314,75 L314,91 M306,83 L322,83" stroke="#F7F1E4" stroke-width="2.4"/></g>
+        </g>
+      </svg>
+    </div>
+
+    <svg class="eb-pines" viewBox="0 0 1260 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+      <defs>
+        <path id="eb-pine" d="M0,-128 L24,-74 L11,-74 L33,-30 L13,-30 L13,0 L-13,0 L-13,-30 L-33,-30 L-11,-74 L-24,-74 Z"/>
+      </defs>
+      <g fill="#060E2B">
+        <use href="#eb-pine" transform="translate(26,428) scale(1.55)"/>
+        <use href="#eb-pine" transform="translate(92,430) scale(1.05)"/>
+        <use href="#eb-pine" transform="translate(1172,430) scale(1.15)"/>
+        <use href="#eb-pine" transform="translate(1240,428) scale(1.7)"/>
+      </g>
+    </svg>
+
+    <div class="eb-shine" aria-hidden="true"></div>
+  </div>
+</section>
+<script>
+(function () {
+  var banner = document.querySelector('[data-end-banner]');
+  if (!banner) return;
+  var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  banner.classList.add('eb-armed');
+  if ('IntersectionObserver' in window && !still) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { banner.classList.add('is-in'); io.disconnect(); }
+      });
+    }, { threshold: 0.25 });
+    io.observe(banner);
+  } else {
+    banner.classList.add('is-in');
+  }
+  if (still || !window.matchMedia('(pointer: fine)').matches) return;
+  var raf = null;
+  banner.addEventListener('pointermove', function (e) {
+    if (raf) return;
+    raf = requestAnimationFrame(function () {
+      raf = null;
+      var r = banner.getBoundingClientRect();
+      var x = (e.clientX - r.left) / r.width - 0.5;
+      var y = (e.clientY - r.top) / r.height - 0.5;
+      banner.style.setProperty('--mx', x.toFixed(3));
+      banner.style.setProperty('--my', y.toFixed(3));
+    });
+  });
+  banner.addEventListener('pointerleave', function () {
+    banner.style.setProperty('--mx', '0');
+    banner.style.setProperty('--my', '0');
+  });
+})();
+</script>
